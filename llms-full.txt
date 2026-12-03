@@ -6,14 +6,14 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 23 bibliotecas com 14.474 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 23 bibliotecas com 14.482 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (696 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (700 itens)
 - [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1013 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
-- [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (576 itens)
+- [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
 
 ## Bibliotecas: Criatividade
 
@@ -103,7 +103,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 696 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 700 itens · atualizada em 2026-12-04.
 Legenda: ★ destaque da curadoria.
 
 ## Agentes de IA
@@ -392,6 +392,7 @@ Legenda: ★ destaque da curadoria.
 - [Wordtune](https://wordtune.com/)
 - [Writeseed](https://writeseed.com/)
 - [Writer](https://writer.com/)
+- [Deft](https://deftwriting.com/)
 
 ## Fala com IA
 
@@ -704,6 +705,7 @@ Legenda: ★ destaque da curadoria.
 - [Tencent Cloud AI](https://tencentcloud.com/solutions/ai)
 - [Together AI](https://www.together.ai/)
 - [Lambda](https://lambda.com/)
+- [Kiln](https://kiln.app/)
 
 ## Programação com IA
 
@@ -766,6 +768,7 @@ Legenda: ★ destaque da curadoria.
 - [PromptPerfect](https://promptperfect.jina.ai/)
 - [The Agency](https://github.com/msitarzewski/agency-agents)
 - [Proper Prompts](https://www.properprompts.ai/)
+- [Me dá um Exemplo](https://www.medaumexemplo.com/)
 
 ## Retratos com IA
 
@@ -872,7 +875,7 @@ Legenda: ★ destaque da curadoria.
 - [AnyVideo](https://anyvideo.ai/)
 - [ArtificialStudio](https://artificialstudio.ai/)
 - [Artlist](https://artlist.io/)
-- [CapCut](https://capcut.com/) ★
+- [CapCut](https://capcut.com/)
 - [Captions](https://captions.ai/)
 - [Clipfly](https://clipfly.ai/)
 - [Comfy](https://www.comfy.org/)
@@ -881,7 +884,7 @@ Legenda: ★ destaque da curadoria.
 - [FlexClip](https://flexclip.com/)
 - [Genmo](https://genmo.ai/)
 - [Google Lumiere](https://lumiere-video.github.io/)
-- [Hailuo](https://hailuoai.video/) ★
+- [Hailuo](https://hailuoai.video/)
 - [Haiper AI](https://haiper.ai/)
 - [Hera](https://hera.video/)
 - [Higgsfield](https://higgsfield.ai/)
@@ -902,8 +905,8 @@ Legenda: ★ destaque da curadoria.
 - [pxz](https://pxz.ai/)
 - [Rask](https://rask.ai/)
 - [Runware](https://runware.ai/)
-- [Runway](https://runwayml.com/) ★
-- [Seedance](https://seedanceai.net/) ★
+- [Runway](https://runwayml.com/)
+- [Seedance](https://seed.bytedance.com/en/seedance) ★
 - [Seedream](https://seed.bytedance.com/en/)
 - [Sora (ended)](https://sora.com/)
 - [Topaz Labs](https://topazlabs.com/)
@@ -916,11 +919,12 @@ Legenda: ★ destaque da curadoria.
 - [Viggle](https://viggle.ai/)
 - [Vivago](https://vivago.ai/)
 - [Vizard](https://vizard.ai/)
-- [Wan AI](https://wan.video/)
+- [Wan AI](https://wan.video/) ★
 - [Wondershare Filmora](https://filmora.wondershare.net)
 - [Opus Clip](https://www.opus.pro/)
 - [Google Flow](https://flow.google.com/)
 - [Twelve Labs](https://www.twelvelabs.io/)
+- [Magi](https://sand.ai/) ★
 
 
 # A Biblioteca Antigolpe
@@ -14873,7 +14877,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 576 itens · atualizada em 2026-11-24.
+Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 580 itens · atualizada em 2026-12-04.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Altruísmo e petições
@@ -15002,6 +15006,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Yahoo Search](https://search.yahoo.com/)
 - [Yandex](https://yandex.com/)
 - [Perplexity](https://www.perplexity.ai/)
+- [Kagi](https://kagi.com/)
 
 ## Ciência e pesquisa
 
@@ -15192,6 +15197,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BeReal.](https://bereal.com/)
 - [Flickr](https://flickr.com/) ★
 - [Fotolog](https://en.wikipedia.org/wiki/Fotolog) 🪦
+- [Flogão](https://pt.wikipedia.org/wiki/Flog%C3%A3o) 🪦
 - [GuruShots](https://gurushots.com/)
 - [Instagram](https://instagram.com/)
 - [Photobucket](https://photobucket.com/)
@@ -15221,6 +15227,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [RankOne](https://rankone.global/)
 - [Steam](https://store.steampowered.com/) ★
 - [Xbox Live](https://xbox.com/en-GB/live)
+- [Habbo](https://www.habbo.com/)
 
 ## Gerais
 
@@ -15240,6 +15247,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Whisper](https://en.wikipedia.org/wiki/Whisper_(app)) 🪦
 - [Nextdoor](https://nextdoor.com/)
 - [Lemon8](https://www.lemon8-app.com/)
+- [Clubhouse](https://www.clubhouse.com/)
 
 ## Línguas
 

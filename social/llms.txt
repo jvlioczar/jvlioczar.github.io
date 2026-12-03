@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 576 itens · atualizada em 2026-11-24.
+Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 580 itens · atualizada em 2026-12-04.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Altruísmo e petições
@@ -131,6 +131,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Yahoo Search](https://search.yahoo.com/)
 - [Yandex](https://yandex.com/)
 - [Perplexity](https://www.perplexity.ai/)
+- [Kagi](https://kagi.com/)
 
 ## Ciência e pesquisa
 
@@ -321,6 +322,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BeReal.](https://bereal.com/)
 - [Flickr](https://flickr.com/) ★
 - [Fotolog](https://en.wikipedia.org/wiki/Fotolog) 🪦
+- [Flogão](https://pt.wikipedia.org/wiki/Flog%C3%A3o) 🪦
 - [GuruShots](https://gurushots.com/)
 - [Instagram](https://instagram.com/)
 - [Photobucket](https://photobucket.com/)
@@ -350,6 +352,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [RankOne](https://rankone.global/)
 - [Steam](https://store.steampowered.com/) ★
 - [Xbox Live](https://xbox.com/en-GB/live)
+- [Habbo](https://www.habbo.com/)
 
 ## Gerais
 
@@ -369,6 +372,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Whisper](https://en.wikipedia.org/wiki/Whisper_(app)) 🪦
 - [Nextdoor](https://nextdoor.com/)
 - [Lemon8](https://www.lemon8-app.com/)
+- [Clubhouse](https://www.clubhouse.com/)
 
 ## Línguas
 
