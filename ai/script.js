@@ -33,6 +33,7 @@ function parseCompanyItem(name){
 // Category i18n mapping (keys are PT)
 const CAT_I18N = {
 "Agentes de IA": "AI agents",
+"Agentes pessoais": "Personal agents",
 "Apresentações com IA": "AI presentations",
 "Automação com IA": "AI automation",
 "Avatar com IA": "AI avatars",
@@ -79,6 +80,7 @@ const CAT_I18N = {
 // Category icon mapping (keys are PT)
 const CAT_ICON = {
   "Agentes de IA": "🤖",
+  "Agentes pessoais": "🧞",
   "Apresentações com IA": "📊",
   "Automação com IA": "⚙️",
   "Avatar com IA": "🧑‍🚀",
@@ -750,6 +752,10 @@ const ICONS = {
   // Agents
   'ai-agents': '🤖',
   'agentes-de-ia': '🤖',
+
+  // Personal agents
+  'personal-agents': '🧞',
+  'agentes-pessoais': '🧞',
 
   // Presentations
   'ai-presentations': '📊',
