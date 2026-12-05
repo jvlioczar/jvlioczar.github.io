@@ -2,7 +2,7 @@
    BiblioVerse — barra das bibliotecas (botão "Bibliotecas")
    https://biblioverse.org/assets/libbar.js
 
-   Compartilhada pelas 23 bibliotecas. Primeira linha do cabeçalho:
+   Compartilhada pelas 24 bibliotecas. Primeira linha do cabeçalho:
    logo da BiblioVerse · nome da biblioteca · [Bibliotecas ▾] · tema/idioma/info.
    Segunda linha: busca e categorias (layout na seção 4b de library.css).
 

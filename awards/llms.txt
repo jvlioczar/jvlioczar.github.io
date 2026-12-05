@@ -1,0 +1,498 @@
+# A Biblioteca de Premiações
+
+> Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados.
+
+Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 294 itens.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
+
+## Cinema e TV
+
+### Prêmios de cinema
+
+- [Oscar](https://www.oscars.org/) ★: EN: Academy Awards (Oscars)
+- [Globo de Ouro](https://goldenglobes.com/) ★: EN: Golden Globe Awards
+- [BAFTA](https://www.bafta.org/) ★: EN: BAFTA Awards
+- [Critics Choice Awards](https://www.criticschoice.com/)
+- [Actor Awards (antigo SAG Awards)](https://www.sagawards.org/): EN: Actor Awards (formerly SAG Awards)
+- [Independent Spirit Awards](https://www.filmindependent.org/spirit-awards/)
+- [Prêmios do Cinema Europeu](https://europeanfilmacademy.org/): EN: European Film Awards
+- [César](https://www.academie-cinema.org/): EN: César Awards
+- [Goya](https://www.premiosgoya.com/): EN: Goya Awards
+- [Prêmios Platino (Ibero-América)](https://www.premiosplatino.com/): EN: Platino Awards (Ibero-America)
+- [Annie Awards (animação)](https://annieawards.org/): EN: Annie Awards (animation)
+- [Saturn Awards (ficção científica e fantasia)](https://www.saturnawards.org/): EN: Saturn Awards (sci-fi & fantasy)
+- [Writers Guild Awards](https://awards.wga.org/)
+- [Directors Guild Awards](https://www.dga.org/Awards.aspx)
+
+### Festivais de cinema
+
+- [Festival de Cannes (Palma de Ouro)](https://www.festival-cannes.com/) ★: EN: Cannes Film Festival (Palme d'Or)
+- [Festival de Veneza (Leão de Ouro)](https://www.labiennale.org/en/cinema) ★: EN: Venice Film Festival (Golden Lion)
+- [Berlinale (Urso de Ouro)](https://www.berlinale.de/) ★: EN: Berlinale (Golden Bear)
+- [Festival de Sundance](https://www.sundance.org/): EN: Sundance Film Festival
+- [Festival de Toronto (TIFF)](https://tiff.net/): EN: Toronto International Film Festival (TIFF)
+- [Festival de Locarno](https://www.locarnofestival.ch/): EN: Locarno Film Festival
+- [Festival de San Sebastián](https://www.sansebastianfestival.com/): EN: San Sebastián Film Festival
+- [Festival de Annecy (animação)](https://www.annecyfestival.com/): EN: Annecy Festival (animation)
+- [Festival de Roterdã (IFFR)](https://iffr.com/): EN: International Film Festival Rotterdam (IFFR)
+- [Festival de Tribeca](https://tribecafilm.com/festival): EN: Tribeca Festival
+
+### Televisão e streaming
+
+- [Emmy](https://www.televisionacademy.com/) ★: EN: Primetime Emmy Awards
+- [Emmy Internacional](https://www.iemmys.tv/): EN: International Emmy Awards
+- [Daytime Emmy](https://theemmys.tv/): EN: Daytime Emmy Awards
+- [Peabody](https://peabodyawards.com/): EN: Peabody Awards
+- [Rose d'Or](https://www.rosedor.com/)
+- [BAFTA TV](https://pt.wikipedia.org/wiki/British_Academy_Television_Awards): EN: British Academy Television Awards
+
+### Cinema brasileiro
+
+- [Grande Prêmio do Cinema Brasileiro](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Grande_Otelo_do_Cinema_Brasileiro) ★: EN: Grande Prêmio do Cinema Brasileiro (Brazilian Film Academy)
+- [Festival de Gramado (Kikito)](https://pt.wikipedia.org/wiki/Festival_de_Gramado) ★: EN: Gramado Film Festival (Kikito)
+- [Festival de Brasília](https://festivaldebrasilia.com.br/): EN: Brasília Film Festival
+- [Mostra Internacional de Cinema de São Paulo](https://mostra.org/): EN: São Paulo International Film Festival
+- [Festival do Rio](https://www.festivaldorio.com.br/): EN: Rio de Janeiro International Film Festival
+- [É Tudo Verdade (documentários)](https://etudoverdade.com.br/): EN: It's All True (documentaries)
+
+## Música
+
+### Música internacional
+
+- [Grammy](https://www.grammy.com/) ★: EN: Grammy Awards
+- [Grammy Latino](https://www.latingrammy.com/) ★: EN: Latin Grammy Awards
+- [Polar Music Prize](https://www.polarmusicprize.org/) ★
+- [Brit Awards](https://www.brits.co.uk/)
+- [MTV Video Music Awards](https://www.mtv.com/vma)
+- [American Music Awards](https://www.theamas.com/)
+- [Billboard Music Awards](https://pt.wikipedia.org/wiki/Billboard_Music_Awards)
+- [Mercury Prize](https://www.mercuryprize.com/)
+- [Polaris Music Prize](https://polarismusicprize.ca/)
+- [Ivor Novello Awards](https://ivorsacademy.com/awards/)
+- [Juno Awards](https://junoawards.ca/)
+- [CMA Awards (música country)](https://cmaawards.com/): EN: CMA Awards (country music)
+- [Gramophone Classical Music Awards](https://en.wikipedia.org/wiki/Gramophone_Classical_Music_Awards)
+- [Rock and Roll Hall of Fame](https://www.rockhall.com/)
+- [Eurovision](https://eurovision.tv/): EN: Eurovision Song Contest
+
+### Música brasileira
+
+- [Prêmio da Música Brasileira](https://www.premiodamusica.com.br/) ★: EN: Brazilian Music Award
+- [Prêmio Multishow](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Multishow_de_M%C3%BAsica_Brasileira): EN: Multishow Brazilian Music Awards
+
+## Teatro e dança
+
+### Teatro internacional
+
+- [Tony Awards](https://www.tonyawards.com/) ★
+- [Laurence Olivier Awards](https://officiallondontheatre.com/olivier-awards/) ★
+- [Molières](https://www.lesmolieres.com/): EN: Molière Awards
+- [Drama Desk Awards](https://www.dramadesk.org/)
+- [Kennedy Center Honors](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kennedy)
+
+### Dança
+
+- [Benois de la Danse](https://en.wikipedia.org/wiki/Prix_Benois_de_la_Danse) ★
+- [Prix de Lausanne](https://www.prixdelausanne.org/)
+- [Bessie Awards](https://www.bessies.org/)
+
+### Teatro e artes no Brasil
+
+- [Prêmio Shell de Teatro](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Shell) ★: EN: Shell Theatre Award (Brazil)
+- [Prêmio APCA (várias artes)](https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Paulista_de_Cr%C3%ADticos_de_Arte): EN: APCA Award (São Paulo critics, many arts)
+- [Prêmio Bibi Ferreira (teatro musical)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Bibi_Ferreira): EN: Bibi Ferreira Award (musical theatre)
+
+## Literatura e quadrinhos
+
+### Prêmios literários internacionais
+
+- [Nobel de Literatura](https://www.nobelprize.org/prizes/literature/) ★: EN: Nobel Prize in Literature
+- [Booker Prize](https://thebookerprizes.com/) ★
+- [International Booker Prize](https://thebookerprizes.com/the-international-booker-prize) ★
+- [Pulitzer de Ficção](https://www.pulitzer.org/prize-winners-by-category/219): EN: Pulitzer Prize for Fiction
+- [National Book Award](https://www.nationalbook.org/)
+- [Prêmio Goncourt](https://www.academie-goncourt.fr/): EN: Prix Goncourt
+- [Prêmio Cervantes](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Miguel_de_Cervantes): EN: Miguel de Cervantes Prize
+- [Women's Prize for Fiction](https://womensprize.com/)
+- [Prêmio Literário Internacional de Dublin](https://dublinliteraryaward.ie/): EN: International Dublin Literary Award
+- [PEN/Faulkner Award](https://www.penfaulkner.org/)
+- [National Book Critics Circle Award](https://www.bookcritics.org/)
+- [Prêmio Neustadt](https://www.neustadtprize.org/): EN: Neustadt International Prize for Literature
+- [Prêmio Franz Kafka](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Franz_Kafka): EN: Franz Kafka Prize
+
+### Ficção científica, fantasia e mistério
+
+- [Prêmio Hugo](https://www.thehugoawards.org/) ★: EN: Hugo Award
+- [Prêmio Nebula](https://nebulas.sfwa.org/): EN: Nebula Award
+- [World Fantasy Award](https://pt.wikipedia.org/wiki/World_Fantasy_Award)
+- [Arthur C. Clarke Award](https://www.clarkeaward.com/)
+- [Bram Stoker Award (terror)](https://pt.wikipedia.org/wiki/Bram_Stoker_Awards): EN: Bram Stoker Award (horror)
+- [Edgar Awards (mistério)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Edgar): EN: Edgar Awards (mystery)
+
+### Literatura brasileira e lusófona
+
+- [Prêmio Camões](https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Cam%C3%B5es) ★: EN: Camões Prize
+- [Prêmio Jabuti](https://www.premiojabuti.com.br/) ★: EN: Jabuti Prize
+- [Prêmio Oceanos](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Oceanos): EN: Oceanos Prize
+- [Prêmio São Paulo de Literatura](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_S%C3%A3o_Paulo_de_Literatura): EN: São Paulo Literature Prize
+- [Prêmio Machado de Assis (ABL)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Machado_de_Assis): EN: Machado de Assis Prize (Brazilian Academy of Letters)
+- [Prêmio José Saramago](https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Liter%C3%A1rio_Jos%C3%A9_Saramago): EN: José Saramago Prize
+
+### Literatura infantojuvenil
+
+- [Prêmio Hans Christian Andersen](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Hans_Christian_Andersen) ★: EN: Hans Christian Andersen Award
+- [Prêmio Astrid Lindgren (ALMA)](https://alma.se/en/): EN: Astrid Lindgren Memorial Award (ALMA)
+- [Medalha Newbery](https://pt.wikipedia.org/wiki/Medalha_Newbery): EN: Newbery Medal
+- [Medalha Caldecott](https://pt.wikipedia.org/wiki/Medalha_Caldecott): EN: Caldecott Medal
+- [Medalha Carnegie](https://pt.wikipedia.org/wiki/Carnegie_Medal): EN: Carnegie Medal
+
+### Quadrinhos
+
+- [Festival de Angoulême](https://pt.wikipedia.org/wiki/Festival_Internacional_de_banda_desenhada_de_Angolema) ★: EN: Angoulême International Comics Festival
+- [Eisner Awards](https://pt.wikipedia.org/wiki/Eisner_Award) ★
+- [Harvey Awards](https://www.harveyawards.com/)
+- [Troféu HQ Mix (Brasil)](https://pt.wikipedia.org/wiki/Trof%C3%A9u_HQ_Mix): EN: HQ Mix Trophy (Brazil)
+
+## Artes visuais
+
+### Arte contemporânea
+
+- [Turner Prize](https://www.tate.org.uk/art/turner-prize) ★
+- [Bienal de Veneza (Leão de Ouro)](https://www.labiennale.org/en/art) ★: EN: Venice Biennale (Golden Lion)
+- [Praemium Imperiale](https://www.praemiumimperiale.org/) ★
+- [Hugo Boss Prize](https://en.wikipedia.org/wiki/Hugo_Boss_Prize)
+- [Archibald Prize (retrato, Austrália)](https://www.artgallery.nsw.gov.au/prizes/archibald/): EN: Archibald Prize (portraiture, Australia)
+- [Prêmio PIPA](https://www.premiopipa.com/) ★: EN: PIPA Prize
+
+## Fotografia
+
+### Concursos de fotografia
+
+- [World Press Photo](https://www.worldpressphoto.org/) ★
+- [Sony World Photography Awards](https://www.worldphoto.org/) ★
+- [Wildlife Photographer of the Year](https://www.nhm.ac.uk/wpy) ★
+- [International Photography Awards (IPA)](https://www.photoawards.com/)
+- [LensCulture Awards](https://www.lensculture.com/)
+- [iPhone Photography Awards](https://www.ippawards.com/)
+- [35AWARDS](https://35awards.com/)
+- [Comedy Wildlife Photography Awards](https://www.comedywildlifephoto.com/)
+
+### Prêmios de carreira em fotografia
+
+- [Prêmio Hasselblad](https://www.hasselbladfoundation.org/) ★: EN: Hasselblad Award
+- [Deutsche Börse Photography Foundation Prize](https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse_Photography_Foundation_Prize)
+
+## Design
+
+### Design internacional
+
+- [Red Dot Design Award](https://www.red-dot.org/) ★
+- [iF Design Award](https://ifdesign.com/) ★
+- [A' Design Award](https://competition.adesignaward.com/)
+- [IDEA (Industrial Designers Society of America)](https://www.idsa.org/awards-recognition/idea/)
+- [Good Design Award (Japão)](https://www.g-mark.org/): EN: Good Design Award (Japan)
+- [Compasso d'Oro](https://en.wikipedia.org/wiki/Compasso_d'Oro)
+- [European Design Awards](https://europeandesign.org/)
+- [Dezeen Awards](https://www.dezeen.com/awards/)
+- [Core77 Design Awards](https://designawards.core77.com/)
+
+### Tipografia e design gráfico
+
+- [Type Directors Club](https://www.tdc.org/) ★
+- [Tokyo TDC](https://tokyotypedirectorsclub.org/)
+- [Medalha AIGA](https://en.wikipedia.org/wiki/List_of_AIGA_medalists): EN: AIGA Medal
+- [Communication Arts Annual](https://www.commarts.com/competitions)
+
+### Design no Brasil
+
+- [BDA — Prêmio Brasileiro de Design](https://bdapremiobrasileirodesign.com.br/) ★: EN: BDA — Brazilian Design Award
+- [Prêmio Design Museu da Casa Brasileira](https://mcb.org.br/): EN: Museu da Casa Brasileira Design Award
+- [Bienal Brasileira de Design Gráfico (ADG)](https://adg.org.br/): EN: Brazilian Graphic Design Biennial (ADG)
+
+## Publicidade e marketing
+
+### Publicidade internacional
+
+- [Cannes Lions](https://www.canneslions.com/) ★
+- [D&AD](https://www.dandad.org/) ★: EN: D&AD Awards
+- [Clio Awards](https://clios.com/) ★
+- [The One Show](https://www.oneshow.org/)
+- [ADC Annual Awards](https://www.oneclub.org/)
+- [Effie Awards](https://www.effie.org/)
+- [London International Awards (LIA)](https://www.liaawards.com/)
+- [Andy Awards](https://www.andyawards.com/)
+- [Eurobest](https://www.eurobest.com/)
+- [Spikes Asia](https://www.spikes.asia/)
+- [El Ojo de Iberoamérica](https://elojodeiberoamerica.com/)
+
+### Publicidade no Brasil
+
+- [Clube de Criação (Anuário e Festival)](https://www.clubedecriacao.com.br/) ★: EN: Clube de Criação (Brazilian creative club)
+- [Effie Awards Brasil](https://www.effie.com.br/)
+- [Prêmio Colunistas](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Colunistas): EN: Colunistas Award
+- [Prêmio Caboré](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Cabor%C3%A9): EN: Caboré Award
+
+## Web e tecnologia
+
+### Web e design digital
+
+- [Webby Awards](https://www.webbyawards.com/) ★
+- [Awwwards](https://www.awwwards.com/) ★
+- [The FWA](https://thefwa.com/)
+- [CSS Design Awards](https://www.cssdesignawards.com/)
+- [Lovie Awards](https://www.lovieawards.eu/)
+- [Shorty Awards (redes sociais)](https://shortyawards.com/): EN: Shorty Awards (social media)
+- [Prêmio iBest (Brasil)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_iBest): EN: iBest Award (Brazil)
+- [The Crunchies](https://pt.wikipedia.org/wiki/Crunchies)
+
+### Inovação e tecnologia
+
+- [Millennium Technology Prize](https://taf.fi/millennium-technology-prize/) ★
+- [CES Innovation Awards](https://www.ces.tech/innovation-awards/)
+- [Innovation by Design (Fast Company)](https://www.fastcompany.com/innovation-by-design)
+- [Marconi Prize](https://marconisociety.org/)
+- [Medalha de Honra do IEEE](https://pt.wikipedia.org/wiki/Medalha_de_Honra_IEEE): EN: IEEE Medal of Honor
+
+## Games e eSports
+
+### Prêmios de games
+
+- [The Game Awards](https://thegameawards.com/) ★
+- [BAFTA Games Awards](https://pt.wikipedia.org/wiki/British_Academy_Games_Awards) ★
+- [D.I.C.E. Awards](https://pt.wikipedia.org/wiki/D.I.C.E._Awards)
+- [Game Developers Choice Awards](https://pt.wikipedia.org/wiki/Game_Developers_Choice_Awards)
+- [Golden Joystick Awards](https://pt.wikipedia.org/wiki/Golden_Joystick_Awards)
+- [Japan Game Awards](https://pt.wikipedia.org/wiki/Japan_Game_Awards)
+- [The Steam Awards](https://store.steampowered.com/steamawards/)
+- [Esports Awards](https://esportsawards.com/) ★
+
+### Games independentes e regionais
+
+- [Independent Games Festival (IGF)](https://igf.com/) ★
+- [BIG Festival (Brasil)](https://www.bigfestival.com.br/): EN: BIG Festival (Brazil)
+
+## Jornalismo
+
+### Jornalismo internacional
+
+- [Pulitzer](https://www.pulitzer.org/) ★: EN: Pulitzer Prizes
+- [George Polk Awards](https://en.wikipedia.org/wiki/George_Polk_Awards)
+- [Edward R. Murrow Awards](https://en.wikipedia.org/wiki/Edward_R._Murrow_Award_(Radio_Television_Digital_News_Association))
+- [Gerald Loeb Award (jornalismo econômico)](https://en.wikipedia.org/wiki/Gerald_Loeb_Award): EN: Gerald Loeb Award (business journalism)
+- [Overseas Press Club Awards](https://opcofamerica.org/)
+- [European Press Prize](https://www.europeanpressprize.com/)
+- [Online Journalism Awards (ONA)](https://awards.journalists.org/)
+- [Sigma Awards (jornalismo de dados)](https://www.sigmaawards.org/): EN: Sigma Awards (data journalism)
+
+### Liberdade de imprensa
+
+- [Prêmio UNESCO/Guillermo Cano](https://en.wikipedia.org/wiki/World_Press_Freedom_Prize) ★: EN: UNESCO/Guillermo Cano World Press Freedom Prize
+- [Golden Pen of Freedom](https://en.wikipedia.org/wiki/World_Association_of_Newspapers'_Golden_Pen_of_Freedom_Award)
+- [RSF Press Freedom Awards](https://rsf.org/en/rsf-press-freedom-awards)
+
+### Jornalismo no Brasil e na América Latina
+
+- [Prêmio Vladimir Herzog](https://premiovladimirherzog.org/) ★: EN: Vladimir Herzog Award
+- [Prêmio Gabo](https://fundaciongabo.org/) ★: EN: Gabo Award
+- [Prêmio Esso de Jornalismo](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo) 🪦: EN: Esso Journalism Award
+- [Prêmio Comunique-se](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Comunique-se): EN: Comunique-se Award
+
+## Ciência e matemática
+
+### Prêmios científicos
+
+- [Prêmio Nobel](https://www.nobelprize.org/) ★: EN: Nobel Prize
+- [Breakthrough Prize](https://breakthroughprize.org/) ★
+- [Prêmio Wolf](https://wolffund.org.il/): EN: Wolf Prize
+- [Prêmio Kyoto](https://www.kyotoprize.org/en/): EN: Kyoto Prize
+- [Prêmio Crafoord](https://www.crafoordprize.se/): EN: Crafoord Prize
+- [Prêmio Shaw](https://www.shawprize.org/): EN: Shaw Prize
+- [Prêmio Kavli](https://www.kavliprize.org/): EN: Kavli Prize
+- [Prêmio Japão](https://www.japanprize.jp/en/): EN: Japan Prize
+- [Medalha Copley](https://pt.wikipedia.org/wiki/Medalha_Copley): EN: Copley Medal
+- [L'Oréal-UNESCO Para Mulheres na Ciência](https://www.forwomeninscience.com/): EN: L'Oréal-UNESCO For Women in Science Awards
+- [Prêmio Kalinga (divulgação científica)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kalinga): EN: Kalinga Prize (popularization of science)
+
+### Matemática e computação
+
+- [Medalha Fields](https://www.mathunion.org/imu-awards/fields-medal) ★: EN: Fields Medal
+- [Prêmio Abel](https://abelprize.no/) ★: EN: Abel Prize
+- [Prêmio Turing](https://amturing.acm.org/) ★: EN: Turing Award
+- [Prêmio Gödel](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_G%C3%B6del): EN: Gödel Prize
+- [Prêmios Rolf Schock](https://pt.wikipedia.org/wiki/Pr%C3%AAmios_Rolf_Schock): EN: Rolf Schock Prizes
+
+### Medicina
+
+- [Prêmio Lasker](https://laskerfoundation.org/) ★: EN: Lasker Awards
+- [Prêmio Gairdner](https://gairdner.org/): EN: Canada Gairdner Awards
+
+### Ciência no Brasil
+
+- [Prêmio Jovem Cientista](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Jovem_Cientista): EN: Young Scientist Award (Brazil)
+- [Ordem Nacional do Mérito Científico](https://pt.wikipedia.org/wiki/Ordem_Nacional_do_M%C3%A9rito_Cient%C3%ADfico): EN: National Order of Scientific Merit (Brazil)
+- [Prêmio Capes de Tese](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Capes_de_Tese): EN: CAPES Thesis Award
+
+## Arquitetura e urbanismo
+
+### Prêmios de arquitetura
+
+- [Prêmio Pritzker](https://www.pritzkerprize.com/) ★: EN: Pritzker Architecture Prize
+- [Medalha de Ouro do RIBA](https://pt.wikipedia.org/wiki/Medalha_de_Ouro_do_RIBA) ★: EN: RIBA Royal Gold Medal
+- [Prêmio RIBA Stirling](https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Stirling): EN: RIBA Stirling Prize
+- [Prêmio Aga Khan de Arquitetura](https://en.wikipedia.org/wiki/Aga_Khan_Award_for_Architecture): EN: Aga Khan Award for Architecture
+- [Prêmio Mies van der Rohe](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_de_Arquitetura_Contempor%C3%A2nea_Mies_van_der_Rohe): EN: EU Mies van der Rohe Award
+- [Medalha de Ouro do AIA](https://pt.wikipedia.org/wiki/Medalha_de_Ouro_do_AIA): EN: AIA Gold Medal
+- [Medalha Alvar Aalto](https://pt.wikipedia.org/wiki/Medalha_Alvar_Aalto): EN: Alvar Aalto Medal
+- [Prêmio Driehaus](https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Driehaus): EN: Driehaus Architecture Prize
+
+### Edifícios e urbanismo
+
+- [World Architecture Festival](https://www.worldarchitecturefestival.com/) ★
+- [Building of the Year (ArchDaily)](https://boty.archdaily.com/)
+- [CTBUH Awards (arranha-céus)](https://www.ctbuh.org/awards): EN: CTBUH Awards (skyscrapers)
+
+## Moda e beleza
+
+### Moda
+
+- [CFDA Fashion Awards](https://cfda.com/) ★
+- [The Fashion Awards (British Fashion Council)](https://en.wikipedia.org/wiki/The_Fashion_Awards) ★
+- [LVMH Prize](https://www.lvmhprize.com/)
+- [International Woolmark Prize](https://www.woolmarkprize.com/)
+- [ANDAM](https://www.andam.fr/): EN: ANDAM Fashion Award
+- [Festival de Hyères](https://villanoailles.com/): EN: Hyères International Festival of Fashion
+
+### Beleza e concursos
+
+- [Miss Universo](https://www.missuniverse.com/): EN: Miss Universe
+- [Miss Mundo](https://pt.wikipedia.org/wiki/Miss_Mundo): EN: Miss World
+- [Miss Brasil](https://pt.wikipedia.org/wiki/Miss_Brasil): EN: Miss Brazil
+
+## Gastronomia
+
+### Restaurantes e chefs
+
+- [Guia Michelin (estrelas)](https://guide.michelin.com/) ★: EN: Michelin Guide (stars)
+- [The World's 50 Best Restaurants](https://www.theworlds50best.com/) ★
+- [Latin America's 50 Best Restaurants](https://www.theworlds50best.com/latinamerica/)
+- [Bocuse d'Or](https://www.bocusedor.com/)
+- [James Beard Awards](https://www.jamesbeard.org/awards)
+- [La Liste](https://www.laliste.com/)
+
+### Bares e bebidas
+
+- [The World's 50 Best Bars](https://en.wikipedia.org/wiki/The_World's_50_Best_Bars) ★
+- [Decanter World Wine Awards](https://awards.decanter.com/)
+- [International Wine Challenge](https://www.internationalwinechallenge.com/)
+- [Campeonato Mundial de Baristas](https://en.wikipedia.org/wiki/World_Barista_Championship): EN: World Barista Championship
+
+## Esportes
+
+### Futebol
+
+- [Bola de Ouro (Ballon d'Or)](https://pt.wikipedia.org/wiki/Ballon_d'Or) ★: EN: Ballon d'Or
+- [The Best FIFA Football Awards](https://pt.wikipedia.org/wiki/The_Best_FIFA_Football_Awards) ★
+- [Prêmio Puskás](https://pt.wikipedia.org/wiki/Pr%C3%A9mio_FIFA_Ferenc_Pusk%C3%A1s): EN: FIFA Puskás Award
+- [Prêmios IFFHS](https://www.iffhs.com/): EN: IFFHS Awards
+
+### Esportes em geral
+
+- [Prêmio Laureus](https://www.laureus.com/) ★: EN: Laureus World Sports Awards
+- [ESPY Awards](https://pt.wikipedia.org/wiki/ESPY_Awards)
+- [World Athletics Awards](https://pt.wikipedia.org/wiki/Atleta_do_Ano_World_Athletics)
+- [BBC Sports Personality of the Year](https://pt.wikipedia.org/wiki/BBC_Sports_Personality_of_the_Year)
+- [Sportsperson of the Year (Sports Illustrated)](https://en.wikipedia.org/wiki/Sports_Illustrated_Sportsperson_of_the_Year)
+
+### Esportes no Brasil
+
+- [Prêmio Brasil Olímpico (COB)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Brasil_Ol%C3%ADmpico) ★: EN: Brazil Olympic Award (COB)
+- [Bola de Prata](https://en.wikipedia.org/wiki/Bola_de_Prata): EN: Bola de Prata (Brazilian football award)
+- [Prêmio Craque do Brasileirão](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Craque_do_Brasileir%C3%A3o): EN: Craque do Brasileirão Award
+
+## Paz, direitos humanos e meio ambiente
+
+### Paz e direitos humanos
+
+- [Nobel da Paz](https://www.nobelprize.org/prizes/peace/) ★: EN: Nobel Peace Prize
+- [Prêmio Sakharov](https://www.europarl.europa.eu/sakharovprize/) ★: EN: Sakharov Prize
+- [Right Livelihood Award](https://rightlivelihood.org/)
+- [Prêmio Martin Ennals](https://www.martinennalsaward.org/): EN: Martin Ennals Award
+- [Prêmio Václav Havel](https://en.wikipedia.org/wiki/V%C3%A1clav_Havel_Human_Rights_Prize): EN: Václav Havel Human Rights Prize
+- [Prêmio de Direitos Humanos da ONU](https://en.wikipedia.org/wiki/United_Nations_Prize_in_the_Field_of_Human_Rights): EN: United Nations Prize in the Field of Human Rights
+
+### Meio ambiente e animais
+
+- [Prêmio Goldman](https://www.goldmanprize.org/) ★: EN: Goldman Environmental Prize
+- [Earthshot Prize](https://earthshotprize.org/) ★
+- [Campeões da Terra (ONU)](https://www.unep.org/championsofearth/): EN: Champions of the Earth (UNEP)
+- [Prêmio Tyler](https://tylerprize.org/): EN: Tyler Prize for Environmental Achievement
+- [Lush Prize (alternativas a testes em animais)](https://lushprize.org/): EN: Lush Prize (alternatives to animal testing)
+
+### Empreendedorismo social
+
+- [Skoll Award](https://pt.wikipedia.org/wiki/Skoll_Foundation): EN: Skoll Award for Social Innovation
+- [Empreendedor Social do Ano (Schwab Foundation)](https://www.schwabfound.org/): EN: Social Entrepreneurs of the Year (Schwab Foundation)
+- [Prêmio Empreendedor Social (Folha)](https://www1.folha.uol.com.br/empreendedorsocial/): EN: Social Entrepreneur Award (Folha, Brazil)
+- [Goalkeepers Global Goals Awards (Fundação Gates)](https://www.gatesfoundation.org/goalkeepers/): EN: Goalkeepers Global Goals Awards (Gates Foundation)
+
+## Filosofia e humanidades
+
+### Prêmios de humanidades
+
+- [Prêmios Princesa das Astúrias](https://pt.wikipedia.org/wiki/Pr%C3%A9mios_Princesa_das_Ast%C3%BArias) ★: EN: Princess of Asturias Awards
+- [Prêmio Holberg](https://holbergprisen.no/en) ★: EN: Holberg Prize
+- [Prêmio Berggruen](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Berggruen): EN: Berggruen Prize
+- [Prêmio Kluge](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kluge): EN: John W. Kluge Prize
+- [Prêmio Templeton](https://www.templetonprize.org/): EN: Templeton Prize
+- [Prêmio Balzan](https://www.balzan.org/): EN: Balzan Prize
+- [Prêmio Erasmus](https://erasmusprijs.org/): EN: Erasmus Prize
+- [Prêmio Jean Nicod](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Jean_Nicod): EN: Jean Nicod Prize
+
+## Economia, negócios e direito
+
+### Economia
+
+- [Nobel de Economia](https://www.nobelprize.org/prizes/economic-sciences/) ★: EN: Nobel Memorial Prize in Economic Sciences
+- [Medalha John Bates Clark](https://pt.wikipedia.org/wiki/Medalha_John_Bates_Clark): EN: John Bates Clark Medal
+
+### Negócios
+
+- [Livro de Negócios do Ano (FT)](https://en.wikipedia.org/wiki/Financial_Times_Business_Book_of_the_Year_Award): EN: Financial Times Business Book of the Year Award
+- [EY World Entrepreneur Of The Year](https://en.wikipedia.org/wiki/EY_Entrepreneur_of_the_Year_Award)
+- [Thinkers50](https://thinkers50.com/)
+- [Stevie Awards](https://stevieawards.com/)
+- [Great Place to Work Brasil](https://gptw.com.br/)
+
+### Direito
+
+- [Prêmio Innovare (Brasil)](https://www.premioinnovare.com.br/) ★: EN: Innovare Award (Brazil)
+- [Prêmio Gruber de Justiça](https://en.wikipedia.org/wiki/Gruber_Prize_for_Justice): EN: Gruber Prize for Justice
+- [Chambers Awards](https://chambers.com/)
+- [The Legal 500](https://www.legal500.com/)
+
+## Prêmios irônicos e alternativos
+
+### Paródias e antiprêmios
+
+- [Ig Nobel](https://improbable.com/ig/) ★: EN: Ig Nobel Prize
+- [Framboesa de Ouro](https://www.razzies.com/) ★: EN: Golden Raspberry Awards (Razzies)
+- [Darwin Awards](https://darwinawards.com/)
+- [Bad Sex in Fiction Award](https://en.wikipedia.org/wiki/Literary_Review)
+- [Pigasus Award](https://pt.wikipedia.org/wiki/Pigasus_Award) 🪦
+- [Big Brother Awards](https://pt.wikipedia.org/wiki/Big_Brother_Awards)
+
+## Referências
+
+### Conceitos e curiosidades
+
+- [EGOT](https://pt.wikipedia.org/wiki/Lista_de_pessoas_que_venceram_o_Emmy,_Grammy,_Oscar_e_Tony) ★: EN: EGOT (Emmy, Grammy, Oscar and Tony)
+- [Hall da fama](https://en.wikipedia.org/wiki/List_of_halls_and_walks_of_fame): EN: Hall of fame
+- [Grand Slam (tênis)](https://pt.wikipedia.org/wiki/Grand_Slam_de_t%C3%AAnis): EN: Grand Slam (tennis)
+
+### Bases de dados e listas
+
+- [Lista de todos os Nobel](https://www.nobelprize.org/prizes/lists/all-nobel-prizes/) ★: EN: All Nobel Prizes
+- [Base de dados do Oscar](https://awardsdatabase.oscars.org/) ★: EN: Academy Awards Database
+- [IMDb Awards Central](https://www.imdb.com/awards-central/)
+- [Gold Derby (previsões de premiações)](https://www.goldderby.com/): EN: Gold Derby (awards predictions)
+- [Listas de prêmios (Wikipédia)](https://en.wikipedia.org/wiki/Lists_of_awards): EN: Lists of awards (Wikipedia)

@@ -69,6 +69,7 @@
     { key: 'print',       group: 'creative',  icon: '📰', url: 'https://biblioverse.org/print/',       name: { pt: 'Mídia Impressa', en: 'Print Media', es: 'Medios impresos', fr: 'Presse écrite', de: 'Printmedien', it: 'Stampa' } },
     { key: 'art',         group: 'creative',  icon: '🖼️', url: 'https://biblioverse.org/art/',         name: { pt: 'Arte', en: 'Art', es: 'Arte', fr: 'Art', de: 'Kunst', it: 'Arte' } },
     { key: 'games',       group: 'culture',   icon: '🎮', url: 'https://biblioverse.org/games/',       name: { pt: 'Games', en: 'Games', es: 'Videojuegos', fr: 'Jeux vidéo', de: 'Games', it: 'Videogiochi' } },
+    { key: 'awards',      group: 'culture',   icon: '🏆', url: 'https://biblioverse.org/awards/',      name: { pt: 'Premiações', en: 'Awards', es: 'Premios', fr: 'Prix', de: 'Preise', it: 'Premi' } },
     { key: 'list',        group: 'culture',   icon: '📋', url: 'https://biblioverse.org/list/',        name: { pt: 'Listas', en: 'Lists', es: 'Listas', fr: 'Listes', de: 'Listen', it: 'Liste' } },
     { key: 'music',       group: 'culture',   icon: '🎵', url: 'https://biblioverse.org/music/',       name: { pt: 'Música', en: 'Music', es: 'Música', fr: 'Musique', de: 'Musik', it: 'Musica' } },
     { key: 'philosophy',  group: 'freethought', icon: '🦉', url: 'https://biblioverse.org/philosophy/',  name: { pt: 'Filosofia', en: 'Philosophy', es: 'Filosofía', fr: 'Philosophie', de: 'Philosophie', it: 'Filosofia' } },
