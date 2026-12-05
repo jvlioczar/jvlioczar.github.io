@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 701 itens · atualizada em 2026-12-05.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 709 itens · atualizada em 2026-12-05.
 Legenda: ★ destaque da curadoria.
 
 ## Agentes de IA
@@ -31,6 +31,17 @@ Legenda: ★ destaque da curadoria.
 - [OpenHome](https://openhome.com/)
 - [Arthur](https://www.arthur.ai/)
 - [skills.sh](https://www.skills.sh/) ★
+
+## Agentes pessoais
+
+- [Muse (Meta)](https://muse.ai/) ★
+- [Gemini Spark (Google)](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/) ★
+- [dots (OpenAI)](https://openai.com/index/introducing-dots/) ★
+- [OpenClaw](https://openclaw.ai/) ★
+- [Hermes Agent (Nous Research)](https://hermes-agent.nousresearch.com/) ★
+- [Alexa+ (Amazon)](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Poke](https://poke.com/)
+- [NanoClaw](https://nanoclaw.dev/)
 
 ## Apresentações com IA
 
