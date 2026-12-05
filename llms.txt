@@ -6,7 +6,7 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 23 bibliotecas com 14.492 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.786 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
@@ -25,6 +25,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 ## Bibliotecas: Cultura e lazer
 
 - [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (730 itens)
+- [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (294 itens)
 - [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
 - [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1072 itens)
 - [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (712 itens)
@@ -95,6 +96,6 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Optional
 
-- [Catálogo completo de todas as bibliotecas](https://biblioverse.org/llms-full.txt): os 23 catálogos em um arquivo
+- [Catálogo completo de todas as bibliotecas](https://biblioverse.org/llms-full.txt): os 24 catálogos em um arquivo
 - [Página inicial](https://biblioverse.org/): portal com todas as bibliotecas e projetos, e o painel Sobre
 - [BiblioVerse no LinkedIn](https://www.linkedin.com/company/biblioverse.org)
