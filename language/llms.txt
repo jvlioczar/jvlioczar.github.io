@@ -5,7 +5,7 @@
 Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 269 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria.
 
-## 📚 Aplicativos de Idiomas
+## Aplicativos de Idiomas
 
 - [Babbel](https://www.babbel.com/)
 - [Beelinguapp](https://beelinguapp.com/)
@@ -23,7 +23,7 @@ Legenda: ★ destaque da curadoria.
 - [LingoDeer](https://www.lingodeer.com/)
 - [Rosetta Stone](https://www.rosettastone.com/)
 
-## 🔁 Aprendizado com Repetição Espaçada
+## Aprendizado com Repetição Espaçada
 
 - [Anki](https://apps.ankiweb.net/)
 - [Brainscape](https://www.brainscape.com/)
@@ -34,7 +34,7 @@ Legenda: ★ destaque da curadoria.
 - [RemNote](https://www.remnote.com/)
 - [SuperMemo](https://www.supermemo.com/)
 
-## 🎓 Plataformas de cursos online
+## Plataformas de cursos online
 
 - [BBC Languages](https://www.bbc.co.uk/languages/)
 - [Coursera](https://www.coursera.org/browse/language-learning)
@@ -46,7 +46,7 @@ Legenda: ★ destaque da curadoria.
 - [Rosetta Stone Online](https://www.rosettastone.com/)
 - [Udemy](https://www.udemy.com/courses/teaching-and-academics/language/)
 
-## 📝 Gramática & Vocabulário
+## Gramática & Vocabulário
 
 - [Collins Multilingual](https://www.collinsdictionary.com/us/translator)
 - [Glosbe](https://glosbe.com/)
@@ -59,7 +59,7 @@ Legenda: ★ destaque da curadoria.
 - [WordReference](https://www.wordreference.com/)
 - [Cambridge Dictionary](https://dictionary.cambridge.org/)
 
-## 🎧 Escuta (Listening)
+## Escuta (Listening)
 
 - [BBC Learning English Podcasts](https://www.bbc.co.uk/learningenglish)
 - [Coffee Break Languages](https://radiolingua.com/)
@@ -76,7 +76,7 @@ Legenda: ★ destaque da curadoria.
 - [Dreaming Spanish](https://www.dreaming.com/)
 - [Easy Languages](https://www.youtube.com/results?search_query=Easy+Languages)
 
-## 🗣️ Fala (Speaking)
+## Fala (Speaking)
 
 - [Cambly](https://www.cambly.com/)
 - [ConversationExchange](https://www.conversationexchange.com/)
@@ -89,7 +89,7 @@ Legenda: ★ destaque da curadoria.
 - [Tandem](https://www.tandem.net/)
 - [Verbling](https://www.verbling.com/)
 
-## 📖 Leitura (Reading)
+## Leitura (Reading)
 
 - [LingQ](https://www.lingq.com/)
 - [Literacy Works](https://literacyworks.org/)
@@ -100,7 +100,7 @@ Legenda: ★ destaque da curadoria.
 - [ReadTheory](https://readtheory.org/)
 - [Standard Ebooks](https://standardebooks.org/)
 
-## ✍️ Escrita (Writing)
+## Escrita (Writing)
 
 - [750 Words](https://750words.com/)
 - [Grammarly](https://www.grammarly.com/)
@@ -112,7 +112,7 @@ Legenda: ★ destaque da curadoria.
 - [Scribens](https://www.scribens.com/)
 - [Write & Improve](https://writeandimprove.com/)
 
-## 🔊 Pronúncia & Fonética
+## Pronúncia & Fonética
 
 - [Cambridge Pronunciation](https://dictionary.cambridge.org/pronunciation/)
 - [Elsa Speak](https://elsaspeak.com/)
@@ -125,7 +125,7 @@ Legenda: ★ destaque da curadoria.
 - [YouGlish](https://youglish.com/)
 - [BoldVoice](https://www.boldvoice.com/)
 
-## 💡 Conceitos Fundamentais
+## Conceitos Fundamentais
 
 - [Aquisição de linguagem](https://pt.wikipedia.org/wiki/Aquisi%C3%A7%C3%A3o_da_linguagem)
 - [Aquisição de segunda língua](https://en.wikipedia.org/wiki/Second_language_acquisition)
@@ -142,7 +142,7 @@ Legenda: ★ destaque da curadoria.
 - [Tense–aspect–mood](https://en.wikipedia.org/wiki/Tense%E2%80%93aspect%E2%80%93mood)
 - [Universal grammar](https://en.wikipedia.org/wiki/Universal_grammar)
 
-## 🤝 Conversação & Troca Linguística
+## Conversação & Troca Linguística
 
 - [ConversationExchange](https://www.conversationexchange.com/)
 - [Discord Language Exchange](https://discord.me/language)
@@ -154,7 +154,7 @@ Legenda: ★ destaque da curadoria.
 - [Speaky](https://www.gospeaky.com/)
 - [Tandem](https://www.tandem.net/)
 
-## 🧠 Técnicas e métodos de estudo
+## Técnicas e métodos de estudo
 
 - [Active Recall](https://en.wikipedia.org/wiki/Active_recall)
 - [Comprehensible Input](https://en.wikipedia.org/wiki/Comprehensible_input)
@@ -166,7 +166,7 @@ Legenda: ★ destaque da curadoria.
 - [Shadowing Technique](https://en.wikipedia.org/wiki/Language_shadowing)
 - [Spaced Repetition](https://en.wikipedia.org/wiki/Spaced_repetition)
 
-## 🌍 Tradutores
+## Tradutores
 
 - [DeepL](https://www.deepl.com/)
 - [Google Translate](https://translate.google.com/)
@@ -178,7 +178,7 @@ Legenda: ★ destaque da curadoria.
 - [Reverso Context](https://context.reverso.net/)
 - [Systran](https://www.systransoft.com/)
 
-## 📋 Testes & Certificações
+## Testes & Certificações
 
 - [Cambridge English Exams](https://www.cambridgeenglish.org/exams-and-tests/)
 - [DALF/DELF](https://www.france-education-international.fr/)
@@ -195,7 +195,7 @@ Legenda: ★ destaque da curadoria.
 - [PTE Academic](https://www.pearsonpte.com/)
 - [Celpe-Bras](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras)
 
-## 🏫 Grandes escolas
+## Grandes escolas
 
 - [Alliance Française](https://www.alliancefr.org/)
 - [Berlitz](https://www.berlitz.com/)
@@ -207,7 +207,7 @@ Legenda: ★ destaque da curadoria.
 - [Kaplan International](https://www.kaplaninternational.com/)
 - [Wall Street English](https://www.wallstreetenglish.com/)
 
-## 👨‍🏫 Professores privados
+## Professores privados
 
 - [AmazingTalker](https://en.amazingtalker.com/)
 - [AmazingTalker Kids](https://en.amazingtalker.com/kids)
@@ -219,7 +219,7 @@ Legenda: ★ destaque da curadoria.
 - [VerbaLearn Tutors](https://verbalearn.com/)
 - [Verbling](https://www.verbling.com/)
 
-## 📗 Clubes de leitura online
+## Clubes de leitura online
 
 - [BookCrossing](https://www.bookcrossing.com/)
 - [Discord Book Club Servers](https://disboard.org/servers/tag/book-club)
@@ -231,7 +231,7 @@ Legenda: ★ destaque da curadoria.
 - [Reddit Book Club](https://www.reddit.com/r/bookclub/)
 - [Silent Book Club](https://silentbook.club/)
 
-## 🔬 Aprendizado Avançado / Linguística
+## Aprendizado Avançado / Linguística
 
 - [Applied Linguistics](https://en.wikipedia.org/wiki/Applied_linguistics)
 - [Ethnologue](https://www.ethnologue.com)
@@ -244,7 +244,7 @@ Legenda: ★ destaque da curadoria.
 - [Second Language Acquisition](https://en.wikipedia.org/wiki/Second_language_acquisition)
 - [Sociolinguistics](https://en.wikipedia.org/wiki/Sociolinguistics)
 
-## 🌐 Comunidade
+## Comunidade
 
 - [Discord Language Learning](https://discord.me/language)
 - [Fluent in 3 Months Community](https://www.fluentin3months.com/)
@@ -255,7 +255,7 @@ Legenda: ★ destaque da curadoria.
 - [Reddit r/languagelearning](https://www.reddit.com/r/languagelearning/)
 - [Tandem Community](https://www.tandem.net/)
 
-## 🤖 Ferramentas com IA para idiomas
+## Ferramentas com IA para idiomas
 
 - [ChatGPT](https://chatgpt.com/)
 - [Elsa Speak](https://elsaspeak.com/)
@@ -267,7 +267,7 @@ Legenda: ★ destaque da curadoria.
 - [Trancy AI](https://trancy.org)
 - [Praktika](https://praktika.ai/)
 
-## ⌚ Gadgets / Wearables
+## Gadgets / Wearables
 
 - [Anfier Voice Translator](https://anfier.com/)
 - [Google Pixel Buds Translate](https://support.google.com/googlepixelbuds/answer/7573100)
@@ -278,7 +278,7 @@ Legenda: ★ destaque da curadoria.
 - [Travis Touch Go](https://www.travistranslator.com/)
 - [Vasco Translator](https://vasco-translator.com/)
 
-## ✈️ Agências de imersão e intercâmbio
+## Agências de imersão e intercâmbio
 
 - [AIESEC Exchange](https://aiesec.org/)
 - [CI Experience](https://www.ci.com.br/)
@@ -319,7 +319,7 @@ Legenda: ★ destaque da curadoria.
 - [StoryLearning Blog](https://storylearning.com/blog)
 - [The Mezzofanti Guild Blog](https://www.mezzoguild.com/blog/)
 
-## 🌎 Principais Idiomas
+## Principais Idiomas
 
 - [English](https://en.wikipedia.org/wiki/English_language)
 - [Mandarin Chinese](https://en.wikipedia.org/wiki/Mandarin_Chinese)
@@ -337,7 +337,7 @@ Legenda: ★ destaque da curadoria.
 - [Swahili](https://en.wikipedia.org/wiki/Swahili_language)
 - [Marathi](https://en.wikipedia.org/wiki/Marathi_language)
 
-## 🎯 Foco nos Estudos
+## Foco nos Estudos
 
 - [Cold Turkey Blocker](https://getcoldturkey.com/)
 - [Focus To-Do](https://www.focustodo.cn/)

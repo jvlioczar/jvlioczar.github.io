@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de IAs — Catálogo pesquisável das melhores ferramentas de IA por categoria</title>
 <meta content="Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador." name="description"/>
 <link href="https://biblioverse.org/ai/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de IAs" property="og:title"/>
+<meta content="Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador." property="og:description"/>
+<meta content="https://biblioverse.org/ai/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/ai/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -19,7 +26,6 @@
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
 <link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
-<!-- BiblioVerse Superbar -->
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -28,17 +34,14 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="ai" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
-<!-- Link apenas no ícone -->
 <a aria-label="BiblioVerse" href="/">
 <img alt="Logo" class="brand-logo" fetchpriority="high" src="images/icon.svg" style="height:23px;width:23px;vertical-align:middle;margin-right:4px;"/>
 </a>
-<!-- Nome do site continua separado -->
 <a class="brand-link" href="#">
 <span class="brand-gradient i18n-brand">A Biblioteca de IAs</span>
 </a>
@@ -56,19 +59,16 @@
 </div>
 </div>
 </header><div class="container">
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
-<!-- Total vem primeiro -->
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">710</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Dezembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de IAs</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -83,7 +83,179 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">[
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Agentes de IA": {
+   "icon": "🤖",
+   "en": "AI agents"
+  },
+  "Agentes pessoais": {
+   "icon": "🧞",
+   "en": "Personal agents"
+  },
+  "Apresentações com IA": {
+   "icon": "📊",
+   "en": "AI presentations"
+  },
+  "Áudio com IA": {
+   "icon": "🎧",
+   "en": "AI audio"
+  },
+  "Automação com IA": {
+   "icon": "⚙️",
+   "en": "AI automation"
+  },
+  "Avatar com IA": {
+   "icon": "🧑‍🚀",
+   "en": "AI avatars"
+  },
+  "Banco de imagens com IA": {
+   "icon": "🌌",
+   "en": "AI stock images"
+  },
+  "Benchmarks de IA": {
+   "icon": "📈",
+   "en": "AI benchmarks"
+  },
+  "Chat com IA": {
+   "icon": "💬",
+   "en": "AI chatbots"
+  },
+  "Bibliotecas de IAs": {
+   "icon": "📌",
+   "en": "AI libraries"
+  },
+  "Cursos de IA": {
+   "icon": "📚",
+   "en": "AI courses"
+  },
+  "Currículo com IA": {
+   "icon": "📄",
+   "en": "AI resumes"
+  },
+  "Design com IA": {
+   "icon": "🎨",
+   "en": "AI design"
+  },
+  "Detetive com IA": {
+   "icon": "🕵️",
+   "en": "AI detective"
+  },
+  "Divulgadores de IAs": {
+   "icon": "🚀",
+   "en": "AI curators"
+  },
+  "Educação com IA": {
+   "icon": "🎓",
+   "en": "AI education"
+  },
+  "Escrita com IA": {
+   "icon": "✍️",
+   "en": "AI writing"
+  },
+  "Fala com IA": {
+   "icon": "🗣️",
+   "en": "AI speech"
+  },
+  "Figuras-chave da IA": {
+   "icon": "🌟",
+   "en": "AI leaders"
+  },
+  "Finanças com IA": {
+   "icon": "💹",
+   "en": "AI finances"
+  },
+  "Gerenciamento com IA": {
+   "icon": "🗂️",
+   "en": "AI management"
+  },
+  "Grandes empresas de IA": {
+   "icon": "🏢",
+   "en": "AI big techs"
+  },
+  "IA de uso geral": {
+   "icon": "🧠",
+   "en": "General-purpose AIs"
+  },
+  "Idiomas com IA": {
+   "icon": "📘",
+   "en": "AI language learning"
+  },
+  "Imagem com IA": {
+   "icon": "🖼️",
+   "en": "AI image"
+  },
+  "Laboratórios de IA": {
+   "icon": "🧪",
+   "en": "AI labs"
+  },
+  "Marketing com IA": {
+   "icon": "📣",
+   "en": "AI marketing"
+  },
+  "Matemática com IA": {
+   "icon": "➗",
+   "en": "AI math learning"
+  },
+  "Navegador com IA": {
+   "icon": "🌐",
+   "en": "AI browsers"
+  },
+  "Pacotes de IAs": {
+   "icon": "📦",
+   "en": "AI bundles"
+  },
+  "Pesquisa com IA": {
+   "icon": "🔬",
+   "en": "AI research tools"
+  },
+  "Plataforma de serviços com IA": {
+   "icon": "🧰",
+   "en": "AI service platforms"
+  },
+  "Programação com IA": {
+   "icon": "💻",
+   "en": "AI coding"
+  },
+  "Prompting para IA": {
+   "icon": "🖥",
+   "en": "AI prompting"
+  },
+  "Retratos com IA": {
+   "icon": "🧑‍🦰",
+   "en": "AI portraits"
+  },
+  "Saúde com IA": {
+   "icon": "🩺",
+   "en": "AI healthcare"
+  },
+  "Sintografistas de IA": {
+   "icon": "📷",
+   "en": "AI synthographers"
+  },
+  "Termos de IA": {
+   "icon": "📖",
+   "en": "AI glossary"
+  },
+  "Tradução com IA": {
+   "icon": "🌍",
+   "en": "AI translation"
+  },
+  "Transcrição com IA": {
+   "icon": "📝",
+   "en": "AI transcription"
+  },
+  "Vídeo com IA": {
+   "icon": "🎬",
+   "en": "AI video"
+  }
+ }
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de IAs", "en": "The AI Library"}, "tagline": {"en": "Searchable catalog of the best AI tools by category", "pt": "Catálogo pesquisável das melhores ferramentas de IA por categoria"}, "description": {"en": "Searchable catalog of the best AI tools by category", "pt": "Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador."}, "updated": "2026-12"}</script>
+<script id="preloaded-data" type="application/json">[
   {
     "category": "Agentes de IA",
     "name": "AgentGPT",
@@ -5203,9 +5375,9 @@
     "tags": [],
     "featured": true
   }
-]</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+]</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

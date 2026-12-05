@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de True Crime — Catálogo pesquisável de crimes reais, acidentes, desastres e crimes contra a humanidade — e de como preveni-los e denunciá-los</title>
 <meta content="Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia." name="description"/>
 <link href="https://biblioverse.org/truecrime/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de True Crime" property="og:title"/>
+<meta content="Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia." property="og:description"/>
+<meta content="https://biblioverse.org/truecrime/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/truecrime/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="truecrime" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">712</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
 <span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de True Crime</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,301 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Crimes famosos": {
+   "icon": "🔪",
+   "en": "Famous Crimes"
+  },
+  "Crimes no Brasil": {
+   "icon": "🇧🇷",
+   "en": "Crimes in Brazil"
+  },
+  "Atentados e terrorismo": {
+   "icon": "💣",
+   "en": "Terrorist Attacks"
+  },
+  "Acidentes e desastres": {
+   "icon": "⚠️",
+   "en": "Accidents & Disasters"
+  },
+  "Crimes contra a humanidade": {
+   "icon": "⚖️",
+   "en": "Crimes Against Humanity"
+  },
+  "Líderes políticos autoritários": {
+   "icon": "😈",
+   "en": "Authoritarian Political Leaders"
+  },
+  "Seitas e gurus": {
+   "icon": "🕯️",
+   "en": "Cults & Gurus"
+  },
+  "Conceitos": {
+   "icon": "🧠",
+   "en": "Concepts"
+  },
+  "Livros": {
+   "icon": "📚",
+   "en": "Books"
+  },
+  "Filmes e séries": {
+   "icon": "🎬",
+   "en": "Films & Series"
+  },
+  "Canais, podcasts e influenciadores": {
+   "icon": "🎙️",
+   "en": "Channels, Podcasts & Influencers"
+  },
+  "Premiações": {
+   "icon": "🏆",
+   "en": "Awards"
+  },
+  "Prevenção e denúncia": {
+   "icon": "🛡️",
+   "en": "Prevention & Reporting"
+  },
+  "Mapas e dados": {
+   "icon": "🗺️",
+   "en": "Maps & Data"
+  }
+ },
+ "subcategories": {
+  "Assassinos em série": {
+   "icon": "🩸",
+   "en": "Serial Killers"
+  },
+  "Assassinatos famosos": {
+   "icon": "🔪",
+   "en": "Famous Murders"
+  },
+  "Sequestros e cativeiros": {
+   "icon": "⛓️",
+   "en": "Kidnappings & Captivity"
+  },
+  "Massacres e tiroteios": {
+   "icon": "🔫",
+   "en": "Mass Shootings & Massacres"
+  },
+  "Casos não resolvidos": {
+   "icon": "❓",
+   "en": "Unsolved Cases"
+  },
+  "Roubos e assaltos": {
+   "icon": "💎",
+   "en": "Heists & Robberies"
+  },
+  "Crime organizado": {
+   "icon": "🕴️",
+   "en": "Organized Crime"
+  },
+  "Casos brasileiros": {
+   "icon": "📂",
+   "en": "Brazilian Cases"
+  },
+  "Crimes políticos": {
+   "icon": "🏛️",
+   "en": "Political Crimes"
+  },
+  "Assassinos em série brasileiros": {
+   "icon": "🩸",
+   "en": "Brazilian Serial Killers"
+  },
+  "Chacinas e massacres": {
+   "icon": "🕯️",
+   "en": "Massacres"
+  },
+  "Sequestros, roubos e golpes": {
+   "icon": "💰",
+   "en": "Kidnappings, Heists & Scams"
+  },
+  "Ricos e impunidade": {
+   "icon": "💸",
+   "en": "The Rich & Impunity"
+  },
+  "Facções e crime organizado": {
+   "icon": "🕴️",
+   "en": "Gangs & Organized Crime"
+  },
+  "Atentados terroristas": {
+   "icon": "💥",
+   "en": "Terrorist Attacks"
+  },
+  "Trânsito e automobilismo": {
+   "icon": "🚗",
+   "en": "Road & Motorsport"
+  },
+  "Aviação": {
+   "icon": "✈️",
+   "en": "Aviation"
+  },
+  "Ferrovias": {
+   "icon": "🚆",
+   "en": "Railways"
+  },
+  "Naufrágios e afogamentos": {
+   "icon": "🌊",
+   "en": "Shipwrecks & Drownings"
+  },
+  "Incêndios": {
+   "icon": "🔥",
+   "en": "Fires"
+  },
+  "Desastres industriais e nucleares": {
+   "icon": "☢️",
+   "en": "Industrial & Nuclear Disasters"
+  },
+  "Barragens, desabamentos e enchentes": {
+   "icon": "🏚️",
+   "en": "Dams, Collapses & Floods"
+  },
+  "Multidões e estádios": {
+   "icon": "🏟️",
+   "en": "Crowds & Stadiums"
+  },
+  "Genocídios": {
+   "icon": "🕯️",
+   "en": "Genocides"
+  },
+  "Crimes de guerra": {
+   "icon": "🪖",
+   "en": "War Crimes"
+  },
+  "Ditaduras e repressão": {
+   "icon": "🔒",
+   "en": "Dictatorships & Repression"
+  },
+  "Escravidão e tráfico humano": {
+   "icon": "⛓️",
+   "en": "Slavery & Human Trafficking"
+  },
+  "Experimentos antiéticos": {
+   "icon": "🧪",
+   "en": "Unethical Experiments"
+  },
+  "Exploração animal": {
+   "icon": "🐄",
+   "en": "Animal Exploitation"
+  },
+  "Europa": {
+   "icon": "🇪🇺",
+   "en": "Europe"
+  },
+  "Ásia e Oriente Médio": {
+   "icon": "🌏",
+   "en": "Asia & Middle East"
+  },
+  "África": {
+   "icon": "🌍",
+   "en": "Africa"
+  },
+  "Américas": {
+   "icon": "🌎",
+   "en": "Americas"
+  },
+  "Seitas destrutivas": {
+   "icon": "⛓️",
+   "en": "Destructive Cults"
+  },
+  "Gurus e líderes": {
+   "icon": "🧔",
+   "en": "Gurus & Leaders"
+  },
+  "Criminologia e psicologia": {
+   "icon": "🧠",
+   "en": "Criminology & Psychology"
+  },
+  "Investigação e justiça": {
+   "icon": "🔬",
+   "en": "Investigation & Justice"
+  },
+  "Fenômenos e cultura": {
+   "icon": "📺",
+   "en": "Phenomena & Culture"
+  },
+  "Clássicos internacionais": {
+   "icon": "📕",
+   "en": "International Classics"
+  },
+  "Brasileiros": {
+   "icon": "📗",
+   "en": "Brazilian"
+  },
+  "Filmes": {
+   "icon": "🎞️",
+   "en": "Films"
+  },
+  "Séries e minisséries": {
+   "icon": "📺",
+   "en": "Series & Miniseries"
+  },
+  "Documentários": {
+   "icon": "🎥",
+   "en": "Documentaries"
+  },
+  "Podcasts": {
+   "icon": "🎧",
+   "en": "Podcasts"
+  },
+  "Canais e influenciadores": {
+   "icon": "▶️",
+   "en": "Channels & Influencers"
+  },
+  "Prêmios irônicos": {
+   "icon": "🏅",
+   "en": "Ironic Awards"
+  },
+  "Prêmios do gênero": {
+   "icon": "🏆",
+   "en": "Genre Awards"
+  },
+  "Canais de denúncia (Brasil)": {
+   "icon": "📞",
+   "en": "Reporting Channels (Brazil)"
+  },
+  "Canais de denúncia (mundo)": {
+   "icon": "🌐",
+   "en": "Reporting Channels (World)"
+  },
+  "Prevenção e direitos humanos": {
+   "icon": "🤝",
+   "en": "Prevention & Human Rights"
+  },
+  "Proteção animal": {
+   "icon": "🐾",
+   "en": "Animal Protection"
+  },
+  "Bases de dados": {
+   "icon": "📊",
+   "en": "Databases"
+  },
+  "Listas da Wikipédia": {
+   "icon": "📋",
+   "en": "Wikipedia Lists"
+  }
+ },
+ "categoryOrder": [
+  "Crimes famosos",
+  "Crimes no Brasil",
+  "Atentados e terrorismo",
+  "Acidentes e desastres",
+  "Crimes contra a humanidade",
+  "Líderes políticos autoritários",
+  "Seitas e gurus",
+  "Conceitos",
+  "Livros",
+  "Filmes e séries",
+  "Canais, podcasts e influenciadores",
+  "Premiações",
+  "Prevenção e denúncia",
+  "Mapas e dados"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de True Crime", "en": "The True Crime Library"}, "tagline": {"en": "Searchable catalog of real crimes, accidents, disasters and crimes against humanity — and how to prevent and report them", "pt": "Catálogo pesquisável de crimes reais, acidentes, desastres e crimes contra a humanidade — e de como preveni-los e denunciá-los"}, "description": {"en": "Searchable catalog of real crimes, accidents, disasters and crimes against humanity — and how to prevent and report them", "pt": "Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Crimes famosos",
@@ -8217,9 +8515,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

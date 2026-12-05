@@ -38,10 +38,8 @@
 
     var nav = document.getElementById('bvbar');
     var current = nav ? (nav.getAttribute('data-current') || '') : '';
-    var groups = api.groups.filter(function (g) { return !g.projects; });
-    var libs = api.libs.filter(function (l) {
-      return !l.soon && groups.some(function (g) { return g.key === l.group; });
-    });
+    var groups = api.groups;
+    var libs = api.libs;
 
     var box = document.createElement('div');
     box.className = 'libswitch';
@@ -62,7 +60,7 @@
     function render() {
       var l = langOf();
       var T = api.text[l] || api.text.en;
-      var label = T.libs;
+      var label = T.list;
       btn.innerHTML = ICON_GRID + '<span class="libswitch-label">' + esc(label) + '</span>' + ICON_CARET;
       btn.setAttribute('aria-label', label);
       btn.title = label;
@@ -75,7 +73,7 @@
         items.sort(function (a, b) { return tr(a.name, l).localeCompare(tr(b.name, l), l, { sensitivity: 'base' }); });
         html += '<div class="libswitch-group"><p class="libswitch-group-title">' + esc(tr(g.name, l)) + '</p><div class="libswitch-grid">';
         items.forEach(function (x) {
-          var here = x.key === current;
+          var here = x.key === current || (x.aliases || []).indexOf(current) >= 0;
           html += '<a class="libswitch-item' + (here ? ' is-here' : '') + '" href="' + esc(localUrl(x.url)) + '"' +
             (here ? ' aria-current="page" title="' + esc(T.here) + '"' : '') + '>' +
             '<span aria-hidden="true" class="libswitch-item-ico">' + x.icon + '</span>' +
@@ -117,7 +115,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && isOpen()) close(true); });
 
     render();
-    // Acompanha a troca de idioma das bibliotecas (atributo lang do <html>)
+    // Retraduz quando o idioma muda
     var last = langOf();
     new MutationObserver(function () { if (langOf() !== last) { last = langOf(); render(); } })
       .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
@@ -129,11 +127,10 @@
     else window.addEventListener('resize', measure);
   }
 
-  // A superbar (carregada antes, também com defer) expõe a lista; espera um pouco se ainda não chegou
-  var tries = 0;
+  // superbar_libraries.js vem antes no <head>, também com defer, então a API já existe
   function start() {
-    if (window.BiblioVerseBar && window.BiblioVerseBar.libs) return init(window.BiblioVerseBar);
-    if (++tries < 40) setTimeout(start, 50);
+    var api = window.BiblioVerseBar;
+    if (api && api.kind === 'libraries') init(api);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();

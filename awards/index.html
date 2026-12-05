@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Premiações — Catálogo pesquisável dos maiores prêmios do mundo e do Brasil, por área</title>
 <meta content="Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados." name="description"/>
 <link href="https://biblioverse.org/awards/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Premiações" property="og:title"/>
+<meta content="Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados." property="og:description"/>
+<meta content="https://biblioverse.org/awards/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/awards/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="awards" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">294</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
 <span class="i18n-lastupdate">Última atualização: Dezembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Premiações</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,332 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Cinema e TV": {
+   "icon": "🎬",
+   "en": "Film & TV"
+  },
+  "Música": {
+   "icon": "🎵",
+   "en": "Music"
+  },
+  "Teatro e dança": {
+   "icon": "🎭",
+   "en": "Theatre & Dance"
+  },
+  "Literatura e quadrinhos": {
+   "icon": "📚",
+   "en": "Literature & Comics"
+  },
+  "Artes visuais": {
+   "icon": "🎨",
+   "en": "Visual Arts"
+  },
+  "Fotografia": {
+   "icon": "📷",
+   "en": "Photography"
+  },
+  "Design": {
+   "icon": "✏️",
+   "en": "Design"
+  },
+  "Publicidade e marketing": {
+   "icon": "📣",
+   "en": "Advertising & Marketing"
+  },
+  "Web e tecnologia": {
+   "icon": "💻",
+   "en": "Web & Technology"
+  },
+  "Games e eSports": {
+   "icon": "🎮",
+   "en": "Games & eSports"
+  },
+  "Jornalismo": {
+   "icon": "📰",
+   "en": "Journalism"
+  },
+  "Ciência e matemática": {
+   "icon": "🔬",
+   "en": "Science & Mathematics"
+  },
+  "Arquitetura e urbanismo": {
+   "icon": "🏛️",
+   "en": "Architecture & Urbanism"
+  },
+  "Moda e beleza": {
+   "icon": "👗",
+   "en": "Fashion & Beauty"
+  },
+  "Gastronomia": {
+   "icon": "🍽️",
+   "en": "Food & Drink"
+  },
+  "Esportes": {
+   "icon": "🏅",
+   "en": "Sports"
+  },
+  "Paz, direitos humanos e meio ambiente": {
+   "icon": "🕊️",
+   "en": "Peace, Human Rights & Environment"
+  },
+  "Filosofia e humanidades": {
+   "icon": "🧠",
+   "en": "Philosophy & Humanities"
+  },
+  "Economia, negócios e direito": {
+   "icon": "💼",
+   "en": "Economics, Business & Law"
+  },
+  "Prêmios irônicos e alternativos": {
+   "icon": "🤡",
+   "en": "Ironic & Alternative Awards"
+  },
+  "Referências": {
+   "icon": "📖",
+   "en": "References"
+  }
+ },
+ "subcategories": {
+  "Prêmios de cinema": {
+   "icon": "🏆",
+   "en": "Film Awards"
+  },
+  "Festivais de cinema": {
+   "icon": "🎞️",
+   "en": "Film Festivals"
+  },
+  "Televisão e streaming": {
+   "icon": "📺",
+   "en": "Television & Streaming"
+  },
+  "Cinema brasileiro": {
+   "icon": "🇧🇷",
+   "en": "Brazilian Film"
+  },
+  "Música internacional": {
+   "icon": "🌍",
+   "en": "International Music Awards"
+  },
+  "Música brasileira": {
+   "icon": "🇧🇷",
+   "en": "Brazilian Music Awards"
+  },
+  "Teatro internacional": {
+   "icon": "🎭",
+   "en": "International Theatre"
+  },
+  "Dança": {
+   "icon": "🩰",
+   "en": "Dance"
+  },
+  "Teatro e artes no Brasil": {
+   "icon": "🇧🇷",
+   "en": "Theatre & Arts in Brazil"
+  },
+  "Prêmios literários internacionais": {
+   "icon": "🌍",
+   "en": "International Literary Prizes"
+  },
+  "Ficção científica, fantasia e mistério": {
+   "icon": "🚀",
+   "en": "Science Fiction, Fantasy & Mystery"
+  },
+  "Literatura brasileira e lusófona": {
+   "icon": "🇧🇷",
+   "en": "Brazilian & Lusophone Literature"
+  },
+  "Literatura infantojuvenil": {
+   "icon": "🧸",
+   "en": "Children's & Young Adult Literature"
+  },
+  "Quadrinhos": {
+   "icon": "💬",
+   "en": "Comics"
+  },
+  "Arte contemporânea": {
+   "icon": "🖼️",
+   "en": "Contemporary Art"
+  },
+  "Concursos de fotografia": {
+   "icon": "🏆",
+   "en": "Photography Competitions"
+  },
+  "Prêmios de carreira em fotografia": {
+   "icon": "🎖️",
+   "en": "Photography Career Prizes"
+  },
+  "Design internacional": {
+   "icon": "🌍",
+   "en": "International Design"
+  },
+  "Tipografia e design gráfico": {
+   "icon": "🔤",
+   "en": "Typography & Graphic Design"
+  },
+  "Design no Brasil": {
+   "icon": "🇧🇷",
+   "en": "Design in Brazil"
+  },
+  "Publicidade internacional": {
+   "icon": "🌍",
+   "en": "International Advertising"
+  },
+  "Publicidade no Brasil": {
+   "icon": "🇧🇷",
+   "en": "Advertising in Brazil"
+  },
+  "Web e design digital": {
+   "icon": "🌐",
+   "en": "Web & Digital Design"
+  },
+  "Inovação e tecnologia": {
+   "icon": "🚀",
+   "en": "Innovation & Technology"
+  },
+  "Prêmios de games": {
+   "icon": "🏆",
+   "en": "Game Awards"
+  },
+  "Games independentes e regionais": {
+   "icon": "🕹️",
+   "en": "Indie & Regional Games"
+  },
+  "Jornalismo internacional": {
+   "icon": "🌍",
+   "en": "International Journalism"
+  },
+  "Liberdade de imprensa": {
+   "icon": "🗞️",
+   "en": "Press Freedom"
+  },
+  "Jornalismo no Brasil e na América Latina": {
+   "icon": "🇧🇷",
+   "en": "Journalism in Brazil & Latin America"
+  },
+  "Prêmios científicos": {
+   "icon": "🧪",
+   "en": "Science Prizes"
+  },
+  "Matemática e computação": {
+   "icon": "➗",
+   "en": "Mathematics & Computing"
+  },
+  "Medicina": {
+   "icon": "🩺",
+   "en": "Medicine"
+  },
+  "Ciência no Brasil": {
+   "icon": "🇧🇷",
+   "en": "Science in Brazil"
+  },
+  "Prêmios de arquitetura": {
+   "icon": "🏛️",
+   "en": "Architecture Prizes"
+  },
+  "Edifícios e urbanismo": {
+   "icon": "🏙️",
+   "en": "Buildings & Urbanism"
+  },
+  "Moda": {
+   "icon": "👗",
+   "en": "Fashion"
+  },
+  "Beleza e concursos": {
+   "icon": "💄",
+   "en": "Beauty & Pageants"
+  },
+  "Restaurantes e chefs": {
+   "icon": "🍽️",
+   "en": "Restaurants & Chefs"
+  },
+  "Bares e bebidas": {
+   "icon": "🍸",
+   "en": "Bars & Drinks"
+  },
+  "Futebol": {
+   "icon": "⚽",
+   "en": "Football"
+  },
+  "Esportes em geral": {
+   "icon": "🏅",
+   "en": "Sports in General"
+  },
+  "Esportes no Brasil": {
+   "icon": "🇧🇷",
+   "en": "Sports in Brazil"
+  },
+  "Paz e direitos humanos": {
+   "icon": "🕊️",
+   "en": "Peace & Human Rights"
+  },
+  "Meio ambiente e animais": {
+   "icon": "🌱",
+   "en": "Environment & Animals"
+  },
+  "Empreendedorismo social": {
+   "icon": "🤝",
+   "en": "Social Entrepreneurship"
+  },
+  "Prêmios de humanidades": {
+   "icon": "🧠",
+   "en": "Humanities Prizes"
+  },
+  "Economia": {
+   "icon": "📈",
+   "en": "Economics"
+  },
+  "Negócios": {
+   "icon": "💼",
+   "en": "Business"
+  },
+  "Direito": {
+   "icon": "⚖️",
+   "en": "Law"
+  },
+  "Paródias e antiprêmios": {
+   "icon": "🤡",
+   "en": "Parodies & Anti-awards"
+  },
+  "Conceitos e curiosidades": {
+   "icon": "💡",
+   "en": "Concepts & Trivia"
+  },
+  "Bases de dados e listas": {
+   "icon": "🗂️",
+   "en": "Databases & Lists"
+  }
+ },
+ "categoryOrder": [
+  "Cinema e TV",
+  "Música",
+  "Teatro e dança",
+  "Literatura e quadrinhos",
+  "Artes visuais",
+  "Fotografia",
+  "Design",
+  "Publicidade e marketing",
+  "Web e tecnologia",
+  "Games e eSports",
+  "Jornalismo",
+  "Ciência e matemática",
+  "Arquitetura e urbanismo",
+  "Moda e beleza",
+  "Gastronomia",
+  "Esportes",
+  "Paz, direitos humanos e meio ambiente",
+  "Filosofia e humanidades",
+  "Economia, negócios e direito",
+  "Prêmios irônicos e alternativos",
+  "Referências"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Premiações", "en": "The Awards Library"}, "tagline": {"en": "Searchable catalog of the most important awards in the world and in Brazil, by field", "pt": "Catálogo pesquisável dos maiores prêmios do mundo e do Brasil, por área"}, "description": {"en": "Searchable catalog of the most important awards in the world and in Brazil, by field", "pt": "Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados."}, "updated": "2026-12"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Cinema e TV",
@@ -3251,9 +3580,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

@@ -11,44 +11,44 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 ## Bibliotecas: Tecnologia
 
 - [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (710 itens)
-- [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1013 itens)
-- [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
+- [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.013 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
+- [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
 
 ## Bibliotecas: Criatividade
 
-- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1277 itens)
-- [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1065 itens)
-- [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (915 itens)
 - [Biblioteca de Arte](https://biblioverse.org/art/llms.txt): Conceitos, técnicas, movimentos, artistas e museus. (395 itens)
+- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.277 itens)
+- [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.065 itens)
+- [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (915 itens)
 
 ## Bibliotecas: Cultura e lazer
 
-- [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (730 itens)
-- [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (294 itens)
-- [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
-- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1072 itens)
-- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (712 itens)
 - [Biblioteca de eSports](https://biblioverse.org/esports/llms.txt): Jogos competitivos, campeonatos, equipes, lendas e transmissões. (341 itens)
+- [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (730 itens)
+- [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
+- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.072 itens)
+- [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (294 itens)
+- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (712 itens)
 
 ## Bibliotecas: Conhecimento
 
-- [Biblioteca de Estudo de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (269 itens)
 - [Biblioteca de Dados](https://biblioverse.org/data/llms.txt): Fontes de dados, visualização e análise. (797 itens)
 - [Biblioteca de História](https://biblioverse.org/history/llms.txt): Períodos, civilizações, fontes e referências para estudar história. (779 itens)
+- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (269 itens)
 
 ## Bibliotecas: Pensamento Livre
 
-- [Biblioteca de Filosofia](https://biblioverse.org/philosophy/llms.txt): Correntes, autores e referências da filosofia. (616 itens)
-- [Biblioteca de Racionalidade](https://biblioverse.org/thinking/llms.txt): Livros e recursos sobre pensamento crítico e vieses cognitivos. (619 itens)
 - [Biblioteca de Conspirações](https://biblioverse.org/conspiracy/llms.txt): Teorias da conspiração, pseudociências e crenças falsas, e como desmenti-las. (447 itens)
+- [Biblioteca de Filosofia](https://biblioverse.org/philosophy/llms.txt): Correntes, autores e referências da filosofia. (616 itens)
+- [Biblioteca da Racionalidade](https://biblioverse.org/thinking/llms.txt): Livros e recursos sobre pensamento crítico e vieses cognitivos. (619 itens)
 
 ## Bibliotecas: Vida prática
 
+- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (334 itens)
 - [Biblioteca de Emprego](https://biblioverse.org/job/llms.txt): Sites de vagas, currículo e carreira. (320 itens)
 - [Biblioteca de Organização](https://biblioverse.org/management/llms.txt): Apps e métodos de produtividade e gestão. (282 itens)
 - [Biblioteca de Viagem](https://biblioverse.org/travel/llms.txt): Ferramentas para planejar viagens e intercâmbio. (396 itens)
-- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (334 itens)
 
 ## Projetos especiais: Cultura e Viagem
 
@@ -66,9 +66,9 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Ética animal
 
+- [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
 - [Guia de Argumentação Pelos Animais](https://pelosanimais.biblioverse.org/llms.txt): Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.
 - [Questão de Ética](https://questaodeetica.biblioverse.org/llms.txt): Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.
-- [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
 
 ## Projetos especiais: Esportes
 

@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Organização — Catálogo pesquisável de organização pessoal, produtividade, gestão do tempo e de projetos</title>
 <meta content="Catálogo pesquisável sobre organização: gestão do tempo, produtividade, apps de tarefas e notas, gestão de projetos e equipes, organização da casa e das finanças, metodologias, livros e pessoas." name="description"/>
 <link href="https://biblioverse.org/management/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Organização" property="og:title"/>
+<meta content="Catálogo pesquisável sobre organização: gestão do tempo, produtividade, apps de tarefas e notas, gestão de projetos e equipes, organização da casa e das finanças, metodologias, livros e pessoas." property="og:description"/>
+<meta content="https://biblioverse.org/management/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/management/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="management" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">282</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Organização</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,160 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Conceitos fundamentais": {
+   "icon": "🧩",
+   "en": "Core Concepts"
+  },
+  "Apps de produtividade": {
+   "icon": "📱",
+   "en": "Productivity Apps"
+  },
+  "Projetos e equipes": {
+   "icon": "👥",
+   "en": "Projects & Teams"
+  },
+  "Vida organizada": {
+   "icon": "🧺",
+   "en": "Organized Life"
+  },
+  "Metodologias e certificações": {
+   "icon": "📐",
+   "en": "Methodologies & Certifications"
+  },
+  "Conteúdo e inspiração": {
+   "icon": "💡",
+   "en": "Content & Inspiration"
+  }
+ },
+ "subcategories": {
+  "Produtividade e gestão do tempo": {
+   "icon": "⏱️",
+   "en": "Productivity & Time Management"
+  },
+  "Organização pessoal e do lar": {
+   "icon": "🏠",
+   "en": "Personal & Home Organization"
+  },
+  "Gestão do conhecimento": {
+   "icon": "🧠",
+   "en": "Knowledge Management"
+  },
+  "Gestão de projetos": {
+   "icon": "📊",
+   "en": "Project Management"
+  },
+  "Gestão e melhoria de processos": {
+   "icon": "🏭",
+   "en": "Management & Process Improvement"
+  },
+  "Listas de tarefas": {
+   "icon": "✅",
+   "en": "To-Do Lists"
+  },
+  "Notas e segundo cérebro": {
+   "icon": "🗒️",
+   "en": "Notes & Second Brain"
+  },
+  "Calendário e agendamento": {
+   "icon": "📅",
+   "en": "Calendar & Scheduling"
+  },
+  "Planejamento com IA": {
+   "icon": "🤖",
+   "en": "AI Planning"
+  },
+  "Foco e bloqueio de distrações": {
+   "icon": "🎯",
+   "en": "Focus & Distraction Blocking"
+  },
+  "Hábitos, rotina e bem-estar": {
+   "icon": "🔁",
+   "en": "Habits, Routine & Well-being"
+  },
+  "Controle de tempo": {
+   "icon": "⏲️",
+   "en": "Time Tracking"
+  },
+  "Ferramentas de gestão de projetos": {
+   "icon": "📋",
+   "en": "Project Management Tools"
+  },
+  "Comunicação e colaboração": {
+   "icon": "💬",
+   "en": "Communication & Collaboration"
+  },
+  "Quadros brancos e diagramas": {
+   "icon": "🧑‍🏫",
+   "en": "Whiteboards & Diagrams"
+  },
+  "Documentação e processos": {
+   "icon": "📚",
+   "en": "Documentation & Processes"
+  },
+  "Automação e atalhos": {
+   "icon": "⚡",
+   "en": "Automation & Shortcuts"
+  },
+  "Planners e papelaria": {
+   "icon": "📒",
+   "en": "Planners & Stationery"
+  },
+  "Casa, cozinha e família": {
+   "icon": "🍳",
+   "en": "Home, Kitchen & Family"
+  },
+  "Finanças pessoais": {
+   "icon": "💰",
+   "en": "Personal Finance"
+  },
+  "Arquivos, senhas e leitura": {
+   "icon": "🗄️",
+   "en": "Files, Passwords & Reading"
+  },
+  "Métodos de produtividade": {
+   "icon": "🗝️",
+   "en": "Productivity Methods"
+  },
+  "Gestão de projetos e ágil": {
+   "icon": "🏗️",
+   "en": "Project Management & Agile"
+  },
+  "Qualidade e processos": {
+   "icon": "🏅",
+   "en": "Quality & Processes"
+  },
+  "Blogs e canais": {
+   "icon": "📰",
+   "en": "Blogs & Channels"
+  },
+  "Livros": {
+   "icon": "📚",
+   "en": "Books"
+  },
+  "Pessoas": {
+   "icon": "👤",
+   "en": "People"
+  }
+ },
+ "categoryOrder": [
+  "Conceitos fundamentais",
+  "Apps de produtividade",
+  "Projetos e equipes",
+  "Vida organizada",
+  "Metodologias e certificações",
+  "Conteúdo e inspiração"
+ ],
+ "people": [
+  "Pessoas"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Organização", "en": "The Organization Library"}, "tagline": {"en": "Searchable catalog of personal organization, productivity, time and project management", "pt": "Catálogo pesquisável de organização pessoal, produtividade, gestão do tempo e de projetos"}, "description": {"en": "Searchable catalog of personal organization, productivity, time and project management", "pt": "Catálogo pesquisável sobre organização: gestão do tempo, produtividade, apps de tarefas e notas, gestão de projetos e equipes, organização da casa e das finanças, metodologias, livros e pessoas."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Conceitos fundamentais",
@@ -2903,9 +3060,9 @@
     "ended": true
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

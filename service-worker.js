@@ -1,7 +1,9 @@
 /* BiblioVerse — service worker único (escopo /), cobre o hub e todas as bibliotecas.
    Rede primeiro, cache como reserva: o conteúdo nunca fica velho quando há conexão. */
-const VERSION = 'bv-2026-11-21';
-const SHELL = ['/', '/styles.css', '/script.js', '/superbar.js', '/superbar_libraries.js', '/manifest.webmanifest'];
+const SHELL = ['/', '/styles.css', '/script.js', '/superbar_libraries.js', '/manifest.webmanifest',
+               '/assets/library.css', '/assets/library.js', '/assets/libbar.js'];
+// Hash dos arquivos do shell, gerado por _tools/build.py: um valor novo troca o cache antigo
+const VERSION = 'bv-ab8e8024f0';
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));

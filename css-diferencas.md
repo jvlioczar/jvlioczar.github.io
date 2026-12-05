@@ -1,5 +1,10 @@
 # CSS compartilhado das 23 bibliotecas — o que foi comparado, decidido e unificado
 
+> Registro histórico de 2026-11-07. Desde 2026-12-05 as bibliotecas também têm um só
+> script (`assets/library.js`) e uma só página-modelo (`_tools/templates/library.html`);
+> os `script.js` por biblioteca citados abaixo não existem mais. Como o site é montado
+> hoje: `README.md`.
+
 Data: 2026-11-07. Resultado: as 23 bibliotecas do hub (`biblioverse.org/<nome>/`)
 passaram a usar uma única folha, **`assets/library.css`**, e os 23 `styles.css`
 locais foram apagados. Este documento registra as diferenças que existiam entre
@@ -178,8 +183,9 @@ copie a folha inteira.
 
 ## 8. Pendências e observações
 
-- `script.js` continua um por biblioteca (fora do escopo desta tarefa); os
-  estilos que ele aplica são dependentes de dados (ver seção 3).
+- Os estilos que o script aplica dependem dos dados (ver seção 3). Desde
+  2026-12-05 a posição dos dois selos e o ícone da subcategoria saíram do
+  script para classes em `library.css` (`.has-two-badges`, `.subcat-h3 .cat-ico`).
 - O `<noscript><style>` da data e os três `style=""` do placeholder da superbar
   e do logo ficam nos HTML de propósito.
 - Os 404 no console de ai, language e data são favicons de sites externos e não
@@ -198,11 +204,11 @@ O cabeçalho das 23 bibliotecas segue um padrão único, em duas linhas:
   área da grade do `.header-inner`.
 - **Botão Bibliotecas:** `assets/libbar.js`, incluído no `<head>` de cada
   biblioteca logo depois da superbar. A lista vem de `window.BiblioVerseBar`
-  (BV_LIBS e BV_GROUPS em `superbar.js`), só com os grupos de bibliotecas:
-  projetos especiais ficam de fora. Os links são caminhos (`/art/`) e abrem na
+  (gerada de `_tools/catalog.json` em `superbar_libraries.js`), só com as
+  bibliotecas: projetos especiais ficam de fora. Os links são caminhos (`/art/`) e abrem na
   mesma aba, para o app instalado não sair para o navegador.
 - **Âncoras:** o script mede a altura do cabeçalho em `--lib-header-h`, usada no
   `scroll-margin-top` das categorias e subcategorias.
 - O selo BETA saiu de todas as bibliotecas.
-- Nova biblioteca: além da linha em BV_LIBS, incluir
-  `<script src="/assets/libbar.js" defer></script>` depois da superbar.
+- Nova biblioteca: ver `README.md` (a página-modelo já inclui a superbar e o
+  `libbar.js`).

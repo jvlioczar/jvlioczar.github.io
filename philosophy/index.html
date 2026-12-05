@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Filosofia — Catálogo pesquisável de filosofia: áreas, conceitos, obras, filósofos e recursos</title>
 <meta content="Catálogo pesquisável de filosofia: áreas (metafísica, epistemologia, lógica, ética, estética e mais), conceitos, escolas, obras, filósofos e recursos." name="description"/>
 <link href="https://biblioverse.org/philosophy/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Filosofia" property="og:title"/>
+<meta content="Catálogo pesquisável de filosofia: áreas (metafísica, epistemologia, lógica, ética, estética e mais), conceitos, escolas, obras, filósofos e recursos." property="og:description"/>
+<meta content="https://biblioverse.org/philosophy/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/philosophy/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="philosophy" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">616</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Filosofia</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,420 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Enciclopédias e referências": {
+   "icon": "📚",
+   "en": "Encyclopedias & References"
+  },
+  "Periódicos e revistas": {
+   "icon": "📰",
+   "en": "Journals & Magazines"
+  },
+  "Podcasts e vídeos": {
+   "icon": "🎧",
+   "en": "Podcasts & Videos"
+  },
+  "Cursos e aulas": {
+   "icon": "🎓",
+   "en": "Courses & Lectures"
+  },
+  "Organizações e sociedades": {
+   "icon": "🏛️",
+   "en": "Organizations & Societies"
+  },
+  "Metafísica": {
+   "icon": "🌌",
+   "en": "Metaphysics"
+  },
+  "Epistemologia": {
+   "icon": "🔍",
+   "en": "Epistemology"
+  },
+  "Lógica": {
+   "icon": "🧮",
+   "en": "Logic"
+  },
+  "Ética": {
+   "icon": "⚖️",
+   "en": "Ethics"
+  },
+  "Estética": {
+   "icon": "🎨",
+   "en": "Aesthetics"
+  },
+  "Filosofia política": {
+   "icon": "🗳️",
+   "en": "Political Philosophy"
+  },
+  "Filosofia da mente": {
+   "icon": "🧠",
+   "en": "Philosophy of Mind"
+  },
+  "Filosofia da ciência": {
+   "icon": "🔬",
+   "en": "Philosophy of Science"
+  },
+  "Filosofia da linguagem": {
+   "icon": "💬",
+   "en": "Philosophy of Language"
+  },
+  "Filosofia da religião": {
+   "icon": "🕯️",
+   "en": "Philosophy of Religion"
+  },
+  "Outras subáreas": {
+   "icon": "🧩",
+   "en": "Other Branches"
+  },
+  "Escolas e correntes": {
+   "icon": "🏺",
+   "en": "Schools & Movements"
+  },
+  "Experimentos mentais e paradoxos": {
+   "icon": "💭",
+   "en": "Thought Experiments & Paradoxes"
+  },
+  "Obras fundamentais": {
+   "icon": "📖",
+   "en": "Essential Works"
+  },
+  "Filósofos": {
+   "icon": "🦉",
+   "en": "Philosophers"
+  },
+  "Divulgadores": {
+   "icon": "📣",
+   "en": "Popularizers"
+  }
+ },
+ "subcategories": {
+  "Enciclopédias": {
+   "icon": "📚",
+   "en": "Encyclopedias"
+  },
+  "Bases, repositórios e diretórios": {
+   "icon": "🗄️",
+   "en": "Databases, Repositories & Directories"
+  },
+  "Guias e mapas": {
+   "icon": "🗺️",
+   "en": "Guides & Maps"
+  },
+  "Periódicos acadêmicos": {
+   "icon": "📑",
+   "en": "Academic Journals"
+  },
+  "Revistas e sites de divulgação": {
+   "icon": "🗞️",
+   "en": "Magazines & Popular Sites"
+  },
+  "Podcasts": {
+   "icon": "🎙️",
+   "en": "Podcasts"
+  },
+  "Canais de vídeo": {
+   "icon": "📺",
+   "en": "Video Channels"
+  },
+  "Cursos online": {
+   "icon": "💻",
+   "en": "Online Courses"
+  },
+  "Recursos para ensino": {
+   "icon": "🍎",
+   "en": "Teaching Resources"
+  },
+  "Internacionais": {
+   "icon": "🌍",
+   "en": "International"
+  },
+  "Brasileiras": {
+   "icon": "🇧🇷",
+   "en": "Brazilian"
+  },
+  "Ontologia": {
+   "icon": "🧱",
+   "en": "Ontology"
+  },
+  "Livre-arbítrio e determinismo": {
+   "icon": "⛓️",
+   "en": "Free Will & Determinism"
+  },
+  "Tempo, espaço e causalidade": {
+   "icon": "⏳",
+   "en": "Time, Space & Causality"
+  },
+  "Modalidade e identidade": {
+   "icon": "🪞",
+   "en": "Modality & Identity"
+  },
+  "Teorias do conhecimento": {
+   "icon": "💡",
+   "en": "Theories of Knowledge"
+  },
+  "Fontes do conhecimento": {
+   "icon": "👁️",
+   "en": "Sources of Knowledge"
+  },
+  "Ceticismo": {
+   "icon": "🤨",
+   "en": "Skepticism"
+  },
+  "Epistemologia social e formal": {
+   "icon": "📊",
+   "en": "Social & Formal Epistemology"
+  },
+  "Lógica clássica": {
+   "icon": "🔣",
+   "en": "Classical Logic"
+  },
+  "Lógicas não clássicas": {
+   "icon": "🌀",
+   "en": "Non-classical Logics"
+  },
+  "Metalógica": {
+   "icon": "♾️",
+   "en": "Metalogic"
+  },
+  "Argumentação e falácias": {
+   "icon": "🗯️",
+   "en": "Argumentation & Fallacies"
+  },
+  "Metaética": {
+   "icon": "❓",
+   "en": "Metaethics"
+  },
+  "Ética normativa": {
+   "icon": "📏",
+   "en": "Normative Ethics"
+  },
+  "Ética aplicada": {
+   "icon": "🩺",
+   "en": "Applied Ethics"
+  },
+  "Conceitos fundamentais": {
+   "icon": "✨",
+   "en": "Core Concepts"
+  },
+  "Filosofia da arte": {
+   "icon": "🖼️",
+   "en": "Philosophy of Art"
+  },
+  "Filosofias das artes": {
+   "icon": "🎭",
+   "en": "Philosophies of the Arts"
+  },
+  "Teorias da justiça": {
+   "icon": "⚖️",
+   "en": "Theories of Justice"
+  },
+  "Correntes": {
+   "icon": "🚩",
+   "en": "Ideologies"
+  },
+  "Conceitos": {
+   "icon": "📌",
+   "en": "Concepts"
+  },
+  "Problema mente-corpo": {
+   "icon": "🫀",
+   "en": "Mind-Body Problem"
+  },
+  "Consciência": {
+   "icon": "🌗",
+   "en": "Consciousness"
+  },
+  "Mente e cognição": {
+   "icon": "⚙️",
+   "en": "Mind & Cognition"
+  },
+  "Método científico": {
+   "icon": "🧪",
+   "en": "Scientific Method"
+  },
+  "Teorias e debates": {
+   "icon": "🥊",
+   "en": "Theories & Debates"
+  },
+  "Filosofias das ciências": {
+   "icon": "🧬",
+   "en": "Philosophies of the Sciences"
+  },
+  "Significado e referência": {
+   "icon": "🔗",
+   "en": "Meaning & Reference"
+  },
+  "Pragmática": {
+   "icon": "🗣️",
+   "en": "Pragmatics"
+  },
+  "Linguagem e mente": {
+   "icon": "🧠",
+   "en": "Language & Mind"
+  },
+  "Argumentos": {
+   "icon": "🧷",
+   "en": "Arguments"
+  },
+  "Posições": {
+   "icon": "🧭",
+   "en": "Positions"
+  },
+  "Filosofia do direito": {
+   "icon": "🏛️",
+   "en": "Philosophy of Law"
+  },
+  "Filosofia da educação": {
+   "icon": "🏫",
+   "en": "Philosophy of Education"
+  },
+  "Filosofia da história": {
+   "icon": "📜",
+   "en": "Philosophy of History"
+  },
+  "Filosofia da matemática": {
+   "icon": "➗",
+   "en": "Philosophy of Mathematics"
+  },
+  "Filosofia da tecnologia e da IA": {
+   "icon": "🤖",
+   "en": "Philosophy of Technology & AI"
+  },
+  "Filosofia ambiental": {
+   "icon": "🌱",
+   "en": "Environmental Philosophy"
+  },
+  "Filosofia da ação": {
+   "icon": "🏃",
+   "en": "Philosophy of Action"
+  },
+  "Filosofia feminista": {
+   "icon": "♀️",
+   "en": "Feminist Philosophy"
+  },
+  "Filosofia experimental": {
+   "icon": "📋",
+   "en": "Experimental Philosophy"
+  },
+  "Filosofia comparada e intercultural": {
+   "icon": "🌏",
+   "en": "Comparative & Intercultural Philosophy"
+  },
+  "Filosofia da morte e do sentido da vida": {
+   "icon": "⌛",
+   "en": "Death & the Meaning of Life"
+  },
+  "Antigas": {
+   "icon": "🏺",
+   "en": "Ancient"
+  },
+  "Medievais": {
+   "icon": "🏰",
+   "en": "Medieval"
+  },
+  "Modernas": {
+   "icon": "🕰️",
+   "en": "Modern"
+  },
+  "Contemporâneas": {
+   "icon": "🌐",
+   "en": "Contemporary"
+  },
+  "Orientais": {
+   "icon": "☯️",
+   "en": "Eastern"
+  },
+  "Experimentos mentais": {
+   "icon": "💭",
+   "en": "Thought Experiments"
+  },
+  "Paradoxos": {
+   "icon": "🔄",
+   "en": "Paradoxes"
+  },
+  "Antiguidade e Idade Média": {
+   "icon": "📜",
+   "en": "Antiquity & Middle Ages"
+  },
+  "Modernidade": {
+   "icon": "🕯️",
+   "en": "Modernity"
+  },
+  "Introduções à filosofia": {
+   "icon": "🚪",
+   "en": "Introductions to Philosophy"
+  },
+  "Antiguidade": {
+   "icon": "🏛️",
+   "en": "Antiquity"
+  },
+  "Filosofia oriental": {
+   "icon": "☯️",
+   "en": "Eastern Philosophy"
+  },
+  "Idade Média": {
+   "icon": "🏰",
+   "en": "Middle Ages"
+  },
+  "Renascimento e Modernidade": {
+   "icon": "🕰️",
+   "en": "Renaissance & Modernity"
+  },
+  "Século XIX": {
+   "icon": "🎩",
+   "en": "19th Century"
+  },
+  "Século XX": {
+   "icon": "📻",
+   "en": "20th Century"
+  },
+  "Contemporâneos": {
+   "icon": "🌐",
+   "en": "Contemporary"
+  },
+  "Brasil e América Latina": {
+   "icon": "🌎",
+   "en": "Brazil & Latin America"
+  },
+  "Brasil": {
+   "icon": "🇧🇷",
+   "en": "Brazil"
+  }
+ },
+ "categoryOrder": [
+  "Enciclopédias e referências",
+  "Periódicos e revistas",
+  "Podcasts e vídeos",
+  "Cursos e aulas",
+  "Organizações e sociedades",
+  "Metafísica",
+  "Epistemologia",
+  "Lógica",
+  "Ética",
+  "Estética",
+  "Filosofia política",
+  "Filosofia da mente",
+  "Filosofia da ciência",
+  "Filosofia da linguagem",
+  "Filosofia da religião",
+  "Outras subáreas",
+  "Escolas e correntes",
+  "Experimentos mentais e paradoxos",
+  "Obras fundamentais",
+  "Filósofos",
+  "Divulgadores"
+ ],
+ "people": [
+  "Filósofos",
+  "Divulgadores"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Filosofia", "en": "The Philosophy Library"}, "tagline": {"en": "Searchable catalog of philosophy: branches, concepts, works, philosophers and resources", "pt": "Catálogo pesquisável de filosofia: áreas, conceitos, obras, filósofos e recursos"}, "description": {"en": "Searchable catalog of philosophy: branches, concepts, works, philosophers and resources", "pt": "Catálogo pesquisável de filosofia: áreas (metafísica, epistemologia, lógica, ética, estética e mais), conceitos, escolas, obras, filósofos e recursos."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Enciclopédias e referências",
@@ -6243,9 +6660,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

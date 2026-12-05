@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Design — Catálogo pesquisável dos melhores recursos de design por categoria</title>
 <meta content="Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais." name="description"/>
 <link href="https://biblioverse.org/design/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Design" property="og:title"/>
+<meta content="Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais." property="og:description"/>
+<meta content="https://biblioverse.org/design/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/design/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="design" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">1277</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
 <span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Design</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,339 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Ferramentas": {
+   "icon": "🔧",
+   "en": "Tools"
+  },
+  "Recursos Gratuitos": {
+   "icon": "🆓",
+   "en": "Free Resources"
+  },
+  "Recursos Pagos": {
+   "icon": "💳",
+   "en": "Paid Resources"
+  },
+  "Blogs e Conteúdo": {
+   "icon": "📖",
+   "en": "Blogs & Content"
+  },
+  "Estúdios e Agências": {
+   "icon": "🏢",
+   "en": "Studios & Agencies"
+  },
+  "Rankings e Listas": {
+   "icon": "🏆",
+   "en": "Rankings & Lists"
+  },
+  "Bibliotecas": {
+   "icon": "📚",
+   "en": "Libraries"
+  },
+  "Termos": {
+   "icon": "🧩",
+   "en": "Terms"
+  },
+  "Pessoas": {
+   "icon": "👤",
+   "en": "People"
+  }
+ },
+ "subcategories": {
+  "Redes Sociais / Portfolios": {
+   "icon": "🖼️",
+   "en": "Social Networks & Portfolios"
+  },
+  "Editor online de design": {
+   "icon": "🎨",
+   "en": "Online Design Editor"
+  },
+  "Editor online de mockups": {
+   "icon": "📱",
+   "en": "Online Mockup Editor"
+  },
+  "Softwares para pintura digital": {
+   "icon": "🖌️",
+   "en": "Digital Painting Software"
+  },
+  "Softwares para ilustração vetorial": {
+   "icon": "✏️",
+   "en": "Vector Illustration Software"
+  },
+  "Software para 3D": {
+   "icon": "🧊",
+   "en": "3D Software"
+  },
+  "Softwares para editoração": {
+   "icon": "📰",
+   "en": "Desktop Publishing Software"
+  },
+  "Softwares para edição de fotografia": {
+   "icon": "📷",
+   "en": "Photo Editing Software"
+  },
+  "Softwares para edição de vídeo": {
+   "icon": "🎬",
+   "en": "Video Editing Software"
+  },
+  "Softwares para animação": {
+   "icon": "🎞️",
+   "en": "Animation Software"
+  },
+  "Softwares para tipografia": {
+   "icon": "🔤",
+   "en": "Type Design Software"
+  },
+  "Softwares para design de interfaces e webdesign": {
+   "icon": "💻",
+   "en": "UI & Web Design Software"
+  },
+  "Softwares e apps para testar tipografia e logo": {
+   "icon": "🔡",
+   "en": "Typography & Logo Testing Apps"
+  },
+  "Softwares e apps para design experimental": {
+   "icon": "⚗️",
+   "en": "Experimental Design Tools"
+  },
+  "Softwares e apps para testar fotografia": {
+   "icon": "📸",
+   "en": "Camera & Photography Simulators"
+  },
+  "Apps de cores e paletas": {
+   "icon": "🎨",
+   "en": "Color & Palette Apps"
+  },
+  "Pacotes de Softwares": {
+   "icon": "📦",
+   "en": "Software Bundles"
+  },
+  "Bancos de fotografias": {
+   "icon": "🏞️",
+   "en": "Stock Photos"
+  },
+  "Bancos de ilustrações": {
+   "icon": "🖼️",
+   "en": "Stock Illustrations"
+  },
+  "Bancos de ícones": {
+   "icon": "🔷",
+   "en": "Stock Icons"
+  },
+  "Bancos de mockups": {
+   "icon": "📱",
+   "en": "Stock Mockups"
+  },
+  "Bancos de tipografias": {
+   "icon": "🔤",
+   "en": "Stock Fonts"
+  },
+  "Conversores": {
+   "icon": "🔄",
+   "en": "File Converters"
+  },
+  "Upscalers": {
+   "icon": "⬆️",
+   "en": "Image Upscalers"
+  },
+  "Recursos em geral": {
+   "icon": "🗂️",
+   "en": "General Resources"
+  },
+  "Bancos de imagens": {
+   "icon": "🌅",
+   "en": "Stock Images"
+  },
+  "Bancos de padrões e texturas": {
+   "icon": "🧵",
+   "en": "Stock Patterns & Textures"
+  },
+  "Serviços de design": {
+   "icon": "💼",
+   "en": "Design Services"
+  },
+  "Cursos de design": {
+   "icon": "🎓",
+   "en": "Design Courses"
+  },
+  "Branding": {
+   "icon": "🏷️",
+   "en": "Branding"
+  },
+  "Inspiração": {
+   "icon": "💡",
+   "en": "Inspiration"
+  },
+  "Design em geral": {
+   "icon": "🎨",
+   "en": "General Design"
+  },
+  "Design de produto": {
+   "icon": "📦",
+   "en": "Product Design"
+  },
+  "Design editorial": {
+   "icon": "📰",
+   "en": "Editorial Design"
+  },
+  "Embalagem": {
+   "icon": "🛍️",
+   "en": "Packaging Design"
+  },
+  "Fotografia": {
+   "icon": "📷",
+   "en": "Photography"
+  },
+  "História do design": {
+   "icon": "📜",
+   "en": "Design History"
+  },
+  "Infografia": {
+   "icon": "📊",
+   "en": "Infographics"
+  },
+  "Ilustração": {
+   "icon": "✏️",
+   "en": "Illustration"
+  },
+  "Motion e 3D": {
+   "icon": "🎞️",
+   "en": "Motion & 3D"
+  },
+  "Tipografia": {
+   "icon": "🔤",
+   "en": "Typography"
+  },
+  "Tutoriais": {
+   "icon": "🎥",
+   "en": "Tutorials"
+  },
+  "UX/UI": {
+   "icon": "🖥️",
+   "en": "UX/UI"
+  },
+  "Exercícios de Design": {
+   "icon": "✍️",
+   "en": "Design Exercises"
+  },
+  "Foundries (Tipografia)": {
+   "icon": "🔡",
+   "en": "Type Foundries"
+  },
+  "Animação": {
+   "icon": "🎞️",
+   "en": "Animation"
+  },
+  "Pessoas": {
+   "icon": "👤",
+   "en": "People"
+  },
+  "Marcas": {
+   "icon": "🏷️",
+   "en": "Brands"
+  },
+  "Audiovisual": {
+   "icon": "🎬",
+   "en": "Audiovisual"
+  },
+  "Premiações": {
+   "icon": "🏅",
+   "en": "Awards"
+  },
+  "Bibliotecas": {
+   "icon": "📚",
+   "en": "Libraries"
+  },
+  "Agenciadores de criativos": {
+   "icon": "🤝",
+   "en": "Creative Talent Platforms"
+  },
+  "Artistas Tradicionais": {
+   "icon": "🖊️",
+   "en": "Traditional Artists"
+  },
+  "Ilustradores Digitais": {
+   "icon": "🎨",
+   "en": "Digital Illustrators"
+  },
+  "Fotógrafos": {
+   "icon": "📷",
+   "en": "Photographers"
+  },
+  "Fotomanipuladores": {
+   "icon": "🪄",
+   "en": "Photomanipulators"
+  },
+  "Designers de Identidade Visual": {
+   "icon": "🏷️",
+   "en": "Branding Designers"
+  },
+  "Designers Editoriais": {
+   "icon": "📰",
+   "en": "Editorial Designers"
+  },
+  "Tipógrafos": {
+   "icon": "🔤",
+   "en": "Typographers"
+  },
+  "Motion Designers": {
+   "icon": "🎞️",
+   "en": "Motion Designers"
+  },
+  "Designers de UX/UI": {
+   "icon": "🖥️",
+   "en": "UX/UI Designers"
+  },
+  "Designers de Produto": {
+   "icon": "📦",
+   "en": "Product Designers"
+  },
+  "Designers de Informação": {
+   "icon": "📊",
+   "en": "Infodesigners"
+  },
+  "YouTubers": {
+   "icon": "▶️",
+   "en": "YouTubers"
+  },
+  "Ilustradores Vetoriais": {
+   "icon": "✏️",
+   "en": "Vector Illustrators"
+  },
+  "AI Designers": {
+   "icon": "🤖",
+   "en": "AI Designers"
+  },
+  "Designers de Jogos": {
+   "icon": "🎮",
+   "en": "Game Designers"
+  },
+  "Designers de Embalagem": {
+   "icon": "🛍️",
+   "en": "Packaging Designers"
+  }
+ },
+ "categoryOrder": [
+  "Ferramentas",
+  "Recursos Gratuitos",
+  "Recursos Pagos",
+  "Blogs e Conteúdo",
+  "Estúdios e Agências",
+  "Pessoas",
+  "Rankings e Listas",
+  "Bibliotecas",
+  "Termos"
+ ],
+ "people": [
+  "Pessoas"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Design", "en": "The Design Library"}, "tagline": {"en": "Searchable catalog of the best design resources by category", "pt": "Catálogo pesquisável dos melhores recursos de design por categoria"}, "description": {"en": "Searchable catalog of the best design resources by category", "pt": "Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Ferramentas",
@@ -12853,9 +13189,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

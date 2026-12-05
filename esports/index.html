@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de eSports — Catálogo pesquisável de esportes eletrônicos: jogos competitivos por gênero, campeonatos, equipes, lendas, enciclopédias, notícias, dados e transmissões</title>
 <meta content="Catálogo pesquisável de eSports: jogos competitivos por gênero (MOBA, FPS, battle royale, luta, esportes, estratégia e mobile), campeonatos por jogo, equipes por continente, lendas por jogo, enciclopédias, notícias, sites de dados e estatísticas e transmissão." name="description"/>
 <link href="https://biblioverse.org/esports/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de eSports" property="og:title"/>
+<meta content="Catálogo pesquisável de eSports: jogos competitivos por gênero (MOBA, FPS, battle royale, luta, esportes, estratégia e mobile), campeonatos por jogo, equipes por continente, lendas por jogo, enciclopédias, notícias, sites de dados e estatísticas e transmissão." property="og:description"/>
+<meta content="https://biblioverse.org/esports/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/esports/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="esports" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">341</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de eSports</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,195 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Jogos competitivos": {
+   "icon": "🎮",
+   "en": "Competitive Games"
+  },
+  "Campeonatos": {
+   "icon": "🏆",
+   "en": "Tournaments & Leagues"
+  },
+  "Equipes": {
+   "icon": "👥",
+   "en": "Teams"
+  },
+  "Lendas dos eSports": {
+   "icon": "⭐",
+   "en": "eSports Legends"
+  },
+  "Enciclopédias e notícias": {
+   "icon": "📖",
+   "en": "Encyclopedias & News"
+  },
+  "Sites de dados e estatísticas": {
+   "icon": "📊",
+   "en": "Data & Stats Sites"
+  },
+  "Redes sociais e transmissão": {
+   "icon": "📡",
+   "en": "Social Media & Streaming"
+  },
+  "Ecossistema": {
+   "icon": "🌐",
+   "en": "Ecosystem"
+  }
+ },
+ "subcategories": {
+  "MOBA": {
+   "icon": "🗡️",
+   "en": "MOBA"
+  },
+  "FPS e tiro tático": {
+   "icon": "🎯",
+   "en": "FPS & Tactical Shooters"
+  },
+  "Battle royale": {
+   "icon": "🪂",
+   "en": "Battle Royale"
+  },
+  "Luta": {
+   "icon": "🥊",
+   "en": "Fighting"
+  },
+  "Esportes e corrida": {
+   "icon": "🏎️",
+   "en": "Sports & Racing"
+  },
+  "Estratégia e cartas": {
+   "icon": "♟️",
+   "en": "Strategy & Card Games"
+  },
+  "Mobile": {
+   "icon": "📱",
+   "en": "Mobile"
+  },
+  "League of Legends": {
+   "icon": "🧙",
+   "en": "League of Legends"
+  },
+  "Counter-Strike": {
+   "icon": "💣",
+   "en": "Counter-Strike"
+  },
+  "Dota 2": {
+   "icon": "🛡️",
+   "en": "Dota 2"
+  },
+  "Valorant": {
+   "icon": "🔫",
+   "en": "Valorant"
+  },
+  "Luta e FGC": {
+   "icon": "🥊",
+   "en": "Fighting Games (FGC)"
+  },
+  "Battle royale e mobile": {
+   "icon": "🪂",
+   "en": "Battle Royale & Mobile"
+  },
+  "Outros jogos": {
+   "icon": "🎮",
+   "en": "Other Games"
+  },
+  "Multijogos e eventos": {
+   "icon": "🌍",
+   "en": "Multi-game Events"
+  },
+  "América do Sul": {
+   "icon": "🌎",
+   "en": "South America"
+  },
+  "América do Norte": {
+   "icon": "🌎",
+   "en": "North America"
+  },
+  "Europa": {
+   "icon": "🌍",
+   "en": "Europe"
+  },
+  "Ásia e Oceania": {
+   "icon": "🌏",
+   "en": "Asia & Oceania"
+  },
+  "Oriente Médio": {
+   "icon": "🕌",
+   "en": "Middle East"
+  },
+  "StarCraft e estratégia": {
+   "icon": "🛸",
+   "en": "StarCraft & Strategy"
+  },
+  "Valorant e outros FPS": {
+   "icon": "🎯",
+   "en": "Valorant & Other FPS"
+  },
+  "Pioneiros e outros jogos": {
+   "icon": "🕹️",
+   "en": "Pioneers & Other Games"
+  },
+  "Enciclopédias": {
+   "icon": "📚",
+   "en": "Encyclopedias"
+  },
+  "Notícias internacionais": {
+   "icon": "📰",
+   "en": "International News"
+  },
+  "Notícias no Brasil": {
+   "icon": "🇧🇷",
+   "en": "News in Brazil"
+  },
+  "Estatísticas por jogo": {
+   "icon": "📈",
+   "en": "Stats by Game"
+  },
+  "Audiência e premiações": {
+   "icon": "💰",
+   "en": "Viewership & Prize Money"
+  },
+  "Plataformas": {
+   "icon": "📺",
+   "en": "Platforms"
+  },
+  "Canais oficiais": {
+   "icon": "✅",
+   "en": "Official Channels"
+  },
+  "Streamers e comunicadores": {
+   "icon": "🎙️",
+   "en": "Streamers & Personalities"
+  },
+  "História e conceitos": {
+   "icon": "📜",
+   "en": "History & Concepts"
+  },
+  "Desenvolvedoras e organizadoras": {
+   "icon": "🏢",
+   "en": "Publishers & Organizers"
+  },
+  "Federações e integridade": {
+   "icon": "⚖️",
+   "en": "Federations & Integrity"
+  }
+ },
+ "categoryOrder": [
+  "Jogos competitivos",
+  "Campeonatos",
+  "Equipes",
+  "Lendas dos eSports",
+  "Enciclopédias e notícias",
+  "Sites de dados e estatísticas",
+  "Redes sociais e transmissão",
+  "Ecossistema"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de eSports", "en": "The eSports Library"}, "tagline": {"en": "Searchable catalog of esports: competitive games by genre, tournaments, teams, legends, encyclopedias, news, data sites and streaming", "pt": "Catálogo pesquisável de esportes eletrônicos: jogos competitivos por gênero, campeonatos, equipes, lendas, enciclopédias, notícias, dados e transmissões"}, "description": {"en": "Searchable catalog of esports: competitive games by genre, tournaments, teams, legends, encyclopedias, news, data sites and streaming", "pt": "Catálogo pesquisável de eSports: jogos competitivos por gênero (MOBA, FPS, battle royale, luta, esportes, estratégia e mobile), campeonatos por jogo, equipes por continente, lendas por jogo, enciclopédias, notícias, sites de dados e estatísticas e transmissão."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Jogos competitivos",
@@ -3643,9 +3835,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

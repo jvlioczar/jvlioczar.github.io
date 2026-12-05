@@ -6,31 +6,26 @@
 <title>BiblioVerse — A Biblioteca de Dados — Catálogo pesquisável das melhores fontes de dados e estatísticas</title>
 <meta content="Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais. Ideal para colocar nos favoritos do seu navegador." name="description"/>
 <link href="https://biblioverse.org/data/" rel="canonical"/>
-<meta content="#0e1117" name="theme-color"/>
-<meta content="yes" name="mobile-web-app-capable"/>
-<meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- Compartilhamento (Open Graph / Twitter) -->
 <meta content="BiblioVerse" property="og:site_name"/>
 <meta content="BiblioVerse — A Biblioteca de Dados" property="og:title"/>
-<meta content="Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais." property="og:description"/>
+<meta content="Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais. Ideal para colocar nos favoritos do seu navegador." property="og:description"/>
 <meta content="https://biblioverse.org/data/" property="og:url"/>
 <meta content="website" property="og:type"/>
 <meta content="pt_BR" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="https://biblioverse.org/data//images/icon_512.png" property="og:image"/>
+<meta content="https://biblioverse.org/data/images/icon_512.png" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
-<!-- Ícones e app -->
-<link href="favicon.ico" rel="icon" sizes="any"/>
+<meta content="#0e1117" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="images/icon_192.png" rel="apple-touch-icon"/>
 <link href="/manifest.webmanifest" rel="manifest"/>
-<link as="image" href="images/icon.svg" rel="preload"/>
-<!-- Fontes e estilos -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
 <link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
-<!-- Barra universal da BiblioVerse -->
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -39,24 +34,21 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="data" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
-<!-- Link apenas no ícone -->
 <a aria-label="BiblioVerse" href="/">
 <img alt="Logo" class="brand-logo" fetchpriority="high" src="images/icon.svg" style="height:23px;width:23px;vertical-align:middle;margin-right:4px;"/>
 </a>
-<!-- Nome do site continua separado -->
-<a class="brand-link" href="./">
+<a class="brand-link" href="#">
 <span class="brand-gradient i18n-brand">A Biblioteca de Dados</span>
 </a>
 </h1>
 </div>
 <div class="controls">
-<input autofocus="" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
 <select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
@@ -67,897 +59,16 @@
 </div>
 </div>
 </header><div class="container">
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
-<noscript><style>#skeleton{display:none}</style><div class="noscript-catalog">
-<p>Ative o JavaScript para buscar e filtrar. Abaixo, a lista completa.</p>
-<h2>Alimentação e agricultura</h2><ul>
-<li><a href="https://www.fao.org/aquastat/" rel="noopener">FAO — AQUASTAT</a></li>
-<li><a href="https://www.fao.org/faostat/" rel="noopener">FAO — FAOSTAT</a></li>
-<li><a href="https://www.fao.org/fishery/en/fishstat" rel="noopener">FAO — FishStat</a></li>
-<li><a href="https://www.foodsystemsdashboard.org" rel="noopener">Food Systems Dashboard</a></li>
-<li><a href="https://www.fsrfund.org/research-focus" rel="noopener">Food Systems Research Fund</a></li>
-<li><a href="https://gfi.org/resource/alternative-protein-company-database/" rel="noopener">Good Food Institute — Proteínas alternativas</a></li>
-<li><a href="https://www.ifpri.org/data" rel="noopener">IFPRI — Food Policy Data</a></li>
-<li><a href="https://ourworldindata.org/food-supply" rel="noopener">Our World in Data — Alimentação</a></li>
-<li><a href="https://ourworldindata.org/environmental-impacts-of-food" rel="noopener">Poore &amp; Nemecek (2018) — Impacto ambiental dos alimentos</a></li>
-<li><a href="https://www.ers.usda.gov" rel="noopener">USDA — Economic Research Service</a></li>
-<li><a href="https://apps.fas.usda.gov/psdonline/" rel="noopener">USDA — Production, Supply and Distribution</a></li>
-<li><a href="https://hungermap.wfp.org" rel="noopener">WFP HungerMap LIVE</a></li>
-</ul>
-<h2>Aprender estatística</h2><ul>
-<li><a href="https://www.statlearning.com/" rel="noopener">An Introduction to Statistical Learning</a></li>
-<li><a href="https://callingbullshit.org" rel="noopener">Calling Bullshit</a></li>
-<li><a href="https://www.coursera.org/browse/data-science" rel="noopener">Coursera — Ciência de dados</a></li>
-<li><a href="https://www.datacamp.com" rel="noopener">DataCamp</a></li>
-<li><a href="https://econometriafacil.com.br" rel="noopener">Econometria Fácil</a></li>
-<li><a href="https://www.kaggle.com/learn" rel="noopener">Kaggle Learn</a></li>
-<li><a href="https://pt.khanacademy.org/math/statistics-probability" rel="noopener">Khan Academy — Estatística e probabilidade</a></li>
-<li><a href="https://www.openintro.org/book/os/" rel="noopener">OpenIntro Statistics</a></li>
-<li><a href="https://openstax.org/details/books/introductory-statistics-2e" rel="noopener">OpenStax — Introductory Statistics</a></li>
-<li><a href="https://r4ds.hadley.nz" rel="noopener">R for Data Science</a></li>
-<li><a href="https://seeing-theory.brown.edu" rel="noopener">Seeing Theory (Brown University)</a></li>
-<li><a href="https://www.statisticshowto.com" rel="noopener">Statistics How To</a></li>
-<li><a href="https://statquest.org" rel="noopener">StatQuest</a></li>
-<li><a href="https://allendowney.github.io/ThinkStats/" rel="noopener">Think Stats</a></li>
-</ul>
-<h2>Biodiversidade</h2><ul>
-<li><a href="https://science.ebird.org/en/status-and-trends" rel="noopener">eBird (Status and Trends)</a></li>
-<li><a href="https://www.gbif.org" rel="noopener">GBIF — Global Biodiversity Information Facility</a></li>
-<li><a href="https://www.inaturalist.org" rel="noopener">iNaturalist</a></li>
-<li><a href="https://www.iucnredlist.org" rel="noopener">IUCN Red List</a></li>
-<li><a href="https://www.livingplanetindex.org" rel="noopener">Living Planet Index (WWF/ZSL)</a></li>
-<li><a href="https://mol.org" rel="noopener">Map of Life</a></li>
-<li><a href="https://obis.org" rel="noopener">OBIS — Ocean Biodiversity Information System</a></li>
-<li><a href="https://www.protectedplanet.net" rel="noopener">Protected Planet (UNEP-WCMC)</a></li>
-</ul>
-<h2>Brasil</h2><ul>
-<li><a href="https://www.ipea.gov.br/atlasviolencia/" rel="noopener">Atlas da Violência (Ipea/FBSP)</a></li>
-<li><a href="http://www.atlasbrasil.org.br" rel="noopener">Atlas do Desenvolvimento Humano no Brasil</a></li>
-<li><a href="https://www3.bcb.gov.br/sgspub/" rel="noopener">Banco Central — SGS (séries temporais)</a></li>
-<li><a href="https://basedosdados.org" rel="noopener">Base dos Dados</a></li>
-<li><a href="https://datasus.saude.gov.br" rel="noopener">DATASUS</a></li>
-<li><a href="https://www.dieese.org.br" rel="noopener">DIEESE</a></li>
-<li><a href="https://www.dieese.org.br/analisecestabasica/salarioMinimo.html" rel="noopener">DIEESE — Salário mínimo necessário</a></li>
-<li><a href="https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/balanco-energetico-nacional-ben" rel="noopener">EPE — Balanço Energético Nacional</a></li>
-<li><a href="https://portalibre.fgv.br" rel="noopener">FGV IBRE</a></li>
-<li><a href="https://fiquemsabendo.com.br" rel="noopener">Fiquem Sabendo</a></li>
-<li><a href="https://www.seade.gov.br" rel="noopener">Fundação SEADE (SP)</a></li>
-<li><a href="https://forumseguranca.org.br" rel="noopener">Fórum Brasileiro de Segurança Pública</a></li>
-<li><a href="https://www.ibge.gov.br" rel="noopener">IBGE</a></li>
-<li><a href="https://cidades.ibge.gov.br" rel="noopener">IBGE Cidades</a></li>
-<li><a href="https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos" rel="noopener">INEP — Dados abertos</a></li>
-<li><a href="http://www.ipeadata.gov.br" rel="noopener">Ipeadata</a></li>
-<li><a href="https://mapbiomas.org" rel="noopener">MapBiomas</a></li>
-<li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho" rel="noopener">Novo Caged / RAIS (Ministério do Trabalho)</a></li>
-<li><a href="https://www.oc.eco.br" rel="noopener">Observatório do Clima</a></li>
-<li><a href="https://portaldatransparencia.gov.br" rel="noopener">Portal da Transparência</a></li>
-<li><a href="https://seeg.eco.br" rel="noopener">SEEG — Emissões de gases de efeito estufa</a></li>
-<li><a href="https://sidra.ibge.gov.br" rel="noopener">SIDRA (IBGE)</a></li>
-<li><a href="https://terrabrasilis.dpi.inpe.br" rel="noopener">TerraBrasilis (INPE — PRODES/DETER)</a></li>
-<li><a href="https://www.tesourotransparente.gov.br" rel="noopener">Tesouro Transparente</a></li>
-<li><a href="https://dadosabertos.tse.jus.br" rel="noopener">TSE — Dados eleitorais</a></li>
-</ul>
-<h2>Ciência, tecnologia e internet</h2><ul>
-<li><a href="https://radar.cloudflare.com" rel="noopener">Cloudflare Radar</a></li>
-<li><a href="https://datareportal.com" rel="noopener">DataReportal</a></li>
-<li><a href="https://epoch.ai/data" rel="noopener">Epoch AI</a></li>
-<li><a href="https://innovationgraph.github.com" rel="noopener">GitHub Innovation Graph</a></li>
-<li><a href="https://trends.google.com" rel="noopener">Google Trends</a></li>
-<li><a href="https://www.nature.com/nature-index/" rel="noopener">Nature Index</a></li>
-<li><a href="https://oecd.ai" rel="noopener">OECD.AI Policy Observatory</a></li>
-<li><a href="https://openalex.org" rel="noopener">OpenAlex</a></li>
-<li><a href="https://www.scimagojr.com" rel="noopener">SCImago Journal &amp; Country Rank</a></li>
-<li><a href="https://www.similarweb.com/top-websites/" rel="noopener">Similarweb — Top sites</a></li>
-<li><a href="https://www.speedtest.net/global-index" rel="noopener">Speedtest Global Index (Ookla)</a></li>
-<li><a href="https://hai.stanford.edu/ai-index" rel="noopener">Stanford AI Index</a></li>
-<li><a href="https://gs.statcounter.com" rel="noopener">Statcounter Global Stats</a></li>
-<li><a href="https://uis.unesco.org/en/topic/research-and-development" rel="noopener">UNESCO — Ciência</a></li>
-</ul>
-<h2>Comparação entre países</h2><ul>
-<li><a href="https://data.worldbank.org/country" rel="noopener">Banco Mundial — Dados por país</a></li>
-<li><a href="https://countryeconomy.com" rel="noopener">CountryEconomy.com</a></li>
-<li><a href="https://www.gapminder.org/tools/" rel="noopener">Gapminder Tools</a></li>
-<li><a href="https://www.indexmundi.com" rel="noopener">Index Mundi</a></li>
-<li><a href="https://www.nationmaster.com" rel="noopener">NationMaster</a></li>
-<li><a href="https://ourworldindata.org/countries" rel="noopener">Our World in Data — Perfis de países</a></li>
-<li><a href="https://www.theglobaleconomy.com" rel="noopener">TheGlobalEconomy.com</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Listas_de_pa%C3%ADses" rel="noopener">Wikipedia — Listas de países</a></li>
-</ul>
-<h2>Conceitos de economia e desenvolvimento</h2><ul>
-<li><a href="https://pt.wikipedia.org/wiki/Balan%C3%A7a_comercial" rel="noopener">Balança comercial</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Censo_demogr%C3%A1fico" rel="noopener">Censo demográfico</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Coeficiente_de_Gini" rel="noopener">Coeficiente de Gini</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Kuznets_curve" rel="noopener">Curva de Kuznets</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/D%C3%ADvida_p%C3%BAblica" rel="noopener">Dívida pública</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Esperan%C3%A7a_de_vida" rel="noopener">Expectativa de vida</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Infla%C3%A7%C3%A3o" rel="noopener">Inflação</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Linha_de_pobreza" rel="noopener">Linha de pobreza</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Mortalidade_infantil" rel="noopener">Mortalidade infantil</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Objetivos_de_Desenvolvimento_Sustent%C3%A1vel" rel="noopener">Objetivos de Desenvolvimento Sustentável</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Paridade_do_poder_de_compra" rel="noopener">Paridade do poder de compra (PPC)</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Pegada_ecol%C3%B3gica" rel="noopener">Pegada ecológica</a></li>
-<li><a href="https://en.wikipedia.org/wiki/GDP_per_capita" rel="noopener">PIB per capita</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Pobreza_extrema" rel="noopener">Pobreza extrema</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Produto_interno_bruto" rel="noopener">Produto Interno Bruto (PIB)</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Rendimento_nacional_bruto" rel="noopener">Renda Nacional Bruta (RNB)</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Desemprego" rel="noopener">Taxa de desemprego</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Taxa_de_fecundidade" rel="noopener">Taxa de fecundidade</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Transi%C3%A7%C3%A3o_demogr%C3%A1fica" rel="noopener">Transição demográfica</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/%C3%8Dndice_de_Desenvolvimento_Humano" rel="noopener">Índice de Desenvolvimento Humano</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/%C3%8Dndice_de_pre%C3%A7os_ao_consumidor" rel="noopener">Índice de preços ao consumidor</a></li>
-</ul>
-<h2>Conceitos de estatística</h2><ul>
-<li><a href="https://pt.wikipedia.org/wiki/Amostragem" rel="noopener">Amostragem</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Big_data" rel="noopener">Big data</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Ceticismo_cient%C3%ADfico" rel="noopener">Ceticismo científico</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Ci%C3%AAncia_de_dados" rel="noopener">Ciência de dados</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Correla%C3%A7%C3%A3o" rel="noopener">Correlação</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Correla%C3%A7%C3%A3o_n%C3%A3o_implica_causalidade" rel="noopener">Correlação não implica causalidade</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Crescimento_exponencial" rel="noopener">Crescimento exponencial</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Dados_abertos" rel="noopener">Dados abertos</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Desvio_padr%C3%A3o" rel="noopener">Desvio padrão</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Distribui%C3%A7%C3%A3o_normal" rel="noopener">Distribuição normal</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Escala_logar%C3%ADtmica" rel="noopener">Escala logarítmica</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Estat%C3%ADstica" rel="noopener">Estatística</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Estudo_cl%C3%ADnico_randomizado_controlado" rel="noopener">Estudo clínico randomizado</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Hierarchy_of_evidence" rel="noopener">Hierarquia de evidências</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Infer%C3%AAncia_bayesiana" rel="noopener">Inferência bayesiana</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Intervalo_de_confian%C3%A7a" rel="noopener">Intervalo de confiança</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Lei_dos_grandes_n%C3%BAmeros" rel="noopener">Lei dos grandes números</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Margem_de_erro" rel="noopener">Margem de erro</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)" rel="noopener">Mediana</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Medicina_baseada_em_evid%C3%AAncias" rel="noopener">Medicina baseada em evidências</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Metadados" rel="noopener">Metadados</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Metan%C3%A1lise" rel="noopener">Metanálise</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Moda_(estat%C3%ADstica)" rel="noopener">Moda</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/M%C3%A9dia" rel="noopener">Média</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Index_(statistics)" rel="noopener">Número-índice</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Outlier" rel="noopener">Outlier</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Pensamento_cr%C3%ADtico" rel="noopener">Pensamento crítico</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Per_capita" rel="noopener">Per capita</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Percentil" rel="noopener">Percentil</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Evidence-based_policy" rel="noopener">Políticas baseadas em evidências</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A1tica_baseada_em_evid%C3%AAncias" rel="noopener">Prática baseada em evidências</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Regress%C3%A3o_linear" rel="noopener">Regressão linear</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Risco_relativo" rel="noopener">Risco relativo</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Signific%C3%A2ncia_estat%C3%ADstica" rel="noopener">Significância estatística</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Teorema_central_do_limite" rel="noopener">Teorema central do limite</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Teste_de_hip%C3%B3teses" rel="noopener">Teste de hipóteses</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Valor-p" rel="noopener">Valor-p</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vari%C3%A2ncia" rel="noopener">Variância</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Visualiza%C3%A7%C3%A3o_de_dados" rel="noopener">Visualização de dados</a></li>
-</ul>
-<h2>Conflitos, segurança e crime</h2><ul>
-<li><a href="https://acleddata.com" rel="noopener">ACLED</a></li>
-<li><a href="https://correlatesofwar.org" rel="noopener">Correlates of War</a></li>
-<li><a href="https://cde.ucr.cjis.gov" rel="noopener">FBI Crime Data Explorer</a></li>
-<li><a href="https://ocindex.net" rel="noopener">Global Organized Crime Index</a></li>
-<li><a href="https://www.start.umd.edu/gtd/" rel="noopener">Global Terrorism Database (START)</a></li>
-<li><a href="https://www.sipri.org/databases" rel="noopener">SIPRI — Gastos militares e armas</a></li>
-<li><a href="https://www.smallarmssurvey.org" rel="noopener">Small Arms Survey</a></li>
-<li><a href="https://ucdp.uu.se" rel="noopener">UCDP — Uppsala Conflict Data Program</a></li>
-<li><a href="https://www.unodc.org/unodc/en/data-and-analysis/global-study-on-homicide.html" rel="noopener">UNODC — Homicídios e crimes</a></li>
-<li><a href="https://www.prisonstudies.org" rel="noopener">World Prison Brief</a></li>
-</ul>
-<h2>Cultura e entretenimento</h2><ul>
-<li><a href="https://aiwards.com/" rel="noopener">AIWARDS — Prêmios da indústria adulta (18+)</a></li>
-<li><a href="https://www.boxofficemojo.com/" rel="noopener">Box Office Mojo</a></li>
-<li><a href="https://flickmetrix.com/" rel="noopener">Flickmetrix</a></li>
-<li><a href="https://data.imdb.com/non-commercial-datasets/" rel="noopener">IMDb — Datasets não comerciais</a></li>
-<li><a href="https://kworb.net/" rel="noopener">Kworb (dados de streaming musical)</a></li>
-<li><a href="https://steamcharts.com/" rel="noopener">Steam Charts</a></li>
-<li><a href="https://www.the-numbers.com/" rel="noopener">The Numbers</a></li>
-</ul>
-<h2>Dados abertos governamentais</h2><ul>
-<li><a href="https://dados.gov.br" rel="noopener">dados.gov.br (Brasil)</a></li>
-<li><a href="https://data.europa.eu" rel="noopener">data.europa.eu (União Europeia)</a></li>
-<li><a href="https://www.data.gouv.fr" rel="noopener">data.gouv.fr (França)</a></li>
-<li><a href="https://data.gov" rel="noopener">data.gov (EUA)</a></li>
-<li><a href="https://data.gov.au" rel="noopener">data.gov.au (Austrália)</a></li>
-<li><a href="https://www.data.gov.uk" rel="noopener">data.gov.uk (Reino Unido)</a></li>
-<li><a href="https://www.govdata.de" rel="noopener">GovData (Alemanha)</a></li>
-<li><a href="https://odin.opendatawatch.com" rel="noopener">Open Data Inventory (ODIN)</a></li>
-<li><a href="https://opendatawatch.com" rel="noopener">Open Data Watch</a></li>
-<li><a href="https://open.canada.ca" rel="noopener">open.canada.ca (Canadá)</a></li>
-</ul>
-<h2>Dados econômicos</h2><ul>
-<li><a href="https://atlas.hks.harvard.edu" rel="noopener">Atlas of Economic Complexity (Harvard)</a></li>
-<li><a href="https://www.worldbank.org/en/businessready" rel="noopener">B-READY (Banco Mundial)</a></li>
-<li><a href="https://databank.worldbank.org/source/world-development-indicators" rel="noopener">Banco Mundial — World Development Indicators</a></li>
-<li><a href="https://www.economist.com/big-mac-index" rel="noopener">Big Mac Index (The Economist)</a></li>
-<li><a href="https://companiesmarketcap.com" rel="noopener">CompaniesMarketCap</a></li>
-<li><a href="https://pages.stern.nyu.edu/~adamodar/" rel="noopener">Damodaran Online</a></li>
-<li><a href="https://www.fraserinstitute.org/economic-freedom" rel="noopener">Economic Freedom of the World (Fraser)</a></li>
-<li><a href="https://www.imf.org/en/Publications/WEO" rel="noopener">FMI — World Economic Outlook Database</a></li>
-<li><a href="https://fortune.com/ranking/global500/" rel="noopener">Fortune Global 500</a></li>
-<li><a href="https://fred.stlouisfed.org" rel="noopener">FRED (Federal Reserve de St. Louis)</a></li>
-<li><a href="https://www.worldbank.org/en/publication/globalfindex" rel="noopener">Global Findex (Banco Mundial)</a></li>
-<li><a href="https://www.heritage.org/index/" rel="noopener">Index of Economic Freedom (Heritage)</a></li>
-<li><a href="https://livingcost.org/" rel="noopener">Livingcost — Custo de vida</a></li>
-<li><a href="https://www.macrotrends.net" rel="noopener">Macrotrends</a></li>
-<li><a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/" rel="noopener">Maddison Project Database</a></li>
-<li><a href="https://www.numbeo.com/cost-of-living/" rel="noopener">Numbeo — Custo de vida</a></li>
-<li><a href="https://oec.world" rel="noopener">Observatory of Economic Complexity (OEC)</a></li>
-<li><a href="https://opencorporates.com" rel="noopener">OpenCorporates</a></li>
-<li><a href="https://www.rug.nl/ggdc/productivity/pwt/" rel="noopener">Penn World Table</a></li>
-<li><a href="https://www.sec.gov/edgar/search/" rel="noopener">SEC EDGAR</a></li>
-<li><a href="https://www.conference-board.org/data/economydatabase" rel="noopener">Total Economy Database (The Conference Board)</a></li>
-<li><a href="https://tradingeconomics.com" rel="noopener">Trading Economics</a></li>
-<li><a href="https://comtradeplus.un.org" rel="noopener">UN Comtrade</a></li>
-</ul>
-<h2>Dados gerais</h2><ul>
-<li><a href="https://github.com/awesomedata/awesome-public-datasets" rel="noopener">Awesome Public Datasets</a></li>
-<li><a href="https://data.worldbank.org" rel="noopener">Banco Mundial — World Bank Open Data</a></li>
-<li><a href="https://www.cia.gov/the-world-factbook/" rel="noopener">CIA World Factbook</a></li>
-<li><a href="https://datacommons.org" rel="noopener">Data Commons (Google)</a></li>
-<li><a href="https://www.data-is-plural.com/" rel="noopener">Data Is Plural</a></li>
-<li><a href="https://data.world" rel="noopener">data.world</a></li>
-<li><a href="https://www.gapminder.org" rel="noopener">Gapminder</a></li>
-<li><a href="https://datasetsearch.research.google.com" rel="noopener">Google Dataset Search</a></li>
-<li><a href="https://data.humdata.org" rel="noopener">Humanitarian Data Exchange (HDX)</a></li>
-<li><a href="https://www.kaggle.com/datasets" rel="noopener">Kaggle Datasets</a></li>
-<li><a href="https://ourworldindata.org" rel="noopener">Our World in Data</a></li>
-<li><a href="https://www.statista.com" rel="noopener">Statista</a></li>
-<li><a href="https://usafacts.org" rel="noopener">USAFacts</a></li>
-<li><a href="https://www.visualcapitalist.com" rel="noopener">Visual Capitalist</a></li>
-<li><a href="https://www.wikidata.org" rel="noopener">Wikidata</a></li>
-<li><a href="https://www.wolframalpha.com" rel="noopener">WolframAlpha</a></li>
-<li><a href="https://www.worldometers.info" rel="noopener">Worldometer</a></li>
-<li><a href="https://yougov.com" rel="noopener">YouGov</a></li>
-</ul>
-<h2>Dados sobre animais</h2><ul>
-<li><a href="https://research-database.animalcharityevaluators.org" rel="noopener">ACE Research Database</a></li>
-<li><a href="https://www.animalask.org" rel="noopener">Animal Ask</a></li>
-<li><a href="https://animalcharityevaluators.org" rel="noopener">Animal Charity Evaluators</a></li>
-<li><a href="https://api.worldanimalprotection.org" rel="noopener">Animal Protection Index (World Animal Protection)</a></li>
-<li><a href="https://chickenwatch.org" rel="noopener">Chicken Watch</a></li>
-<li><a href="https://www.ciwf.org.uk/research" rel="noopener">Compassion in World Farming — Research</a></li>
-<li><a href="https://crueltyfreeinternational.org" rel="noopener">Cruelty Free International</a></li>
-<li><a href="https://faunalytics.org" rel="noopener">Faunalytics</a></li>
-<li><a href="https://fishcount.org.uk" rel="noopener">Fish Count</a></li>
-<li><a href="https://www.fishwelfareinitiative.org" rel="noopener">Fish Welfare Initiative</a></li>
-<li><a href="https://ourworldindata.org/animal-welfare" rel="noopener">Our World in Data — Bem-estar animal</a></li>
-<li><a href="https://rethinkpriorities.org/our-research-areas" rel="noopener">Rethink Priorities — Pesquisa</a></li>
-<li><a href="https://www.sentienceinstitute.org" rel="noopener">Sentience Institute</a></li>
-<li><a href="https://www.shelteranimalscount.org" rel="noopener">Shelter Animals Count</a></li>
-<li><a href="https://www.shrimpwelfareproject.org" rel="noopener">Shrimp Welfare Project</a></li>
-<li><a href="https://www.vegansociety.com/news/media/statistics" rel="noopener">The Vegan Society — Estatísticas</a></li>
-<li><a href="https://vaci.voiceless.org.au" rel="noopener">Voiceless Animal Cruelty Index</a></li>
-<li><a href="https://welfarefootprint.org" rel="noopener">Welfare Footprint Institute</a></li>
-<li><a href="https://www.wildanimalinitiative.org/research" rel="noopener">Wild Animal Initiative — Research</a></li>
-</ul>
-<h2>Demografia e população</h2><ul>
-<li><a href="https://www.citypopulation.de" rel="noopener">City Population</a></li>
-<li><a href="https://human-settlement.emergency.copernicus.eu" rel="noopener">Global Human Settlement Layer (GHSL)</a></li>
-<li><a href="https://www.humanfertility.org" rel="noopener">Human Fertility Database</a></li>
-<li><a href="https://www.mortality.org" rel="noopener">Human Mortality Database</a></li>
-<li><a href="https://www.ipums.org" rel="noopener">IPUMS</a></li>
-<li><a href="https://population.un.org/wpp/" rel="noopener">ONU — World Population Prospects</a></li>
-<li><a href="https://www.populationpyramid.net" rel="noopener">PopulationPyramid.net</a></li>
-<li><a href="https://dhsprogram.com" rel="noopener">The DHS Program</a></li>
-<li><a href="https://www.census.gov/programs-surveys/international-programs/about/idb.html" rel="noopener">U.S. Census Bureau — International Database</a></li>
-<li><a href="https://dataexplorer.wittgensteincentre.org" rel="noopener">Wittgenstein Centre Human Capital Data Explorer</a></li>
-<li><a href="https://www.worldpop.org" rel="noopener">WorldPop</a></li>
-</ul>
-<h2>Educação</h2><ul>
-<li><a href="https://datatopics.worldbank.org/education/" rel="noopener">Banco Mundial — Education Statistics</a></li>
-<li><a href="https://barrolee.github.io/BarroLeeDataSet/" rel="noopener">Barro-Lee Educational Attainment</a></li>
-<li><a href="https://www.oecd.org/en/publications/serials/education-at-a-glance_19991487.html" rel="noopener">Education at a Glance (OCDE)</a></li>
-<li><a href="https://www.oecd.org/en/about/programmes/pisa.html" rel="noopener">PISA (OCDE)</a></li>
-<li><a href="https://www.topuniversities.com/world-university-rankings" rel="noopener">QS World University Rankings</a></li>
-<li><a href="https://www.shanghairanking.com" rel="noopener">ShanghaiRanking (ARWU)</a></li>
-<li><a href="https://www.timeshighereducation.com/world-university-rankings" rel="noopener">Times Higher Education World University Rankings</a></li>
-<li><a href="https://timssandpirls.bc.edu" rel="noopener">TIMSS &amp; PIRLS</a></li>
-<li><a href="https://uis.unesco.org" rel="noopener">UNESCO — Institute for Statistics</a></li>
-<li><a href="https://www.education-inequalities.org" rel="noopener">World Inequality Database on Education (WIDE)</a></li>
-</ul>
-<h2>Energia</h2><ul>
-<li><a href="https://www.eia.gov" rel="noopener">EIA — U.S. Energy Information Administration</a></li>
-<li><a href="https://app.electricitymaps.com" rel="noopener">Electricity Maps</a></li>
-<li><a href="https://ember-energy.org/data/" rel="noopener">Ember — Electricity Data</a></li>
-<li><a href="https://www.energyinst.org/statistical-review" rel="noopener">Energy Institute — Statistical Review of World Energy</a></li>
-<li><a href="https://globalenergymonitor.org" rel="noopener">Global Energy Monitor</a></li>
-<li><a href="https://www.iea.org/data-and-statistics" rel="noopener">IEA — Data and Statistics</a></li>
-<li><a href="https://www.irena.org/Data" rel="noopener">IRENA — Estatísticas de renováveis</a></li>
-<li><a href="https://ourworldindata.org/energy" rel="noopener">Our World in Data — Energia</a></li>
-</ul>
-<h2>Ferramentas de análise</h2><ul>
-<li><a href="https://duckdb.org" rel="noopener">DuckDB</a></li>
-<li><a href="https://colab.research.google.com" rel="noopener">Google Colab</a></li>
-<li><a href="https://sheets.google.com" rel="noopener">Google Sheets</a></li>
-<li><a href="https://www.ibm.com/products/spss-statistics" rel="noopener">IBM SPSS Statistics</a></li>
-<li><a href="https://www.jamovi.org" rel="noopener">jamovi</a></li>
-<li><a href="https://jasp-stats.org" rel="noopener">JASP</a></li>
-<li><a href="https://julialang.org/" rel="noopener">Julia</a></li>
-<li><a href="https://jupyter.org" rel="noopener">Jupyter</a></li>
-<li><a href="https://www.knime.com" rel="noopener">KNIME</a></li>
-<li><a href="https://www.mathworks.com/products/matlab.html" rel="noopener">MATLAB</a></li>
-<li><a href="https://www.microsoft.com/microsoft-365/excel" rel="noopener">Microsoft Excel</a></li>
-<li><a href="https://openrefine.org" rel="noopener">OpenRefine</a></li>
-<li><a href="https://orangedatamining.com" rel="noopener">Orange Data Mining</a></li>
-<li><a href="https://pola.rs/" rel="noopener">Polars</a></li>
-<li><a href="https://pandas.pydata.org" rel="noopener">Python — pandas</a></li>
-<li><a href="https://cran.r-project.org" rel="noopener">R / CRAN</a></li>
-<li><a href="https://posit.co/products/open-source/rstudio/" rel="noopener">RStudio (Posit)</a></li>
-<li><a href="https://www.sas.com/" rel="noopener">SAS</a></li>
-<li><a href="https://www.stata.com" rel="noopener">Stata</a></li>
-</ul>
-<h2>Figuras-chave</h2><ul>
-<li><a href="https://en.wikipedia.org/wiki/Alberto_Cairo" rel="noopener">Alberto Cairo</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Amartya_Sen" rel="noopener">Amartya Sen</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Angus_Deaton" rel="noopener">Angus Deaton</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Angus_Maddison" rel="noopener">Angus Maddison</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Carl_Friedrich_Gauss" rel="noopener">Carl Friedrich Gauss</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Charles_Joseph_Minard" rel="noopener">Charles Joseph Minard</a></li>
-<li><a href="https://en.wikipedia.org/wiki/David_Spiegelhalter" rel="noopener">David Spiegelhalter</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Edward_Tufte" rel="noopener">Edward Tufte</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Esther_Duflo" rel="noopener">Esther Duflo</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Florence_Nightingale" rel="noopener">Florence Nightingale</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Hannah_Ritchie" rel="noopener">Hannah Ritchie</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Hans_Rosling" rel="noopener">Hans Rosling</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/John_Snow" rel="noopener">John Snow</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/John_Tukey" rel="noopener">John Tukey</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Karl_Pearson" rel="noopener">Karl Pearson</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Mahbub_ul_Haq" rel="noopener">Mahbub ul Haq</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Max_Roser" rel="noopener">Max Roser</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Nate_Silver" rel="noopener">Nate Silver</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Ronald_Fisher" rel="noopener">Ronald Fisher</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Simon_Kuznets" rel="noopener">Simon Kuznets</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Thomas_Bayes" rel="noopener">Thomas Bayes</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Thomas_Piketty" rel="noopener">Thomas Piketty</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/W._E._B._Du_Bois" rel="noopener">W. E. B. Du Bois</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/William_Playfair" rel="noopener">William Playfair</a></li>
-</ul>
-<h2>Geoespacial e mapas</h2><ul>
-<li><a href="https://dataspace.copernicus.eu" rel="noopener">Copernicus Data Space</a></li>
-<li><a href="https://livingatlas.arcgis.com" rel="noopener">Esri Living Atlas</a></li>
-<li><a href="https://gadm.org" rel="noopener">GADM — Limites administrativos</a></li>
-<li><a href="https://earthengine.google.com" rel="noopener">Google Earth Engine</a></li>
-<li><a href="https://www.earthdata.nasa.gov" rel="noopener">NASA Earthdata</a></li>
-<li><a href="https://worldview.earthdata.nasa.gov" rel="noopener">NASA Worldview</a></li>
-<li><a href="https://www.naturalearthdata.com" rel="noopener">Natural Earth</a></li>
-<li><a href="https://www.openstreetmap.org" rel="noopener">OpenStreetMap</a></li>
-<li><a href="https://www.earthdata.nasa.gov/centers/sedac-daac" rel="noopener">SEDAC (CIESIN/Columbia)</a></li>
-<li><a href="https://earthexplorer.usgs.gov" rel="noopener">USGS EarthExplorer</a></li>
-</ul>
-<h2>Gênero</h2><ul>
-<li><a href="https://genderdata.worldbank.org" rel="noopener">Banco Mundial — Gender Data Portal</a></li>
-<li><a href="https://equalmeasures2030.org" rel="noopener">Equal Measures 2030 — SDG Gender Index</a></li>
-<li><a href="https://www.equaldex.com" rel="noopener">Equaldex (direitos LGBTQ+)</a></li>
-<li><a href="https://database.ilga.org" rel="noopener">ILGA World Database</a></li>
-<li><a href="https://data.unwomen.org" rel="noopener">ONU Mulheres — Women Count</a></li>
-<li><a href="https://data.ipu.org/women-ranking" rel="noopener">UIP — Mulheres no parlamento</a></li>
-<li><a href="https://wbl.worldbank.org" rel="noopener">Women, Business and the Law (Banco Mundial)</a></li>
-</ul>
-<h2>Jornalismo de dados e checagem</h2><ul>
-<li><a href="https://afonte.info" rel="noopener">Afonte Jornalismo de Dados</a></li>
-<li><a href="https://www.agencialupa.org" rel="noopener">Agência Lupa</a></li>
-<li><a href="https://www.allsides.com/unbiased-balanced-news" rel="noopener">AllSides — Notícias equilibradas</a></li>
-<li><a href="https://www.aosfatos.org" rel="noopener">Aos Fatos</a></li>
-<li><a href="https://datajournalism.com" rel="noopener">DataJournalism.com</a></li>
-<li><a href="https://www.factcheck.org" rel="noopener">FactCheck.org</a></li>
-<li><a href="https://www.ft.com/data" rel="noopener">Financial Times — Data</a></li>
-<li><a href="https://fivethirtyeight.com" rel="noopener">FiveThirtyEight</a></li>
-<li><a href="https://flowingdata.com" rel="noopener">FlowingData</a></li>
-<li><a href="https://fullfact.org" rel="noopener">Full Fact</a></li>
-<li><a href="https://toolbox.google.com/factcheck/explorer" rel="noopener">Google Fact Check Explorer</a></li>
-<li><a href="https://ground.news" rel="noopener">Ground News</a></li>
-<li><a href="https://informationisbeautiful.net" rel="noopener">Information is Beautiful</a></li>
-<li><a href="https://www.nexojornal.com.br/grafico" rel="noopener">Nexo Jornal — Gráficos</a></li>
-<li><a href="https://observatoriodadesinformacao.org" rel="noopener">Observatório da Desinformação</a></li>
-<li><a href="https://ourworldindata.org/latest" rel="noopener">Our World in Data — Artigos</a></li>
-<li><a href="https://www.politifact.com" rel="noopener">PolitiFact</a></li>
-<li><a href="https://projetocomprova.com.br" rel="noopener">Projeto Comprova</a></li>
-<li><a href="https://www.reuters.com/graphics/" rel="noopener">Reuters Graphics</a></li>
-<li><a href="https://www12.senado.leg.br/verifica" rel="noopener">Senado Verifica</a></li>
-<li><a href="https://www.snopes.com" rel="noopener">Snopes</a></li>
-<li><a href="https://www.tylervigen.com/spurious-correlations" rel="noopener">Spurious Correlations</a></li>
-<li><a href="https://www.economist.com/graphic-detail" rel="noopener">The Economist — Graphic Detail</a></li>
-<li><a href="https://www.nytimes.com/section/upshot" rel="noopener">The New York Times — The Upshot</a></li>
-<li><a href="https://pudding.cool" rel="noopener">The Pudding</a></li>
-</ul>
-<h2>Livros essenciais</h2><ul>
-<li><a href="https://openlibrary.org/search?q=The+Art+of+Statistics+Spiegelhalter" rel="noopener">A arte da estatística — David Spiegelhalter</a></li>
-<li><a href="https://openlibrary.org/search?q=Weapons+of+Math+Destruction" rel="noopener">Algoritmos de destruição em massa — Cathy O&#x27;Neil</a></li>
-<li><a href="https://openlibrary.org/search?q=Calling+Bullshit+Bergstrom" rel="noopener">Calling Bullshit — Bergstrom &amp; West</a></li>
-<li><a href="https://openlibrary.org/search?q=How+to+Lie+with+Statistics" rel="noopener">Como mentir com estatística — Darrell Huff</a></li>
-<li><a href="https://openlibrary.org/search?q=How+Charts+Lie+Cairo" rel="noopener">Como os gráficos mentem — Alberto Cairo</a></li>
-<li><a href="https://openlibrary.org/search?q=Naked+Statistics+Wheelan" rel="noopener">Estatística nua e crua — Charles Wheelan</a></li>
-<li><a href="https://openlibrary.org/search?q=Factfulness+Rosling" rel="noopener">Factfulness — Hans Rosling</a></li>
-<li><a href="https://openlibrary.org/search?q=Invisible+Women+Criado+Perez" rel="noopener">Mulheres invisíveis — Caroline Criado Perez</a></li>
-<li><a href="https://openlibrary.org/search?q=Not+the+End+of+the+World+Ritchie" rel="noopener">Not the End of the World — Hannah Ritchie</a></li>
-<li><a href="https://openlibrary.org/search?q=Capital+in+the+Twenty-First+Century" rel="noopener">O capital no século XXI — Thomas Piketty</a></li>
-<li><a href="https://openlibrary.org/search?q=The+Data+Detective+Harford" rel="noopener">O detetive de dados — Tim Harford</a></li>
-<li><a href="https://openlibrary.org/search?q=The+Signal+and+the+Noise" rel="noopener">O sinal e o ruído — Nate Silver</a></li>
-<li><a href="https://openlibrary.org/search?q=Storytelling+with+Data+Knaflic" rel="noopener">Storytelling com dados — Cole Nussbaumer Knaflic</a></li>
-<li><a href="https://openlibrary.org/search?q=The+Visual+Display+of+Quantitative+Information" rel="noopener">The Visual Display of Quantitative Information — Edward Tufte</a></li>
-</ul>
-<h2>Meio ambiente e clima</h2><ul>
-<li><a href="https://berkeleyearth.org" rel="noopener">Berkeley Earth</a></li>
-<li><a href="https://carbonmonitor.org" rel="noopener">Carbon Monitor</a></li>
-<li><a href="https://climatereanalyzer.org" rel="noopener">Climate Reanalyzer</a></li>
-<li><a href="https://climatetrace.org" rel="noopener">Climate TRACE</a></li>
-<li><a href="https://www.climatewatchdata.org" rel="noopener">Climate Watch (WRI)</a></li>
-<li><a href="https://atmosphere.copernicus.eu" rel="noopener">Copernicus Atmosphere Monitoring Service</a></li>
-<li><a href="https://climate.copernicus.eu" rel="noopener">Copernicus Climate Change Service</a></li>
-<li><a href="https://edgar.jrc.ec.europa.eu" rel="noopener">EDGAR — Emissions Database (JRC)</a></li>
-<li><a href="https://globalcarbonbudget.org" rel="noopener">Global Carbon Budget</a></li>
-<li><a href="https://data.footprintnetwork.org" rel="noopener">Global Footprint Network</a></li>
-<li><a href="https://globalnaturewatch.org" rel="noopener">Global Nature Watch (antigo Global Forest Watch)</a></li>
-<li><a href="https://www.ipcc-data.org" rel="noopener">IPCC Data Distribution Centre</a></li>
-<li><a href="https://www.iqair.com/world-air-quality-ranking" rel="noopener">IQAir — Qualidade do ar</a></li>
-<li><a href="https://science.nasa.gov/climate-change/" rel="noopener">NASA — Vital Signs of the Planet</a></li>
-<li><a href="https://gml.noaa.gov/ccgg/trends/" rel="noopener">NOAA — Mauna Loa CO₂</a></li>
-<li><a href="https://www.ncei.noaa.gov" rel="noopener">NOAA — National Centers for Environmental Information</a></li>
-<li><a href="https://nsidc.org/sea-ice-today" rel="noopener">NSIDC — Gelo marinho</a></li>
-<li><a href="https://openaq.org" rel="noopener">OpenAQ</a></li>
-<li><a href="https://resourcewatch.org" rel="noopener">Resource Watch</a></li>
-</ul>
-<h2>Migração e refugiados</h2><ul>
-<li><a href="https://www.unhcr.org/refugee-statistics/" rel="noopener">ACNUR — Refugee Data Finder</a></li>
-<li><a href="https://www.internal-displacement.org/database" rel="noopener">IDMC — Deslocados internos</a></li>
-<li><a href="https://www.migrationpolicy.org/programs/migration-data-hub" rel="noopener">Migration Policy Institute — Data Hub</a></li>
-<li><a href="https://www.oecd.org/en/topics/international-migration.html" rel="noopener">OCDE — International Migration Database</a></li>
-<li><a href="https://www.migrationdataportal.org" rel="noopener">OIM — Migration Data Portal</a></li>
-<li><a href="https://www.un.org/development/desa/pd/content/international-migrant-stock" rel="noopener">ONU DESA — International Migrant Stock</a></li>
-</ul>
-<h2>Minerais e recursos naturais</h2><ul>
-<li><a href="https://www.gov.br/anm/pt-br" rel="noopener">Agência Nacional de Mineração (Brasil)</a></li>
-<li><a href="https://www.benchmarkminerals.com" rel="noopener">Benchmark Mineral Intelligence</a></li>
-<li><a href="https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/" rel="noopener">BGS — World Mineral Statistics</a></li>
-<li><a href="https://eiti.org/open-data" rel="noopener">EITI — Transparência na mineração</a></li>
-<li><a href="https://globalenergymonitor.org/projects/global-coal-mine-tracker/" rel="noopener">Global Energy Monitor — Mineração</a></li>
-<li><a href="https://global-reia.org" rel="noopener">Global Rare Earth Industry Association (REIA)</a></li>
-<li><a href="https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer" rel="noopener">IEA — Critical Minerals Data Explorer</a></li>
-<li><a href="https://resourcegovernanceindex.org" rel="noopener">Natural Resource Governance Institute — Resource Governance Index</a></li>
-<li><a href="https://ourworldindata.org/metals-minerals" rel="noopener">Our World in Data — Metais e minerais</a></li>
-<li><a href="https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries" rel="noopener">USGS — Mineral Commodity Summaries</a></li>
-<li><a href="https://www.usgs.gov/centers/national-minerals-information-center" rel="noopener">USGS — National Minerals Information Center</a></li>
-<li><a href="https://www.usgs.gov/centers/national-minerals-information-center/rare-earths-statistics-and-information" rel="noopener">USGS — Terras raras</a></li>
-<li><a href="https://www.world-mining-data.info" rel="noopener">World Mining Data</a></li>
-</ul>
-<h2>Opinião pública e surveys</h2><ul>
-<li><a href="https://www.afrobarometer.org" rel="noopener">Afrobarometer</a></li>
-<li><a href="https://www.arabbarometer.org" rel="noopener">Arab Barometer</a></li>
-<li><a href="https://www.asianbarometer.org" rel="noopener">Asian Barometer</a></li>
-<li><a href="https://datafolha.folha.uol.com.br" rel="noopener">Datafolha</a></li>
-<li><a href="https://europa.eu/eurobarometer/" rel="noopener">Eurobarometer</a></li>
-<li><a href="https://www.europeansocialsurvey.org" rel="noopener">European Social Survey</a></li>
-<li><a href="https://news.gallup.com" rel="noopener">Gallup</a></li>
-<li><a href="https://gss.norc.org" rel="noopener">General Social Survey (GSS)</a></li>
-<li><a href="https://www.ipsos.com" rel="noopener">Ipsos</a></li>
-<li><a href="https://issp.org" rel="noopener">ISSP — International Social Survey Programme</a></li>
-<li><a href="https://www.latinobarometro.org" rel="noopener">Latinobarómetro</a></li>
-<li><a href="https://www.pewresearch.org" rel="noopener">Pew Research Center</a></li>
-<li><a href="https://www.worldvaluessurvey.org" rel="noopener">World Values Survey</a></li>
-<li><a href="https://today.yougov.com" rel="noopener">YouGov</a></li>
-</ul>
-<h2>Organizações internacionais</h2><ul>
-<li><a href="https://www.unhcr.org/refugee-statistics/" rel="noopener">ACNUR — Refugee Data Finder</a></li>
-<li><a href="https://kidb.adb.org" rel="noopener">ADB — Key Indicators Database</a></li>
-<li><a href="https://dataportal.opendataforafrica.org" rel="noopener">BAD — Africa Information Highway</a></li>
-<li><a href="https://data.bis.org" rel="noopener">BIS — Data Portal</a></li>
-<li><a href="https://statistics.cepal.org" rel="noopener">CEPAL — CEPALSTAT</a></li>
-<li><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></li>
-<li><a href="https://www.fao.org/faostat/" rel="noopener">FAO — FAOSTAT</a></li>
-<li><a href="https://data.imf.org" rel="noopener">FMI — IMF Data</a></li>
-<li><a href="https://data-explorer.oecd.org" rel="noopener">OCDE — OECD Data Explorer</a></li>
-<li><a href="https://www.migrationdataportal.org" rel="noopener">OIM — Migration Data Portal</a></li>
-<li><a href="https://ilostat.ilo.org" rel="noopener">OIT — ILOSTAT</a></li>
-<li><a href="https://stats.wto.org" rel="noopener">OMC — WTO Stats</a></li>
-<li><a href="https://www.wipo.int/en/web/ip-statistics" rel="noopener">OMPI — IP Statistics</a></li>
-<li><a href="https://www.who.int/data/gho" rel="noopener">OMS — Global Health Observatory</a></li>
-<li><a href="https://unstats.un.org/sdgs/dataportal" rel="noopener">ONU — SDG Global Database</a></li>
-<li><a href="https://data.un.org" rel="noopener">ONU — UNdata</a></li>
-<li><a href="https://population.un.org/wpp/" rel="noopener">ONU — World Population Prospects</a></li>
-<li><a href="https://pacificdata.org" rel="noopener">Pacific Data Hub</a></li>
-<li><a href="https://hdr.undp.org/data-center" rel="noopener">PNUD — Human Development Reports</a></li>
-<li><a href="https://datahub.itu.int" rel="noopener">UIT — ITU DataHub</a></li>
-<li><a href="https://unctadstat.unctad.org" rel="noopener">UNCTAD — UNCTADstat</a></li>
-<li><a href="https://uis.unesco.org" rel="noopener">UNESCO — Institute for Statistics</a></li>
-<li><a href="https://data.unicef.org" rel="noopener">UNICEF — UNICEF Data</a></li>
-<li><a href="https://data.unodc.org" rel="noopener">UNODC — Data Portal</a></li>
-</ul>
-<h2>Países: Américas</h2><ul>
-<li><a href="https://www.gov.ai/statistics" rel="noopener">Anguilla — Statistics Department</a></li>
-<li><a href="https://statistics.gov.ag" rel="noopener">Antígua e Barbuda — Statistics Division</a></li>
-<li><a href="https://www.indec.gob.ar" rel="noopener">Argentina — INDEC</a></li>
-<li><a href="https://cbs.aw" rel="noopener">Aruba — CBS</a></li>
-<li><a href="https://stats.gov.bs" rel="noopener">Bahamas — BNSI</a></li>
-<li><a href="https://stats.gov.bb" rel="noopener">Barbados — Barbados Statistical Service</a></li>
-<li><a href="https://sib.org.bz" rel="noopener">Belize — SIB</a></li>
-<li><a href="https://www.gov.bm/department/statistics" rel="noopener">Bermudas — Department of Statistics</a></li>
-<li><a href="https://www.ine.gob.bo" rel="noopener">Bolívia — INE</a></li>
-<li><a href="https://www.ibge.gov.br" rel="noopener">Brasil — IBGE</a></li>
-<li><a href="https://www.statcan.gc.ca" rel="noopener">Canadá — Statistics Canada</a></li>
-<li><a href="https://www.ine.gob.cl" rel="noopener">Chile — INE</a></li>
-<li><a href="https://www.dane.gov.co" rel="noopener">Colômbia — DANE</a></li>
-<li><a href="https://inec.cr" rel="noopener">Costa Rica — INEC</a></li>
-<li><a href="https://www.onei.gob.cu" rel="noopener">Cuba — ONEI</a></li>
-<li><a href="https://www.cbs.cw" rel="noopener">Curaçao — CBS</a></li>
-<li><a href="https://stats.gov.dm" rel="noopener">Dominica — Central Statistics Office</a></li>
-<li><a href="https://onec.bcr.gob.sv" rel="noopener">El Salvador — ONEC (BCR)</a></li>
-<li><a href="https://www.ecuadorencifras.gob.ec" rel="noopener">Equador — INEC</a></li>
-<li><a href="https://www.bea.gov" rel="noopener">Estados Unidos — Bureau of Economic Analysis</a></li>
-<li><a href="https://www.bls.gov" rel="noopener">Estados Unidos — Bureau of Labor Statistics</a></li>
-<li><a href="https://www.census.gov" rel="noopener">Estados Unidos — U.S. Census Bureau</a></li>
-<li><a href="https://stats.gov.gd" rel="noopener">Granada — Central Statistical Office</a></li>
-<li><a href="https://www.ine.gob.gt" rel="noopener">Guatemala — INE</a></li>
-<li><a href="https://statisticsguyana.gov.gy" rel="noopener">Guiana — Bureau of Statistics</a></li>
-<li><a href="https://ihsi.gouv.ht" rel="noopener">Haiti — IHSI</a></li>
-<li><a href="https://ine.gob.hn" rel="noopener">Honduras — INE</a></li>
-<li><a href="https://www.eso.ky" rel="noopener">Ilhas Cayman — ESO</a></li>
-<li><a href="https://statinja.gov.jm" rel="noopener">Jamaica — STATIN</a></li>
-<li><a href="https://www.inegi.org.mx" rel="noopener">México — INEGI</a></li>
-<li><a href="https://www.inide.gob.ni" rel="noopener">Nicarágua — INIDE</a></li>
-<li><a href="https://www.inec.gob.pa" rel="noopener">Panamá — INEC</a></li>
-<li><a href="https://www.ine.gov.py" rel="noopener">Paraguai — INE</a></li>
-<li><a href="https://www.inei.gob.pe" rel="noopener">Peru — INEI</a></li>
-<li><a href="https://estadisticas.pr" rel="noopener">Porto Rico — Instituto de Estadísticas</a></li>
-<li><a href="https://www.one.gob.do" rel="noopener">República Dominicana — ONE</a></li>
-<li><a href="https://www.stats.gov.lc" rel="noopener">Santa Lúcia — Central Statistical Office</a></li>
-<li><a href="https://statistics-suriname.org" rel="noopener">Suriname — ABS</a></li>
-<li><a href="https://www.stats.gov.kn" rel="noopener">São Cristóvão e Névis — Statistics Department</a></li>
-<li><a href="https://stats.gov.vc" rel="noopener">São Vicente e Granadinas — Statistical Office</a></li>
-<li><a href="https://cso.gov.tt" rel="noopener">Trinidad e Tobago — Central Statistical Office</a></li>
-<li><a href="https://www.gub.uy/instituto-nacional-estadistica/" rel="noopener">Uruguai — INE</a></li>
-<li><a href="http://www.ine.gob.ve" rel="noopener">Venezuela — INE</a></li>
-</ul>
-<h2>Países: Europa</h2><ul>
-<li><a href="https://www.instat.gov.al" rel="noopener">Albânia — INSTAT</a></li>
-<li><a href="https://www.destatis.de" rel="noopener">Alemanha — Destatis</a></li>
-<li><a href="https://www.estadistica.ad" rel="noopener">Andorra — Departament d&#x27;Estadística</a></li>
-<li><a href="https://www.belstat.gov.by" rel="noopener">Bielorrússia — Belstat</a></li>
-<li><a href="https://www.nsi.bg" rel="noopener">Bulgária — NSI</a></li>
-<li><a href="https://statbel.fgov.be" rel="noopener">Bélgica — Statbel</a></li>
-<li><a href="https://bhas.gov.ba" rel="noopener">Bósnia e Herzegovina — BHAS</a></li>
-<li><a href="https://www.cystat.gov.cy" rel="noopener">Chipre — CYSTAT</a></li>
-<li><a href="https://dzs.gov.hr" rel="noopener">Croácia — DZS</a></li>
-<li><a href="https://www.dst.dk" rel="noopener">Dinamarca — Statistics Denmark</a></li>
-<li><a href="https://slovak.statistics.sk" rel="noopener">Eslováquia — Statistical Office</a></li>
-<li><a href="https://www.stat.si" rel="noopener">Eslovênia — SURS</a></li>
-<li><a href="https://www.ine.es" rel="noopener">Espanha — INE</a></li>
-<li><a href="https://www.stat.ee" rel="noopener">Estônia — Statistics Estonia</a></li>
-<li><a href="https://stat.fi" rel="noopener">Finlândia — Statistics Finland</a></li>
-<li><a href="https://www.insee.fr" rel="noopener">França — INSEE</a></li>
-<li><a href="https://stat.gl" rel="noopener">Groenlândia — Statistics Greenland</a></li>
-<li><a href="https://www.statistics.gr" rel="noopener">Grécia — ELSTAT</a></li>
-<li><a href="https://www.ksh.hu" rel="noopener">Hungria — KSH</a></li>
-<li><a href="https://hagstova.fo" rel="noopener">Ilhas Faroé — Hagstova Føroya</a></li>
-<li><a href="https://www.asub.ax" rel="noopener">Ilhas Åland — ÅSUB</a></li>
-<li><a href="https://www.cso.ie" rel="noopener">Irlanda — CSO</a></li>
-<li><a href="https://www.hagstofa.is" rel="noopener">Islândia — Statistics Iceland</a></li>
-<li><a href="https://www.istat.it" rel="noopener">Itália — Istat</a></li>
-<li><a href="https://ask.rks-gov.net" rel="noopener">Kosovo — KAS</a></li>
-<li><a href="https://www.csp.gov.lv" rel="noopener">Letônia — CSP</a></li>
-<li><a href="https://www.statistikportal.li" rel="noopener">Liechtenstein — Statistikportal</a></li>
-<li><a href="https://osp.stat.gov.lt" rel="noopener">Lituânia — State Data Agency</a></li>
-<li><a href="https://statistiques.public.lu" rel="noopener">Luxemburgo — STATEC</a></li>
-<li><a href="https://www.stat.gov.mk" rel="noopener">Macedônia do Norte — State Statistical Office</a></li>
-<li><a href="https://nso.gov.mt" rel="noopener">Malta — NSO</a></li>
-<li><a href="https://statistica.gov.md" rel="noopener">Moldávia — NBS</a></li>
-<li><a href="https://monstat.org" rel="noopener">Montenegro — MONSTAT</a></li>
-<li><a href="https://www.imsee.mc" rel="noopener">Mônaco — IMSEE</a></li>
-<li><a href="https://www.ssb.no" rel="noopener">Noruega — SSB</a></li>
-<li><a href="https://www.cbs.nl" rel="noopener">Países Baixos — CBS</a></li>
-<li><a href="https://stat.gov.pl" rel="noopener">Polônia — GUS</a></li>
-<li><a href="https://www.ine.pt" rel="noopener">Portugal — INE</a></li>
-<li><a href="https://www.pordata.pt" rel="noopener">Portugal — PORDATA</a></li>
-<li><a href="https://www.ons.gov.uk" rel="noopener">Reino Unido — ONS</a></li>
-<li><a href="https://insse.ro" rel="noopener">Romênia — INS</a></li>
-<li><a href="https://rosstat.gov.ru" rel="noopener">Rússia — Rosstat</a></li>
-<li><a href="https://www.statistica.sm" rel="noopener">San Marino — Ufficio di Statistica</a></li>
-<li><a href="https://www.scb.se" rel="noopener">Suécia — SCB</a></li>
-<li><a href="https://www.bfs.admin.ch" rel="noopener">Suíça — Federal Statistical Office</a></li>
-<li><a href="https://www.stat.gov.rs" rel="noopener">Sérvia — RZS</a></li>
-<li><a href="https://csu.gov.cz" rel="noopener">Tchéquia — CZSO</a></li>
-<li><a href="https://www.tuik.gov.tr" rel="noopener">Turquia — TurkStat</a></li>
-<li><a href="https://ukrstat.gov.ua" rel="noopener">Ucrânia — Ukrstat</a></li>
-<li><a href="https://ec.europa.eu/eurostat" rel="noopener">União Europeia — Eurostat</a></li>
-<li><a href="https://www.statistik.at" rel="noopener">Áustria — Statistik Austria</a></li>
-</ul>
-<h2>Países: África e Oriente Médio</h2><ul>
-<li><a href="https://www.ine.gov.ao" rel="noopener">Angola — INE</a></li>
-<li><a href="https://www.ons.dz" rel="noopener">Argélia — ONS</a></li>
-<li><a href="https://www.stats.gov.sa" rel="noopener">Arábia Saudita — GASTAT</a></li>
-<li><a href="https://www.data.gov.bh" rel="noopener">Barein — Open Data Portal</a></li>
-<li><a href="https://instad.bj" rel="noopener">Benin — INStaD</a></li>
-<li><a href="https://www.statsbots.org.bw" rel="noopener">Botsuana — Statistics Botswana</a></li>
-<li><a href="https://www.insd.bf" rel="noopener">Burkina Faso — INSD</a></li>
-<li><a href="https://www.insbu.bi" rel="noopener">Burundi — INSBU</a></li>
-<li><a href="https://ine.cv" rel="noopener">Cabo Verde — INE</a></li>
-<li><a href="https://ins-cameroun.cm" rel="noopener">Camarões — INS</a></li>
-<li><a href="https://www.npc.qa" rel="noopener">Catar — National Planning Council</a></li>
-<li><a href="https://www.inseed.td" rel="noopener">Chade — INSEED</a></li>
-<li><a href="https://ins-congo.cg" rel="noopener">Congo — INS</a></li>
-<li><a href="https://www.anstat.ci" rel="noopener">Costa do Marfim — ANStat</a></li>
-<li><a href="https://www.instad.dj" rel="noopener">Djibuti — INSTAD</a></li>
-<li><a href="https://www.capmas.gov.eg" rel="noopener">Egito — CAPMAS</a></li>
-<li><a href="https://fcsc.gov.ae" rel="noopener">Emirados Árabes Unidos — FCSC</a></li>
-<li><a href="https://ess.gov.et" rel="noopener">Etiópia — ESS</a></li>
-<li><a href="https://www.stat-gabon.org" rel="noopener">Gabão — DGS</a></li>
-<li><a href="https://statsghana.gov.gh" rel="noopener">Gana — Ghana Statistical Service</a></li>
-<li><a href="https://www.stat-guinee.org" rel="noopener">Guiné — INS</a></li>
-<li><a href="https://www.stat-guinebissau.com" rel="noopener">Guiné-Bissau — INE</a></li>
-<li><a href="https://www.gbosdata.org" rel="noopener">Gâmbia — GBoS</a></li>
-<li><a href="https://cosit.gov.iq" rel="noopener">Iraque — CSO</a></li>
-<li><a href="https://www.amar.org.ir" rel="noopener">Irã — Statistical Centre of Iran</a></li>
-<li><a href="https://www.cbs.gov.il" rel="noopener">Israel — CBS</a></li>
-<li><a href="https://dosweb.dos.gov.jo" rel="noopener">Jordânia — Department of Statistics</a></li>
-<li><a href="https://www.csb.gov.kw" rel="noopener">Kuwait — CSB</a></li>
-<li><a href="https://www.bos.gov.ls" rel="noopener">Lesoto — Bureau of Statistics</a></li>
-<li><a href="https://www.lisgis.gov.lr" rel="noopener">Libéria — LISGIS</a></li>
-<li><a href="https://www.cas.gov.lb" rel="noopener">Líbano — CAS</a></li>
-<li><a href="https://bsc.ly" rel="noopener">Líbia — Bureau of Statistics and Census</a></li>
-<li><a href="https://www.instat.mg" rel="noopener">Madagascar — INSTAT</a></li>
-<li><a href="https://www.nsomalawi.mw" rel="noopener">Malawi — NSO</a></li>
-<li><a href="https://www.instat-mali.org" rel="noopener">Mali — INSTAT</a></li>
-<li><a href="https://www.hcp.ma" rel="noopener">Marrocos — HCP</a></li>
-<li><a href="https://ansade.mr" rel="noopener">Mauritânia — ANSADE</a></li>
-<li><a href="https://statsmauritius.govmu.org" rel="noopener">Maurício — Statistics Mauritius</a></li>
-<li><a href="https://www.ine.gov.mz" rel="noopener">Moçambique — INE</a></li>
-<li><a href="https://nsa.org.na" rel="noopener">Namíbia — NSA</a></li>
-<li><a href="https://nigerianstat.gov.ng" rel="noopener">Nigéria — NBS</a></li>
-<li><a href="https://www.stat-niger.org" rel="noopener">Níger — INS</a></li>
-<li><a href="https://www.ncsi.gov.om" rel="noopener">Omã — NCSI</a></li>
-<li><a href="https://www.pcbs.gov.ps" rel="noopener">Palestina — PCBS</a></li>
-<li><a href="https://www.knbs.or.ke" rel="noopener">Quênia — KNBS</a></li>
-<li><a href="https://www.ins-rdc.org" rel="noopener">RD Congo — INS</a></li>
-<li><a href="https://icasees.org" rel="noopener">República Centro-Africana — ICASEES</a></li>
-<li><a href="https://www.statistics.gov.rw" rel="noopener">Ruanda — NISR</a></li>
-<li><a href="https://www.sainthelena.gov.sh/st-helena/statistics/" rel="noopener">Santa Helena — Statistics</a></li>
-<li><a href="https://www.nbs.gov.sc" rel="noopener">Seicheles — NBS</a></li>
-<li><a href="https://www.ansd.sn" rel="noopener">Senegal — ANSD</a></li>
-<li><a href="https://www.statistics.sl" rel="noopener">Serra Leoa — Statistics Sierra Leone</a></li>
-<li><a href="https://nbs.gov.so" rel="noopener">Somália — SNBS</a></li>
-<li><a href="https://nbs.gov.ss" rel="noopener">Sudão do Sul — NBS</a></li>
-<li><a href="https://www.ine.st" rel="noopener">São Tomé e Príncipe — INE</a></li>
-<li><a href="https://cbssyr.sy" rel="noopener">Síria — CBS</a></li>
-<li><a href="https://www.nbs.go.tz" rel="noopener">Tanzânia — NBS</a></li>
-<li><a href="https://inseed.tg" rel="noopener">Togo — INSEED</a></li>
-<li><a href="https://www.ins.tn" rel="noopener">Tunísia — INS</a></li>
-<li><a href="https://www.ubos.org" rel="noopener">Uganda — UBOS</a></li>
-<li><a href="https://www.zimstat.co.zw" rel="noopener">Zimbábue — ZIMSTAT</a></li>
-<li><a href="https://www.zamstats.gov.zm" rel="noopener">Zâmbia — ZamStats</a></li>
-<li><a href="https://www.statssa.gov.za" rel="noopener">África do Sul — Stats SA</a></li>
-</ul>
-<h2>Países: Ásia e Oceania</h2><ul>
-<li><a href="https://nsia.gov.af" rel="noopener">Afeganistão — NSIA</a></li>
-<li><a href="https://armstat.am" rel="noopener">Armênia — Armstat</a></li>
-<li><a href="https://www.abs.gov.au" rel="noopener">Austrália — ABS</a></li>
-<li><a href="https://www.aihw.gov.au" rel="noopener">Austrália — AIHW</a></li>
-<li><a href="https://www.stat.gov.az" rel="noopener">Azerbaijão — State Statistical Committee</a></li>
-<li><a href="https://bbs.gov.bd" rel="noopener">Bangladesh — BBS</a></li>
-<li><a href="https://www.deps.gov.bn" rel="noopener">Brunei — DEPS</a></li>
-<li><a href="https://nsb.gov.bt" rel="noopener">Butão — NSB</a></li>
-<li><a href="https://nis.gov.kh" rel="noopener">Camboja — NIS</a></li>
-<li><a href="https://stat.gov.kz" rel="noopener">Cazaquistão — Bureau of National Statistics</a></li>
-<li><a href="https://www.stats.gov.cn" rel="noopener">China — National Bureau of Statistics</a></li>
-<li><a href="https://kosis.kr" rel="noopener">Coreia do Sul — KOSIS</a></li>
-<li><a href="https://www.statsfiji.gov.fj" rel="noopener">Fiji — Fiji Bureau of Statistics</a></li>
-<li><a href="https://psa.gov.ph" rel="noopener">Filipinas — PSA</a></li>
-<li><a href="https://www.geostat.ge" rel="noopener">Geórgia — Geostat</a></li>
-<li><a href="https://bsp.guam.gov" rel="noopener">Guam — Bureau of Statistics and Plans</a></li>
-<li><a href="https://www.censtatd.gov.hk" rel="noopener">Hong Kong — Census and Statistics Department</a></li>
-<li><a href="https://stats.gov.ck" rel="noopener">Ilhas Cook — Cook Islands Statistics Office</a></li>
-<li><a href="https://rmieppso.org" rel="noopener">Ilhas Marshall — EPPSO</a></li>
-<li><a href="https://www.statistics.gov.sb" rel="noopener">Ilhas Salomão — National Statistics Office</a></li>
-<li><a href="https://www.bps.go.id" rel="noopener">Indonésia — BPS</a></li>
-<li><a href="https://www.e-stat.go.jp" rel="noopener">Japão — e-Stat</a></li>
-<li><a href="https://www.stat.go.jp" rel="noopener">Japão — Statistics Bureau</a></li>
-<li><a href="https://nso.gov.ki" rel="noopener">Kiribati — National Statistics Office</a></li>
-<li><a href="https://www.lsb.gov.la" rel="noopener">Laos — Lao Statistics Bureau</a></li>
-<li><a href="https://www.dsec.gov.mo" rel="noopener">Macau — DSEC</a></li>
-<li><a href="https://statisticsmaldives.gov.mv" rel="noopener">Maldivas — Maldives Bureau of Statistics</a></li>
-<li><a href="https://www.dosm.gov.my" rel="noopener">Malásia — DOSM</a></li>
-<li><a href="https://www.csostat.gov.mm" rel="noopener">Mianmar — CSO</a></li>
-<li><a href="https://sdd.spc.int/fm" rel="noopener">Micronésia — SPC Statistics</a></li>
-<li><a href="https://www.1212.mn" rel="noopener">Mongólia — NSO</a></li>
-<li><a href="https://stats.gov.nr" rel="noopener">Nauru — Bureau of Statistics</a></li>
-<li><a href="https://nsonepal.gov.np" rel="noopener">Nepal — NSO</a></li>
-<li><a href="https://www.isee.nc" rel="noopener">Nova Caledônia — ISEE</a></li>
-<li><a href="https://www.stats.govt.nz" rel="noopener">Nova Zelândia — Stats NZ</a></li>
-<li><a href="https://sdd.spc.int/pw" rel="noopener">Palau — SPC Statistics</a></li>
-<li><a href="https://www.nso.gov.pg" rel="noopener">Papua-Nova Guiné — NSO</a></li>
-<li><a href="https://www.pbs.gov.pk" rel="noopener">Paquistão — PBS</a></li>
-<li><a href="https://www.ispf.pf" rel="noopener">Polinésia Francesa — ISPF</a></li>
-<li><a href="https://stat.gov.kg" rel="noopener">Quirguistão — National Statistical Committee</a></li>
-<li><a href="https://www.sbs.gov.ws" rel="noopener">Samoa — Samoa Bureau of Statistics</a></li>
-<li><a href="https://www.singstat.gov.sg" rel="noopener">Singapura — SingStat</a></li>
-<li><a href="https://www.statistics.gov.lk" rel="noopener">Sri Lanka — Department of Census and Statistics</a></li>
-<li><a href="https://www.nso.go.th" rel="noopener">Tailândia — NSO</a></li>
-<li><a href="https://eng.stat.gov.tw" rel="noopener">Taiwan — DGBAS</a></li>
-<li><a href="https://www.stat.tj" rel="noopener">Tajiquistão — TajStat</a></li>
-<li><a href="https://inetl-ip.gov.tl" rel="noopener">Timor-Leste — INETL</a></li>
-<li><a href="https://tongastats.gov.to" rel="noopener">Tonga — Tonga Statistics Department</a></li>
-<li><a href="https://www.stat.gov.tm" rel="noopener">Turcomenistão — State Statistics Committee</a></li>
-<li><a href="https://stats.gov.tv" rel="noopener">Tuvalu — Central Statistics Division</a></li>
-<li><a href="https://stat.uz" rel="noopener">Uzbequistão — National Statistics Committee</a></li>
-<li><a href="https://vbos.gov.vu" rel="noopener">Vanuatu — VBoS</a></li>
-<li><a href="https://www.nso.gov.vn" rel="noopener">Vietnã — NSO</a></li>
-<li><a href="https://www.mospi.gov.in" rel="noopener">Índia — MoSPI</a></li>
-</ul>
-<h2>Pobreza e desigualdade</h2><ul>
-<li><a href="https://www.gapminder.org/dollar-street" rel="noopener">Dollar Street (Gapminder)</a></li>
-<li><a href="https://ophi.org.uk/global-mpi" rel="noopener">Global MPI (OPHI)</a></li>
-<li><a href="https://www.ubs.com/global/en/family-office-uhnw/reports/global-wealth-report.html" rel="noopener">Global Wealth Report (UBS)</a></li>
-<li><a href="https://www.lisdatacenter.org" rel="noopener">LIS Cross-National Data Center</a></li>
-<li><a href="https://www.oxfam.org/en/research" rel="noopener">Oxfam — Desigualdade</a></li>
-<li><a href="https://pip.worldbank.org" rel="noopener">Poverty and Inequality Platform (Banco Mundial)</a></li>
-<li><a href="https://fsolt.org/swiid/" rel="noopener">SWIID — Standardized World Income Inequality Database</a></li>
-<li><a href="https://wid.world" rel="noopener">World Inequality Database (WID)</a></li>
-</ul>
-<h2>Podcasts e canais</h2><ul>
-<li><a href="https://www.youtube.com/@3blue1brown" rel="noopener">3Blue1Brown (YouTube)</a></li>
-<li><a href="https://datastori.es" rel="noopener">Data Stories</a></li>
-<li><a href="https://freakonomics.com/series/freakonomics-radio/" rel="noopener">Freakonomics Radio</a></li>
-<li><a href="https://www.youtube.com/@Gapminder" rel="noopener">Gapminder (YouTube)</a></li>
-<li><a href="https://www.bbc.co.uk/programmes/p02nrss1" rel="noopener">More or Less (BBC)</a></li>
-<li><a href="https://policyviz.com/podcast/" rel="noopener">PolicyViz</a></li>
-<li><a href="https://www.youtube.com/@statquest" rel="noopener">StatQuest (YouTube)</a></li>
-<li><a href="https://www.storytellingwithdata.com/podcast" rel="noopener">Storytelling with Data (podcast)</a></li>
-</ul>
-<h2>Política, democracia e eleições</h2><ul>
-<li><a href="https://www.electionguide.org" rel="noopener">IFES ElectionGuide</a></li>
-<li><a href="https://www.idea.int/data-tools/data/voter-turnout-database" rel="noopener">International IDEA — Voter Turnout</a></li>
-<li><a href="https://manifesto-project.wzb.eu" rel="noopener">Manifesto Project</a></li>
-<li><a href="https://internationalbudget.org/open-budget-survey" rel="noopener">Open Budget Survey</a></li>
-<li><a href="https://www.parlgov.org" rel="noopener">ParlGov</a></li>
-<li><a href="https://www.systemicpeace.org/polityproject.html" rel="noopener">Polity Project (Center for Systemic Peace)</a></li>
-<li><a href="https://data.ipu.org" rel="noopener">UIP — Parline</a></li>
-<li><a href="https://www.v-dem.net" rel="noopener">V-Dem — Varieties of Democracy</a></li>
-</ul>
-<h2>Repositórios científicos</h2><ul>
-<li><a href="https://datadryad.org" rel="noopener">Dryad</a></li>
-<li><a href="https://figshare.com" rel="noopener">Figshare</a></li>
-<li><a href="https://dataverse.harvard.edu" rel="noopener">Harvard Dataverse</a></li>
-<li><a href="https://huggingface.co/datasets" rel="noopener">Hugging Face Datasets</a></li>
-<li><a href="https://www.icpsr.umich.edu" rel="noopener">ICPSR</a></li>
-<li><a href="https://osf.io" rel="noopener">OSF — Open Science Framework</a></li>
-<li><a href="https://paperswithcode.com/datasets" rel="noopener">Papers with Code — Datasets</a></li>
-<li><a href="https://www.re3data.org" rel="noopener">re3data — Registro de repositórios</a></li>
-<li><a href="https://registry.opendata.aws" rel="noopener">Registry of Open Data on AWS</a></li>
-<li><a href="https://archive.ics.uci.edu" rel="noopener">UCI Machine Learning Repository</a></li>
-<li><a href="https://ukdataservice.ac.uk" rel="noopener">UK Data Service</a></li>
-<li><a href="https://zenodo.org" rel="noopener">Zenodo</a></li>
-</ul>
-<h2>Saúde</h2><ul>
-<li><a href="https://wonder.cdc.gov" rel="noopener">CDC WONDER</a></li>
-<li><a href="https://www.cdc.gov/datastatistics/" rel="noopener">CDC — Dados e estatísticas</a></li>
-<li><a href="https://clinicaltrials.gov" rel="noopener">ClinicalTrials.gov</a></li>
-<li><a href="https://gco.iarc.who.int" rel="noopener">Global Cancer Observatory (IARC)</a></li>
-<li><a href="https://ghdx.healthdata.org" rel="noopener">Global Health Data Exchange (GHDx)</a></li>
-<li><a href="https://vizhub.healthdata.org/gbd-compare/" rel="noopener">IHME — Global Burden of Disease (GBD Compare)</a></li>
-<li><a href="https://www.kff.org/global-health-policy/" rel="noopener">KFF Global Health Policy</a></li>
-<li><a href="https://www.ncdrisc.org" rel="noopener">NCD-RisC</a></li>
-<li><a href="https://www.who.int/data/gho" rel="noopener">OMS — Global Health Observatory</a></li>
-<li><a href="https://platform.who.int/mortality" rel="noopener">OMS — Mortality Database</a></li>
-<li><a href="https://aidsinfo.unaids.org" rel="noopener">UNAIDS — AIDSinfo</a></li>
-<li><a href="https://tobaccoatlas.org" rel="noopener">Vital Strategies — Tobacco Atlas</a></li>
-</ul>
-<h2>Trabalho e emprego</h2><ul>
-<li><a href="https://www.bls.gov" rel="noopener">EUA — Bureau of Labor Statistics</a></li>
-<li><a href="https://ec.europa.eu/eurostat/web/labour-market" rel="noopener">Eurostat — Mercado de trabalho</a></li>
-<li><a href="https://www.hiringlab.org" rel="noopener">Indeed Hiring Lab</a></li>
-<li><a href="https://www.oecd.org/en/topics/employment.html" rel="noopener">OCDE — Employment Outlook</a></li>
-<li><a href="https://ilostat.ilo.org" rel="noopener">OIT — ILOSTAT</a></li>
-<li><a href="https://www.rug.nl/ggdc/productivity/pwt/" rel="noopener">Penn World Table — Produtividade</a></li>
-<li><a href="https://wage.is/" rel="noopener">wage.is — Salários por país</a></li>
-</ul>
-<h2>Transporte, turismo e cidades</h2><ul>
-<li><a href="https://www.who.int/data/gho/data/themes/road-safety" rel="noopener">Global Road Safety (OMS)</a></li>
-<li><a href="https://www.itf-oecd.org" rel="noopener">ITF — International Transport Forum</a></li>
-<li><a href="https://lpi.worldbank.org" rel="noopener">Logistics Performance Index (Banco Mundial)</a></li>
-<li><a href="https://www.numbeo.com/quality-of-life/" rel="noopener">Numbeo — Cidades</a></li>
-<li><a href="https://www.untourism.int/tourism-data" rel="noopener">ONU Turismo — Tourism Data</a></li>
-<li><a href="https://data.unhabitat.org" rel="noopener">ONU-Habitat — Urban Indicators</a></li>
-<li><a href="https://opensky-network.org" rel="noopener">OpenSky Network</a></li>
-<li><a href="https://www.tomtom.com/traffic-index/" rel="noopener">TomTom Traffic Index</a></li>
-</ul>
-<h2>Vieses e armadilhas com dados</h2><ul>
-<li><a href="https://pt.wikipedia.org/wiki/Amostra_enviesada" rel="noopener">Amostra enviesada</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Evid%C3%AAncia_suprimida" rel="noopener">Cherry picking (evidência suprimida)</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Crise_de_replica%C3%A7%C3%A3o" rel="noopener">Crise de replicação</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Efeito_de_ancoragem" rel="noopener">Efeito de ancoragem</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Fal%C3%A1cia_da_taxa-base" rel="noopener">Falácia da taxa-base</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Fal%C3%A1cia_do_apostador" rel="noopener">Falácia do apostador</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Ecological_fallacy" rel="noopener">Falácia ecológica</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Gr%C3%A1fico_enganoso" rel="noopener">Gráfico enganoso</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Heur%C3%ADstica_de_disponibilidade" rel="noopener">Heurística de disponibilidade</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Lei_de_Goodhart" rel="noopener">Lei de Goodhart</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Lista_de_vieses_cognitivos" rel="noopener">Lista de vieses cognitivos</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Neglect_of_probability" rel="noopener">Negligência da probabilidade</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Data_dredging" rel="noopener">P-hacking (dragagem de dados)</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Paradoxo_de_Simpson" rel="noopener">Paradoxo de Simpson</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Regress%C3%A3o_%C3%A0_m%C3%A9dia" rel="noopener">Regressão à média</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vari%C3%A1vel_de_confus%C3%A3o" rel="noopener">Variável de confusão</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vi%C3%A9s_cognitivo" rel="noopener">Viés cognitivo</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vi%C3%A9s_de_confirma%C3%A7%C3%A3o" rel="noopener">Viés de confirmação</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vi%C3%A9s_de_publica%C3%A7%C3%A3o" rel="noopener">Viés de publicação</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vi%C3%A9s_de_sele%C3%A7%C3%A3o" rel="noopener">Viés de seleção</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Vi%C3%A9s_de_sobreviv%C3%AAncia" rel="noopener">Viés de sobrevivência</a></li>
-</ul>
-<h2>Visualização de dados</h2><ul>
-<li><a href="https://superset.apache.org/" rel="noopener">Apache Superset</a></li>
-<li><a href="https://colorbrewer2.org" rel="noopener">ColorBrewer</a></li>
-<li><a href="https://d3js.org" rel="noopener">D3.js</a></li>
-<li><a href="https://datavizproject.com" rel="noopener">Data Viz Project</a></li>
-<li><a href="https://www.datawrapper.de" rel="noopener">Datawrapper</a></li>
-<li><a href="https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary" rel="noopener">Financial Times — Visual Vocabulary</a></li>
-<li><a href="https://flourish.studio" rel="noopener">Flourish</a></li>
-<li><a href="https://www.data-to-viz.com" rel="noopener">From Data to Viz</a></li>
-<li><a href="https://infogram.com/" rel="noopener">Infogram</a></li>
-<li><a href="https://informationisbeautiful.net" rel="noopener">Information is Beautiful</a></li>
-<li><a href="https://kepler.gl" rel="noopener">Kepler.gl</a></li>
-<li><a href="https://lookerstudio.google.com/overview" rel="noopener">Looker Studio</a></li>
-<li><a href="https://www.metabase.com/" rel="noopener">Metabase</a></li>
-<li><a href="https://www.nexojornal.com.br/grafico" rel="noopener">Nexo Jornal — Gráficos</a></li>
-<li><a href="https://observablehq.com" rel="noopener">Observable</a></li>
-<li><a href="https://ourworldindata.org/search" rel="noopener">Our World in Data — Gráficos e dados</a></li>
-<li><a href="https://plotly.com/" rel="noopener">Plotly</a></li>
-<li><a href="https://www.microsoft.com/power-platform/products/power-bi" rel="noopener">Power BI</a></li>
-<li><a href="https://www.rawgraphs.io" rel="noopener">RAWGraphs</a></li>
-<li><a href="https://public.tableau.com" rel="noopener">Tableau Public</a></li>
-<li><a href="https://vega.github.io/vega-lite/" rel="noopener">Vega-Lite</a></li>
-</ul>
-<h2>Índices e rankings globais</h2><ul>
-<li><a href="https://www.worldbank.org/en/programs/icp" rel="noopener">Banco Mundial — International Comparison Program (PPC)</a></li>
-<li><a href="https://bti-project.org" rel="noopener">BTI Transformation Index (Bertelsmann)</a></li>
-<li><a href="https://rsf.org/en/index" rel="noopener">Classificação Mundial da Liberdade de Imprensa (RSF)</a></li>
-<li><a href="https://ccpi.org" rel="noopener">Climate Change Performance Index</a></li>
-<li><a href="https://www.eiu.com/n/campaigns/democracy-index-2024/" rel="noopener">Democracy Index (EIU)</a></li>
-<li><a href="https://www.ef.com/wwen/epi/" rel="noopener">EF English Proficiency Index</a></li>
-<li><a href="https://epi.yale.edu" rel="noopener">Environmental Performance Index (Yale)</a></li>
-<li><a href="https://fragilestatesindex.org" rel="noopener">Fragile States Index</a></li>
-<li><a href="https://freedomhouse.org/report/freedom-world" rel="noopener">Freedom in the World (Freedom House)</a></li>
-<li><a href="https://www.gallup.com/analytics/349280/gallup-global-emotions-report.aspx" rel="noopener">Gallup Global Emotions</a></li>
-<li><a href="https://www.weforum.org/publications/global-gender-gap-report-2025/" rel="noopener">Global Gender Gap Report (WEF)</a></li>
-<li><a href="https://ghsindex.org" rel="noopener">Global Health Security Index</a></li>
-<li><a href="https://www.globalhungerindex.org" rel="noopener">Global Hunger Index</a></li>
-<li><a href="https://www.wipo.int/global_innovation_index/en/" rel="noopener">Global Innovation Index (OMPI)</a></li>
-<li><a href="https://www.eiu.com/n/campaigns/global-liveability-index-2025/" rel="noopener">Global Liveability Index (EIU)</a></li>
-<li><a href="https://www.visionofhumanity.org/maps/" rel="noopener">Global Peace Index</a></li>
-<li><a href="https://www.walkfree.org/global-slavery-index/" rel="noopener">Global Slavery Index</a></li>
-<li><a href="https://brandirectory.com/softpower" rel="noopener">Global Soft Power Index (Brand Finance)</a></li>
-<li><a href="https://www.visionofhumanity.org/maps/global-terrorism-index/" rel="noopener">Global Terrorism Index</a></li>
-<li><a href="https://happyplanetindex.org" rel="noopener">Happy Planet Index</a></li>
-<li><a href="https://www.henleyglobal.com/passport-index" rel="noopener">Henley Passport Index</a></li>
-<li><a href="https://www.worldbank.org/en/publication/human-capital" rel="noopener">Human Capital Index (Banco Mundial)</a></li>
-<li><a href="https://www.cato.org/human-freedom-index" rel="noopener">Human Freedom Index (Cato)</a></li>
-<li><a href="https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/" rel="noopener">IMD World Competitiveness Ranking</a></li>
-<li><a href="https://www.kearney.com/service/global-business-policy-council/gcr" rel="noopener">Kearney Global Cities Index</a></li>
-<li><a href="https://www.mercer.com/insights/total-rewards/talent-mobility-insights/cost-of-living/" rel="noopener">Mercer — Custo de vida</a></li>
-<li><a href="https://gain.nd.edu/our-work/country-index/" rel="noopener">ND-GAIN Country Index</a></li>
-<li><a href="https://www.numbeo.com/cost-of-living/rankings_by_country.jsp" rel="noopener">Numbeo — Índice de poder de compra</a></li>
-<li><a href="https://www.numbeo.com/quality-of-life/rankings_by_country.jsp" rel="noopener">Numbeo — Índice de qualidade de vida</a></li>
-<li><a href="https://www.oecd.org/en/data/indicators/average-wages.html" rel="noopener">OCDE — Salários médios</a></li>
-<li><a href="https://www.oecdbetterlifeindex.org" rel="noopener">OECD Better Life Index</a></li>
-<li><a href="https://www.ilo.org/resource/other/global-wage-report-series" rel="noopener">OIT — Global Wage Report</a></li>
-<li><a href="https://worldjusticeproject.org/rule-of-law-index/" rel="noopener">Rule of Law Index (WJP)</a></li>
-<li><a href="https://www.socialprogress.org" rel="noopener">Social Progress Index</a></li>
-<li><a href="https://dashboards.sdgindex.org" rel="noopener">Sustainable Development Report (SDG Index)</a></li>
-<li><a href="https://www.v-dem.net" rel="noopener">V-Dem — Varieties of Democracy</a></li>
-<li><a href="https://wageindicator.org/work/minimum-wage/" rel="noopener">WageIndicator — Salário mínimo por país</a></li>
-<li><a href="https://pt.wikipedia.org/wiki/Lista_de_pa%C3%ADses_por_sal%C3%A1rio_m%C3%ADnimo" rel="noopener">Wikipedia — Países por salário mínimo</a></li>
-<li><a href="https://www.cafonline.org/insights/research/world-giving-index" rel="noopener">World Giving Index (CAF)</a></li>
-<li><a href="https://worldhappiness.report" rel="noopener">World Happiness Report</a></li>
-<li><a href="https://www.worldbank.org/en/publication/worldwide-governance-indicators" rel="noopener">Worldwide Governance Indicators (Banco Mundial)</a></li>
-<li><a href="https://hdr.undp.org/data-center/human-development-index" rel="noopener">Índice de Desenvolvimento Humano (IDH)</a></li>
-<li><a href="https://www.transparency.org/en/cpi" rel="noopener">Índice de Percepção da Corrupção (Transparência Internacional)</a></li>
-</ul>
-</div></noscript>
 <footer class="footer">
 <div class="footer-inner">
-<!-- Total vem primeiro -->
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">797</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Dados</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -972,7 +83,183 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Dados gerais": {
+   "icon": "📊",
+   "en": "General Data"
+  },
+  "Organizações internacionais": {
+   "icon": "🌐",
+   "en": "International Organizations"
+  },
+  "Dados econômicos": {
+   "icon": "💹",
+   "en": "Economic Data"
+  },
+  "Pobreza e desigualdade": {
+   "icon": "⚖️",
+   "en": "Poverty & Inequality"
+  },
+  "Índices e rankings globais": {
+   "icon": "🏆",
+   "en": "Global Indices & Rankings"
+  },
+  "Comparação entre países": {
+   "icon": "🗺️",
+   "en": "Country Comparison"
+  },
+  "Demografia e população": {
+   "icon": "👥",
+   "en": "Demographics & Population"
+  },
+  "Saúde": {
+   "icon": "🩺",
+   "en": "Health"
+  },
+  "Educação": {
+   "icon": "🎓",
+   "en": "Education"
+  },
+  "Trabalho e emprego": {
+   "icon": "💼",
+   "en": "Work & Employment"
+  },
+  "Gênero": {
+   "icon": "♀️",
+   "en": "Gender"
+  },
+  "Política, democracia e eleições": {
+   "icon": "🗳️",
+   "en": "Politics, Democracy & Elections"
+  },
+  "Conflitos, segurança e crime": {
+   "icon": "🛡️",
+   "en": "Conflict, Security & Crime"
+  },
+  "Migração e refugiados": {
+   "icon": "🧳",
+   "en": "Migration & Refugees"
+  },
+  "Meio ambiente e clima": {
+   "icon": "🌍",
+   "en": "Environment & Climate"
+  },
+  "Minerais e recursos naturais": {
+   "icon": "⛏️",
+   "en": "Minerals & Natural Resources"
+  },
+  "Biodiversidade": {
+   "icon": "🦋",
+   "en": "Biodiversity"
+  },
+  "Energia": {
+   "icon": "⚡",
+   "en": "Energy"
+  },
+  "Alimentação e agricultura": {
+   "icon": "🌾",
+   "en": "Food & Agriculture"
+  },
+  "Dados sobre animais": {
+   "icon": "🐾",
+   "en": "Animal Data"
+  },
+  "Ciência, tecnologia e internet": {
+   "icon": "🔬",
+   "en": "Science, Technology & Internet"
+  },
+  "Transporte, turismo e cidades": {
+   "icon": "🚆",
+   "en": "Transport, Tourism & Cities"
+  },
+  "Cultura e entretenimento": {
+   "icon": "🎬",
+   "en": "Culture & Entertainment"
+  },
+  "Geoespacial e mapas": {
+   "icon": "🛰️",
+   "en": "Geospatial & Maps"
+  },
+  "Opinião pública e surveys": {
+   "icon": "🗣️",
+   "en": "Public Opinion & Surveys"
+  },
+  "Dados abertos governamentais": {
+   "icon": "🏛️",
+   "en": "Open Government Data"
+  },
+  "Repositórios científicos": {
+   "icon": "🗄️",
+   "en": "Research Repositories"
+  },
+  "Brasil": {
+   "icon": "🦜",
+   "en": "Brazil"
+  },
+  "Países: Américas": {
+   "icon": "🌎",
+   "en": "Countries: Americas"
+  },
+  "Países: Europa": {
+   "icon": "🏰",
+   "en": "Countries: Europe"
+  },
+  "Países: Ásia e Oceania": {
+   "icon": "🌏",
+   "en": "Countries: Asia & Oceania"
+  },
+  "Países: África e Oriente Médio": {
+   "icon": "🌍",
+   "en": "Countries: Africa & Middle East"
+  },
+  "Visualização de dados": {
+   "icon": "📈",
+   "en": "Data Visualization"
+  },
+  "Ferramentas de análise": {
+   "icon": "🧮",
+   "en": "Analysis Tools"
+  },
+  "Jornalismo de dados e checagem": {
+   "icon": "📰",
+   "en": "Data Journalism & Fact-checking"
+  },
+  "Aprender estatística": {
+   "icon": "📘",
+   "en": "Learning Statistics"
+  },
+  "Livros essenciais": {
+   "icon": "📚",
+   "en": "Essential Books"
+  },
+  "Podcasts e canais": {
+   "icon": "🎧",
+   "en": "Podcasts & Channels"
+  },
+  "Figuras-chave": {
+   "icon": "🌟",
+   "en": "Key Figures"
+  },
+  "Conceitos de estatística": {
+   "icon": "🧩",
+   "en": "Statistics Concepts"
+  },
+  "Vieses e armadilhas com dados": {
+   "icon": "⚠️",
+   "en": "Data Biases & Pitfalls"
+  },
+  "Conceitos de economia e desenvolvimento": {
+   "icon": "🏦",
+   "en": "Economics & Development Concepts"
+  }
+ }
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Dados", "en": "The Data Library"}, "tagline": {"en": "Searchable catalog of the best data and statistics sources", "pt": "Catálogo pesquisável das melhores fontes de dados e estatísticas"}, "description": {"en": "Searchable catalog of the best data and statistics sources", "pt": "Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais. Ideal para colocar nos favoritos do seu navegador."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
  {
   "category": "Dados gerais",
@@ -5540,9 +4827,9 @@
   "url_en": "https://en.wikipedia.org/wiki/Census"
  }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";window.CAT_I18N={"Dados gerais": "General Data", "Organizações internacionais": "International Organizations", "Dados econômicos": "Economic Data", "Pobreza e desigualdade": "Poverty & Inequality", "Índices e rankings globais": "Global Indices & Rankings", "Comparação entre países": "Country Comparison", "Demografia e população": "Demographics & Population", "Saúde": "Health", "Educação": "Education", "Trabalho e emprego": "Work & Employment", "Gênero": "Gender", "Política, democracia e eleições": "Politics, Democracy & Elections", "Conflitos, segurança e crime": "Conflict, Security & Crime", "Migração e refugiados": "Migration & Refugees", "Meio ambiente e clima": "Environment & Climate", "Minerais e recursos naturais": "Minerals & Natural Resources", "Biodiversidade": "Biodiversity", "Energia": "Energy", "Alimentação e agricultura": "Food & Agriculture", "Dados sobre animais": "Animal Data", "Ciência, tecnologia e internet": "Science, Technology & Internet", "Transporte, turismo e cidades": "Transport, Tourism & Cities", "Cultura e entretenimento": "Culture & Entertainment", "Geoespacial e mapas": "Geospatial & Maps", "Opinião pública e surveys": "Public Opinion & Surveys", "Dados abertos governamentais": "Open Government Data", "Repositórios científicos": "Research Repositories", "Brasil": "Brazil", "Países: Américas": "Countries: Americas", "Países: Europa": "Countries: Europe", "Países: Ásia e Oceania": "Countries: Asia & Oceania", "Países: África e Oriente Médio": "Countries: Africa & Middle East", "Visualização de dados": "Data Visualization", "Ferramentas de análise": "Analysis Tools", "Jornalismo de dados e checagem": "Data Journalism & Fact-checking", "Aprender estatística": "Learning Statistics", "Livros essenciais": "Essential Books", "Podcasts e canais": "Podcasts & Channels", "Figuras-chave": "Key Figures", "Conceitos de estatística": "Statistics Concepts", "Vieses e armadilhas com dados": "Data Biases & Pitfalls", "Conceitos de economia e desenvolvimento": "Economics & Development Concepts"};window.CAT_ICON={"Dados gerais": "📊", "Organizações internacionais": "🌐", "Dados econômicos": "💹", "Pobreza e desigualdade": "⚖️", "Índices e rankings globais": "🏆", "Comparação entre países": "🗺️", "Demografia e população": "👥", "Saúde": "🩺", "Educação": "🎓", "Trabalho e emprego": "💼", "Gênero": "♀️", "Política, democracia e eleições": "🗳️", "Conflitos, segurança e crime": "🛡️", "Migração e refugiados": "🧳", "Meio ambiente e clima": "🌍", "Minerais e recursos naturais": "⛏️", "Biodiversidade": "🦋", "Energia": "⚡", "Alimentação e agricultura": "🌾", "Dados sobre animais": "🐾", "Ciência, tecnologia e internet": "🔬", "Transporte, turismo e cidades": "🚆", "Cultura e entretenimento": "🎬", "Geoespacial e mapas": "🛰️", "Opinião pública e surveys": "🗣️", "Dados abertos governamentais": "🏛️", "Repositórios científicos": "🗄️", "Brasil": "🦜", "Países: Américas": "🌎", "Países: Europa": "🏰", "Países: Ásia e Oceania": "🌏", "Países: África e Oriente Médio": "🌍", "Visualização de dados": "📈", "Ferramentas de análise": "🧮", "Jornalismo de dados e checagem": "📰", "Aprender estatística": "📘", "Livros essenciais": "📚", "Podcasts e canais": "🎧", "Figuras-chave": "🌟", "Conceitos de estatística": "🧩", "Vieses e armadilhas com dados": "⚠️", "Conceitos de economia e desenvolvimento": "🏦"};</script><script src="script.js?v=20261020d"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

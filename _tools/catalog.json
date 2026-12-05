@@ -1,0 +1,1259 @@
+{
+  "_comment": "Single source for every list of libraries, special projects and groups. Edit here, then run: python _tools/build.py",
+  "site": {
+    "linkedin": "https://www.linkedin.com/company/biblioverse.org",
+    "founder": {
+      "name": "Julio Cesar Prava",
+      "sameAs": [
+        "https://www.linkedin.com/in/juliocesarprava",
+        "https://www.instagram.com/sencientista"
+      ]
+    }
+  },
+  "groups": {
+    "libraries": [
+      {
+        "key": "tech",
+        "name": {
+          "pt": "Tecnologia",
+          "en": "Technology",
+          "es": "Tecnología",
+          "fr": "Technologie",
+          "de": "Technologie",
+          "it": "Tecnologia"
+        }
+      },
+      {
+        "key": "creative",
+        "name": {
+          "pt": "Criatividade",
+          "en": "Creativity",
+          "es": "Creatividad",
+          "fr": "Créativité",
+          "de": "Kreativität",
+          "it": "Creatività"
+        }
+      },
+      {
+        "key": "culture",
+        "name": {
+          "pt": "Cultura e lazer",
+          "en": "Culture & Leisure",
+          "es": "Cultura y ocio",
+          "fr": "Culture et loisirs",
+          "de": "Kultur & Freizeit",
+          "it": "Cultura e tempo libero"
+        }
+      },
+      {
+        "key": "knowledge",
+        "name": {
+          "pt": "Conhecimento",
+          "en": "Knowledge",
+          "es": "Conocimiento",
+          "fr": "Connaissance",
+          "de": "Wissen",
+          "it": "Conoscenza"
+        }
+      },
+      {
+        "key": "freethought",
+        "name": {
+          "pt": "Pensamento Livre",
+          "en": "Freethought",
+          "es": "Librepensamiento",
+          "fr": "Libre pensée",
+          "de": "Freidenkertum",
+          "it": "Libero pensiero"
+        }
+      },
+      {
+        "key": "life",
+        "name": {
+          "pt": "Vida prática",
+          "en": "Everyday Life",
+          "es": "Vida práctica",
+          "fr": "Vie pratique",
+          "de": "Alltag",
+          "it": "Vita pratica"
+        }
+      }
+    ],
+    "projects": [
+      {
+        "key": "beginners",
+        "name": {
+          "pt": "Para iniciantes",
+          "en": "For Beginners",
+          "es": "Para principiantes",
+          "fr": "Pour débutants",
+          "de": "Für Einsteiger",
+          "it": "Per principianti"
+        }
+      },
+      {
+        "key": "animals",
+        "name": {
+          "pt": "Ética animal",
+          "en": "Animal Ethics",
+          "es": "Ética animal",
+          "fr": "Éthique animale",
+          "de": "Tierethik",
+          "it": "Etica animale"
+        }
+      },
+      {
+        "key": "ai",
+        "name": {
+          "pt": "Inteligência Artificial",
+          "en": "Artificial Intelligence",
+          "es": "Inteligencia artificial",
+          "fr": "Intelligence artificielle",
+          "de": "Künstliche Intelligenz",
+          "it": "Intelligenza artificiale"
+        }
+      },
+      {
+        "key": "music",
+        "name": {
+          "pt": "Música",
+          "en": "Music",
+          "es": "Música",
+          "fr": "Musique",
+          "de": "Musik",
+          "it": "Musica"
+        }
+      },
+      {
+        "key": "travel",
+        "name": {
+          "pt": "Cultura e Viagem",
+          "en": "Culture & Travel",
+          "es": "Cultura y viajes",
+          "fr": "Culture et voyage",
+          "de": "Kultur & Reisen",
+          "it": "Cultura e viaggi"
+        }
+      },
+      {
+        "key": "sports",
+        "name": {
+          "pt": "Esportes",
+          "en": "Sports",
+          "es": "Deportes",
+          "fr": "Sports",
+          "de": "Sport",
+          "it": "Sport"
+        }
+      },
+      {
+        "key": "humans",
+        "name": {
+          "pt": "Direitos humanos",
+          "en": "Human Rights",
+          "es": "Derechos humanos",
+          "fr": "Droits humains",
+          "de": "Menschenrechte",
+          "it": "Diritti umani"
+        }
+      },
+      {
+        "key": "relationships",
+        "name": {
+          "pt": "Relacionamentos",
+          "en": "Relationships",
+          "es": "Relaciones",
+          "fr": "Relations",
+          "de": "Beziehungen",
+          "it": "Relazioni"
+        }
+      }
+    ]
+  },
+  "libraries": [
+    {
+      "key": "ai",
+      "group": "tech",
+      "icon": "🤖",
+      "title": {
+        "pt": "A Biblioteca de IAs",
+        "en": "The AI Library"
+      },
+      "short": {
+        "pt": "IA",
+        "en": "AI",
+        "es": "IA",
+        "fr": "IA",
+        "de": "KI",
+        "it": "IA"
+      },
+      "tagline": {
+        "en": "Searchable catalog of the best AI tools by category",
+        "pt": "Catálogo pesquisável das melhores ferramentas de IA por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador."
+      },
+      "summary": {
+        "pt": "As principais ferramentas de inteligência artificial, organizadas por uso.",
+        "en": "The main artificial intelligence tools, organized by use."
+      }
+    },
+    {
+      "key": "code",
+      "group": "tech",
+      "icon": "💻",
+      "title": {
+        "pt": "A Biblioteca de Programação",
+        "en": "The Coding Library"
+      },
+      "short": {
+        "pt": "Programação",
+        "en": "Coding",
+        "es": "Programación",
+        "fr": "Programmation",
+        "de": "Programmierung",
+        "it": "Programmazione"
+      },
+      "tagline": {
+        "en": "Searchable catalog of programming essentials by category",
+        "pt": "Catálogo pesquisável do essencial da programação por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável do essencial da programação por categoria: linguagens, formatos, protocolos, conceitos, ferramentas e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador."
+      },
+      "summary": {
+        "pt": "Linguagens, cursos e ferramentas para aprender a programar.",
+        "en": "Languages, courses and tools to learn programming."
+      },
+      "aliases": [
+        "coding"
+      ]
+    },
+    {
+      "key": "data",
+      "group": "knowledge",
+      "icon": "📊",
+      "title": {
+        "pt": "A Biblioteca de Dados",
+        "en": "The Data Library"
+      },
+      "short": {
+        "pt": "Dados",
+        "en": "Data",
+        "es": "Datos",
+        "fr": "Données",
+        "de": "Daten",
+        "it": "Dati"
+      },
+      "tagline": {
+        "en": "Searchable catalog of the best data and statistics sources",
+        "pt": "Catálogo pesquisável das melhores fontes de dados e estatísticas"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais. Ideal para colocar nos favoritos do seu navegador."
+      },
+      "summary": {
+        "pt": "Fontes de dados, visualização e análise.",
+        "en": "Data sources, visualization and analysis."
+      }
+    },
+    {
+      "key": "web3",
+      "group": "tech",
+      "icon": "🔗",
+      "title": {
+        "pt": "A Biblioteca de Web3",
+        "en": "The Web3 Library"
+      },
+      "short": {
+        "pt": "Web3",
+        "en": "Web3"
+      },
+      "tagline": {
+        "en": "Searchable catalog of Web3: blockchain, crypto, DeFi, NFTs and more",
+        "pt": "Catálogo pesquisável de Web3: blockchain, cripto, DeFi, NFTs e mais"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de Web3: conceitos de blockchain, criptomoedas, DeFi, corretoras, carteiras, NFTs, ferramentas, regulação, pessoas e história."
+      },
+      "summary": {
+        "pt": "Blockchain, carteiras e o ecossistema descentralizado.",
+        "en": "Blockchain, wallets and the decentralized ecosystem."
+      }
+    },
+    {
+      "key": "design",
+      "group": "creative",
+      "icon": "🎨",
+      "title": {
+        "pt": "A Biblioteca de Design",
+        "en": "The Design Library"
+      },
+      "short": {
+        "pt": "Design",
+        "en": "Design",
+        "es": "Diseño",
+        "fr": "Design",
+        "de": "Design",
+        "it": "Design"
+      },
+      "tagline": {
+        "en": "Searchable catalog of the best design resources by category",
+        "pt": "Catálogo pesquisável dos melhores recursos de design por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais."
+      },
+      "summary": {
+        "pt": "Sites e ferramentas úteis para designers.",
+        "en": "Useful websites and tools for designers."
+      }
+    },
+    {
+      "key": "photography",
+      "group": "creative",
+      "icon": "📷",
+      "title": {
+        "pt": "A Biblioteca de Fotografia",
+        "en": "The Photography Library"
+      },
+      "short": {
+        "pt": "Fotografia",
+        "en": "Photography",
+        "es": "Fotografía",
+        "fr": "Photographie",
+        "de": "Fotografie",
+        "it": "Fotografia"
+      },
+      "tagline": {
+        "en": "Searchable catalog of photography: editing apps, software, techniques, styles, portfolios and more",
+        "pt": "Catálogo pesquisável de fotografia: apps de edição, softwares, técnicas, estilos, portfólios e mais"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de fotografia: conceitos, técnicas, estilos, aplicativos de fotos e de edição, softwares, redes sociais e sites de portfólio para fotógrafos, equipamentos, premiações, pessoas e história."
+      },
+      "summary": {
+        "pt": "Recursos, apps e referências para fotografar melhor.",
+        "en": "Resources, apps and references to take better photos."
+      }
+    },
+    {
+      "key": "print",
+      "group": "creative",
+      "icon": "📰",
+      "title": {
+        "pt": "A Biblioteca de Mídia Impressa",
+        "en": "The Print Media Library"
+      },
+      "short": {
+        "pt": "Mídia Impressa",
+        "en": "Print Media",
+        "es": "Medios impresos",
+        "fr": "Presse écrite",
+        "de": "Printmedien",
+        "it": "Stampa"
+      },
+      "tagline": {
+        "en": "Searchable catalog of print media: magazines, newspapers, publishers, publishing software, designers and more",
+        "pt": "Catálogo pesquisável de mídia impressa: revistas, jornais, editoras, editoração, designers e mais"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história."
+      },
+      "summary": {
+        "pt": "Revistas, jornais, gráficas e o universo do impresso.",
+        "en": "Magazines, newspapers, printers and the world of print."
+      }
+    },
+    {
+      "key": "art",
+      "group": "creative",
+      "icon": "🖼️",
+      "title": {
+        "pt": "A Biblioteca de Arte",
+        "en": "The Art Library"
+      },
+      "short": {
+        "pt": "Arte",
+        "en": "Art",
+        "es": "Arte",
+        "fr": "Art",
+        "de": "Kunst",
+        "it": "Arte"
+      },
+      "tagline": {
+        "en": "Searchable catalog of art: concepts, techniques, materials, movements, artists, museums and more",
+        "pt": "Catálogo pesquisável de arte: conceitos, técnicas, materiais, movimentos, artistas, museus e mais"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de arte: conceitos, técnicas, materiais, movimentos artísticos, artistas, curadores, críticos, influenciadores, grupos, museus, bienais, redes sociais, cursos e livros."
+      },
+      "summary": {
+        "pt": "Conceitos, técnicas, movimentos, artistas e museus.",
+        "en": "Concepts, techniques, movements, artists and museums."
+      }
+    },
+    {
+      "key": "games",
+      "group": "culture",
+      "icon": "🎮",
+      "title": {
+        "pt": "A Biblioteca de Games",
+        "en": "The Games Library"
+      },
+      "short": {
+        "pt": "Games",
+        "en": "Games",
+        "es": "Videojuegos",
+        "fr": "Jeux vidéo",
+        "de": "Games",
+        "it": "Videogiochi"
+      },
+      "tagline": {
+        "en": "Searchable catalog of gaming essentials by category",
+        "pt": "Catálogo pesquisável do essencial dos games por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável do essencial dos games por categoria: lojas, consoles, jogos, gêneros, conceitos, esports, eventos, mídia e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador."
+      },
+      "summary": {
+        "pt": "Plataformas, jogos e o universo dos games.",
+        "en": "Platforms, games and the gaming universe."
+      }
+    },
+    {
+      "key": "awards",
+      "group": "culture",
+      "icon": "🏆",
+      "title": {
+        "pt": "A Biblioteca de Premiações",
+        "en": "The Awards Library"
+      },
+      "short": {
+        "pt": "Premiações",
+        "en": "Awards",
+        "es": "Premios",
+        "fr": "Prix",
+        "de": "Preise",
+        "it": "Premi"
+      },
+      "tagline": {
+        "en": "Searchable catalog of the most important awards in the world and in Brazil, by field",
+        "pt": "Catálogo pesquisável dos maiores prêmios do mundo e do Brasil, por área"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados."
+      },
+      "summary": {
+        "pt": "Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes.",
+        "en": "The most important awards in the world and in Brazil, from film and music to science and sports."
+      }
+    },
+    {
+      "key": "list",
+      "group": "culture",
+      "icon": "📋",
+      "title": {
+        "pt": "A Biblioteca de Listas",
+        "en": "The List Library"
+      },
+      "short": {
+        "pt": "Listas",
+        "en": "Lists",
+        "es": "Listas",
+        "fr": "Listes",
+        "de": "Listen",
+        "it": "Liste"
+      },
+      "tagline": {
+        "en": "Searchable catalog of lists, rankings, statistics and curation",
+        "pt": "Catálogo pesquisável de listas, rankings, estatísticas e curadoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação."
+      },
+      "summary": {
+        "pt": "As melhores listas e rankings da internet em um só lugar.",
+        "en": "The best lists and rankings on the internet in one place."
+      }
+    },
+    {
+      "key": "music",
+      "group": "culture",
+      "icon": "🎵",
+      "title": {
+        "pt": "A Biblioteca de Música",
+        "en": "The Music Library"
+      },
+      "short": {
+        "pt": "Música",
+        "en": "Music",
+        "es": "Música",
+        "fr": "Musique",
+        "de": "Musik",
+        "it": "Musica"
+      },
+      "tagline": {
+        "en": "Searchable catalog of music essentials by category",
+        "pt": "Catálogo pesquisável do essencial da música por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador."
+      },
+      "summary": {
+        "pt": "Apps, gêneros, gravadoras e conceitos fundamentais da música.",
+        "en": "Apps, genres, labels and the fundamentals of music."
+      }
+    },
+    {
+      "key": "philosophy",
+      "group": "freethought",
+      "icon": "🦉",
+      "title": {
+        "pt": "A Biblioteca de Filosofia",
+        "en": "The Philosophy Library"
+      },
+      "short": {
+        "pt": "Filosofia",
+        "en": "Philosophy",
+        "es": "Filosofía",
+        "fr": "Philosophie",
+        "de": "Philosophie",
+        "it": "Filosofia"
+      },
+      "tagline": {
+        "en": "Searchable catalog of philosophy: branches, concepts, works, philosophers and resources",
+        "pt": "Catálogo pesquisável de filosofia: áreas, conceitos, obras, filósofos e recursos"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de filosofia: áreas (metafísica, epistemologia, lógica, ética, estética e mais), conceitos, escolas, obras, filósofos e recursos."
+      },
+      "summary": {
+        "pt": "Correntes, autores e referências da filosofia.",
+        "en": "Schools, authors and references in philosophy."
+      }
+    },
+    {
+      "key": "language",
+      "group": "knowledge",
+      "icon": "🗣️",
+      "title": {
+        "pt": "A Biblioteca de Aprendizado de Idiomas",
+        "en": "The Language Learning Library",
+        "es": "La Biblioteca de Aprendizaje de Idiomas",
+        "zh": "语言学习图书馆",
+        "hi": "भाषा सीखने की लाइब्रेरी",
+        "ar": "مكتبة تعلم اللغات",
+        "de": "Die Sprachlernbibliothek"
+      },
+      "short": {
+        "pt": "Idiomas",
+        "en": "Languages",
+        "es": "Idiomas",
+        "fr": "Langues",
+        "de": "Sprachen",
+        "it": "Lingue"
+      },
+      "tagline": {
+        "en": "Searchable catalog of the best language learning resources by category",
+        "es": "Catálogo buscable de los mejores recursos para aprender idiomas por categoría",
+        "de": "Durchsuchbarer Katalog der besten Sprachlernressourcen nach Kategorie",
+        "pt": "Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos."
+      },
+      "summary": {
+        "pt": "Apps, canais e métodos para aprender idiomas.",
+        "en": "Apps, channels and methods to learn languages."
+      }
+    },
+    {
+      "key": "history",
+      "group": "knowledge",
+      "icon": "📜",
+      "title": {
+        "pt": "A Biblioteca de História",
+        "en": "The History Library"
+      },
+      "short": {
+        "pt": "História",
+        "en": "History",
+        "es": "Historia",
+        "fr": "Histoire",
+        "de": "Geschichte",
+        "it": "Storia"
+      },
+      "tagline": {
+        "en": "Searchable catalog of history: periods, civilizations, events, Brazilian history, works, historians, museums and archives",
+        "pt": "Catálogo pesquisável de história: períodos, civilizações, eventos, história do Brasil, obras, historiadores, museus e acervos"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de história: da Pré-história ao século XXI, história do Brasil, guerras, patrimônio, obras fundamentais, historiadores, museus, acervos, podcasts e cursos."
+      },
+      "summary": {
+        "pt": "Períodos, civilizações, fontes e referências para estudar história.",
+        "en": "Periods, civilizations, sources and references to study history."
+      }
+    },
+    {
+      "key": "thinking",
+      "group": "freethought",
+      "icon": "🧠",
+      "title": {
+        "pt": "A Biblioteca da Racionalidade",
+        "en": "The Rationality Library"
+      },
+      "short": {
+        "pt": "Racionalidade",
+        "en": "Rationality",
+        "es": "Racionalidad",
+        "fr": "Rationalité",
+        "de": "Rationalität",
+        "it": "Razionalità"
+      },
+      "tagline": {
+        "en": "Searchable catalog of critical thinking, rationality and evidence",
+        "pt": "Catálogo pesquisável de pensamento crítico, racionalidade e evidências"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de pensamento crítico, racionalidade e práticas baseadas em evidências: livros, guias de falácias e vieses, organizações, pessoas, divulgação científica e filosófica."
+      },
+      "summary": {
+        "pt": "Livros e recursos sobre pensamento crítico e vieses cognitivos.",
+        "en": "Books and resources on critical thinking and cognitive biases."
+      }
+    },
+    {
+      "key": "job",
+      "group": "life",
+      "icon": "💼",
+      "title": {
+        "pt": "A Biblioteca de Emprego",
+        "en": "The Job Library"
+      },
+      "short": {
+        "pt": "Emprego",
+        "en": "Jobs",
+        "es": "Empleo",
+        "fr": "Emploi",
+        "de": "Jobs",
+        "it": "Lavoro"
+      },
+      "tagline": {
+        "en": "Searchable catalog about careers: jobs, freelancing, remote work, résumés, salaries and more",
+        "pt": "Catálogo pesquisável sobre carreira: vagas, freelance, trabalho remoto, currículo, salários e mais"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável sobre a vida profissional: sites de vagas e freelance, trabalho remoto, currículo e portfólio, entrevistas, salários, recrutamento, qualificação, direitos trabalhistas e conceitos de carreira."
+      },
+      "summary": {
+        "pt": "Sites de vagas, currículo e carreira.",
+        "en": "Job boards, résumé and career resources."
+      }
+    },
+    {
+      "key": "management",
+      "group": "life",
+      "icon": "🗂️",
+      "title": {
+        "pt": "A Biblioteca de Organização",
+        "en": "The Organization Library"
+      },
+      "short": {
+        "pt": "Organização",
+        "en": "Organization",
+        "es": "Organización",
+        "fr": "Organisation",
+        "de": "Organisation",
+        "it": "Organizzazione"
+      },
+      "tagline": {
+        "en": "Searchable catalog of personal organization, productivity, time and project management",
+        "pt": "Catálogo pesquisável de organização pessoal, produtividade, gestão do tempo e de projetos"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável sobre organização: gestão do tempo, produtividade, apps de tarefas e notas, gestão de projetos e equipes, organização da casa e das finanças, metodologias, livros e pessoas."
+      },
+      "summary": {
+        "pt": "Apps e métodos de produtividade e gestão.",
+        "en": "Productivity and management apps and methods."
+      }
+    },
+    {
+      "key": "social",
+      "group": "tech",
+      "icon": "🗺",
+      "title": {
+        "pt": "A Biblioteca de Redes Sociais",
+        "en": "The Social Media Library"
+      },
+      "short": {
+        "pt": "Redes Sociais",
+        "en": "Social",
+        "es": "Redes sociales",
+        "fr": "Réseaux sociaux",
+        "de": "Soziale Netzwerke",
+        "it": "Social network"
+      },
+      "tagline": {
+        "en": "Searchable catalog of the best social sites by category",
+        "pt": "Catálogo pesquisável dos melhores sites sociais por categoria"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável dos melhores sites sociais por categoria: redes sociais, mensagens, fóruns, vídeo, avaliações, buscadores e ferramentas de análise. O projeto é minimalista e conta com uma biblioteca essencial sobre redes sociais, ideal para colocar nos favoritos do seu navegador."
+      },
+      "summary": {
+        "pt": "Plataformas, ferramentas e recursos para criadores de conteúdo.",
+        "en": "Platforms, tools and resources for content creators."
+      }
+    },
+    {
+      "key": "travel",
+      "group": "life",
+      "icon": "✈️",
+      "title": {
+        "pt": "A Biblioteca de Viagem",
+        "en": "The Travel Library"
+      },
+      "short": {
+        "pt": "Viagem",
+        "en": "Travel",
+        "es": "Viajes",
+        "fr": "Voyage",
+        "de": "Reisen",
+        "it": "Viaggi"
+      },
+      "tagline": {
+        "en": "Searchable catalog about travel: planning, flights, lodging, destinations, apps and more",
+        "pt": "Catálogo pesquisável sobre viagem: planejamento, passagens, hospedagem, destinos, apps e mais"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável para quem quer viajar: conceitos, guias e wikis, passagens e milhas, hospedagem, passeios, comunidades e blogs, principais destinos, saúde, segurança, vistos e ferramentas do viajante."
+      },
+      "summary": {
+        "pt": "Ferramentas para planejar viagens e intercâmbio.",
+        "en": "Tools to plan trips and exchange programs."
+      }
+    },
+    {
+      "key": "antiscam",
+      "group": "life",
+      "icon": "🛡️",
+      "title": {
+        "pt": "A Biblioteca Antigolpe",
+        "en": "The Anti-Scam Library"
+      },
+      "short": {
+        "pt": "Antigolpe",
+        "en": "Anti-Scam",
+        "es": "Antiestafas",
+        "fr": "Anti-arnaques",
+        "de": "Betrugsschutz",
+        "it": "Antitruffa"
+      },
+      "tagline": {
+        "en": "Searchable catalog to avoid scams and fraud: how to spot, verify, report and protect yourself",
+        "pt": "Catálogo pesquisável para evitar golpes, fraudes e scams: como identificar, verificar, denunciar e se proteger"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável para evitar golpes, fraudes e scams: tipos de golpe, apostas e jogos de azar, ferramentas para verificar sites, perfis e investimentos, onde denunciar, guias oficiais, proteção digital, livros, documentários e quem desmascara golpes."
+      },
+      "summary": {
+        "pt": "Como identificar, verificar, denunciar e se proteger de golpes e fraudes.",
+        "en": "How to spot, verify, report and protect yourself from scams and fraud."
+      }
+    },
+    {
+      "key": "conspiracy",
+      "group": "freethought",
+      "icon": "🕵️",
+      "title": {
+        "pt": "A Biblioteca de Conspirações",
+        "en": "The Conspiracy Library"
+      },
+      "short": {
+        "pt": "Conspirações",
+        "en": "Conspiracies",
+        "es": "Conspiraciones",
+        "fr": "Conspirations",
+        "de": "Verschwörungen",
+        "it": "Cospirazioni"
+      },
+      "tagline": {
+        "en": "Searchable catalog of conspiracy theories, pseudoscience, frauds and false beliefs — and how to debunk them",
+        "pt": "Catálogo pesquisável de teorias da conspiração, pseudociências, fraudes e crenças falsas — e de como desmenti-las"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de crenças falsas: teorias da conspiração, negacionismo, pseudociências, medicina alternativa, paranormal, fraudes, seitas e desinformação — com organizações céticas, checagem de fatos, livros e podcasts para desmenti-las."
+      },
+      "summary": {
+        "pt": "Teorias da conspiração, pseudociências e crenças falsas, e como desmenti-las.",
+        "en": "Conspiracy theories, pseudoscience and false beliefs, and how to debunk them."
+      }
+    },
+    {
+      "key": "truecrime",
+      "group": "culture",
+      "icon": "🔍",
+      "title": {
+        "pt": "A Biblioteca de True Crime",
+        "en": "The True Crime Library"
+      },
+      "short": {
+        "pt": "True Crime",
+        "en": "True Crime",
+        "es": "True crime",
+        "fr": "True crime",
+        "de": "True Crime",
+        "it": "True crime"
+      },
+      "tagline": {
+        "en": "Searchable catalog of real crimes, accidents, disasters and crimes against humanity — and how to prevent and report them",
+        "pt": "Catálogo pesquisável de crimes reais, acidentes, desastres e crimes contra a humanidade — e de como preveni-los e denunciá-los"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia."
+      },
+      "summary": {
+        "pt": "Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los.",
+        "en": "Real crimes, accidents and disasters, and how to prevent and report them."
+      }
+    },
+    {
+      "key": "esports",
+      "group": "culture",
+      "icon": "🕹️",
+      "title": {
+        "pt": "A Biblioteca de eSports",
+        "en": "The eSports Library"
+      },
+      "short": {
+        "pt": "eSports",
+        "en": "eSports",
+        "es": "eSports",
+        "fr": "eSport",
+        "de": "E-Sport",
+        "it": "eSports"
+      },
+      "tagline": {
+        "en": "Searchable catalog of esports: competitive games by genre, tournaments, teams, legends, encyclopedias, news, data sites and streaming",
+        "pt": "Catálogo pesquisável de esportes eletrônicos: jogos competitivos por gênero, campeonatos, equipes, lendas, enciclopédias, notícias, dados e transmissões"
+      },
+      "description": {
+        "pt": "Catálogo pesquisável de eSports: jogos competitivos por gênero (MOBA, FPS, battle royale, luta, esportes, estratégia e mobile), campeonatos por jogo, equipes por continente, lendas por jogo, enciclopédias, notícias, sites de dados e estatísticas e transmissão."
+      },
+      "summary": {
+        "pt": "Jogos competitivos, campeonatos, equipes, lendas e transmissões.",
+        "en": "Competitive games, tournaments, teams, legends and broadcasts."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "key": "politicaparainiciantes",
+      "group": "beginners",
+      "icon": "🏛️",
+      "url": "https://politicaparainiciantes.biblioverse.org",
+      "name": {
+        "pt": "Política Para Iniciantes",
+        "en": "Politics for Beginners",
+        "es": "Política para principiantes",
+        "fr": "La politique pour débutants",
+        "de": "Politik für Einsteiger",
+        "it": "Politica per principianti"
+      },
+      "summary": {
+        "pt": "Guia de política em três níveis, com ferramentas interativas e dossiês dos partidos brasileiros.",
+        "en": "A three-level guide to politics, with interactive tools and dossiers on the Brazilian parties."
+      },
+      "logo": "images/projects/politicaparainiciantes.svg",
+      "llms": true
+    },
+    {
+      "key": "eticaparainiciantes",
+      "group": "beginners",
+      "icon": "⚖️",
+      "url": "https://eticaparainiciantes.biblioverse.org",
+      "name": {
+        "pt": "Ética Para Iniciantes",
+        "en": "Ethics for Beginners",
+        "es": "Ética para principiantes",
+        "fr": "L’éthique pour débutants",
+        "de": "Ethik für Einsteiger",
+        "it": "Etica per principianti"
+      },
+      "summary": {
+        "pt": "Guia de ética em três níveis: teorias, círculo moral, grandes dilemas e filósofos, sempre com fontes.",
+        "en": "A three-level guide to ethics: theories, the moral circle, big dilemmas and philosophers, always with sources."
+      },
+      "logo": "images/projects/eticaparainiciantes.svg",
+      "llms": true
+    },
+    {
+      "key": "cienciaparainiciantes",
+      "group": "beginners",
+      "icon": "🔬",
+      "url": "https://cienciaparainiciantes.biblioverse.org",
+      "name": {
+        "pt": "Ciência Para Iniciantes",
+        "en": "Science for Beginners",
+        "es": "Ciencia para principiantes",
+        "fr": "La science pour débutants",
+        "de": "Wissenschaft für Einsteiger",
+        "it": "Scienza per principianti"
+      },
+      "summary": {
+        "pt": "Guia de ciência em três níveis: método científico, evidência e como separar ciência de pseudociência.",
+        "en": "A three-level guide to science: the scientific method, evidence and how to tell science from pseudoscience."
+      },
+      "logo": "images/projects/cienciaparainiciantes.svg",
+      "llms": true
+    },
+    {
+      "key": "peloshumanos",
+      "group": "humans",
+      "icon": "🤝",
+      "url": "https://peloshumanos.biblioverse.org",
+      "name": {
+        "pt": "Guia de Argumentação Pelos Humanos",
+        "en": "Guia de Argumentação Pelos Humanos",
+        "es": "Guia de Argumentação Pelos Humanos",
+        "fr": "Guia de Argumentação Pelos Humanos",
+        "de": "Guia de Argumentação Pelos Humanos",
+        "it": "Guia de Argumentação Pelos Humanos"
+      },
+      "summary": {
+        "pt": "Toda objeção à emancipação humana merece ser levada a sério: +210 argumentos contra a igual consideração entre as pessoas, na versão mais forte, com o que acertam e onde falham.",
+        "en": "Every objection to human emancipation deserves to be taken seriously: 210+ arguments against equal consideration between people, in their strongest form, with what they get right and where they fail (in Portuguese)."
+      },
+      "logo": "images/projects/peloshumanos.svg",
+      "llms": true
+    },
+    {
+      "key": "questaodeetica",
+      "group": "animals",
+      "icon": "👁️",
+      "url": "https://questaodeetica.biblioverse.org",
+      "name": {
+        "pt": "Questão de Ética",
+        "en": "Questão de Ética",
+        "es": "Questão de Ética",
+        "fr": "Questão de Ética",
+        "de": "Questão de Ética",
+        "it": "Questão de Ética"
+      },
+      "summary": {
+        "pt": "Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.",
+        "en": "The book-site of the 12 volumes of Uma Jornada pela Ética Animal, by Luciano Carlos Cunha, with lessons and quizzes."
+      },
+      "logo": "images/projects/questaodeetica.svg",
+      "logoDark": "images/projects/questaodeetica-white.svg",
+      "llms": true
+    },
+    {
+      "key": "pelosanimais",
+      "group": "animals",
+      "icon": "🐾",
+      "url": {
+        "pt": "https://pelosanimais.biblioverse.org",
+        "en": "https://fortheanimals.biblioverse.org"
+      },
+      "name": {
+        "pt": "Guia de Argumentação Pelos Animais",
+        "en": "For the Animals: An Argument Guide",
+        "es": "Guía de argumentación por los animales",
+        "fr": "Guide d’argumentation pour les animaux",
+        "de": "Argumentationsleitfaden für die Tiere",
+        "it": "Guida all’argomentazione per gli animali"
+      },
+      "summary": {
+        "pt": "Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.",
+        "en": "Every objection deserves a good answer: more than 300 arguments against veganism, in their strongest form, with what they get right, where they fail and how to answer."
+      },
+      "logo": "images/projects/pelosanimais.svg",
+      "aliases": [
+        "fortheanimals"
+      ],
+      "llms": true
+    },
+    {
+      "key": "ethicalfood",
+      "group": "animals",
+      "icon": "🥗",
+      "url": "https://ethicalfood.biblioverse.org",
+      "name": {
+        "pt": "Guia de Alimentos Éticos",
+        "en": "Ethical Food Guide",
+        "es": "Guía de Alimentos Éticos",
+        "fr": "Guide des aliments éthiques",
+        "de": "Leitfaden für ethische Lebensmittel",
+        "it": "Guida agli alimenti etici"
+      },
+      "summary": {
+        "pt": "Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.",
+        "en": "A directory and map of nearly 2,300 alternative-protein companies in 71 countries."
+      },
+      "logo": "images/projects/ethicalfood.svg"
+    },
+    {
+      "key": "aihistory",
+      "group": "ai",
+      "icon": "⏳",
+      "url": "https://aihistory.biblioverse.org",
+      "name": {
+        "pt": "Linha do Tempo da História da IA",
+        "en": "AI History Timeline",
+        "es": "Cronología de la historia de la IA",
+        "fr": "Chronologie de l’histoire de l’IA",
+        "de": "Zeitleiste der KI-Geschichte",
+        "it": "Cronologia della storia dell’IA"
+      },
+      "summary": {
+        "pt": "Museu gratuito da IA, de Ada Lovelace em 1843 até hoje, com cada marco apoiado em duas reportagens.",
+        "en": "A free museum of AI, from Ada Lovelace in 1843 to today, every milestone backed by two press articles."
+      },
+      "logo": "images/projects/aihistory.png"
+    },
+    {
+      "key": "curatedai",
+      "group": "ai",
+      "icon": "🏛️",
+      "url": "https://curatedai.biblioverse.org",
+      "name": {
+        "pt": "Curated AI",
+        "en": "Curated AI",
+        "es": "Curated AI",
+        "fr": "Curated AI",
+        "de": "Curated AI",
+        "it": "Curated AI"
+      },
+      "summary": {
+        "pt": "Catálogo dos melhores projetos feitos com inteligência artificial e curados por humanos.",
+        "en": "A catalogue of the best projects made with artificial intelligence and curated by humans."
+      },
+      "logo": "images/projects/curatedai.svg",
+      "llms": true
+    },
+    {
+      "key": "typesofrock",
+      "group": "music",
+      "icon": "🎸",
+      "url": "https://typesofrock.biblioverse.org",
+      "name": {
+        "pt": "Tipos de Rock",
+        "en": "Types of Rock",
+        "es": "Tipos de rock",
+        "fr": "Types de rock",
+        "de": "Arten von Rock",
+        "it": "Tipi di rock"
+      },
+      "summary": {
+        "pt": "97 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.",
+        "en": "97 rock genres in an interactive tree, with history, sound, genealogy and artists."
+      },
+      "logo": "images/projects/typesofrock.svg"
+    },
+    {
+      "key": "brazilianmusic",
+      "group": "music",
+      "icon": "🎶",
+      "url": "https://brazilianmusic.biblioverse.org",
+      "name": {
+        "pt": "Música Brasileira",
+        "en": "Brazilian Music",
+        "es": "Música brasileña",
+        "fr": "Musique brésilienne",
+        "de": "Brasilianische Musik",
+        "it": "Musica brasiliana"
+      },
+      "summary": {
+        "pt": "O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.700 artistas, instrumentistas, músicas, discos, prêmios e realities.",
+        "en": "The bilingual catalogue of Brazilian music: 21 genre families, +1,700 artists, musicians, songs, albums, awards and TV talent shows."
+      },
+      "logo": "images/projects/brazilianmusic.svg",
+      "llms": true
+    },
+    {
+      "key": "brazilianculture",
+      "group": "travel",
+      "icon": "🦜",
+      "url": "https://brazilianculture.biblioverse.org",
+      "name": {
+        "pt": "Cultura Brasileira",
+        "en": "Brazilian Culture",
+        "es": "Cultura brasileña",
+        "fr": "Culture brésilienne",
+        "de": "Brasilianische Kultur",
+        "it": "Cultura brasiliana"
+      },
+      "summary": {
+        "pt": "Geografia, 13 mil anos de história, quem é o povo e o jeito brasileiro de viver.",
+        "en": "Geography, 13,000 years of history, who the people are and the Brazilian way of life."
+      },
+      "logo": "images/projects/brazilianculture.svg"
+    },
+    {
+      "key": "australianculture",
+      "group": "travel",
+      "icon": "🪃",
+      "url": "https://australianculture.biblioverse.org",
+      "name": {
+        "pt": "Cultura Australiana",
+        "en": "Australian Culture",
+        "es": "Cultura australiana",
+        "fr": "Culture australienne",
+        "de": "Australische Kultur",
+        "it": "Cultura australiana"
+      },
+      "summary": {
+        "pt": "Geografia, 65 mil anos de história, quem é o povo e o jeito australiano de viver.",
+        "en": "Geography, 65,000 years of history, who the people are and the Australian way of life."
+      },
+      "logo": "images/projects/australianculture.svg",
+      "llms": true
+    },
+    {
+      "key": "brasileirosnaaustralia",
+      "group": "travel",
+      "icon": "🦘",
+      "url": "https://brasileirosnaaustralia.biblioverse.org",
+      "name": {
+        "pt": "Brasileiros na Austrália",
+        "en": "Brazilians in Australia",
+        "es": "Brasileños en Australia",
+        "fr": "Brésiliens en Australie",
+        "de": "Brasilianer in Australien",
+        "it": "Brasiliani in Australia"
+      },
+      "summary": {
+        "pt": "Criadores de conteúdo por cidade, comparador das capitais, agências, apps e guia de chegada.",
+        "en": "Content creators by city, a comparison of the capitals, agencies, apps and an arrival guide."
+      },
+      "logo": "images/projects/brasileirosnaaustralia.svg",
+      "llms": true
+    },
+    {
+      "key": "brisbaneveganguide",
+      "group": "travel",
+      "icon": "🌱",
+      "url": "https://brisbaneveganguide.com",
+      "name": {
+        "pt": "Brisbane Vegan Guide",
+        "en": "Brisbane Vegan Guide"
+      },
+      "summary": {
+        "pt": "Os melhores restaurantes, cafés, grupos e pessoas veganos de Brisbane, em um guia bilíngue.",
+        "en": "The best vegan restaurants, cafes, groups and people in Brisbane, in one bilingual guide."
+      },
+      "logo": "images/projects/brisbaneveganguide.svg"
+    },
+    {
+      "key": "brissyopshops",
+      "group": "travel",
+      "icon": "🛍️",
+      "url": "https://brissyopshops.com",
+      "name": {
+        "pt": "Brissy Op Shops",
+        "en": "Brissy Op Shops"
+      },
+      "summary": {
+        "pt": "Guia das lojas de segunda mão de Brisbane: avaliações, horários, mapa e dicas.",
+        "en": "A guide to Greater Brisbane's op shops: ratings, opening hours, a map and tips."
+      },
+      "logo": "images/projects/brissyopshops.svg"
+    },
+    {
+      "key": "goats",
+      "group": "sports",
+      "icon": "🐐",
+      "url": "https://goat.biblioverse.org",
+      "name": {
+        "pt": "GOATs",
+        "en": "GOATs"
+      },
+      "summary": {
+        "pt": "Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.",
+        "en": "The greatest athletes of all time in more than 300 sports, with sources."
+      },
+      "logo": "images/projects/goats.svg"
+    },
+    {
+      "key": "lfb",
+      "group": "sports",
+      "icon": "⚽",
+      "url": "https://lendasdofutebolbrasileiro.biblioverse.org",
+      "name": {
+        "pt": "Lendas do Futebol Brasileiro (LFB)",
+        "en": "Brazilian Football Legends (LFB)",
+        "es": "Leyendas del fútbol brasileño (LFB)",
+        "fr": "Légendes du football brésilien (LFB)",
+        "de": "Brasilianische Fußballlegenden (LFB)",
+        "it": "Leggende del calcio brasiliano (LFB)"
+      },
+      "summary": {
+        "pt": "As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.",
+        "en": "The all-time teams of the Brazilian national side and of 74 Brazilian clubs."
+      },
+      "logo": "images/projects/lfb.svg"
+    },
+    {
+      "key": "biggestclubs",
+      "group": "sports",
+      "icon": "🏆",
+      "url": "https://biggestclubs.biblioverse.org",
+      "name": {
+        "pt": "Os Maiores Clubes do Futebol Mundial",
+        "en": "The Biggest Clubs in World Football",
+        "es": "Los clubes más grandes del fútbol mundial",
+        "fr": "Les plus grands clubs du football mondial",
+        "de": "Die größten Klubs im Weltfußball",
+        "it": "I club più grandi del calcio mondiale"
+      },
+      "summary": {
+        "pt": "Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.",
+        "en": "A ranking of 383 clubs from 16 countries by their world, continental and national titles."
+      },
+      "logo": "images/projects/biggestclubs.svg"
+    },
+    {
+      "key": "lovetheory",
+      "group": "relationships",
+      "icon": "💗",
+      "url": {
+        "pt": "https://lovetheory.biblioverse.org/pt/",
+        "en": "https://lovetheory.biblioverse.org"
+      },
+      "name": {
+        "pt": "The Love Theory",
+        "en": "The Love Theory"
+      },
+      "summary": {
+        "pt": "Um mapa de como amamos: 18 propriedades do amor, uma escala para medir o que você sente por alguém hoje, um teste de casal e testes de amor-próprio e autoconhecimento.",
+        "en": "A map of how we love: 18 properties of love, a scale for what you feel for someone today, a couple test and self-love and self-discovery tests (in Portuguese)."
+      },
+      "logo": "images/projects/lovetheory.svg",
+      "aliases": [
+        "thelovetheory"
+      ]
+    }
+  ],
+  "hub": {
+    "_comment": "Hub hero: the library and project faces shown on each door (4 each); the rest is counted as +N.",
+    "stacks": {
+      "libs": [
+        "ai",
+        "design",
+        "games",
+        "music"
+      ],
+      "special": [
+        "questaodeetica",
+        "brazilianmusic",
+        "curatedai",
+        "cienciaparainiciantes"
+      ]
+    }
+  }
+}

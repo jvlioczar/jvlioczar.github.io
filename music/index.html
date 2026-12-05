@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Música — Catálogo pesquisável do essencial da música por categoria</title>
 <meta content="Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador." name="description"/>
 <link href="https://biblioverse.org/music/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Música" property="og:title"/>
+<meta content="Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador." property="og:description"/>
+<meta content="https://biblioverse.org/music/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/music/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,17 +34,14 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="music" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
-<!-- Link apenas no ícone -->
 <a aria-label="BiblioVerse" href="/">
 <img alt="Logo" class="brand-logo" fetchpriority="high" src="images/icon.svg" style="height:23px;width:23px;vertical-align:middle;margin-right:4px;"/>
 </a>
-<!-- Nome do site continua separado -->
 <a class="brand-link" href="#">
 <span class="brand-gradient i18n-brand">A Biblioteca de Música</span>
 </a>
@@ -55,19 +59,16 @@
 </div>
 </div>
 </header><div class="container">
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
-<!-- Total vem primeiro -->
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">1072</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Música</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -82,7 +83,161 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">[
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Aparelhos e equipamentos": {
+   "icon": "🎙️",
+   "en": "Devices & Gear"
+  },
+  "Aplicativos de ensino": {
+   "icon": "📱",
+   "en": "Learning Apps"
+  },
+  "Aprendizado musical": {
+   "icon": "🎓",
+   "en": "Music Learning"
+  },
+  "Artistas brasileiros": {
+   "icon": "🎤",
+   "en": "Brazilian Artists"
+  },
+  "Artistas icônicos": {
+   "icon": "🌟",
+   "en": "Iconic Artists"
+  },
+  "Avaliação e bancos de dados": {
+   "icon": "⭐",
+   "en": "Reviews & Databases"
+  },
+  "Cifras, letras e partituras": {
+   "icon": "📝",
+   "en": "Chords, Lyrics & Sheet Music"
+  },
+  "Compositores clássicos": {
+   "icon": "🎹",
+   "en": "Classical Composers"
+  },
+  "Conceitos fundamentais": {
+   "icon": "🧩",
+   "en": "Fundamental Concepts"
+  },
+  "Descoberta e identificação": {
+   "icon": "🔎",
+   "en": "Discovery & Identification"
+  },
+  "Direitos autorais e associações": {
+   "icon": "©️",
+   "en": "Copyright & Rights Societies"
+  },
+  "Distribuição e ferramentas para artistas": {
+   "icon": "🚀",
+   "en": "Distribution & Artist Tools"
+  },
+  "Festivais": {
+   "icon": "🎪",
+   "en": "Festivals"
+  },
+  "Figuras-chave": {
+   "icon": "👤",
+   "en": "Key Figures"
+  },
+  "Formatos de áudio": {
+   "icon": "🎵",
+   "en": "Audio Formats"
+  },
+  "Gravadoras": {
+   "icon": "💿",
+   "en": "Record Labels"
+  },
+  "Gêneros brasileiros": {
+   "icon": "🇧🇷",
+   "en": "Brazilian Genres"
+  },
+  "Gêneros musicais": {
+   "icon": "🎸",
+   "en": "Music Genres"
+  },
+  "Influenciadores da música": {
+   "icon": "📲",
+   "en": "Music Influencers"
+  },
+  "Instrumentos musicais": {
+   "icon": "🎻",
+   "en": "Musical Instruments"
+  },
+  "Mídias físicas": {
+   "icon": "📀",
+   "en": "Physical Media"
+  },
+  "Música e IA": {
+   "icon": "🤖",
+   "en": "Music & AI"
+  },
+  "Notação musical": {
+   "icon": "🎼",
+   "en": "Music Notation Software"
+  },
+  "Paradas e rankings": {
+   "icon": "📈",
+   "en": "Charts & Rankings"
+  },
+  "Períodos da música clássica": {
+   "icon": "🏛️",
+   "en": "Classical Music Periods"
+  },
+  "Plugins e instrumentos virtuais": {
+   "icon": "🔌",
+   "en": "Plugins & Virtual Instruments"
+  },
+  "Premiações": {
+   "icon": "🏆",
+   "en": "Awards"
+  },
+  "Produção e áudio": {
+   "icon": "🎚️",
+   "en": "Production & Audio"
+  },
+  "Produção musical (DAWs)": {
+   "icon": "🎛️",
+   "en": "Music Production (DAWs)"
+  },
+  "Revistas e crítica": {
+   "icon": "📰",
+   "en": "Magazines & Criticism"
+  },
+  "Rádios": {
+   "icon": "📻",
+   "en": "Radio Stations"
+  },
+  "Sessions e música ao vivo": {
+   "icon": "📺",
+   "en": "Live Music & Sessions"
+  },
+  "Shows e ingressos": {
+   "icon": "🎟️",
+   "en": "Concerts & Tickets"
+  },
+  "Sites e blogs brasileiros": {
+   "icon": "🗞️",
+   "en": "Brazilian Music Sites & Blogs"
+  },
+  "Streaming de música": {
+   "icon": "🎧",
+   "en": "Music Streaming"
+  }
+ },
+ "people": [
+  "Figuras-chave",
+  "Artistas icônicos",
+  "Artistas brasileiros",
+  "Compositores clássicos"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Música", "en": "The Music Library"}, "tagline": {"en": "Searchable catalog of music essentials by category", "pt": "Catálogo pesquisável do essencial da música por categoria"}, "description": {"en": "Searchable catalog of music essentials by category", "pt": "Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">[
   {
     "category": "Aparelhos e equipamentos",
     "name": "Amplificador",
@@ -7995,9 +8150,9 @@
     "tags": [],
     "featured": true
   }
-]</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+]</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

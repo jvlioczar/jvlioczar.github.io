@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Viagem — Catálogo pesquisável sobre viagem: planejamento, passagens, hospedagem, destinos, apps e mais</title>
 <meta content="Catálogo pesquisável para quem quer viajar: conceitos, guias e wikis, passagens e milhas, hospedagem, passeios, comunidades e blogs, principais destinos, saúde, segurança, vistos e ferramentas do viajante." name="description"/>
 <link href="https://biblioverse.org/travel/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Viagem" property="og:title"/>
+<meta content="Catálogo pesquisável para quem quer viajar: conceitos, guias e wikis, passagens e milhas, hospedagem, passeios, comunidades e blogs, principais destinos, saúde, segurança, vistos e ferramentas do viajante." property="og:description"/>
+<meta content="https://biblioverse.org/travel/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/travel/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="travel" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">396</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Viagem</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,266 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Conceitos fundamentais": {
+   "icon": "🧩",
+   "en": "Core Concepts"
+  },
+  "Planejamento e inspiração": {
+   "icon": "🗺️",
+   "en": "Planning & Inspiration"
+  },
+  "Passagens e transporte": {
+   "icon": "🛫",
+   "en": "Flights & Transportation"
+  },
+  "Hospedagem": {
+   "icon": "🏨",
+   "en": "Accommodation"
+  },
+  "Experiências e atrações": {
+   "icon": "🎟️",
+   "en": "Experiences & Attractions"
+  },
+  "Comunidades e redes sociais": {
+   "icon": "🌐",
+   "en": "Communities & Social Networks"
+  },
+  "Blogs e criadores": {
+   "icon": "✍️",
+   "en": "Blogs & Creators"
+  },
+  "Destinos": {
+   "icon": "📍",
+   "en": "Destinations"
+  },
+  "Saúde, segurança e documentos": {
+   "icon": "🛡️",
+   "en": "Health, Safety & Documents"
+  },
+  "Ferramentas do viajante": {
+   "icon": "🧰",
+   "en": "Traveler's Tools"
+  },
+  "Livros e pessoas": {
+   "icon": "📚",
+   "en": "Books & People"
+  }
+ },
+ "subcategories": {
+  "Tipos de viagem": {
+   "icon": "🧳",
+   "en": "Types of Travel"
+  },
+  "Documentos e fronteiras": {
+   "icon": "🛂",
+   "en": "Documents & Borders"
+  },
+  "Transporte": {
+   "icon": "✈️",
+   "en": "Transportation"
+  },
+  "Hospedagem": {
+   "icon": "🏨",
+   "en": "Accommodation"
+  },
+  "Dinheiro, saúde e dia a dia": {
+   "icon": "💱",
+   "en": "Money, Health & Everyday"
+  },
+  "Guias e wikis": {
+   "icon": "📖",
+   "en": "Guides & Wikis"
+  },
+  "Revistas e portais": {
+   "icon": "📰",
+   "en": "Magazines & Portals"
+  },
+  "Roteiros e organização": {
+   "icon": "📝",
+   "en": "Itineraries & Trip Planning"
+  },
+  "Clima e época certa": {
+   "icon": "🌦️",
+   "en": "Weather & When to Go"
+  },
+  "Custo e orçamento": {
+   "icon": "💰",
+   "en": "Cost & Budget"
+  },
+  "Busca de voos": {
+   "icon": "🔍",
+   "en": "Flight Search"
+  },
+  "Companhias aéreas do Brasil e América Latina": {
+   "icon": "🇧🇷",
+   "en": "Brazilian & Latin American Airlines"
+  },
+  "Companhias aéreas internacionais": {
+   "icon": "✈️",
+   "en": "International Airlines"
+  },
+  "Companhias aéreas de baixo custo": {
+   "icon": "💸",
+   "en": "Low-Cost Airlines"
+  },
+  "Alianças e rankings de companhias aéreas": {
+   "icon": "🏅",
+   "en": "Airline Alliances & Rankings"
+  },
+  "Milhas e pontos": {
+   "icon": "🎟️",
+   "en": "Miles & Points"
+  },
+  "Voos, aeroportos e direitos": {
+   "icon": "🛬",
+   "en": "Flights, Airports & Passenger Rights"
+  },
+  "Trens, ônibus e balsas": {
+   "icon": "🚆",
+   "en": "Trains, Buses & Ferries"
+  },
+  "Carros e mobilidade urbana": {
+   "icon": "🚗",
+   "en": "Cars & Urban Mobility"
+  },
+  "Hotéis e reservas": {
+   "icon": "🛏️",
+   "en": "Hotels & Booking"
+  },
+  "Redes hoteleiras": {
+   "icon": "🏢",
+   "en": "Hotel Chains"
+  },
+  "Trocas, voluntariado e camping": {
+   "icon": "⛺",
+   "en": "Exchanges, Volunteering & Camping"
+  },
+  "Passeios e ingressos": {
+   "icon": "🎫",
+   "en": "Tours & Tickets"
+  },
+  "Gastronomia": {
+   "icon": "🍜",
+   "en": "Food"
+  },
+  "Natureza e trilhas": {
+   "icon": "🥾",
+   "en": "Nature & Hiking"
+  },
+  "Patrimônios e cultura": {
+   "icon": "🏛️",
+   "en": "Heritage & Culture"
+  },
+  "Fóruns e comunidades": {
+   "icon": "💬",
+   "en": "Forums & Communities"
+  },
+  "Diários e mapas de viagem": {
+   "icon": "📍",
+   "en": "Travel Journals & Maps"
+  },
+  "Blogs internacionais": {
+   "icon": "🌍",
+   "en": "International Blogs"
+  },
+  "Blogs brasileiros": {
+   "icon": "🇧🇷",
+   "en": "Brazilian Blogs"
+  },
+  "Criadores no Instagram": {
+   "icon": "📸",
+   "en": "Instagram Creators"
+  },
+  "Canais no YouTube": {
+   "icon": "▶️",
+   "en": "YouTube Channels"
+  },
+  "Rankings e turismo mundial": {
+   "icon": "🏆",
+   "en": "Rankings & World Tourism"
+  },
+  "Américas": {
+   "icon": "🌎",
+   "en": "Americas"
+  },
+  "Europa": {
+   "icon": "🇪🇺",
+   "en": "Europe"
+  },
+  "Ásia e Oceania": {
+   "icon": "🌏",
+   "en": "Asia & Oceania"
+  },
+  "África e Oriente Médio": {
+   "icon": "🌍",
+   "en": "Africa & Middle East"
+  },
+  "Saúde do viajante": {
+   "icon": "🩺",
+   "en": "Traveler's Health"
+  },
+  "Alertas e segurança": {
+   "icon": "⚠️",
+   "en": "Alerts & Safety"
+  },
+  "Vistos e passaporte": {
+   "icon": "🛂",
+   "en": "Visas & Passports"
+  },
+  "Seguro viagem": {
+   "icon": "☂️",
+   "en": "Travel Insurance"
+  },
+  "Mapas e tradução": {
+   "icon": "🗺️",
+   "en": "Maps & Translation"
+  },
+  "Internet e dinheiro": {
+   "icon": "📶",
+   "en": "Internet & Money"
+  },
+  "Tomadas, fusos e conversões": {
+   "icon": "🔌",
+   "en": "Plugs, Time Zones & Conversions"
+  },
+  "Malas e equipamentos": {
+   "icon": "🎒",
+   "en": "Luggage & Gear"
+  },
+  "Livros de viagem": {
+   "icon": "📖",
+   "en": "Travel Books"
+  },
+  "Viajantes e exploradores": {
+   "icon": "🧭",
+   "en": "Travelers & Explorers"
+  }
+ },
+ "categoryOrder": [
+  "Conceitos fundamentais",
+  "Planejamento e inspiração",
+  "Passagens e transporte",
+  "Hospedagem",
+  "Experiências e atrações",
+  "Comunidades e redes sociais",
+  "Blogs e criadores",
+  "Destinos",
+  "Saúde, segurança e documentos",
+  "Ferramentas do viajante",
+  "Livros e pessoas"
+ ],
+ "people": [
+  "Viajantes e exploradores",
+  "Criadores no Instagram"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Viagem", "en": "The Travel Library"}, "tagline": {"en": "Searchable catalog about travel: planning, flights, lodging, destinations, apps and more", "pt": "Catálogo pesquisável sobre viagem: planejamento, passagens, hospedagem, destinos, apps e mais"}, "description": {"en": "Searchable catalog about travel: planning, flights, lodging, destinations, apps and more", "pt": "Catálogo pesquisável para quem quer viajar: conceitos, guias e wikis, passagens e milhas, hospedagem, passeios, comunidades e blogs, principais destinos, saúde, segurança, vistos e ferramentas do viajante."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Conceitos fundamentais",
@@ -4043,9 +4306,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

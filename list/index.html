@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Listas — Catálogo pesquisável de listas, rankings, estatísticas e curadoria</title>
 <meta content="Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação." name="description"/>
 <link href="https://biblioverse.org/list/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Listas" property="og:title"/>
+<meta content="Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação." property="og:description"/>
+<meta content="https://biblioverse.org/list/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/list/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="list" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">343</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Listas</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,310 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Conceitos fundamentais": {
+   "icon": "🧩",
+   "en": "Core Concepts"
+  },
+  "Sites de listas": {
+   "icon": "📝",
+   "en": "List Websites"
+  },
+  "Ferramentas de listas e votação": {
+   "icon": "🛠️",
+   "en": "List & Voting Tools"
+  },
+  "Cinema, TV e anime": {
+   "icon": "🎬",
+   "en": "Film, TV & Anime"
+  },
+  "Música": {
+   "icon": "🎵",
+   "en": "Music"
+  },
+  "Livros e literatura": {
+   "icon": "📚",
+   "en": "Books & Literature"
+  },
+  "Games e jogos": {
+   "icon": "🎮",
+   "en": "Games"
+  },
+  "Pessoas e celebridades": {
+   "icon": "🌟",
+   "en": "People & Celebrities"
+  },
+  "Arte, design e gastronomia": {
+   "icon": "🎨",
+   "en": "Art, Design & Food"
+  },
+  "Consumo, produtos e marcas": {
+   "icon": "🛍️",
+   "en": "Consumer Goods & Brands"
+  },
+  "Negócios, trabalho e educação": {
+   "icon": "💼",
+   "en": "Business, Work & Education"
+  },
+  "Países e índices globais": {
+   "icon": "🌍",
+   "en": "Countries & Global Indices"
+  },
+  "Estatísticas e dados": {
+   "icon": "📊",
+   "en": "Statistics & Data"
+  },
+  "Pesquisas de opinião": {
+   "icon": "🗳️",
+   "en": "Opinion Polls"
+  },
+  "Internet e redes sociais": {
+   "icon": "🌐",
+   "en": "Internet & Social Media"
+  },
+  "Natureza e fauna": {
+   "icon": "🐾",
+   "en": "Nature & Wildlife"
+  },
+  "Esportes": {
+   "icon": "🏆",
+   "en": "Sports"
+  },
+  "Recordes, prêmios e patrimônios": {
+   "icon": "🥇",
+   "en": "Records, Awards & Heritage"
+  },
+  "Leituras": {
+   "icon": "📖",
+   "en": "Reading"
+  }
+ },
+ "subcategories": {
+  "Listas e organização": {
+   "icon": "📋",
+   "en": "Lists & Organization"
+  },
+  "Referência e conhecimento": {
+   "icon": "📚",
+   "en": "Reference & Knowledge"
+  },
+  "Votação e escolha social": {
+   "icon": "🗳️",
+   "en": "Voting & Social Choice"
+  },
+  "Pesquisa e medição": {
+   "icon": "🔎",
+   "en": "Research & Measurement"
+  },
+  "Algoritmos de ranqueamento": {
+   "icon": "🧮",
+   "en": "Ranking Algorithms"
+  },
+  "Internacionais": {
+   "icon": "🌍",
+   "en": "International"
+  },
+  "Brasileiros": {
+   "icon": "🇧🇷",
+   "en": "Brazilian"
+  },
+  "Listas da Wikipédia": {
+   "icon": "📖",
+   "en": "Wikipedia Lists"
+  },
+  "Listas pessoais e tier lists": {
+   "icon": "✍️",
+   "en": "Personal Lists & Tier Lists"
+  },
+  "Enquetes e votações": {
+   "icon": "📊",
+   "en": "Polls & Voting"
+  },
+  "Curadoria e coleções": {
+   "icon": "🗂️",
+   "en": "Curation & Collections"
+  },
+  "Cinema e TV": {
+   "icon": "🎞️",
+   "en": "Film & TV"
+  },
+  "Anime e mangá": {
+   "icon": "🍥",
+   "en": "Anime & Manga"
+  },
+  "Paradas e charts": {
+   "icon": "📈",
+   "en": "Charts"
+  },
+  "Crítica e listas de álbuns": {
+   "icon": "💿",
+   "en": "Criticism & Album Lists"
+  },
+  "Brasil": {
+   "icon": "🇧🇷",
+   "en": "Brazil"
+  },
+  "Listas de livros": {
+   "icon": "📖",
+   "en": "Book Lists"
+  },
+  "Mais vendidos": {
+   "icon": "🏷️",
+   "en": "Bestsellers"
+  },
+  "Videogames": {
+   "icon": "🕹️",
+   "en": "Video Games"
+  },
+  "Jogos de tabuleiro e xadrez": {
+   "icon": "♟️",
+   "en": "Board Games & Chess"
+  },
+  "Rankings de pessoas": {
+   "icon": "🏅",
+   "en": "People Rankings"
+  },
+  "Arte, design e criatividade": {
+   "icon": "🖌️",
+   "en": "Art, Design & Creativity"
+  },
+  "Gastronomia e viagem": {
+   "icon": "🍽️",
+   "en": "Food & Travel"
+  },
+  "Avaliações de produtos": {
+   "icon": "⭐",
+   "en": "Product Reviews"
+  },
+  "Marcas": {
+   "icon": "™️",
+   "en": "Brands"
+  },
+  "Empresas e fortunas": {
+   "icon": "🏢",
+   "en": "Companies & Fortunes"
+  },
+  "Lugares para trabalhar": {
+   "icon": "🧑‍💼",
+   "en": "Best Workplaces"
+  },
+  "Universidades e educação": {
+   "icon": "🎓",
+   "en": "Universities & Education"
+  },
+  "Desenvolvimento e bem-estar": {
+   "icon": "📈",
+   "en": "Development & Well-being"
+  },
+  "Poder e influência": {
+   "icon": "💪",
+   "en": "Power & Influence"
+  },
+  "Democracia, liberdade e paz": {
+   "icon": "🕊️",
+   "en": "Democracy, Freedom & Peace"
+  },
+  "Organismos internacionais": {
+   "icon": "🏛️",
+   "en": "International Organizations"
+  },
+  "Institutos nacionais": {
+   "icon": "🏢",
+   "en": "National Institutes"
+  },
+  "Agregadores e visualização": {
+   "icon": "📉",
+   "en": "Aggregators & Visualization"
+  },
+  "Institutos de pesquisa": {
+   "icon": "📋",
+   "en": "Polling Institutes"
+  },
+  "Barômetros e surveys internacionais": {
+   "icon": "🌐",
+   "en": "International Barometers & Surveys"
+  },
+  "Criadores e influenciadores": {
+   "icon": "🤳",
+   "en": "Creators & Influencers"
+  },
+  "Sites, apps e tendências": {
+   "icon": "🔥",
+   "en": "Websites, Apps & Trends"
+  },
+  "Bases de dados da Feedspot": {
+   "icon": "🗃️",
+   "en": "Feedspot Databases"
+  },
+  "Tecnologia e IA": {
+   "icon": "🤖",
+   "en": "Tech & AI"
+  },
+  "Fauna e bem-estar animal": {
+   "icon": "🐄",
+   "en": "Wildlife & Animal Welfare"
+  },
+  "Meio ambiente e clima": {
+   "icon": "🌱",
+   "en": "Environment & Climate"
+  },
+  "Rankings esportivos": {
+   "icon": "🥇",
+   "en": "Sports Rankings"
+  },
+  "Estatísticas e histórico": {
+   "icon": "📜",
+   "en": "Stats & History"
+  },
+  "Recordes": {
+   "icon": "📏",
+   "en": "Records"
+  },
+  "Prêmios": {
+   "icon": "🏆",
+   "en": "Awards"
+  },
+  "Patrimônios e maravilhas": {
+   "icon": "🏛️",
+   "en": "Heritage & Wonders"
+  },
+  "Livros sobre listas e curadoria": {
+   "icon": "📚",
+   "en": "Books on Lists & Curation"
+  },
+  "Livros sobre votação e escolha": {
+   "icon": "🗳️",
+   "en": "Books on Voting & Choice"
+  }
+ },
+ "categoryOrder": [
+  "Conceitos fundamentais",
+  "Sites de listas",
+  "Ferramentas de listas e votação",
+  "Cinema, TV e anime",
+  "Música",
+  "Livros e literatura",
+  "Games e jogos",
+  "Pessoas e celebridades",
+  "Arte, design e gastronomia",
+  "Consumo, produtos e marcas",
+  "Negócios, trabalho e educação",
+  "Países e índices globais",
+  "Estatísticas e dados",
+  "Pesquisas de opinião",
+  "Internet e redes sociais",
+  "Natureza e fauna",
+  "Esportes",
+  "Recordes, prêmios e patrimônios",
+  "Leituras"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Listas", "en": "The List Library"}, "tagline": {"en": "Searchable catalog of lists, rankings, statistics and curation", "pt": "Catálogo pesquisável de listas, rankings, estatísticas e curadoria"}, "description": {"en": "Searchable catalog of lists, rankings, statistics and curation", "pt": "Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Conceitos fundamentais",
@@ -3513,9 +3820,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

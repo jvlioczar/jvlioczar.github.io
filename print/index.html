@@ -6,10 +6,17 @@
 <title>BiblioVerse — A Biblioteca de Mídia Impressa — Catálogo pesquisável de mídia impressa: revistas, jornais, editoras, editoração, designers e mais</title>
 <meta content="Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história." name="description"/>
 <link href="https://biblioverse.org/print/" rel="canonical"/>
+<meta content="BiblioVerse" property="og:site_name"/>
+<meta content="BiblioVerse — A Biblioteca de Mídia Impressa" property="og:title"/>
+<meta content="Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história." property="og:description"/>
+<meta content="https://biblioverse.org/print/" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="https://biblioverse.org/print/images/icon_512.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
 <meta content="#0e1117" name="theme-color"/>
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
-<!-- App icons -->
 <link href="images/icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="images/icon_192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="images/icon_512.png" rel="icon" sizes="512x512" type="image/png"/>
@@ -27,7 +34,6 @@
 <!-- seo:end -->
 </head>
 <body>
-<!-- BiblioVerse Superbar -->
 <nav id="bvbar" class="bvbar" data-current="print" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
@@ -54,18 +60,16 @@
 </div>
 </header><div class="container">
 <div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
+<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
 <div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
-<span class="i18n-total">Total</span>: 
-      <span id="count">0</span>
-<span class="i18n-items">itens</span>
+<span class="i18n-total">Total</span>: <span id="count">915</span> <span class="i18n-items">itens</span>
 <span class="sep">|</span>
-<span class="i18n-lastupdate">Última atualização: Outubro/2026</span>
+<span class="i18n-lastupdate">Última atualização: Novembro/2026</span>
 </div>
 <p class="footer-lead">
-<span class="i18n-footer-lead-pre">O projeto</span>
 <strong class="proj-name i18n-project-name">A Biblioteca de Mídia Impressa</strong>
 <span class="i18n-footer-lead-post">reúne itens selecionados e revisados por curadores humanos.</span>
 </p>
@@ -80,7 +84,350 @@
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
 </div>
 </footer>
-</div><script id="preloaded-data" type="application/json">
+</div>
+<script id="library-config" type="application/json">
+{
+ "categories": {
+  "Conceitos fundamentais": {
+   "icon": "🧩",
+   "en": "Core Concepts"
+  },
+  "Tipos de impressos": {
+   "icon": "🗞️",
+   "en": "Print Formats"
+  },
+  "Formatos de arquivo": {
+   "icon": "💾",
+   "en": "File Formats"
+  },
+  "Softwares de editoração": {
+   "icon": "💻",
+   "en": "Publishing Software"
+  },
+  "Produção gráfica": {
+   "icon": "🏭",
+   "en": "Print Production"
+  },
+  "Editoras": {
+   "icon": "🏢",
+   "en": "Publishers"
+  },
+  "Revistas por tema": {
+   "icon": "📖",
+   "en": "Magazines by Topic"
+  },
+  "Jornais": {
+   "icon": "📰",
+   "en": "Newspapers"
+  },
+  "Pessoas": {
+   "icon": "👤",
+   "en": "People"
+  },
+  "Instituições e eventos": {
+   "icon": "🏛️",
+   "en": "Institutions & Events"
+  },
+  "História da mídia impressa": {
+   "icon": "📜",
+   "en": "History of Print Media"
+  },
+  "Aprendizado e referências": {
+   "icon": "🎓",
+   "en": "Learning & References"
+  }
+ },
+ "subcategories": {
+  "Layout e página": {
+   "icon": "📐",
+   "en": "Layout & Page"
+  },
+  "Texto e tipografia": {
+   "icon": "🔤",
+   "en": "Text & Typography"
+  },
+  "Elementos editoriais": {
+   "icon": "📰",
+   "en": "Editorial Elements"
+  },
+  "Cor e imagem": {
+   "icon": "🎨",
+   "en": "Color & Image"
+  },
+  "Papel e acabamento": {
+   "icon": "📄",
+   "en": "Paper & Finishing"
+  },
+  "Impressão e produção": {
+   "icon": "🖨️",
+   "en": "Printing & Production"
+  },
+  "Periódicos": {
+   "icon": "📅",
+   "en": "Periodicals"
+  },
+  "Livros": {
+   "icon": "📚",
+   "en": "Books"
+  },
+  "Peças promocionais": {
+   "icon": "📣",
+   "en": "Promotional Pieces"
+  },
+  "Publicados": {
+   "icon": "📤",
+   "en": "Published"
+  },
+  "Editáveis": {
+   "icon": "✏️",
+   "en": "Editable"
+  },
+  "Diagramação": {
+   "icon": "📐",
+   "en": "Page Layout"
+  },
+  "Composição tipográfica por código": {
+   "icon": "⌨️",
+   "en": "Code-Based Typesetting"
+  },
+  "Livros digitais": {
+   "icon": "📱",
+   "en": "E-books"
+  },
+  "Publicação digital e fluxo editorial": {
+   "icon": "🔄",
+   "en": "Digital Publishing & Workflow"
+  },
+  "Autopublicação e impressão sob demanda": {
+   "icon": "🖨️",
+   "en": "Self-Publishing & Print on Demand"
+  },
+  "Gráficas online": {
+   "icon": "🛒",
+   "en": "Online Printers"
+  },
+  "Cor e papel": {
+   "icon": "🎨",
+   "en": "Color & Paper"
+  },
+  "Fontes": {
+   "icon": "🔠",
+   "en": "Fonts"
+  },
+  "Gigantes mundiais de livros": {
+   "icon": "🌍",
+   "en": "Global Book Giants"
+  },
+  "Educação e ciência": {
+   "icon": "🎓",
+   "en": "Education & Science"
+  },
+  "Grupos de revistas e jornais": {
+   "icon": "📰",
+   "en": "Magazine & Newspaper Groups"
+  },
+  "Gigantes da Europa": {
+   "icon": "🇪🇺",
+   "en": "European Giants"
+  },
+  "Gigantes da América Latina e Espanha": {
+   "icon": "🌎",
+   "en": "Latin American & Spanish Giants"
+  },
+  "Gigantes da Ásia": {
+   "icon": "🌏",
+   "en": "Asian Giants"
+  },
+  "Editoras literárias de prestígio": {
+   "icon": "🖋️",
+   "en": "Prestigious Literary Publishers"
+  },
+  "Quadrinhos": {
+   "icon": "💥",
+   "en": "Comics"
+  },
+  "Grandes editoras do Brasil": {
+   "icon": "🇧🇷",
+   "en": "Major Brazilian Publishers"
+  },
+  "Editoras com os melhores designs": {
+   "icon": "🏆",
+   "en": "Publishers with the Best Design"
+  },
+  "Moda": {
+   "icon": "👗",
+   "en": "Fashion"
+  },
+  "Design": {
+   "icon": "🎨",
+   "en": "Design"
+  },
+  "Ciência": {
+   "icon": "🔬",
+   "en": "Science"
+  },
+  "Culinária": {
+   "icon": "🍳",
+   "en": "Food & Cooking"
+  },
+  "Arquitetura e decoração": {
+   "icon": "🏛️",
+   "en": "Architecture & Interiors"
+  },
+  "Estilo de vida": {
+   "icon": "🌿",
+   "en": "Lifestyle"
+  },
+  "Esportes": {
+   "icon": "⚽",
+   "en": "Sports"
+  },
+  "Infantis": {
+   "icon": "🧸",
+   "en": "Children's"
+  },
+  "Passatempos": {
+   "icon": "🧩",
+   "en": "Puzzles & Pastimes"
+  },
+  "Notícias e atualidades": {
+   "icon": "🗞️",
+   "en": "News & Current Affairs"
+  },
+  "Negócios": {
+   "icon": "💼",
+   "en": "Business"
+  },
+  "Cultura, música e cinema": {
+   "icon": "🎬",
+   "en": "Culture, Music & Film"
+  },
+  "Games e tecnologia": {
+   "icon": "🎮",
+   "en": "Games & Tech"
+  },
+  "Automóveis": {
+   "icon": "🚗",
+   "en": "Cars"
+  },
+  "Humor e sátira": {
+   "icon": "😂",
+   "en": "Humor & Satire"
+  },
+  "Independentes": {
+   "icon": "🧷",
+   "en": "Independent"
+  },
+  "Brasil": {
+   "icon": "🇧🇷",
+   "en": "Brazil"
+  },
+  "América do Norte": {
+   "icon": "🗽",
+   "en": "North America"
+  },
+  "Europa": {
+   "icon": "🇪🇺",
+   "en": "Europe"
+  },
+  "América Latina": {
+   "icon": "🌎",
+   "en": "Latin America"
+  },
+  "Ásia e Oceania": {
+   "icon": "🌏",
+   "en": "Asia & Oceania"
+  },
+  "Oriente Médio e África": {
+   "icon": "🌍",
+   "en": "Middle East & Africa"
+  },
+  "Esportivos": {
+   "icon": "🏟️",
+   "en": "Sports"
+  },
+  "Históricos e encerrados": {
+   "icon": "🕰️",
+   "en": "Historic & Defunct"
+  },
+  "Pioneiros da impressão": {
+   "icon": "🕰️",
+   "en": "Printing Pioneers"
+  },
+  "Editores e magnatas da imprensa": {
+   "icon": "🎩",
+   "en": "Editors & Press Barons"
+  },
+  "Designers editoriais": {
+   "icon": "✒️",
+   "en": "Editorial Designers"
+  },
+  "Associações": {
+   "icon": "🤝",
+   "en": "Associations"
+  },
+  "Prêmios": {
+   "icon": "🏅",
+   "en": "Awards"
+  },
+  "Feiras e festivais": {
+   "icon": "🎪",
+   "en": "Fairs & Festivals"
+  },
+  "Museus e bibliotecas": {
+   "icon": "🏛️",
+   "en": "Museums & Libraries"
+  },
+  "Origens da impressão": {
+   "icon": "🪵",
+   "en": "Origins of Printing"
+  },
+  "Imprensa e jornalismo": {
+   "icon": "🗞️",
+   "en": "Press & Journalism"
+  },
+  "Era digital": {
+   "icon": "💡",
+   "en": "Digital Era"
+  },
+  "Livros essenciais": {
+   "icon": "📚",
+   "en": "Essential Books"
+  },
+  "Blogs e inspiração": {
+   "icon": "💡",
+   "en": "Blogs & Inspiration"
+  },
+  "Bancas digitais": {
+   "icon": "📲",
+   "en": "Digital Newsstands"
+  },
+  "Acervos e hemerotecas": {
+   "icon": "🗄️",
+   "en": "Archives"
+  }
+ },
+ "categoryOrder": [
+  "Conceitos fundamentais",
+  "Tipos de impressos",
+  "Formatos de arquivo",
+  "Softwares de editoração",
+  "Produção gráfica",
+  "Editoras",
+  "Revistas por tema",
+  "Jornais",
+  "Pessoas",
+  "Instituições e eventos",
+  "História da mídia impressa",
+  "Aprendizado e referências"
+ ],
+ "people": [
+  "Pessoas"
+ ]
+}
+</script>
+<script id="library-page" type="application/json">{"name": {"pt": "A Biblioteca de Mídia Impressa", "en": "The Print Media Library"}, "tagline": {"en": "Searchable catalog of print media: magazines, newspapers, publishers, publishing software, designers and more", "pt": "Catálogo pesquisável de mídia impressa: revistas, jornais, editoras, editoração, designers e mais"}, "description": {"en": "Searchable catalog of print media: magazines, newspapers, publishers, publishing software, designers and more", "pt": "Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história."}, "updated": "2026-11"}</script>
+<script id="preloaded-data" type="application/json">
 [
   {
     "category": "Conceitos fundamentais",
@@ -9233,9 +9580,9 @@
     "ended": false
   }
 ]
-</script><script>window.DEFAULT_CATEGORY="__ALL__";</script><script defer="" src="script.js"></script></div>
-<!-- PWA Install Button -->
-<button class="pwa-install" hidden="" id="btnInstall">Instalar app</button>
+</script>
+<script defer src="/assets/library.js"></script>
+</div>
 <script defer="defer" src="/sw-register.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "34663afb7d4a4f139902be577854d0fd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

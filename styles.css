@@ -1,5 +1,5 @@
 /* BiblioVerse — hub principal
-   Visual mínimo, no mesmo estilo do painel da superbar (superbar.js):
+   Visual mínimo, no mesmo estilo do painel das superbars (_tools/superbar/core.js):
    fundo liso, cartões suaves sem sombra, borda que acende no hover. */
 :root{
   --bg:#0f131b;
@@ -203,7 +203,6 @@ a{color:inherit}
   .hero-grid{grid-template-columns:1fr;padding-top:22px}
   .hero-art{display:none}
   .top-brand{display:block}
-  .top-eyebrow{display:none}
   .hero-eyebrow{display:inline-flex;margin-bottom:16px}
 }
 @media (max-width:600px){
@@ -281,18 +280,6 @@ a{color:inherit}
 .btn:hover,.btn:focus-visible{border-color:var(--accent1);outline:none}
 #shareBtn{background:linear-gradient(90deg,var(--accent1),var(--accent2));border-color:transparent;color:#fff}
 #shareBtn:hover{filter:brightness(1.06)}
-
-/* ===== Voltar ao topo ===== */
-#toTopBtn{
-  position:fixed;right:16px;bottom:16px;width:42px;height:42px;z-index:50;
-  border-radius:12px;border:1px solid var(--border);background:var(--soft);color:var(--text);
-  display:grid;place-items:center;cursor:pointer;
-  opacity:0;pointer-events:none;transform:translateY(8px);
-  transition:opacity .18s ease,transform .18s ease,border-color .15s ease;
-}
-#toTopBtn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
-#toTopBtn:hover{border-color:var(--accent1)}
-#toTopBtn svg path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* ===== Sobre (painel aberto pelo botão "Sobre"), com a identidade do hero e dos cartões ===== */
 .about-modal{
@@ -410,6 +397,4 @@ html::-webkit-scrollbar-thumb{
   .about-sheet{scrollbar-width:thin;scrollbar-color:var(--accent2) transparent}
 }
 
-/* A11y */
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
