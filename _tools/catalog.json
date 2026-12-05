@@ -1150,6 +1150,28 @@
       "logo": "images/projects/brisbaneveganguide.svg"
     },
     {
+      "key": "brisbanised",
+      "group": "travel",
+      "icon": "🌉",
+      "url": {
+        "pt": "https://brisbanised.com/pt/",
+        "en": "https://brisbanised.com"
+      },
+      "name": {
+        "pt": "Brisbanised",
+        "en": "Brisbanised"
+      },
+      "summary": {
+        "pt": "A enciclopédia e guia da Grande Brisbane: história, lugares, eventos, bairros e como viver na cidade.",
+        "en": "The encyclopedia and guide to Greater Brisbane: history, places, events, suburbs and how to live in the city."
+      },
+      "logo": "images/projects/brisbanised.svg",
+      "llms": true,
+      "aliases": [
+        "brisbane"
+      ]
+    },
+    {
       "key": "brissyopshops",
       "group": "travel",
       "icon": "🛍️",
