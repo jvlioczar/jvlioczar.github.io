@@ -46,6 +46,7 @@ def read(path):
 
 
 def write(path, text):
+    text = text.replace('\r\n', '\n')  # git checks out CRLF on Windows; generated parts must not mix with it
     if os.path.exists(path) and read(path) == text:
         return
     with open(path, 'w', encoding='utf-8', newline='') as f:
@@ -399,7 +400,7 @@ def stamp_service_worker():
     shell = json.loads(re.search(r'const SHELL = (\[.*?\]);', sw, re.S).group(1).replace("'", '"'))
     digest = hashlib.sha1()
     for path in shell:
-        digest.update(read('index.html' if path == '/' else path.lstrip('/')).encode('utf-8'))
+        digest.update(read('index.html' if path == '/' else path.lstrip('/')).replace('\r\n', '\n').encode('utf-8'))
     write('service-worker.js', re.sub(r"const VERSION = '[^']*';", f"const VERSION = 'bv-{digest.hexdigest()[:10]}';", sw))
 
 
