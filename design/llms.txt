@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.279 itens · atualizada em 2026-12-12.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.280 itens · atualizada em 2026-12-12.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -743,6 +743,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Are.na](https://www.are.na/)
 - [Looks Like Good Design](https://www.lookslikegooddesign.com/)
 - [Details](https://www.details.so/inspo)
+- [Site of Sites](https://www.siteofsites.co/)
 
 ### Design em geral
 
