@@ -59,6 +59,13 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Cultura Australiana](https://australianculture.biblioverse.org/llms.txt): Geografia, 65 mil anos de história, quem é o povo e o jeito australiano de viver.
 - [Cultura Brasileira](https://brazilianculture.biblioverse.org): Geografia, 13 mil anos de história, quem é o povo e o jeito brasileiro de viver.
 
+## Projetos especiais: Esportes
+
+- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.200 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
+- [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
+- [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
+- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
+
 ## Projetos especiais: Para iniciantes
 
 - [Ciência Para Iniciantes](https://cienciaparainiciantes.biblioverse.org/llms.txt): Guia de ciência em três níveis: método científico, evidência e como separar ciência de pseudociência.
@@ -70,12 +77,6 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
 - [Guia de Argumentação Pelos Animais](https://pelosanimais.biblioverse.org/llms.txt): Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.
 - [Questão de Ética](https://questaodeetica.biblioverse.org/llms.txt): Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.
-
-## Projetos especiais: Esportes
-
-- [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
-- [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
-- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
 
 ## Projetos especiais: Inteligência Artificial
 

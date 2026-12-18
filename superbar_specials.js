@@ -102,6 +102,7 @@
     {"key": "goats", "group": "sports", "icon": "🐐", "url": "https://goat.biblioverse.org", "name": {"pt": "GOATs", "en": "GOATs"}},
     {"key": "lfb", "group": "sports", "icon": "⚽", "url": "https://lendasdofutebolbrasileiro.biblioverse.org", "name": {"pt": "Lendas do Futebol Brasileiro (LFB)", "en": "Brazilian Football Legends (LFB)", "es": "Leyendas del fútbol brasileño (LFB)", "fr": "Légendes du football brésilien (LFB)", "de": "Brasilianische Fußballlegenden (LFB)", "it": "Leggende del calcio brasiliano (LFB)"}},
     {"key": "biggestclubs", "group": "sports", "icon": "🏆", "url": "https://biggestclubs.biblioverse.org", "name": {"pt": "Os Maiores Clubes do Futebol Mundial", "en": "The Biggest Clubs in World Football", "es": "Los clubes más grandes del fútbol mundial", "fr": "Les plus grands clubs du football mondial", "de": "Die größten Klubs im Weltfußball", "it": "I club più grandi del calcio mondiale"}},
+    {"key": "brasilnotopodomundo", "group": "sports", "icon": "🥇", "url": "https://brasilnotopodomundo.biblioverse.org", "name": {"pt": "Brasil no Topo do Mundo", "en": "Brazil on Top of the World", "es": "Brasil en la cima del mundo", "fr": "Le Brésil au sommet du monde", "de": "Brasilien an der Weltspitze", "it": "Il Brasile in cima al mondo"}},
     {"key": "lovetheory", "aliases": ["thelovetheory"], "group": "relationships", "icon": "💗", "url": {"pt": "https://lovetheory.biblioverse.org/pt/", "en": "https://lovetheory.biblioverse.org"}, "name": {"pt": "The Love Theory", "en": "The Love Theory"}}
   ];
 

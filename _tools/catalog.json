@@ -1240,6 +1240,26 @@
       "logo": "images/projects/biggestclubs.svg"
     },
     {
+      "key": "brasilnotopodomundo",
+      "group": "sports",
+      "icon": "🥇",
+      "url": "https://brasilnotopodomundo.biblioverse.org",
+      "name": {
+        "pt": "Brasil no Topo do Mundo",
+        "en": "Brazil on Top of the World",
+        "es": "Brasil en la cima del mundo",
+        "fr": "Le Brésil au sommet du monde",
+        "de": "Brasilien an der Weltspitze",
+        "it": "Il Brasile in cima al mondo"
+      },
+      "summary": {
+        "pt": "Mais de 1.200 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.",
+        "en": "More than 1,200 world titles won by Brazil, from World Cups to major awards, each with a source."
+      },
+      "logo": "images/projects/brasilnotopodomundo.svg",
+      "llms": true
+    },
+    {
       "key": "lovetheory",
       "group": "relationships",
       "icon": "💗",
