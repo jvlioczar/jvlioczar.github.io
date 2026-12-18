@@ -4476,7 +4476,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Dribbble](https://dribbble.com/)
 - [Footer Design](https://www.footer.design/)
 - [Godly](https://godly.website/)
-- [Good Eye For](https://goodeyefor.org/)
+- [Good Eye For](https://goodeyefor.org/) ★
 - [Hover States](https://www.hoverstat.es/)
 - [Huds+Guis](https://www.hudsandguis.com/)
 - [IMP Awards](http://www.impawards.com/) ★
