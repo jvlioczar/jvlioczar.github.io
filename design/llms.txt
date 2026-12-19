@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.282 itens · atualizada em 2026-12-18.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.283 itens · atualizada em 2026-12-18.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -692,6 +692,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mojomox Blog](https://mojomox.com/blog)
 - [The Dieline](https://thedieline.com/) ★
 - [Rebrand Gallery](https://www.rebrand.gallery/)
+- [Elias Studio Blog](https://www.elias.studio/blog) ★
 
 ### Inspiração
 
