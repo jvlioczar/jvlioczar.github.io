@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.284 itens · atualizada em 2026-12-19.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.285 itens · atualizada em 2026-12-19.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -694,6 +694,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Rebrand Gallery](https://www.rebrand.gallery/)
 - [Elias Studio Blog](https://www.elias.studio/blog) ★
 - [World Brand Design Society](https://worldbranddesign.com/)
+- [The Brand Identity](https://the-brandidentity.com/)
 
 ### Inspiração
 
