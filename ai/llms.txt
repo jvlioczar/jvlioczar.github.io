@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 716 itens · atualizada em 2026-12-18.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 718 itens · atualizada em 2026-12-18.
 Legenda: ★ destaque da curadoria.
 
 ## Agentes de IA
@@ -805,7 +805,7 @@ Legenda: ★ destaque da curadoria.
 - [Hailuo](https://hailuoai.video/)
 - [Haiper AI](https://haiper.ai/)
 - [Hera](https://hera.video/)
-- [Higgsfield](https://higgsfield.ai/)
+- [Higgsfield](https://higgsfield.ai/) ★
 - [Hunyuan Video](https://hunyuanvideoai.com/)
 - [Kaiber](https://kaiber.ai/)
 - [Kapwing](https://kapwing.com)
@@ -843,3 +843,5 @@ Legenda: ★ destaque da curadoria.
 - [Google Flow](https://flow.google.com/)
 - [Twelve Labs](https://www.twelvelabs.io/)
 - [Magi](https://sand.ai/) ★
+- [HappyWan](https://www.alibabacloud.com/en/campaign/happywan-ai-video-generation) ★
+- [Muse Video (Meta)](https://muse.ai/) ★
