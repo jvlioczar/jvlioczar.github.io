@@ -1187,6 +1187,32 @@
       "logo": "images/projects/brissyopshops.svg"
     },
     {
+      "key": "brasilvsaustralia",
+      "group": "travel",
+      "icon": "🆚",
+      "url": {
+        "pt": "https://brasilvsaustralia.biblioverse.org",
+        "en": "https://brasilvsaustralia.biblioverse.org/en/"
+      },
+      "name": {
+        "pt": "Brasil vs Austrália",
+        "en": "Brazil vs Australia",
+        "es": "Brasil vs Australia",
+        "fr": "Brésil vs Australie",
+        "de": "Brasilien vs Australien",
+        "it": "Brasile vs Australia"
+      },
+      "summary": {
+        "pt": "66 indicadores oficiais do Brasil e da Austrália comparados como uma partida de futebol, de salário e segurança a meio ambiente.",
+        "en": "66 official indicators for Brazil and Australia compared as a football match, from wages and safety to the environment."
+      },
+      "logo": "images/projects/brasilvsaustralia.svg",
+      "llms": true,
+      "aliases": [
+        "brazilvsaustralia"
+      ]
+    },
+    {
       "key": "goats",
       "group": "sports",
       "icon": "🐐",
