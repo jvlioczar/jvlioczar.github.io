@@ -62,6 +62,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 ## Projetos especiais: Esportes
 
 - [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.200 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
+- [FPS Hall of Fame](https://fpshalloffame.biblioverse.org/pt/): Títulos mundiais, MVPs, melhores do ano e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, com fonte para cada número.
 - [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
 - [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
 - [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.

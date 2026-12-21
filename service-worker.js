@@ -3,7 +3,7 @@
 const SHELL = ['/', '/styles.css', '/script.js', '/superbar_libraries.js', '/manifest.webmanifest',
                '/assets/library.css', '/assets/library.js', '/assets/libbar.js'];
 // Hash dos arquivos do shell, gerado por _tools/build.py: um valor novo troca o cache antigo
-const VERSION = 'bv-a61389a28f';
+const VERSION = 'bv-111cf86b0b';
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));

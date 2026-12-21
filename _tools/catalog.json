@@ -1260,6 +1260,24 @@
       "llms": true
     },
     {
+      "key": "fpshalloffame",
+      "group": "sports",
+      "icon": "🎯",
+      "url": {
+        "pt": "https://fpshalloffame.biblioverse.org/pt/",
+        "en": "https://fpshalloffame.biblioverse.org"
+      },
+      "name": {
+        "pt": "FPS Hall of Fame",
+        "en": "FPS Hall of Fame"
+      },
+      "summary": {
+        "pt": "Títulos mundiais, MVPs, melhores do ano e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, com fonte para cada número.",
+        "en": "World titles, MVPs, best of the year and teams in Counter-Strike, Valorant, Rainbow Six, Call of Duty and Overwatch, with a source for every number."
+      },
+      "logo": "images/projects/fpshalloffame.svg"
+    },
+    {
       "key": "lovetheory",
       "group": "relationships",
       "icon": "💗",
