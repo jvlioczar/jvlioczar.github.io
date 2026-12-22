@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 721 itens · atualizada em 2026-12-21.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 723 itens · atualizada em 2026-12-21.
 Legenda: ★ destaque da curadoria.
 
 ## Agentes de IA
@@ -674,6 +674,8 @@ Legenda: ★ destaque da curadoria.
 - [ThreeUI](https://threeui.com/)
 - [uberdesigner](https://uberdesigner.ai/)
 - [Profitize](https://profitize.com.br/)
+- [Lapa MCP](https://www.lapa.ninja/mcp/)
+- [One Page Love MCP](https://onepagelove.com/mcp)
 
 ## Prompting para IA
 
