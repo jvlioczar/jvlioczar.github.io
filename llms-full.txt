@@ -6,36 +6,36 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.813 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.778 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (723 itens)
-- [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.013 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (717 itens)
+- [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.012 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
 
 ## Bibliotecas: Criatividade
 
 - [Biblioteca de Arte](https://biblioverse.org/art/llms.txt): Conceitos, técnicas, movimentos, artistas e museus. (395 itens)
-- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.289 itens)
+- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.274 itens)
 - [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.065 itens)
 - [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (915 itens)
 
 ## Bibliotecas: Cultura e lazer
 
 - [Biblioteca de eSports](https://biblioverse.org/esports/llms.txt): Jogos competitivos, campeonatos, equipes, lendas e transmissões. (341 itens)
-- [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (730 itens)
+- [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (729 itens)
 - [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
-- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.072 itens)
+- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.069 itens)
 - [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (295 itens)
-- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (712 itens)
+- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (706 itens)
 
 ## Bibliotecas: Conhecimento
 
 - [Biblioteca de Dados](https://biblioverse.org/data/llms.txt): Fontes de dados, visualização e análise. (797 itens)
 - [Biblioteca de História](https://biblioverse.org/history/llms.txt): Períodos, civilizações, fontes e referências para estudar história. (779 itens)
-- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (270 itens)
+- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (263 itens)
 
 ## Bibliotecas: Pensamento Livre
 
@@ -45,8 +45,8 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Bibliotecas: Vida prática
 
-- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (334 itens)
-- [Biblioteca de Emprego](https://biblioverse.org/job/llms.txt): Sites de vagas, currículo e carreira. (320 itens)
+- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (339 itens)
+- [Biblioteca de Emprego](https://biblioverse.org/job/llms.txt): Sites de vagas, currículo e carreira. (319 itens)
 - [Biblioteca de Organização](https://biblioverse.org/management/llms.txt): Apps e métodos de produtividade e gestão. (282 itens)
 - [Biblioteca de Viagem](https://biblioverse.org/travel/llms.txt): Ferramentas para planejar viagens e intercâmbio. (396 itens)
 
@@ -62,11 +62,11 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Esportes
 
-- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.200 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
+- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.700 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
 - [FPS Hall of Fame](https://fpshalloffame.biblioverse.org/pt/): Títulos mundiais, MVPs, melhores do ano e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, com fonte para cada número.
 - [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
 - [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
-- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
+- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 394 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
 
 ## Projetos especiais: Para iniciantes
 
@@ -87,7 +87,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Música
 
-- [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.700 artistas, instrumentistas, músicas, discos, prêmios e realities.
+- [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +2.500 artistas, instrumentistas, músicas, discos, prêmios e realities.
 - [Tipos de Rock](https://typesofrock.biblioverse.org): 97 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
 
 ## Projetos especiais: Direitos humanos
@@ -108,8 +108,8 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 723 itens · atualizada em 2026-12-22.
-Legenda: ★ destaque da curadoria.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 717 itens · atualizada em 2026-12-22.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
 
@@ -169,7 +169,7 @@ Legenda: ★ destaque da curadoria.
 - [SlidesAI](https://slidesai.io/)
 - [Slidesgo](https://slidesgo.com/)
 - [Supademo](https://supademo.com/)
-- [Tome](https://tome.app/)
+- [Tome](https://web.archive.org/web/2024/https://tome.app/) 🪦
 - [Wonderslide](https://wonderslide.com/)
 - [Pitch](https://pitch.com/)
 
@@ -188,8 +188,8 @@ Legenda: ★ destaque da curadoria.
 - [Moises](https://moises.ai/) ★
 - [Musicfy](https://musicfy.lol/)
 - [MusicGen](https://labs.envato.com/music-gen)
-- [MusicLM](https://aitestkitchen.withgoogle.com/experiments/musiclm)
-- [Sonauto](https://sonauto.ai/)
+- [Google Flow Music](https://www.flowmusic.app/)
+- [Treblo (ex-Sonauto)](https://treblo.com/)
 - [Stable Audio](https://stability.ai/stable-audio)
 - [Suno](https://suno.com/) ★
 - [Udio](https://udio.com/) ★
@@ -235,14 +235,13 @@ Legenda: ★ destaque da curadoria.
 - [Hugging Face Models](https://huggingface.co/models?sort=likes)
 - [Kaggle Game Arena](https://kaggle.com/game-arena)
 - [LMArena](https://lmarena.ai/leaderboard) ★
-- [Papers with Code](https://paperswithcode.com)
+- [Papers with Code](https://web.archive.org/web/2025/https://paperswithcode.com/) 🪦
 - [Stanford HELM](https://crfm.stanford.edu/helm)
 - [SWE-bench](https://www.swebench.com/) ★
 
 ## Chat com IA
 
 - [OpenRouter](https://openrouter.ai/rankings)
-- [Bing Chat](https://bing.com/new)
 - [Character](https://character.ai/)
 - [ChatGPT](https://chatgpt.com/) ★
 - [Clarice](https://clarice.ai/)
@@ -250,15 +249,15 @@ Legenda: ★ destaque da curadoria.
 - [Cohere](https://dashboard.cohere.com/playground)
 - [Copilot](https://copilot.microsoft.com/) ★
 - [DeepSeek](https://deepseek.com/) ★
-- [Gemini (Bard)](https://gemini.google.com/) ★
+- [Gemini](https://gemini.google.com/) ★
 - [Granite](https://ibm.com/granite/playground/)
 - [Grok](https://grok.com/) ★
 - [Jamba](https://studio.ai21.com/)
 - [Kimi](https://kimi.com/)
-- [Le Chat](https://chat.mistral.ai/chat)
+- [Vibe (ex-Le Chat)](https://chat.mistral.ai/chat)
 - [Maritaca](https://chat.maritaca.ai/)
 - [Meta AI](https://meta.ai/) ★
-- [Nemotron](https://nemotron.one/chat/)
+- [Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/)
 - [Nova](https://nova.amazon.com/)
 - [Perplexity](https://perplexity.ai/) ★
 - [Pi](https://pi.ai/)
@@ -324,7 +323,7 @@ Legenda: ★ destaque da curadoria.
 - [Figma](https://figma.com) ★
 - [Flair.ai](https://flair.ai/)
 - [Flora](https://florafauna.ai/)
-- [Freepik](https://freepik.com/)
+- [Magnific (ex-Freepik)](https://www.magnific.com/)
 - [Ideogram](https://ideogram.ai/)
 - [Ilus AI](https://ilus.ai/)
 - [Image Farm](https://imagefarm.ai/)
@@ -388,8 +387,8 @@ Legenda: ★ destaque da curadoria.
 - [Khanmigo](https://khanmigo.ai/) ★
 - [MagicSchool](https://magicschool.ai/) ★
 - [Mini Course Generator](https://minicoursegenerator.com/)
-- [Quizlet Q-Chat](https://quizlet.com) ★
-- [ScribeHow](https://scribehow.com/)
+- [Quizlet Q-Chat](https://quizlet.com) ★ 🪦
+- [Scribe](https://scribe.com/)
 - [Vega](https://myvega.ai/)
 - [Wayground](https://wayground.com/)
 - [Edexia](https://www.edexia.ai/)
@@ -403,7 +402,7 @@ Legenda: ★ destaque da curadoria.
 - [Grammarly](https://grammarly.com/) ★
 - [Jetpack AI Assistant](https://jetpack.com/ai/)
 - [Microsoft Word Copilot](https://microsoft.com/en-us/microsoft-365)
-- [NotebookLM](https://notebooklm.google.com/) ★
+- [Gemini Notebook (ex-NotebookLM)](https://notebook.google.com/) ★
 - [Pinpoint](https://journaliststudio.google.com/pinpoint/)
 - [ProWritingAid](https://prowritingaid.com/)
 - [Quillbot](https://quillbot.com/) ★
@@ -417,7 +416,6 @@ Legenda: ★ destaque da curadoria.
 
 ## Fala com IA
 
-- [Ad Auris](https://adauris.ai/)
 - [Azure Speech Service](https://speech.microsoft.com/portal)
 - [Chatterbox](https://chatterboxai.net/)
 - [Descript](https://descript.com/) ★
@@ -427,16 +425,16 @@ Legenda: ★ destaque da curadoria.
 - [IBM Watson](https://ibm.com/br-pt/products/text-to-speech)
 - [Illuminate](https://illuminate.google.com/)
 - [Inworld TTS](https://inworld.ai/tts)
-- [Kokoro](https://kokorotts.net/)
-- [LMNT](https://lmnt.com/)
+- [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)
+- [LMNT](https://lmnt.com/) 🪦
 - [Luvvoice](https://luvvoice.com/)
 - [Murf](https://murf.ai/) ★
 - [Natural Readers](https://naturalreaders.com/)
 - [Octave](https://octavetts.com/)
-- [Play AI](https://play.ai/)
-- [PlayHT](https://play.ht/)
+- [Play AI](https://web.archive.org/web/2025/https://play.ai/) 🪦
+- [PlayHT](https://web.archive.org/web/2025/https://play.ht/) 🪦
 - [Polly](https://aws.amazon.com/polly/)
-- [Replica Studios](https://replicastudios.com)
+- [Replica Studios](https://web.archive.org/web/2024/https://replicastudios.com/) 🪦
 - [Resemble AI](https://resemble.ai)
 - [Speechify](https://speechify.com/) ★
 - [Speechma](https://speechma.com/)
@@ -504,8 +502,8 @@ Legenda: ★ destaque da curadoria.
 - [Asana](https://asana.com/)
 - [BeeDone](https://beedone.co/)
 - [ClickUp](https://clickup.com/) ★
-- [Clockwise](https://getclockwise.com/)
-- [Coda](https://coda.io/)
+- [Clockwise](https://getclockwise.com/) 🪦
+- [Superhuman Docs (ex-Coda)](https://coda.io/)
 - [Jira](https://atlassian.com/software/jira)
 - [Mapify](https://mapify.so/)
 - [monday.com](https://monday.com)
@@ -544,7 +542,7 @@ Legenda: ★ destaque da curadoria.
 - [Perplexity](https://perplexity.ai/)
 - [Scale AI](https://scale.com/)
 - [Stability AI](https://stability.ai)
-- [xAI](https://x.ai/)
+- [SpaceXSI (ex-xAI)](https://spacexsi.com/)
 - [Mistral AI](https://mistral.ai/)
 
 ## IA de uso geral
@@ -552,7 +550,7 @@ Legenda: ★ destaque da curadoria.
 - [ChatGPT](https://chatgpt.com/) ★
 - [Claude](https://claude.ai/) ★
 - [Fal](https://fal.ai/)
-- [Gemini (Bard)](https://gemini.google.com/) ★
+- [Gemini](https://gemini.google.com/) ★
 - [Genspark](https://genspark.ai/)
 - [Grok](https://grok.com/)
 - [Meta AI](https://meta.ai/)
@@ -565,14 +563,12 @@ Legenda: ★ destaque da curadoria.
 - [Duolingo](https://duolingo.com/) ★
 - [Elsa AI](https://elsaspeak.com)
 - [Falou](https://falou.com/)
-- [LangDay](https://langday.ai/)
 - [LanguaTalk](https://languatalk.com/)
 - [Lingvist](https://lingvist.com/)
 - [Memrise](https://memrise.com/)
 - [MosaLingua](https://mosalingua.com/)
 - [Praktika](https://praktika.ai/) ★
 - [Pronounce](https://getpronounce.com/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [Talkpal](https://talkpal.ai/)
 - [Univerbal](https://univerbal.app/)
 - [Speak](https://www.speak.com/) ★
@@ -585,13 +581,13 @@ Legenda: ★ destaque da curadoria.
 - [Evoto](https://evoto.ai/)
 - [Firefly](https://firefly.adobe.com/) ★
 - [Flux](https://playground.bfl.ai/) ★
-- [Gemini (Bard)](https://gemini.google.com/) ★
+- [Gemini](https://gemini.google.com/) ★
 - [Grok](https://grok.com/)
 - [Ideogram](https://ideogram.ai/) ★
 - [Illustroke](https://illustroke.com/)
 - [Janus Pro](https://janusai.pro/)
 - [Kling](https://kling.ai/)
-- [Kolors](https://kolors-ai.com/)
+- [Kolors](https://github.com/Kwai-Kolors/Kolors)
 - [Kora](https://kora.enhancor.ai/)
 - [Krea](https://krea.ai/)
 - [Leonardo AI](https://leonardo.ai/)
@@ -600,10 +596,9 @@ Legenda: ★ destaque da curadoria.
 - [Logo Diffusion](https://logodiffusion.com/)
 - [Luma Photon](https://lumalabs.ai/)
 - [Mage](https://mage.space/)
-- [Magnific AI](https://magnific.ai/)
+- [Magnific AI](https://www.magnific.com/)
 - [Midjourney](https://midjourney.com/) ★
-- [Mixboard](https://mixboard.google.com/)
-- [NVIDIA Canvas](https://nvidia.com/studio/canvas/)
+- [Mixboard](https://web.archive.org/web/2026/https://mixboard.google.com/) 🪦
 - [OpenArt](https://openart.ai/)
 - [Photoroom](https://photoroom.com/)
 - [Playground](https://playground.com/)
@@ -612,8 +607,8 @@ Legenda: ★ destaque da curadoria.
 - [Runware](https://runware.ai/)
 - [RunDiffusion](https://rundiffusion.com/)
 - [Scenario](https://scenario.com/)
-- [Seedream](https://seedream.pro/)
-- [Sora (ended)](https://sora.com/)
+- [Seedream](https://seed.bytedance.com/en/seedream4_0)
+- [Sora](https://sora.com/) 🪦
 - [Spline](https://spline.design/)
 - [Stable Diffusion](https://stability.ai/stable-image)
 - [Topaz Labs](https://topazlabs.com/)
@@ -635,7 +630,7 @@ Legenda: ★ destaque da curadoria.
 ## Marketing com IA
 
 - [AI Ad Generator](https://adcreative.ai/)
-- [AI Sugests](https://ai-suggests.com/)
+- [AI Suggests](https://ai-suggests.com/)
 - [Anyword](https://anyword.com/)
 - [Attentive](https://attentive.com/)
 - [Bagel](https://bagel.ai/)
@@ -662,7 +657,7 @@ Legenda: ★ destaque da curadoria.
 
 ## Navegador com IA
 
-- [Arc](https://arc.net/)
+- [Arc](https://arc.net/) 🪦
 - [Brave](https://brave.com/)
 - [Browserbase](https://browserbase.com/)
 - [Comet](https://perplexity.ai/comet/) ★
@@ -683,7 +678,7 @@ Legenda: ★ destaque da curadoria.
 - [Canva Magic Studio](https://canva.com/ai/) ★
 - [ClipDrop](https://clipdrop.co/)
 - [Fotor](https://fotor.com/)
-- [Freepik AI](https://freepik.com/ai/) ★
+- [Magnific AI (ex-Freepik AI)](https://www.magnific.com/ai/) ★
 - [Higgsfield](https://higgsfield.ai/)
 - [Krea AI](https://krea.ai/)
 - [Labs Google](https://labs.google/)
@@ -711,7 +706,7 @@ Legenda: ★ destaque da curadoria.
 - [Alibaba Cloud AI](https://alibabacloud.com/solutions/ai)
 - [Amazon Web Services](https://aws.amazon.com/machine-learning/) ★
 - [Anthropic Claude](https://anthropic.com/claude) ★
-- [Baidu AI Cloud](https://cloud.baidu.com/product/ai.html)
+- [Baidu AI Cloud](https://cloud.baidu.com/)
 - [DataRobot](https://datarobot.com)
 - [Google Cloud Vertex AI](https://cloud.google.com/vertex-ai) ★
 - [H2O.ai](https://h2o.ai)
@@ -770,7 +765,7 @@ Legenda: ★ destaque da curadoria.
 - [Aider](https://aider.chat/)
 - [Amp](https://ampcode.com/)
 - [OpenHands](https://www.openhands.dev/)
-- [Continue](https://www.continue.dev/)
+- [Continue](https://www.continue.dev/) 🪦
 - [Qodo](https://www.qodo.ai/)
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Warp](https://www.warp.dev/)
@@ -786,11 +781,10 @@ Legenda: ★ destaque da curadoria.
 ## Prompting para IA
 
 - [AIPRM](https://aiprm.com/) ★
-- [OpenSea](https://opensea.io/)
 - [Optimize for GPT](https://platform.openai.com/chat/edit?models=gpt-5&optimize=true)
 - [PromptBase](https://promptbase.com/) ★
 - [PromptHub](https://prompthub.us/)
-- [PromptLayer](https://promptlayer.com/)
+- [PromptLayer](https://promptlayer.com/) 🪦
 - [PromptPerfect](https://promptperfect.jina.ai/)
 - [The Agency](https://github.com/msitarzewski/agency-agents)
 - [Proper Prompts](https://www.properprompts.ai/)
@@ -799,11 +793,11 @@ Legenda: ★ destaque da curadoria.
 
 ## Retratos com IA
 
-- [Gemini (Bard)](https://gemini.google.com/)
+- [Gemini](https://gemini.google.com/)
 - [Lensa](https://lensa-ai.com) ★
 - [Photo AI](https://photoai.com/) ★
 - [Remini](https://remini.ai/) ★
-- [Sora (ended)](https://sora.com/)
+- [Sora](https://sora.com/) 🪦
 
 ## Saúde com IA
 
@@ -858,13 +852,13 @@ Legenda: ★ destaque da curadoria.
 - [Inference](https://en.wikipedia.org/wiki/Inference): The act of AI applying what it has learned to respond or make decisions in real time
 - [Large Language Models](https://en.wikipedia.org/wiki/Large_language_model) ★: AIs trained on massive amounts of text to generate and understand natural language
 - [Machine learning](https://en.wikipedia.org/wiki/Machine_learning) ★: A subfield of AI that teaches systems to learn patterns from data
-- [Multimodal AI](https://en.wikipedia.org/wiki/Multimodal_artificial_intelligence): Models that process different types of input and output simultaneously (text, image, audio, etc.)
+- [Multimodal AI](https://en.wikipedia.org/wiki/Multimodal_learning): Models that process different types of input and output simultaneously (text, image, audio, etc.)
 - [Narrow AI](https://en.wikipedia.org/wiki/Artificial_intelligence#Narrow_vs._general_AI): AIs specialized in a specific task (e.g., movie recommendation, facial recognition)
 - [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network): Structures inspired by the human brain used to learn complex relationships between data
 - [Overfitting](https://en.wikipedia.org/wiki/Overfitting): When an AI learns the details of a dataset so well that it fails to generalize properly
 - [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering): The input (question or command) given to a language model
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
-- [Token](https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)): The minimal unit of text used by a language model (can be a word, part of a word, or even a character)
+- [Token](https://en.wikipedia.org/wiki/Large_language_model#Tokenization): The minimal unit of text used by a language model (can be a word, part of a word, or even a character)
 - [Training](https://en.wikipedia.org/wiki/Training,_validation,_and_test_sets): The process of feeding the AI with data so it can learn patterns
 
 ## Tradução com IA
@@ -892,7 +886,7 @@ Legenda: ★ destaque da curadoria.
 - [Rev](https://rev.ai/)
 - [Summarize](https://summarize.tech/)
 - [Transkriptor](https://transkriptor.com/)
-- [Voxtral](https://voxtral.org/)
+- [Voxtral](https://mistral.ai/news/voxtral)
 - [Zoom AI](https://zoom.us/)
 - [Granola](https://www.granola.ai/) ★
 - [Whisper](https://openai.com/index/whisper/)
@@ -917,7 +911,7 @@ Legenda: ★ destaque da curadoria.
 - [Haiper AI](https://haiper.ai/)
 - [Hera](https://hera.video/)
 - [Higgsfield](https://higgsfield.ai/) ★
-- [Hunyuan Video](https://hunyuanvideoai.com/)
+- [Hunyuan Video](https://github.com/Tencent-Hunyuan/HunyuanVideo)
 - [Kaiber](https://kaiber.ai/)
 - [Kapwing](https://kapwing.com)
 - [Kling AI](https://kling.ai/) ★
@@ -937,7 +931,7 @@ Legenda: ★ destaque da curadoria.
 - [Runway](https://runwayml.com/)
 - [Seedance](https://seed.bytedance.com/en/seedance) ★
 - [Seedream](https://seed.bytedance.com/en/)
-- [Sora (ended)](https://sora.com/)
+- [Sora](https://sora.com/) 🪦
 - [Topaz Labs](https://topazlabs.com/)
 - [Unboring Reface](https://reface.ai/unboring/animate)
 - [Veed](https://veed.io/)
@@ -962,7 +956,7 @@ Legenda: ★ destaque da curadoria.
 
 > Catálogo pesquisável do essencial da programação por categoria: linguagens, formatos, protocolos, conceitos, ferramentas e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.013 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.012 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Algoritmos
@@ -1001,7 +995,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lightbot](https://lightbot.com/)
 - [Mimo](https://mimo.org/) ★
 - [Programming Hero](https://www.programming-hero.com/)
-- [Py](https://apps.apple.com/us/app/py-learn-to-code/id1111105894)
 - [Sololearn](https://www.sololearn.com/) ★
 - [Swift Playgrounds](https://www.apple.com/swift/playgrounds/)
 
@@ -1063,7 +1056,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [OpenCV](https://opencv.org/)
 - [pandas](https://pandas.pydata.org/) ★
 - [Plotly](https://plotly.com/)
-- [Polars](https://pola.rs/)
+- [Polars](https://polars.io/)
 - [PyTorch](https://pytorch.org/) ★
 - [scikit-learn](https://scikit-learn.org/)
 - [SciPy](https://scipy.org/)
@@ -1165,7 +1158,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Alura](https://www.alura.com.br/)
 - [Boot.dev](https://www.boot.dev/)
-- [Code.org](https://code.org/)
+- [CodeAI (ex-Code.org)](https://code.org/)
 - [Codecademy](https://www.codecademy.com/) ★
 - [Coursera](https://www.coursera.org/)
 - [CS50 (Harvard)](https://cs50.harvard.edu/) ★
@@ -1174,7 +1167,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [DIO](https://www.dio.me/)
 - [edX](https://www.edx.org/)
 - [freeCodeCamp](https://www.freecodecamp.org/) ★
-- [Frontend Masters](https://frontendmasters.com/)
+- [Master.dev (ex-Frontend Masters)](https://master.dev/)
 - [Khan Academy](https://www.khanacademy.org/computing)
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
 - [Pluralsight](https://www.pluralsight.com/)
@@ -1250,7 +1243,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [WebStorm](https://www.jetbrains.com/webstorm/)
 - [Xcode](https://developer.apple.com/xcode/)
 - [Zed](https://zed.dev/)
-- [Windsurf](https://windsurf.com/)
+- [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop)
 
 ## Editores online e playgrounds
 
@@ -1357,7 +1350,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Larry Tesler](https://en.wikipedia.org/wiki/Larry_Tesler) 🪦
 - [Larry Wall](https://en.wikipedia.org/wiki/Larry_Wall)
 - [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) ★
-- [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) ★
+- [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) ★ 🪦
 - [Martin Fowler](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))
 - [Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) 🪦
 - [Ole-Johan Dahl](https://en.wikipedia.org/wiki/Ole-Johan_Dahl) 🪦
@@ -1667,7 +1660,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lua](https://www.lua.org/) ★
 - [MATLAB](https://www.mathworks.com/products/matlab.html)
 - [Modula-2](https://en.wikipedia.org/wiki/Modula-2)
-- [Mojo](https://www.modular.com/mojo)
+- [Mojo](https://mojolang.org/)
 - [Nim](https://nim-lang.org/)
 - [Objective-C](https://en.wikipedia.org/wiki/Objective-C)
 - [OCaml](https://ocaml.org/)
@@ -1754,7 +1747,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Internet Archive](https://archive.org/)
 - [ISO](https://www.iso.org/)
 - [Linux Foundation](https://www.linuxfoundation.org/)
-- [Mozilla Foundation](https://foundation.mozilla.org/) ★
+- [Mozilla Foundation](https://www.mozillafoundation.org/) ★
 - [Open Source Initiative](https://opensource.org/)
 - [OpenJS Foundation](https://openjsf.org/)
 - [Python Software Foundation](https://www.python.org/psf-landing/)
@@ -1808,7 +1801,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Programação visual e educativa
 
 - [Alice](https://en.wikipedia.org/wiki/Alice_(software))
-- [Blockly](https://developers.google.com/blockly)
+- [Blockly](https://docs.blockly.com/)
 - [Kodu Game Lab](https://en.wikipedia.org/wiki/Kodu_Game_Lab)
 - [LabVIEW](https://www.ni.com/labview)
 - [Lego Mindstorms](https://en.wikipedia.org/wiki/Lego_Mindstorms) 🪦
@@ -1912,7 +1905,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fish](https://fishshell.com/)
 - [GNOME Terminal](https://help.gnome.org/users/gnome-terminal/stable/)
 - [iTerm2](https://iterm2.com/)
-- [Konsole](https://konsole.kde.org/)
+- [Konsole](https://apps.kde.org/konsole/)
 - [KornShell](https://en.wikipedia.org/wiki/KornShell)
 - [Nushell](https://www.nushell.sh/)
 - [PowerShell](https://learn.microsoft.com/powershell/) ★
@@ -1934,7 +1927,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [GNU Make](https://www.gnu.org/software/make/)
 - [Home Assistant](https://www.home-assistant.io/)
 - [Huginn](https://github.com/huginn/huginn)
-- [IFTTT](https://ifttt.com/) ★
+- [IFTTT](https://ifttt.ai/) ★
 - [Make](https://www.make.com/)
 - [Microsoft Power Automate](https://www.microsoft.com/power-platform/products/power-automate)
 - [n8n](https://n8n.io/) ★
@@ -2099,7 +2092,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Q Developer](https://aws.amazon.com/q/developer/)
 - [Rork](https://rork.com/)
 - [Screenshot to Code](https://screenshottocode.com/)
-- [Stitch](https://stitch.withgoogle.com/)
+- [Stitch](https://stitch.google.com/)
 - [Tiptap](https://tiptap.dev/)
 - [UIBrainX](https://softlite.io/uibrainx/)
 - [Unicorn Platform](https://unicornplatform.com/)
@@ -2116,7 +2109,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Qodo](https://www.qodo.ai/)
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Cursor](https://cursor.com/) ★
-- [Windsurf](https://windsurf.com/) ★
+- [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) ★
 - [WebMCP](https://webmcp.com/)
 
 
@@ -2210,7 +2203,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [LIS Cross-National Data Center](https://www.lisdatacenter.org)
 - [SWIID — Standardized World Income Inequality Database](https://fsolt.org/swiid/)
 - [Dollar Street (Gapminder)](https://www.gapminder.org/dollar-street)
-- [Global Wealth Report (UBS)](https://www.ubs.com/global/en/family-office-uhnw/reports/global-wealth-report.html)
+- [Global Wealth Report (UBS)](https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html)
 - [Oxfam — Desigualdade](https://www.oxfam.org/en/research): EN: Oxfam — Inequality research
 
 ## Índices e rankings globais
@@ -2218,13 +2211,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Índice de Desenvolvimento Humano (IDH)](https://hdr.undp.org/data-center/human-development-index) ★: EN: Human Development Index (HDI)
 - [World Happiness Report](https://worldhappiness.report) ★
 - [V-Dem — Varieties of Democracy](https://www.v-dem.net) ★
-- [Democracy Index (EIU)](https://www.eiu.com/n/campaigns/democracy-index-2024/)
+- [Democracy Index (EIU)](https://www.eiu.com/n/campaigns/democracy-index-2025/)
 - [Freedom in the World (Freedom House)](https://freedomhouse.org/report/freedom-world)
 - [Índice de Percepção da Corrupção (Transparência Internacional)](https://www.transparency.org/en/cpi): EN: Corruption Perceptions Index (Transparency International)
 - [Global Peace Index](https://www.visionofhumanity.org/maps/)
 - [Global Terrorism Index](https://www.visionofhumanity.org/maps/global-terrorism-index/)
 - [Classificação Mundial da Liberdade de Imprensa (RSF)](https://rsf.org/en/index): EN: World Press Freedom Index (RSF)
-- [Global Gender Gap Report (WEF)](https://www.weforum.org/publications/global-gender-gap-report-2025/)
+- [Global Gender Gap Report (WEF)](https://www.weforum.org/publications/global-gender-gap-report-2026/)
 - [Social Progress Index](https://www.socialprogress.org)
 - [Sustainable Development Report (SDG Index)](https://dashboards.sdgindex.org)
 - [Global Innovation Index (OMPI)](https://www.wipo.int/global_innovation_index/en/): EN: Global Innovation Index (WIPO)
@@ -2294,7 +2287,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Global Health Data Exchange (GHDx)](https://ghdx.healthdata.org)
 - [UNAIDS — AIDSinfo](https://aidsinfo.unaids.org)
 - [CDC WONDER](https://wonder.cdc.gov)
-- [CDC — Dados e estatísticas](https://www.cdc.gov/datastatistics/): EN: CDC — Data & Statistics
+- [CDC — Dados e estatísticas](https://data.cdc.gov/): EN: CDC — Data & Statistics
 - [KFF Global Health Policy](https://www.kff.org/global-health-policy/)
 - [ClinicalTrials.gov](https://clinicaltrials.gov)
 - [NCD-RisC](https://www.ncdrisc.org)
@@ -2683,7 +2676,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Suécia — SCB](https://www.scb.se): EN: Sweden — SCB
 - [Suíça — Federal Statistical Office](https://www.bfs.admin.ch): EN: Switzerland — Federal Statistical Office
 - [Turquia — TurkStat](https://www.tuik.gov.tr): EN: Türkiye — TurkStat
-- [Ucrânia — Ukrstat](https://ukrstat.gov.ua): EN: Ukraine — Ukrstat
+- [Ucrânia — Ukrstat](https://stat.gov.ua/): EN: Ukraine — Ukrstat
 - [Reino Unido — ONS](https://www.ons.gov.uk) ★: EN: United Kingdom — ONS
 - [Ilhas Faroé — Hagstova Føroya](https://hagstova.fo): EN: Faroe Islands — Hagstova Føroya
 - [Groenlândia — Statistics Greenland](https://stat.gl): EN: Greenland — Statistics Greenland
@@ -2855,7 +2848,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Microsoft Excel](https://www.microsoft.com/microsoft-365/excel)
 - [Google Sheets](https://sheets.google.com)
 - [KNIME](https://www.knime.com)
-- [Polars](https://pola.rs/)
+- [Polars](https://polars.io/)
 - [Julia](https://julialang.org/)
 - [MATLAB](https://www.mathworks.com/products/matlab.html)
 - [SAS](https://www.sas.com/)
@@ -2973,7 +2966,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Correlação](https://pt.wikipedia.org/wiki/Correla%C3%A7%C3%A3o): EN: Correlation
 - [Correlação não implica causalidade](https://pt.wikipedia.org/wiki/Correla%C3%A7%C3%A3o_n%C3%A3o_implica_causalidade): EN: Correlation does not imply causation
 - [Regressão linear](https://pt.wikipedia.org/wiki/Regress%C3%A3o_linear): EN: Linear regression
-- [Amostragem](https://pt.wikipedia.org/wiki/Amostragem): EN: Sampling
+- [Amostragem](https://pt.wikipedia.org/wiki/Amostra_(estat%C3%ADstica)): EN: Sampling
 - [Margem de erro](https://pt.wikipedia.org/wiki/Margem_de_erro): EN: Margin of error
 - [Intervalo de confiança](https://pt.wikipedia.org/wiki/Intervalo_de_confian%C3%A7a): EN: Confidence interval
 - [Valor-p](https://pt.wikipedia.org/wiki/Valor-p): EN: p-value
@@ -3229,8 +3222,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Uniswap](https://uniswap.org/) ★
 - [Curve](https://www.curve.finance/)
-- [PancakeSwap](https://pancakeswap.finance/)
-- [Balancer](https://balancer.fi/)
+- [Pancake (ex-PancakeSwap)](https://pancake.xyz/)
+- [Balancer](https://balancer.fi/) 🪦
 - [SushiSwap](https://www.sushi.com/)
 - [Jupiter](https://jup.ag/)
 - [Raydium](https://raydium.io/)
@@ -3265,7 +3258,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [dYdX](https://www.dydx.xyz/)
 - [GMX](https://gmx.io/)
 - [Synthetix](https://synthetix.io/)
-- [Drift](https://www.drift.trade/)
+- [Drift (Velocity)](https://www.bankless.com/read/news/velocity-winds-down-solana-perps-exchange-once-known-as-drift) 🪦
 - [Polymarket](https://polymarket.com/) ★
 - [Augur](https://en.wikipedia.org/wiki/Augur_(software)) 🪦
 
@@ -3301,7 +3294,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Mercado Bitcoin](https://www.mercadobitcoin.com.br/) ★
 - [Foxbit](https://foxbit.com.br/)
-- [NovaDAX](https://www.novadax.com.br/)
+- [NovaDAX](https://www.moneytimes.com.br/novadax-ira-encerrar-operacao-no-brasil-ate-quando-cliente-posso-sacar-minhas-criptomoedas-veja-rens/) 🪦
 - [Bitypreço](https://bitypreco.com/)
 - [Mynt (BTG Pactual)](https://www.mynt.com.br/)
 - [Nubank Cripto](https://nubank.com.br/sobre-cripto)
@@ -3322,7 +3315,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Autocustódia
 
-- [MetaMask](https://metamask.io/) ★
+- [MetaMask](https://metamask.com/) ★
 - [Phantom](https://phantom.com/) ★
 - [Rabby](https://rabby.io/)
 - [Trust Wallet](https://trustwallet.com/)
@@ -3415,7 +3408,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [DefiLlama](https://defillama.com/) ★
 - [Dune](https://dune.com/) ★
-- [L2BEAT](https://l2beat.com/) ★
+- [ETHBEAT (ex-L2BEAT)](https://ethbeat.org/) ★
 - [Nansen](https://www.nansen.ai/)
 - [Glassnode](https://glassnode.com/)
 - [Token Terminal](https://tokenterminal.com/)
@@ -3487,7 +3480,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [CertiK](https://www.certik.com/)
 - [Consensys Diligence](https://diligence.security/)
 - [Cantina (Spearbit)](https://www.cantina.security/)
-- [Code4rena](https://code4rena.com/)
+- [Code4rena](https://code4rena.com/) 🪦
 - [Sherlock](https://www.sherlock.xyz/)
 - [Immunefi](https://immunefi.com/)
 - [SlowMist](https://www.slowmist.com/)
@@ -3517,7 +3510,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Fundos de venture
 
-- [a16z crypto](https://a16zcrypto.com/) ★
+- [a16z Frontier (ex-a16z crypto)](https://a16zfrontier.com/) ★
 - [Paradigm](https://www.paradigm.xyz/)
 - [Pantera Capital](https://panteracapital.com/)
 - [Multicoin Capital](https://multicoin.capital/)
@@ -3775,7 +3768,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.289 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.274 itens · atualizada em 2026-12-23.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -3814,7 +3807,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Easil](https://about.easil.com/)
 - [Edit.org](https://edit.org/)
 - [Fotor](https://www.fotor.com/)
-- [Freepik](https://www.freepik.com/)
+- [Magnific (ex-Freepik)](https://www.magnific.com/)
 - [Glorify](https://glorify.com/)
 - [Infography](https://www.infography.in/)
 - [iPiccy](https://ipiccy.com/)
@@ -3841,7 +3834,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Flair](https://flair.ai/)
 - [LiveSurface](https://www.livesurface.com/) ★
 - [Mock Mock](https://www.mockmock.pro/)
-- [Mockapus](https://mokapus.artlebedev.ru/en)
+- [Mokapus](https://mokapus.artlebedev.ru/en)
 - [MockFlow](https://mockflow.com/)
 - [MockupBro](https://mockupbro.com/pt)
 - [Mockuuups](https://mockuuups.studio/) ★
@@ -3919,7 +3912,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Kotobee](https://www.kotobee.com/)
 - [Madmagz](https://madmagz.com/)
 - [Mag+](https://www.magplus.com/)
-- [Microsoft Publisher](https://www.microsoft.com/microsoft-365/publisher)
+- [Microsoft Publisher](https://www.microsoft.com/microsoft-365/publisher) 🪦
 - [PageMaker](https://en.wikipedia.org/wiki/Aldus_PageMaker) 🪦
 - [PageSuite](https://www.pagesuite.com/)
 - [QuarkXPress](https://www.quark.com/products/quarkxpress) ★
@@ -3951,11 +3944,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Adobe After Effects](https://www.adobe.com/products/aftereffects.html)
 - [Adobe Premiere](https://www.adobe.com/products/premiere.html) ★
 - [CapCut](https://www.capcut.com/) ★
-- [Davinci Resolve](https://www.movavi.com/support/how-to/how-to-use-davinci-resolve/) ★
+- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) ★
 - [Kdenlive](https://kdenlive.org/)
 - [Olive Video Editor](https://www.olivevideoeditor.org/)
 - [OpenShot](https://www.openshot.org/)
-- [Premiere Rush](https://www.adobe.com/products/premiere-rush.html)
+- [Premiere Rush](https://www.adobe.com/products/premiere-rush.html) 🪦
 - [Remotion](https://www.remotion.dev/)
 - [Shotcut](https://www.shotcut.org/)
 - [Vegas Pro](https://www.vegascreativesoftware.com/vegas-pro/)
@@ -4103,7 +4096,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Color Hunt](https://colorhunt.co/)
 - [Color Leap](https://colorleap.app/home)
 - [Colorffy](https://colorffy.com/)
-- [Colors Vizualizer](https://colors-visualizer.vercel.app/)
+- [Colors Visualizer](https://colors-visualizer.vercel.app/)
 - [ColorSpace](https://mycolor.space/)
 - [CSS Gradient](https://cssgradient.io/)
 - [Flat UI Colors](https://flatuicolors.com/)
@@ -4126,7 +4119,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Affinity](https://www.affinity.studio/)
 - [Corel](https://www.corel.com/en/all-products/)
 - [Foundry](https://www.foundry.com/)
-- [Freepik AI Suite](https://www.freepik.com/pikaso/explore)
+- [Magnific AI Suite](https://www.magnific.com/)
 - [Quark](https://www.quark.com/)
 - [Topaz Labs](https://www.topazlabs.com/)
 
@@ -4138,12 +4131,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Burst](https://www.shopify.com/stock-photos)
 - [Commons Wikimedia](https://commons.wikimedia.org/wiki/Commons:Featured_pictures)
 - [Creative Commons](https://search.creativecommons.org/)
-- [EyeEm](https://www.eyeem.com/)
+- [EyeEm](https://en.wikipedia.org/wiki/EyeEm) 🪦
+- [FreePhotos](https://freephotos.cc/)
 - [Foca Stock](https://focastock.com/)
 - [Foodiesfeed](https://foodiesfeed.com/)
 - [Free Nature Stock](https://freenaturestock.com/)
 - [FreeImages](https://web.archive.org/web/2022/https://www.freeimages.com/) 🪦
 - [Freerange](https://freerangestock.com/)
+- [LibreStock](https://librestock.com/)
 - [Gratisography](https://gratisography.com/) ★
 - [ISO Republic](https://isorepublic.com/)
 - [Jay Mantri](https://jaymantri.com/)
@@ -4154,14 +4149,17 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [NegativeSpace](https://negativespace.co/)
 - [New Old Stock](https://nos.twnsnd.co/)
 - [Pexels](https://www.pexels.com/) ★
+- [Nappy](https://nappy.co/)
 - [Picjumbo](https://picjumbo.com/)
 - [Pixabay](https://pixabay.com/) ★
 - [Rgbstock](https://www.rgbstock.com/)
-- [Shopify Stock](https://www.shopify.com/stock-photos)
 - [Startup Stock Photos](https://startupstockphotos.com/)
+- [ShotStash](https://shotstash.com/)
 - [StockSnap](https://stocksnap.io/)
 - [Stockvault](https://www.stockvault.net/)
+- [Stock Up](https://stockup.sitebuilderreport.com/)
 - [Textures](https://www.textures.com/)
+- [The Noun Project Photos](https://thenounproject.com/photos/)
 - [Unsplash](https://unsplash.com/) ★
 
 ### Bancos de ilustrações
@@ -4169,12 +4167,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Blush Design](https://blush.design/)
 - [CocoMaterial](https://cocomaterial.com/)
 - [Free Illustrations](https://freeillustrations.xyz/)
-- [Freepik](https://www.freepik.com/images) ★
+- [Magnific (ex-Freepik)](https://www.magnific.com/images) ★
 - [Get Illustrations](https://getillustrations.com/)
 - [Illustration So](https://illustration.so/)
 - [Noun Project](https://thenounproject.com/) ★
 - [Open Doodles](https://opendoodles.com/)
-- [Picographic](https://pictographic.ai/) ★
+- [Pictographic](https://pictographic.ai/) ★
 - [Pixabay](https://pixabay.com/) ★
 - [Reshot](https://web.archive.org/web/2023/https://www.reshot.com/) 🪦
 - [Resource Boy](https://resourceboy.com/)
@@ -4187,7 +4185,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [3Dicons](https://3dicons.co/)
 - [Blendicons](https://blendicons.com/)
-- [Boxicons](https://remixicon.com/)
+- [Boxicons](https://boxicons.com/)
 - [CSS*GG](https://css.gg/)
 - [Flaticon](https://www.flaticon.com/) ★
 - [Fonts Google Icons](https://fonts.google.com/icons)
@@ -4212,17 +4210,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Bancos de mockups
 
 - [Behance Free Mockup Projects](https://www.behance.net/search/projects?search=free+mockup)
-- [Foca Stock](https://focastock.com/)
-- [Foodiesfeed](https://www.foodiesfeed.com/)
 - [Free Mockup Zone](https://freemockupzone.com/)
-- [FreePhotos](https://freephotos.cc/)
-- [Freepik Mockups](https://www.freepik.com/mockups)
+- [Magnific Mockups](https://www.magnific.com/mockups)
 - [Good Mockups](https://goodmockups.com/)
 - [Graphberry Mockups](https://www.graphberry.com/category/mock-ups)
 - [Graphic Burger](https://graphicburger.com/)
-- [LibreStock](https://librestock.com/)
 - [ls Graphics Mockups](https://www.ls.graphics/free-mockups) ★
-- [Minimal Mockups](https://www.anthonyboyd.graphics/) ★
+- [Minimal Mockups](https://minimalmockups.com/) ★
 - [Mocku](https://www.hellomocku.com/graphics/) ★
 - [Mockup Ceacle](https://mockup.ceacle.com/search?q=%22free%22)
 - [Mockup Cloud](https://www.mockupcloud.com/free)
@@ -4230,15 +4224,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mockup World HQ](https://www.mockupworldhq.com/)
 - [Mockups Design](https://mockups-design.com/) ★
 - [Mr.Mockup Freebies](https://mrmockup.com/freebies)
-- [Nappy](https://nappy.co/)
 - [Pacdora](https://www.pacdora.com/)
 - [PhotoStock](https://photostockeditor.com/)
-- [picjumbo](https://picjumbo.com/)
 - [Pixeden](https://www.pixeden.com/) ★
-- [ShotStash](https://shotstash.com/)
 - [Sports Templates Free](https://sportstemplates.net/free-templates)
-- [Stock Up](https://stockup.sitebuilderreport.com/)
-- [The Noun Project Photos](https://thenounproject.com/photos/)
 - [Unblast Mockups](https://unblast.com/mockups)
 - [Yellow Images Free](https://yellowimages.com/all/objects/free-mockups)
 
@@ -4321,7 +4310,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Death To Stock](https://www.deathtothestockphoto.com/)
 - [Deposit Photos](https://depositphotos.com/)
 - [Dreamstime](https://www.dreamstime.com/)
-- [EyeEm](https://www.eyeem.com/)
+- [EyeEm](https://en.wikipedia.org/wiki/EyeEm) 🪦
 - [Getty Images](https://www.gettyimages.com/) ★
 - [iStock](https://www.istockphoto.com/)
 - [Shutterstock](https://www.shutterstock.com/) ★
@@ -4336,22 +4325,21 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Blush Design](https://blush.design/)
 - [DrawKit](https://www.drawkit.com/)
 - [GetIllustrations](https://www.getillustrations.com/) ★
-- [Icon Finder](https://www.iconfinder.com/illustrations)
+- [Iconfinder](https://web.archive.org/web/2025/https://www.iconfinder.com/illustrations) 🪦
 - [LogoArchive Shop](https://www.logoarchive.shop/)
 - [Nice Illustrations](https://niceillustrations.com/)
 - [Overflow Design](https://www.overflow.design/)
 - [Pixel True](https://www.pixeltrue.com/)
-- [Skribbl](https://weareskribbl.com/)
 - [Streamline](https://home.streamlinehq.com/)
 - [The Doodle Library](https://www.thedoodlelibrary.com/)
 
 ### Bancos de ícones
 
 - [Amicons](https://amicons.design/)
-- [Boxicons](https://remixicon.com/)
+- [Boxicons](https://boxicons.com/)
 - [Figicon](https://www.figicon.com/)
 - [Font Awesome](https://fontawesome.com/)
-- [Icon Finder](https://www.iconfinder.com/)
+- [Iconfinder](https://web.archive.org/web/2025/https://www.iconfinder.com/) 🪦
 - [Iconbuddy](https://iconbuddy.com/)
 - [Icons8](https://icons8.com/)
 - [Iconsax](https://iconsax.io/)
@@ -4361,8 +4349,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Streamline](https://home.streamlinehq.com/)
 - [UI8](https://ui8.net/)
 - [Uicons](https://www.uicons.com/)
-- [Uxercon](https://www.uxercon.com/)
-- [Web In Motion](https://www.webinmotion.co/)
 
 ### Bancos de padrões e texturas
 
@@ -4377,7 +4363,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [099 Supply](https://099.supply/)
 - [Layers](https://layers.design/) ★
-- [Lovely and SpotlessGraphics](https://www.ls.graphics/) ★
+- [ls.graphics](https://www.ls.graphics/) ★
 - [Mockey](https://mockey.ai/)
 - [Mockup Republic](https://mockuprepublic.com/)
 - [Darkroom](https://darkroom.au/) ★
@@ -4401,8 +4387,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Font Bundles](https://fontbundles.net/)
 - [Fontfabric](https://www.fontfabric.com/)
 - [Fonts Ninja](https://fonts.ninja/)
-- [Fonts.com](https://www.fonts.com/)
-- [FontShop](https://www.fontshop.com/)
+- [Fonts.com](https://www.fonts.com/) 🪦
+- [FontShop](https://www.fontshop.com/) 🪦
 - [Fontspring](https://www.fontspring.com/)
 - [Fontstore](https://www.fontstore.com/)
 - [Future Fonts](https://www.futurefonts.com/)
@@ -4410,7 +4396,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mojomox Fonts](https://fonts.mojomox.com/)
 - [Monotype Fonts](https://www.monotypefonts.com/) ★
 - [MyFonts](https://www.myfonts.com/) ★
-- [Typeeverything](https://typeverything.com/) ★
+- [Typeverything](https://typeverything.com/) ★
 - [YouWorkForThem](https://www.youworkforthem.com/fonts) ★
 
 ### Serviços de design
@@ -4484,7 +4470,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Curations Supply](https://curations.supply/)
 - [Dark Mode Design](https://www.darkmodedesign.com/)
 - [Design Vault](https://designvault.io/)
-- [Designispiration](https://www.designspiration.com/)
+- [Designspiration](https://www.designspiration.com/)
 - [Doing Cool Stuff](https://web.archive.org/web/2023/https://www.doingcoolstuff.xyz/) 🪦
 - [Dribbble](https://dribbble.com/)
 - [Footer Design](https://www.footer.design/)
@@ -4514,7 +4500,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Typ.io](https://typ.io/)
 - [UI Sources](https://uisources.com/)
 - [Unsection](https://unsection.com/)
-- [Bestfolios](https://bestfolios.com/)
 - [Visual Journal](https://visualjournal.it/) ★
 - [Web Design Inspiration](https://webdesigninspiration.io/)
 - [Are.na](https://www.are.na/)
@@ -4543,7 +4528,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Design Shack](https://designshack.net/)
 - [Designer Daily Report](https://designerdailyreport.com/)
 - [Designerd](https://www.designerd.com.br/)
-- [Eye On Design](https://eyeondesign.aiga.org/)
 - [Fast Company Branding](https://www.fastcompany.com/section/branding)
 - [Fubiz](https://www.fubiz.net/) ★
 - [Google Design](https://design.google/)
@@ -4559,7 +4543,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Stories](https://dribbble.com/stories)
 - [The Art Story](https://www.theartstory.org/)
 - [The Design Blog](https://thedsgnblog.com/) ★
-- [The Stock](https://thestocks.im/)
+- [The Stocks](https://thestocks.im/)
 - [Walter Mattos Blog](https://waltermattos.com/blog)
 - [Revista Recorte](https://revistarecorte.com.br/)
 
@@ -4650,12 +4634,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BOOOOOOOM](https://www.booooooom.com/tag/illustration/) ★
 - [Colossal Illustration](https://www.thisiscolossal.com/category/illustration/)
 - [Directory of Illustration](https://www.directoryofillustration.com/)
-- [Drawn!](https://drawn.ca/)
+- [Drawn!](https://web.archive.org/web/2012/http://blog.drawn.ca/) 🪦
 - [Illustration Age](https://illustrationage.com/)
 - [Illustrators’ Lounge](https://illustratorslounge.com/)
 - [Inkygoodness](https://www.inkygoodness.com/)
 - [It’s Nice That Illustration](https://www.itsnicethat.com/illustration)
-- [Juxtapoz](https://www.juxtapoz.com/illustration/) ★
+- [Juxtapoz](https://www.juxtapoz.com/illustration/) ★ 🪦
 - [Muddy Colors](https://www.muddycolors.com/)
 - [Old Book Illustrations](https://www.oldbookillustrations.com/)
 - [Picturebook Makers](https://blog.picturebookmakers.com/)
@@ -4671,7 +4655,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Greyscalegorilla](https://greyscalegorilla.com/blog/)
 - [Layer Lemonade](https://www.layerlemonade.com/)
 - [Motion Design School Blog](https://motiondesign.school/blog/)
-- [Motion Graphic Blog](https://motiondesign.school/blog/)
 - [Motionographer](https://motionographer.com/) ★
 - [School of Motion](https://www.schoolofmotion.com/blog)
 - [Stash](https://www.stashmedia.tv/) ★
@@ -4711,7 +4694,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Envato Tuts+](https://tutsplus.com/) ★
 - [Photoshop Cafe](https://photoshopcafe.com/tutorials.htm)
 - [Spoon Graphics](https://blog.spoongraphics.co.uk/)
-- [Tutsplus](https://tutsplus.com/)
 - [Proper Prompts](https://www.properprompts.ai/)
 
 ### UX/UI
@@ -4748,7 +4730,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [It's Centred That](https://avark.agency/designers-eye/)
 - [Kern Type](https://type.method.ac/)
 - [Logo Design Quiz](https://www.jpink.co.uk/logo_quiz/)
-- [Pixel Game](https://pixact.ly/)
 - [Shape Type](https://shape.method.ac/)
 - [The Bézier Game](https://bezier.method.ac/)
 - [The Boolean Game](https://boolean.method.ac/)
@@ -4768,7 +4749,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Bureau Borsche](https://bureauborsche.com/)
 - [Collins](https://www.wearecollins.com/)
 - [Designit](https://www.designit.com/)
-- [DesignStudio](https://design.studio/)
+- [Further (ex-DesignStudio)](https://design.studio/)
 - [Fjord (Accenture Song)](https://www.accenture.com/us-en/about/accenture-song-index)
 - [Forma](https://www.forma.co/)
 - [Frog Design](https://www.frog.co/)
@@ -4806,7 +4787,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [29LT](https://www.29lt.com/)
 - [ArabicType](https://arabictype.com/)
 - [atipo](https://atipo.es/)
-- [Colophon Foundry](https://www.colophon-foundry.org/)
+- [Colophon Foundry](https://www.colophon-foundry.org/) 🪦
 - [Commercial Type](https://commercialtype.com/) ★
 - [Dalton Maag](https://www.daltonmaag.com/)
 - [Ek Type](https://ektype.in/)
@@ -4826,7 +4807,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Klim Type Foundry](https://klim.co.nz/)
 - [Latinotype](https://www.latinotype.com/)
 - [Lineto](https://lineto.com/)
-- [Linotype](https://www.linotype.com/) ★
+- [Linotype](https://www.linotype.com/) ★ 🪦
 - [LucasFonts](https://www.lucasfonts.com/)
 - [Martype Co](https://www.behance.net/martypeco)
 - [Monotype](https://www.monotype.com/) ★
@@ -4838,7 +4819,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Stempel](https://en.wikipedia.org/wiki/Stempel_Type_Foundry) 🪦
 - [Storm Type](https://www.stormtype.com/)
 - [The Designers Foundry](https://thedesignersfoundry.com/)
-- [TypeTogether](https://typography.com/)
+- [TypeTogether](https://www.typetogether.com/)
 - [Typeverything](https://typeverything.com/)
 - [Typofonderie](https://typofonderie.com/)
 - [Typotheque](https://www.typotheque.com/)
@@ -4870,8 +4851,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Momkai](https://www.momkai.com/) ★
 - [Paiheme Studio](https://paihemestudio.com/)
 - [Red Nose Studio](https://www.rednosestudio.com/)
-- [Rilla Alexander](https://www.rillaalexander.com/)
-- [Studio Muti](https://www.studiomuti.co.za/)
+- [Rilla Alexander](https://www.byrilla.com/)
+- [Studio Muti](https://studiomuti.co.za/)
 - [Superfiction](https://sf-superfiction.com/)
 - [The Brave Union](https://www.thebraveunion.com/)
 - [Thunder Rockets](https://www.behance.net/thunderockets)
@@ -4938,7 +4919,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nonverbal Club](https://nonverbalclub.pt/en)
 - [OK-RM](https://ok-rm.co.uk/) ★
 - [Other Means](https://othermeans.us/)
-- [Passport](https://wearepassport.com/)
 - [Plutão Livros](https://www.plutaolivros.com.br/)
 - [Priest + Grace](https://www.priestandgrace.com/)
 - [RNDR](https://rndr.studio/)
@@ -4948,7 +4928,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Studio Lin](https://studiolin.org/) ★
 - [Studio Mathias Clottu](https://mathiasclottu.com/)
 - [Studio Mut](https://www.studiomut.com/)
-- [Studio Zosia](https://studiozosia.com/)
+- [Zosia Atelier](https://zosiaatelier.com/)
 - [Tereza Bettinardi](https://terezabettinardi.com/) ★
 - [The Rodina](https://therodina.com/) ★
 - [TheFlatStudios](https://theflatstudios.com/)
@@ -5004,7 +4984,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Designit](https://www.designit.com/)
 - [Fantasy](https://www.fantasy.co/)
 - [Fireart Studio](https://fireart.studio/)
-- [Firstborn](https://www.firstborn.com/)
 - [Fjord (Accenture Song)](https://www.accenture.com/us-en/about/accenture-song-index)
 - [Frog](https://www.frog.co/)
 - [Huge](https://www.hugeinc.com/) ★
@@ -5063,7 +5042,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Design Resources](https://designresourc.es/)
 - [Mobbin](https://mobbin.com/)
 - [Panda](https://app.usepanda.com/)
-- [Dexiner](https://dexigner.com/directory/)
+- [Dexigner](https://www.dexigner.com/directory/)
 - [The Design Library](https://biblioverse.org/design/)
 - [The Stocks](https://thestocks.im/)
 - [The Type Founders](https://thetypefounders.com/)
@@ -5076,7 +5055,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Advocate Art](https://www.advocate-art.com/)
 - [Agency Rush](https://agencyrush.com/)
-- [Anna Goodson Illustration Agency](https://www.annagoodson.com/)
+- [Anna Goodson Illustration Agency](https://www.agoodson.com/)
 - [Arena Illustration](https://www.arenaillustration.com/)
 - [Astound Publishing](https://www.astound.us/)
 - [Bernstein & Andriulli](https://www.ba-reps.com/)
@@ -5116,7 +5095,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Art](https://en.wikipedia.org/wiki/Art)
 - [Art Direction](https://en.wikipedia.org/wiki/Art_direction)
 - [Bauhaus](https://en.wikipedia.org/wiki/Bauhaus)
-- [Branding](https://en.wikipedia.org/wiki/Branding)
+- [Branding](https://en.wikipedia.org/wiki/Brand_management)
 - [Color Psychology](https://en.wikipedia.org/wiki/Color_psychology)
 - [Color Theory](https://en.wikipedia.org/wiki/Color_theory)
 - [Composition](https://en.wikipedia.org/wiki/Composition_(visual_arts))
@@ -5199,7 +5178,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Tereza Bettinardi](https://www.behance.net/terezabettinardi) ★
 - [Eduardo Bajzek](https://www.instagram.com/bajzek/)
 - [Henrique de França](https://www.instagram.com/henrique_defranca/)
-- [Eduardo Belga](https://www.ebelga.com/)
 - [Cipe Pineles](https://en.wikipedia.org/wiki/Cipe_Pineles) ★
 - [Alexey Brodovitch](https://en.wikipedia.org/wiki/Alexey_Brodovitch) ★
 
@@ -5216,7 +5194,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Motion Designers
 
 - [Carlos Meira](https://www.carlosmeira.com/) ★
-- [Buck Design](https://www.buck.tv/) ★
+- [BUCK](https://buck.co/) ★
 - [Ash Thorp](https://www.ashthorp.com/) ★
 - [Gmunk](https://www.gmunk.com/)
 - [Ordinary Folk](https://www.ordinaryfolk.co/)
@@ -5240,7 +5218,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Jonathan Ive](https://en.wikipedia.org/wiki/Jony_Ive) ★
 - [Yves Béhar](https://www.fuseproject.com/) ★
 - [Karim Rashid](https://www.karimrashid.com/)
-- [Marc Newson](https://www.marc-newson.com/)
+- [Marc Newson](https://marc-newson.com/)
 
 ### Designers de Informação
 
@@ -5268,8 +5246,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cristiano Siqueira](https://www.behance.net/crisvector) ★
 - [Nate Williams](https://www.n8w.com/) ★
 - [Bill Thornton](https://www.billthornton.com/)
-- [Tom Anders Watkins](https://www.taw.studio/)
-- [Bart Crosby](https://www.crosbyas.com/)
+- [Tom Anders Watkins](https://www.behance.net/tomanders)
+- [Bart Crosby](https://a-g-i.org/user/bartcrosby/)
 
 ### AI Designers
 
@@ -5349,7 +5327,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Composição](https://en.wikipedia.org/wiki/Composition_(visual_arts)) ★
 - [Regra dos terços](https://en.wikipedia.org/wiki/Rule_of_thirds) ★
 - [Proporção áurea](https://en.wikipedia.org/wiki/Golden_ratio)
-- [Linhas guia](https://en.wikipedia.org/wiki/Leading_lines)
+- [Linhas guia](https://en.wikipedia.org/wiki/Composition_(visual_arts)#Line_and_shape)
 - [Espaço negativo](https://en.wikipedia.org/wiki/Negative_space)
 - [Perspectiva](https://en.wikipedia.org/wiki/Perspective_(graphical))
 - [Proporção da imagem](https://en.wikipedia.org/wiki/Aspect_ratio_(image))
@@ -5525,7 +5503,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Arte e carreira
 
 - [Hasselblad Award](https://en.wikipedia.org/wiki/Hasselblad_Award) ★
-- [Prix Pictet](https://prixpictet.com/)
+- [Prix Pictet](https://prix.pictet.com)
 - [Deutsche Börse Photography Foundation Prize](https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse_Photography_Foundation_Prize)
 - [Leica Oskar Barnack Award](https://en.wikipedia.org/wiki/Leica_Oskar_Barnack_Award)
 - [Infinity Awards (ICP)](https://en.wikipedia.org/wiki/Infinity_Awards)
@@ -5555,7 +5533,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Halide](https://halide.cam/) ★
 - [ProCamera](https://www.procamera-app.com/)
-- [Obscura](https://obscura.camera/)
+- [Obscura](https://apps.apple.com/us/app/obscura-pro-camera/id1579306989)
 - [Blackmagic Camera](https://www.blackmagicdesign.com/products/blackmagiccamera) ★
 - [Open Camera](https://opencamera.org.uk/)
 - [Google Pixel Câmera](https://play.google.com/store/apps/details?id=com.google.android.GoogleCamera)
@@ -5563,7 +5541,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Câmeras com estilo analógico
 
 - [VSCO](https://www.vsco.co/) ★
-- [Hipstamatic](https://hipstamatic.com/)
+- [Hipstamatic](https://hipstamatic.app/)
 - [Lapse](https://www.lapse.com/)
 - [RNI Films](https://reallyniceimages.com/)
 
@@ -5572,7 +5550,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Google Fotos](https://photos.google.com/) ★
 - [Fotos do iCloud](https://www.icloud.com/photos/)
 - [Amazon Photos](https://www.amazon.com/photos)
-- [Ente Photos](https://ente.io/)
+- [Ente Photos](https://ente.com/)
 - [Immich](https://immich.app/)
 - [PhotoPrism](https://www.photoprism.app/)
 - [Mylio Photos](https://mylio.com/)
@@ -5607,7 +5585,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Edição com IA
 
 - [Adobe Firefly](https://firefly.adobe.com/) ★
-- [remove.bg](https://www.remove.bg/) ★
+- [remove.bg](https://www.canva.com/help/removebg-migrated-to-canva/) 🪦
 - [Photoroom](https://www.photoroom.com/)
 - [Clipdrop](https://clipdrop.co/)
 - [Cleanup.pictures](https://cleanup.pictures/)
@@ -5619,7 +5597,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Imagen AI](https://imagen-ai.com/)
 - [Aftershoot](https://aftershoot.com/)
 - [Evoto](https://www.evoto.ai/)
-- [Retouch4me](https://retouch4me.com/)
+- [Retouch4me](https://retouch4.me/)
 
 ## Softwares
 
@@ -5635,7 +5613,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Exposure X](https://exposure.software/)
 - [ACDSee Photo Studio](https://www.acdsee.com/)
 - [Corel PaintShop Pro](https://www.paintshoppro.com/)
-- [Pixelmator Pro](https://www.pixelmator.com/pro/)
+- [Pixelmator Pro](https://www.apple.com/pixelmator-pro/)
 - [Plano de Fotografia da Adobe](https://www.adobe.com/creativecloud/photography.html)
 - [Apple Aperture](https://en.wikipedia.org/wiki/Aperture_(software)) 🪦
 - [Picasa](https://en.wikipedia.org/wiki/Picasa) 🪦
@@ -5647,7 +5625,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [RawTherapee](https://rawtherapee.com/)
 - [ART (Another RawTherapee)](https://artraweditor.github.io/)
 - [digiKam](https://www.digikam.org/)
-- [Paint.NET](https://www.getpaint.net/)
+- [Paint.NET](https://paint.net/)
 - [Krita](https://krita.org/)
 - [LightZone](https://en.wikipedia.org/wiki/LightZone)
 
@@ -5710,7 +5688,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [YouPic](https://youpic.com/)
 - [1x](https://1x.com/)
 - [Photocrowd](https://www.photocrowd.com/)
-- [EyeEm](https://www.eyeem.com/)
+- [EyeEm](https://en.wikipedia.org/wiki/EyeEm) 🪦
 - [Pixelfed](https://pixelfed.org/)
 - [Vero](https://vero.co/)
 - [Cara](https://cara.app/)
@@ -5784,7 +5762,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Life of Pix](https://www.lifeofpix.com/)
 - [Picjumbo](https://picjumbo.com/)
 - [Foodiesfeed](https://www.foodiesfeed.com/)
-- [Reshot](https://www.reshot.com/)
+- [Reshot](https://elements.envato.com/learn/reshot-retiring) 🪦
 - [Wikimedia Commons](https://commons.wikimedia.org/)
 - [Openverse](https://openverse.org/)
 - [NASA Image Library](https://images.nasa.gov/)
@@ -5884,7 +5862,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Filme e analógico
 
-- [Kodak Professional](https://imaging.kodakalaris.com/) ★
+- [Kodak Professional](https://kodakprofessional.com/) ★
 - [Ilford Photo](https://www.ilfordphoto.com/) ★
 - [Lomography](https://www.lomography.com/)
 - [CineStill](https://cinestillfilm.com/)
@@ -6036,7 +6014,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Agence VU'](https://en.wikipedia.org/wiki/Agence_Vu)
 - [Contact Press Images](https://en.wikipedia.org/wiki/Contact_Press_Images)
 - [Panos Pictures](https://www.panos.co.uk/)
-- [Sygma](https://en.wikipedia.org/wiki/Sygma) 🪦
+- [Sygma](https://en.wikipedia.org/wiki/Sygma_(agency)) 🪦
 - [Artworld (agência de fotógrafos)](https://artworld.agency/)
 
 ### Museus e instituições
@@ -6060,7 +6038,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Visa pour l'Image](https://www.visapourlimage.com/)
 - [Photo London](https://photolondon.org/)
 - [The Photography Show](https://www.photographyshow.com/)
-- [PhotoPlus Expo](https://www.photoplusexpo.com/)
+- [PhotoPlus Expo](https://en.wikipedia.org/wiki/PhotoPlus) 🪦
 - [Photokina](https://en.wikipedia.org/wiki/Photokina) 🪦
 
 ## Fotógrafos
@@ -6470,7 +6448,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Claudia Andujar](https://pt.wikipedia.org/wiki/Claudia_Andujar) ★
 - [Maureen Bisilliat](https://pt.wikipedia.org/wiki/Maureen_Bisilliat)
 - [Walter Firmo](https://pt.wikipedia.org/wiki/Walter_Firmo)
-- [Evandro Teixeira](https://pt.wikipedia.org/wiki/Evandro_Teixeira) ★
+- [Evandro Teixeira](https://pt.wikipedia.org/wiki/Evandro_Teixeira) ★ 🪦
 - [Orlando Brito](https://pt.wikipedia.org/wiki/Orlando_Brito) 🪦
 - [Cristiano Mascaro](https://pt.wikipedia.org/wiki/Cristiano_Mascaro)
 - [Luiz Braga](https://pt.wikipedia.org/wiki/Luiz_Braga)
@@ -6736,11 +6714,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Hierarquia visual](https://en.wikipedia.org/wiki/Visual_hierarchy) ★
 - [Grid](https://en.wikipedia.org/wiki/Grid_(graphic_design)) ★
 - [Página mestre (página-pai)](https://helpx.adobe.com/indesign/using/parent-pages.html)
-- [Página dupla (spread)](https://en.wikipedia.org/wiki/Centerfold)
+- [Página dupla (spread)](https://en.wikipedia.org/wiki/Book_design#Page_spread)
 - [Margem](https://en.wikipedia.org/wiki/Margin_(typography))
 - [Coluna](https://en.wikipedia.org/wiki/Column_(typography))
 - [Sangria](https://en.wikipedia.org/wiki/Bleed_(printing)) ★
-- [Marcas de corte](https://en.wikipedia.org/wiki/Crop_marks)
+- [Marcas de corte](https://en.wikipedia.org/wiki/Printing_registration)
 - [Espaço em branco](https://en.wikipedia.org/wiki/White_space_(visual_arts))
 - [Fólio (número de página)](https://en.wikipedia.org/wiki/Page_numbering)
 - [Cabeçalho e rodapé](https://en.wikipedia.org/wiki/Page_header)
@@ -6770,7 +6748,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Elementos editoriais
 
 - [Título e manchete](https://en.wikipedia.org/wiki/Headline) ★
-- [Subtítulo e linha fina](https://en.wikipedia.org/wiki/Subtitle)
+- [Subtítulo e linha fina](https://en.wikipedia.org/wiki/Subtitle_(titling))
 - [Olho de matéria (pull quote)](https://en.wikipedia.org/wiki/Pull_quote) ★
 - [Lide](https://en.wikipedia.org/wiki/Lead_paragraph)
 - [Bloco de texto (corpo)](https://en.wikipedia.org/wiki/Body_text)
@@ -6785,7 +6763,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Orelha (sobrecapa)](https://en.wikipedia.org/wiki/Dust_jacket)
 - [Folha de rosto](https://en.wikipedia.org/wiki/Title_page)
 - [Sumário](https://en.wikipedia.org/wiki/Table_of_contents)
-- [Expediente (masthead)](https://en.wikipedia.org/wiki/Masthead_(publishing))
+- [Expediente (masthead)](https://en.wikipedia.org/wiki/Masthead_(American_publishing))
 - [Colofão](https://en.wikipedia.org/wiki/Colophon_(publishing))
 - [Editorial](https://en.wikipedia.org/wiki/Editorial)
 - [Anúncio](https://en.wikipedia.org/wiki/Advertising)
@@ -6819,7 +6797,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Encadernação](https://en.wikipedia.org/wiki/Bookbinding) ★
 - [Capa dura](https://en.wikipedia.org/wiki/Hardcover)
 - [Brochura (capa mole)](https://en.wikipedia.org/wiki/Paperback)
-- [Grampo canoa](https://en.wikipedia.org/wiki/Saddle_stitch)
+- [Grampo canoa](https://en.wikipedia.org/wiki/Saddle_stitch_stapler)
 - [Imposição](https://en.wikipedia.org/wiki/Imposition)
 - [Faca especial](https://en.wikipedia.org/wiki/Die_cutting_(web))
 - [Hot stamping](https://en.wikipedia.org/wiki/Hot_stamping)
@@ -6862,7 +6840,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Livros
 
 - [Livro](https://en.wikipedia.org/wiki/Book) ★
-- [Livro de bolso](https://en.wikipedia.org/wiki/Pocket_book)
+- [Livro de bolso](https://en.wikipedia.org/wiki/Paperback#Mass-market)
 - [Livro ilustrado](https://en.wikipedia.org/wiki/Picture_book)
 - [Livro de arte (coffee table book)](https://en.wikipedia.org/wiki/Coffee_table_book)
 - [Fotolivro](https://en.wikipedia.org/wiki/Photo-book)
@@ -6878,7 +6856,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Flyer (panfleto)](https://en.wikipedia.org/wiki/Flyer_(pamphlet)) ★
 - [Folder](https://en.wikipedia.org/wiki/Pamphlet)
 - [Brochura](https://en.wikipedia.org/wiki/Brochure)
-- [Catálogo](https://en.wikipedia.org/wiki/Catalog)
+- [Catálogo](https://en.wikipedia.org/wiki/Trade_literature)
 - [Cartão de visita](https://en.wikipedia.org/wiki/Business_card)
 - [Cartão-postal](https://en.wikipedia.org/wiki/Postcard)
 - [Mala direta](https://en.wikipedia.org/wiki/Advertising_mail)
@@ -6987,7 +6965,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Printi](https://www.printi.com.br/) ★
 - [Vistaprint](https://www.vistaprint.com/)
 - [MOO](https://www.moo.com/)
-- [Newspaper Club](https://www.newspaperclub.co.uk/)
+- [Newspaper Club](https://www.newspaperclub.com/)
 - [PrintNinja](https://printninja.com/)
 - [Risotto Studio](https://www.risottostudio.com/)
 
@@ -7044,9 +7022,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Condé Nast](https://www.condenast.com/) ★
 - [Hearst](https://www.hearst.com/) ★
-- [Dotdash Meredith](https://en.wikipedia.org/wiki/Dotdash_Meredith)
+- [People Inc. (ex-Dotdash Meredith)](https://en.wikipedia.org/wiki/People_Inc.)
 - [Future plc](https://www.futureplc.com/)
-- [Hubert Burda Media](https://www.hubert-burda-media.com/)
+- [Hubert Burda Media](https://www.burda.com/en/)
 - [Axel Springer](https://www.axelspringer.com/)
 - [Bauer Media](https://www.bauermedia.com/)
 - [News Corp](https://newscorp.com/)
@@ -7231,13 +7209,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Slanted](https://www.slanted.de/) ★
 - [Étapes](https://etapes.com/)
 - [IdN](https://www.idnworld.com/)
-- [Novum](https://novum.graphics/)
-- [Baseline](https://www.baselinemagazine.com/)
+- [Novum](https://web.archive.org/web/2020/https://novum.graphics/) 🪦
+- [Baseline](http://www.baselinemagazine.com/)
 - [Frame](https://www.frameweb.com/)
 - [ABC Design](https://www.abcdesign.com.br/)
 - [Emigre](https://en.wikipedia.org/wiki/Emigre_(magazine)) 🪦
 - [U&lc](https://en.wikipedia.org/wiki/U%26lc) 🪦
-- [Computer Arts](https://en.wikipedia.org/wiki/Computer_Arts) 🪦
+- [Computer Arts](https://web.archive.org/web/2018/https://www.creativebloq.com/computer-arts-magazine) 🪦
 
 ### Ciência
 
@@ -7555,7 +7533,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Históricos e encerrados
 
 - [Última Hora](https://pt.wikipedia.org/wiki/%C3%9Altima_Hora) 🪦
-- [Jornal da Tarde](https://pt.wikipedia.org/wiki/Jornal_da_Tarde) 🪦
+- [Jornal da Tarde](https://pt.wikipedia.org/wiki/Jornal_da_Tarde_(S%C3%A3o_Paulo)) 🪦
 - [Gazeta Mercantil](https://pt.wikipedia.org/wiki/Gazeta_Mercantil) 🪦
 - [Notícias Populares](https://pt.wikipedia.org/wiki/Not%C3%ADcias_Populares) 🪦
 - [Correio da Manhã (Brasil)](https://pt.wikipedia.org/wiki/Correio_da_Manh%C3%A3_(Brasil)) 🪦
@@ -7590,7 +7568,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Richard March Hoe](https://en.wikipedia.org/wiki/Richard_March_Hoe) 🪦
 - [Tolbert Lanston](https://en.wikipedia.org/wiki/Tolbert_Lanston) 🪦
 - [Chester Carlson](https://en.wikipedia.org/wiki/Chester_Carlson) 🪦
-- [Paul Brainerd](https://en.wikipedia.org/wiki/Paul_Brainerd)
+- [Paul Brainerd](https://en.wikipedia.org/wiki/Paul_Brainerd) 🪦
 - [John Warnock](https://en.wikipedia.org/wiki/John_Warnock) 🪦
 
 ### Editores e magnatas da imprensa
@@ -7787,14 +7765,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Imprensa barata (penny press)](https://en.wikipedia.org/wiki/Penny_press)
 - [Revistas pulp](https://en.wikipedia.org/wiki/Pulp_magazines)
 - [Jornalismo amarelo](https://en.wikipedia.org/wiki/Yellow_journalism)
-- [Imprensa Régia](https://pt.wikipedia.org/wiki/Imprensa_R%C3%A9gia)
+- [Imprensa Régia](https://pt.wikipedia.org/wiki/Impress%C3%A3o_R%C3%A9gia_(Rio_de_Janeiro))
 - [Gazeta do Rio de Janeiro](https://pt.wikipedia.org/wiki/Gazeta_do_Rio_de_Janeiro)
 - [Correio Braziliense (1808)](https://pt.wikipedia.org/wiki/Correio_Braziliense_(1808))
 - [Imprensa alternativa no Brasil](https://pt.wikipedia.org/wiki/Imprensa_alternativa)
 - [Acta Diurna](https://en.wikipedia.org/wiki/Acta_Diurna)
 - [The London Gazette](https://en.wikipedia.org/wiki/The_London_Gazette)
-- [The Daily Courant](https://en.wikipedia.org/wiki/The_Daily_Courant)
-- [The Gentleman's Magazine](https://en.wikipedia.org/wiki/The_Gentleman%27s_Magazine)
+- [The Daily Courant](https://en.wikipedia.org/wiki/The_Daily_Courant) 🪦
+- [The Gentleman's Magazine](https://en.wikipedia.org/wiki/The_Gentleman%27s_Magazine) 🪦
 - [Encyclopédie](https://en.wikipedia.org/wiki/Encyclop%C3%A9die)
 - [Penguin Books e a revolução do livro de bolso](https://en.wikipedia.org/wiki/Penguin_Books)
 
@@ -8212,7 +8190,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Andy Warhol](https://en.wikipedia.org/wiki/Andy_Warhol) ★ 🪦
 - [Roy Lichtenstein](https://en.wikipedia.org/wiki/Roy_Lichtenstein) 🪦
-- [David Hockney](https://en.wikipedia.org/wiki/David_Hockney)
+- [David Hockney](https://en.wikipedia.org/wiki/David_Hockney) 🪦
 - [Jeff Koons](https://en.wikipedia.org/wiki/Jeff_Koons)
 - [Takashi Murakami](https://en.wikipedia.org/wiki/Takashi_Murakami)
 - [KAWS](https://en.wikipedia.org/wiki/Kaws)
@@ -8241,7 +8219,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Contemporâneos
 
-- [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) ★
+- [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) ★ 🪦
 - [Gerhard Richter](https://en.wikipedia.org/wiki/Gerhard_Richter)
 - [Kara Walker](https://en.wikipedia.org/wiki/Kara_Walker)
 - [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson)
@@ -8319,7 +8297,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Marco Bucci](https://www.youtube.com/@marcobucci)
 - [Sinix Design](https://www.youtube.com/@SinixDesign)
 - [Jazza](https://www.youtube.com/@Jazza)
-- [Bob Ross](https://www.youtube.com/results?search_query=Bob+Ross+The+Joy+of+Painting)
+- [Bob Ross](https://www.youtube.com/@bobross_thejoyofpainting) 🪦
 - [Jerry Saltz no Instagram](https://www.instagram.com/jerrysaltz/)
 
 ## Grupos e coletivos
@@ -8358,7 +8336,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [MASP](https://masp.com.br/) ★
 - [Pinacoteca de São Paulo](https://pinacoteca.org.br/) ★
 - [Inhotim](https://www.inhotim.org.br/) ★
-- [Museu Nacional de Belas Artes](https://mnba.gov.br/)
+- [Museu Nacional de Belas Artes](https://www.gov.br/museus/pt-br/museus-ibram/mnba)
 - [MAM São Paulo](https://mam.org.br/)
 - [MAM Rio](https://mam.rio/)
 - [Instituto Tomie Ohtake](https://www.institutotomieohtake.org.br/)
@@ -8366,7 +8344,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Bienais e feiras
 
 - [Bienal de Veneza](https://www.labiennale.org/) ★
-- [Bienal de São Paulo](https://www.bienal.org.br/) ★
+- [Bienal de São Paulo](https://bienal.org.br/) ★
 - [documenta](https://www.documenta.de/)
 - [Art Basel](https://www.artbasel.com/) ★
 - [Frieze](https://www.frieze.com/)
@@ -8458,7 +8436,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável do essencial dos games por categoria: lojas, consoles, jogos, gêneros, conceitos, esports, eventos, mídia e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 730 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 729 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Arcades e computadores clássicos
@@ -8632,7 +8610,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ludum Dare](https://ldjam.com) ★
 - [Mixamo](https://www.mixamo.com/)
 - [OpenGameArt](https://opengameart.org/)
-- [SBGames](https://www.sbgames.org/)
+- [SBGames](https://sol.sbc.org.br/index.php/sbgames)
 - [Tiled](https://www.mapeditor.org/)
 - [Unity Learn](https://learn.unity.com/)
 - [Wwise](https://www.audiokinetic.com/wwise/overview)
@@ -8643,10 +8621,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Behold Studios](https://www.beholdstudios.com.br/)
 - [Gazeus Games](https://www.gazeus.com/)
 - [Hoplon Infotainment](https://pt.wikipedia.org/wiki/Hoplon_Infotainment) 🪦
-- [Hue Games](https://huegames.com.br/)
 - [JoyMasher](https://www.joymasher.com/)
 - [Long Hat House](https://www.longhathouse.com/)
-- [QUByte Interactive](https://www.qubyte.com.br/)
+- [QUByte Interactive](https://www.qubyteinteractive.com/)
 - [Tapps Games](https://tappsgames.com/)
 - [Tectoy](https://www.tectoy.com.br/) ★
 - [Wildlife Studios](https://wildlifestudios.com/) ★
@@ -8716,9 +8693,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Free Fire World Series](https://en.wikipedia.org/wiki/Free_Fire_World_Series)
 - [Intel Extreme Masters](https://intelextrememasters.com/)
 - [League of Legends World Championship](https://lolesports.com/) ★
-- [Overwatch Champions Series](https://overwatch.blizzard.com/esports/)
+- [Overwatch Champions Series](https://esports.overwatch.com/en-us)
 - [Overwatch League](https://en.wikipedia.org/wiki/Overwatch_League) 🪦
-- [PGL](https://www.pgl.co.uk/)
+- [PGL](https://www.pglesports.com/)
 - [Rocket League Championship Series](https://esports.rocketleague.com/)
 - [The International (Dota 2)](https://www.dota2.com/international/)
 - [Valorant Champions](https://valorantesports.com/) ★
@@ -8733,8 +8710,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [E3](https://en.wikipedia.org/wiki/E3) 🪦
 - [Game Developers Conference](https://www.gdconf.com)
 - [Games Done Quick](https://gamesdonequick.com/)
-- [Gamescom](https://www.gamescom-cologne.com) ★
-- [Gamescom Latam](https://gamescom-latam.com/)
+- [Gamescom](https://www.gamescom.global/en) ★
+- [Gamescom Latam](https://latam.gamescom.global/)
 - [IndieCade](https://www.indiecade.com/)
 - [Nintendo Direct](https://www.nintendo.com/nintendo-direct/)
 - [PAX](https://www.paxsite.com/)
@@ -8876,7 +8853,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Dandara](https://en.wikipedia.org/wiki/Dandara_(video_game)) ★
 - [Dolmen](https://en.wikipedia.org/wiki/Dolmen_(video_game))
 - [Enigma do Medo](https://pt.wikipedia.org/wiki/Enigma_do_Medo)
-- [Horizon Chase Turbo](https://www.horizonchase.com/) ★
+- [Horizon Chase Turbo](https://en.wikipedia.org/wiki/Horizon_Chase) ★
 - [Knights of Pen and Paper](https://en.wikipedia.org/wiki/Knights_of_Pen_and_Paper)
 - [Mullet MadJack](https://en.wikipedia.org/wiki/Mullet_MadJack)
 - [Mônica no Castelo do Dragão](https://en.wikipedia.org/wiki/Wonder_Boy_in_Monster_Land)
@@ -8933,7 +8910,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html)
 - [Overwatch](https://overwatch.blizzard.com/)
 - [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) ★
-- [Pokémon Go](https://pokemongolive.com/)
+- [Pokémon Go](https://pokemongo.com/)
 - [Pokémon Red e Blue](https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow)
 - [Pong](https://en.wikipedia.org/wiki/Pong)
 - [Portal](https://en.wikipedia.org/wiki/Portal_(video_game))
@@ -9028,7 +9005,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Adobe Flash](https://en.wikipedia.org/wiki/Adobe_Flash) 🪦
 - [Bevy](https://bevy.org/)
-- [Cocos](https://cocos2d-x.org/)
+- [Cocos](https://www.cocos.com/en)
 - [Construct](https://www.construct.net/)
 - [CryEngine](https://www.cryengine.com/)
 - [Decima](https://en.wikipedia.org/wiki/Decima_(game_engine))
@@ -9220,12 +9197,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [B4 Esports](https://www.instagram.com/b4ofc/)
 - [Bilibili Gaming](https://en.wikipedia.org/wiki/Bilibili_Gaming)
 - [Cloud9](https://cloud9.gg/)
-- [Complexity Gaming](https://complexity.gg/)
+- [Complexity Gaming](https://en.wikipedia.org/wiki/Complexity_Gaming) 🪦
 - [Corinthians Esports](https://www.instagram.com/corinthiansesports/)
-- [Dplus KIA](https://dwgkia.gg/)
+- [Dplus KIA](https://dpluskia.gg/)
 - [DRX](https://www.drx.gg/)
 - [EDward Gaming](https://en.wikipedia.org/wiki/Edward_Gaming)
-- [Evil Geniuses](https://www.evilgeniuses.gg/)
+- [Evil Geniuses](https://en.wikipedia.org/wiki/Evil_Geniuses) 🪦
 - [FaZe Clan](https://fazeclan.com/)
 - [Flamengo Esports](https://www.instagram.com/flaesports/)
 - [Fluxo W7M](https://lolesports.com/en-US/teams/fluxo) ★
@@ -9237,14 +9214,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Hanwha Life Esports](https://hle.kr)
 - [Hero Base](https://herobase.com.br/)
 - [Heroic](https://heroic.gg/)
-- [INTZ](https://intz.com.br/)
+- [INTZ](https://liquipedia.net/leagueoflegends/INTZ)
 - [JD Gaming](https://en.wikipedia.org/wiki/JD_Gaming)
 - [Karmine Corp](https://www.karminecorp.fr/)
 - [KT Rolster](https://en.wikipedia.org/wiki/KT_Rolster)
 - [LOUD](https://loud.gg/) ★
 - [MIBR](https://www.mibr.gg) ★
 - [MOUZ](https://www.mouz.gg/)
-- [Movistar KOI](https://koisquad.com)
+- [Movistar KOI](https://movistarkoi.gg/)
 - [Natus Vincere](https://navi.gg/)
 - [NRG](https://nrg.gg)
 - [OG](https://ogs.gg)
@@ -9266,7 +9243,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Top Esports](https://en.wikipedia.org/wiki/Top_Esports)
 - [TSM](https://tsm.gg/)
 - [Virtus.pro](https://virtus.pro/)
-- [Vivo Keyd Stars](https://www.keydstars.com/)
+- [Vivo Keyd Stars](https://keydstars.com.br/)
 - [Weibo Gaming](https://en.wikipedia.org/wiki/Weibo_Gaming)
 
 
@@ -9285,7 +9262,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Globo de Ouro](https://goldenglobes.com/) ★: EN: Golden Globe Awards
 - [BAFTA](https://www.bafta.org/) ★: EN: BAFTA Awards
 - [Critics Choice Awards](https://www.criticschoice.com/)
-- [Actor Awards (antigo SAG Awards)](https://www.sagawards.org/): EN: Actor Awards (formerly SAG Awards)
+- [Actor Awards (antigo SAG Awards)](https://www.actorawards.org/): EN: Actor Awards (formerly SAG Awards)
 - [Independent Spirit Awards](https://www.filmindependent.org/spirit-awards/)
 - [Prêmios do Cinema Europeu](https://europeanfilmacademy.org/): EN: European Film Awards
 - [César](https://www.academie-cinema.org/): EN: César Awards
@@ -9322,7 +9299,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Grande Prêmio do Cinema Brasileiro](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Grande_Otelo_do_Cinema_Brasileiro) ★: EN: Grande Prêmio do Cinema Brasileiro (Brazilian Film Academy)
 - [Festival de Gramado (Kikito)](https://pt.wikipedia.org/wiki/Festival_de_Gramado) ★: EN: Gramado Film Festival (Kikito)
-- [Festival de Brasília](https://festivaldebrasilia.com.br/): EN: Brasília Film Festival
+- [Festival de Brasília](https://festcinebrasilia.com.br/): EN: Brasília Film Festival
 - [Mostra Internacional de Cinema de São Paulo](https://mostra.org/): EN: São Paulo International Film Festival
 - [Festival do Rio](https://www.festivaldorio.com.br/): EN: Rio de Janeiro International Film Festival
 - [É Tudo Verdade (documentários)](https://etudoverdade.com.br/): EN: It's All True (documentaries)
@@ -9335,12 +9312,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Grammy Latino](https://www.latingrammy.com/) ★: EN: Latin Grammy Awards
 - [Polar Music Prize](https://www.polarmusicprize.org/) ★
 - [Brit Awards](https://www.brits.co.uk/)
-- [MTV Video Music Awards](https://www.mtv.com/vma)
+- [MTV Video Music Awards](https://www.cbs.com/shows/vmas/)
 - [American Music Awards](https://www.theamas.com/)
 - [Billboard Music Awards](https://pt.wikipedia.org/wiki/Billboard_Music_Awards)
 - [Mercury Prize](https://www.mercuryprize.com/)
 - [Polaris Music Prize](https://polarismusicprize.ca/)
-- [Ivor Novello Awards](https://ivorsacademy.com/awards/)
+- [Ivor Novello Awards](https://ivorsacademy.com/the-ivors/)
 - [Juno Awards](https://junoawards.ca/)
 - [CMA Awards (música country)](https://cmaawards.com/): EN: CMA Awards (country music)
 - [Gramophone Classical Music Awards](https://en.wikipedia.org/wiki/Gramophone_Classical_Music_Awards)
@@ -9380,10 +9357,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Nobel de Literatura](https://www.nobelprize.org/prizes/literature/) ★: EN: Nobel Prize in Literature
 - [Booker Prize](https://thebookerprizes.com/) ★
-- [International Booker Prize](https://thebookerprizes.com/the-international-booker-prize) ★
+- [International Booker Prize](https://thebookerprizes.com/international-booker-prize) ★
 - [Pulitzer de Ficção](https://www.pulitzer.org/prize-winners-by-category/219): EN: Pulitzer Prize for Fiction
 - [National Book Award](https://www.nationalbook.org/)
-- [Prêmio Goncourt](https://www.academie-goncourt.fr/): EN: Prix Goncourt
+- [Prêmio Goncourt](https://www.academiegoncourt.com/): EN: Prix Goncourt
 - [Prêmio Cervantes](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Miguel_de_Cervantes): EN: Miguel de Cervantes Prize
 - [Women's Prize for Fiction](https://womensprize.com/)
 - [Prêmio Literário Internacional de Dublin](https://dublinliteraryaward.ie/): EN: International Dublin Literary Award
@@ -9395,7 +9372,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Ficção científica, fantasia e mistério
 
 - [Prêmio Hugo](https://www.thehugoawards.org/) ★: EN: Hugo Award
-- [Prêmio Nebula](https://nebulas.sfwa.org/): EN: Nebula Award
+- [Prêmio Nebula](https://sfwa.org/nebulas/): EN: Nebula Award
 - [World Fantasy Award](https://pt.wikipedia.org/wiki/World_Fantasy_Award)
 - [Arthur C. Clarke Award](https://www.clarkeaward.com/)
 - [Bram Stoker Award (terror)](https://pt.wikipedia.org/wiki/Bram_Stoker_Awards): EN: Bram Stoker Award (horror)
@@ -9432,7 +9409,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Turner Prize](https://www.tate.org.uk/art/turner-prize) ★
 - [Bienal de Veneza (Leão de Ouro)](https://www.labiennale.org/en/art) ★: EN: Venice Biennale (Golden Lion)
 - [Praemium Imperiale](https://www.praemiumimperiale.org/) ★
-- [Hugo Boss Prize](https://en.wikipedia.org/wiki/Hugo_Boss_Prize)
+- [Hugo Boss Prize](https://en.wikipedia.org/wiki/Hugo_Boss_Prize) 🪦
 - [Archibald Prize (retrato, Austrália)](https://www.artgallery.nsw.gov.au/prizes/archibald/): EN: Archibald Prize (portraiture, Australia)
 - [Prêmio PIPA](https://www.premiopipa.com/) ★: EN: PIPA Prize
 
@@ -9461,7 +9438,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Red Dot Design Award](https://www.red-dot.org/) ★
 - [iF Design Award](https://ifdesign.com/) ★
 - [A' Design Award](https://competition.adesignaward.com/)
-- [IDEA (Industrial Designers Society of America)](https://www.idsa.org/awards-recognition/idea/)
+- [IDEA (Industrial Designers Society of America)](https://www.idsa.org/awards-recognitions/idea/)
 - [Good Design Award (Japão)](https://www.g-mark.org/): EN: Good Design Award (Japan)
 - [Compasso d'Oro](https://en.wikipedia.org/wiki/Compasso_d'Oro)
 - [European Design Awards](https://europeandesign.org/)
@@ -9495,7 +9472,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [London International Awards (LIA)](https://www.liaawards.com/)
 - [Andy Awards](https://www.andyawards.com/)
 - [Eurobest](https://www.eurobest.com/)
-- [Spikes Asia](https://www.spikes.asia/)
+- [LIONS Asia (antigo Spikes Asia)](https://www.lions.asia/): EN: LIONS Asia (formerly Spikes Asia)
 - [El Ojo de Iberoamérica](https://elojodeiberoamerica.com/)
 
 ### Publicidade no Brasil
@@ -9516,12 +9493,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lovie Awards](https://www.lovieawards.eu/)
 - [Shorty Awards (redes sociais)](https://shortyawards.com/): EN: Shorty Awards (social media)
 - [Prêmio iBest (Brasil)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_iBest): EN: iBest Award (Brazil)
-- [The Crunchies](https://pt.wikipedia.org/wiki/Crunchies)
+- [The Crunchies](https://pt.wikipedia.org/wiki/Crunchies) 🪦
 
 ### Inovação e tecnologia
 
-- [Millennium Technology Prize](https://taf.fi/millennium-technology-prize/) ★
-- [CES Innovation Awards](https://www.ces.tech/innovation-awards/)
+- [Millennium Technology Prize](https://millenniumprize.org/) ★
+- [CES Innovation Awards](https://www.ces.tech/ces-innovation-awards/)
 - [Innovation by Design (Fast Company)](https://www.fastcompany.com/innovation-by-design)
 - [Marconi Prize](https://marconisociety.org/)
 - [Medalha de Honra do IEEE](https://pt.wikipedia.org/wiki/Medalha_de_Honra_IEEE): EN: IEEE Medal of Honor
@@ -9542,7 +9519,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Games independentes e regionais
 
 - [Independent Games Festival (IGF)](https://igf.com/) ★
-- [BIG Festival (Brasil)](https://www.bigfestival.com.br/): EN: BIG Festival (Brazil)
+- [BIG Festival Awards (gamescom latam)](https://latam.gamescom.global/pt/)
 
 ## Jornalismo
 
@@ -9622,7 +9599,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [World Architecture Festival](https://www.worldarchitecturefestival.com/) ★
 - [Building of the Year (ArchDaily)](https://boty.archdaily.com/)
-- [CTBUH Awards (arranha-céus)](https://www.ctbuh.org/awards): EN: CTBUH Awards (skyscrapers)
+- [Prêmios do Council on Vertical Urbanism (antigo CTBUH)](https://verticalurbanism.org/get-involved/awards-program/): EN: Council on Vertical Urbanism Awards (formerly CTBUH)
 
 ## Moda e beleza
 
@@ -9646,8 +9623,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Restaurantes e chefs
 
 - [Guia Michelin (estrelas)](https://guide.michelin.com/) ★: EN: Michelin Guide (stars)
-- [The World's 50 Best Restaurants](https://www.theworlds50best.com/) ★
-- [Latin America's 50 Best Restaurants](https://www.theworlds50best.com/latinamerica/)
+- [The World's 50 Best Restaurants](https://www.the50.com/) ★
+- [Latin America's 50 Best Restaurants](https://www.the50.com/latinamerica/)
 - [Bocuse d'Or](https://www.bocusedor.com/)
 - [James Beard Awards](https://www.jamesbeard.org/awards)
 - [La Liste](https://www.laliste.com/)
@@ -9679,7 +9656,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Esportes no Brasil
 
 - [Prêmio Brasil Olímpico (COB)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Brasil_Ol%C3%ADmpico) ★: EN: Brazil Olympic Award (COB)
-- [Bola de Prata](https://en.wikipedia.org/wiki/Bola_de_Prata): EN: Bola de Prata (Brazilian football award)
+- [Bola de Prata](https://pt.wikipedia.org/wiki/Bola_de_Prata): EN: Bola de Prata (Brazilian football award)
 - [Prêmio Craque do Brasileirão](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Craque_do_Brasileir%C3%A3o): EN: Craque do Brasileirão Award
 
 ## Paz, direitos humanos e meio ambiente
@@ -9706,14 +9683,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Skoll Award](https://pt.wikipedia.org/wiki/Skoll_Foundation): EN: Skoll Award for Social Innovation
 - [Empreendedor Social do Ano (Schwab Foundation)](https://www.schwabfound.org/): EN: Social Entrepreneurs of the Year (Schwab Foundation)
 - [Prêmio Empreendedor Social (Folha)](https://www1.folha.uol.com.br/empreendedorsocial/): EN: Social Entrepreneur Award (Folha, Brazil)
-- [Goalkeepers Global Goals Awards (Fundação Gates)](https://www.gatesfoundation.org/goalkeepers/): EN: Goalkeepers Global Goals Awards (Gates Foundation)
+- [Goalkeepers Global Goals Awards (Fundação Gates)](https://goalkeepers.gatesfoundation.org/): EN: Goalkeepers Global Goals Awards (Gates Foundation)
 
 ## Filosofia e humanidades
 
 ### Prêmios de humanidades
 
 - [Prêmios Princesa das Astúrias](https://pt.wikipedia.org/wiki/Pr%C3%A9mios_Princesa_das_Ast%C3%BArias) ★: EN: Princess of Asturias Awards
-- [Prêmio Holberg](https://holbergprisen.no/en) ★: EN: Holberg Prize
+- [Prêmio Holberg](https://holbergprize.org/) ★: EN: Holberg Prize
 - [Prêmio Berggruen](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Berggruen): EN: Berggruen Prize
 - [Prêmio Kluge](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kluge): EN: John W. Kluge Prize
 - [Prêmio Templeton](https://www.templetonprize.org/): EN: Templeton Prize
@@ -9750,7 +9727,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ig Nobel](https://improbable.com/ig/) ★: EN: Ig Nobel Prize
 - [Framboesa de Ouro](https://www.razzies.com/) ★: EN: Golden Raspberry Awards (Razzies)
 - [Darwin Awards](https://darwinawards.com/)
-- [Bad Sex in Fiction Award](https://en.wikipedia.org/wiki/Literary_Review)
+- [Bad Sex in Fiction Award](https://en.wikipedia.org/wiki/Literary_Review) 🪦
 - [Pigasus Award](https://pt.wikipedia.org/wiki/Pigasus_Award) 🪦
 - [Big Brother Awards](https://pt.wikipedia.org/wiki/Big_Brother_Awards)
 
@@ -9870,7 +9847,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [List25](https://list25.com/)
 - [Listal](https://www.listal.com/)
 - [List Challenges](https://www.listchallenges.com/) ★
-- [Listly](https://list.ly/)
+- [Listly](https://list.ly/) 🪦
 - [BuzzFeed](https://www.buzzfeed.com/) ★
 - [Shortlist](https://www.shortlist.com/)
 - [TheMost10](https://www.themost10.com/)
@@ -9886,7 +9863,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Top 10 Mais](https://top10mais.org/)
 - [Lista 10](https://lista10.org/)
 - [Hipercultura](https://www.hipercultura.com/)
-- [Superlistas (Superinteressante)](https://super.abril.com.br/blogs/superlistas/)
+- [Superlistas (Superinteressante)](https://super.abril.com.br/coluna/superlistas/)
 - [Top 10 de A a Z](https://top10az.com.br/)
 - [Big Listas da Net](https://biglistasdanet.blogspot.com/)
 - [Adedonha Brasil](https://adedonhabrasil.blogspot.com/)
@@ -10058,7 +10035,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Interbrand Best Global Brands](https://interbrand.com/best-global-brands/) ★
 - [Kantar BrandZ (Kantar Group)](https://www.kantar.com/campaigns/brandz/global) ★
 - [Brand Finance (Global 500)](https://brandirectory.com/) ★
-- [Forbes — As marcas mais valiosas do mundo](https://www.forbes.com/the-worlds-most-valuable-brands/)
+- [Forbes — As marcas mais valiosas do mundo (2020)](https://www.forbes.com/the-worlds-most-valuable-brands/)
 - [Fortune — As empresas mais admiradas do mundo](https://fortune.com/ranking/worlds-most-admired-companies/)
 - [Ranking the Brands (SyncForce)](https://www.rankingthebrands.com/) ★
 
@@ -10100,8 +10077,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Índice de Desenvolvimento Humano (IDH)](https://hdr.undp.org/) ★
 - [World Happiness Report](https://worldhappiness.report/) ★
-- [Global Innovation Index](https://www.wipo.int/global_innovation_index/en/)
-- [Índice Big Mac](https://www.economist.com/big-mac-index)
+- [Global Innovation Index](https://www.wipo.int/en/web/global-innovation-index/)
+- [Índice Big Mac](https://www.economist.com/interactive/big-mac-index)
 - [Henley Passport Index](https://www.henleyglobal.com/passport-index)
 - [Doing Business](https://en.wikipedia.org/wiki/Ease_of_doing_business_index) 🪦
 - [Numbeo — Qualidade de vida por país](https://www.numbeo.com/quality-of-life/rankings_by_country.jsp)
@@ -10188,7 +10165,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Criadores e influenciadores
 
 - [Social Blade](https://socialblade.com/) ★
-- [HypeAuditor (top Instagram)](https://hypeauditor.com/top-instagram/) ★
+- [HypeAuditor (top Instagram)](https://influencers.hypeauditor.com/top-instagram/) ★
 - [StarNgage](https://starngage.com/plus/en-us/influencer/ranking)
 - [Tokfluence](https://tokfluence.com/top?limit=100)
 - [Playboard](https://playboard.co/)
@@ -10200,7 +10177,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Sites, apps e tendências
 
 - [Similarweb Top Websites](https://www.similarweb.com/pt/top-websites/) ★
-- [Semrush Top Websites](https://pt.semrush.com/website/top/)
+- [Semrush Top Websites](https://pt.semrush.com/trending-websites/global/all)
 - [Sites mais visitados](https://en.wikipedia.org/wiki/List_of_most-visited_websites)
 - [Cloudflare Radar (domínios)](https://radar.cloudflare.com/domains)
 - [Tranco List](https://tranco-list.eu/)
@@ -10227,7 +10204,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Tecnologia e IA
 
-- [LMArena (ranking de IAs)](https://lmarena.ai/leaderboard) ★
+- [LMArena (ranking de IAs)](https://arena.ai/leaderboard) ★
 - [Artificial Analysis](https://artificialanalysis.ai/)
 - [Índice TIOBE](https://www.tiobe.com/tiobe-index/) ★
 - [DB-Engines Ranking](https://db-engines.com/en/ranking)
@@ -10244,7 +10221,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fishcount](https://fishcount.org.uk/)
 - [Plant Based Data](https://plantbaseddata.org/)
 - [Reducing Suffering](https://reducing-suffering.org/)
-- [Rethink Priorities — Welfare Range Table](https://rethinkpriorities.org/publications/the-welfare-range-table)
+- [Rethink Priorities — Welfare Range Table](https://rethinkpriorities.org/research-area/the-welfare-range-table/)
 - [Our World in Data — Bem-estar animal](https://ourworldindata.org/animal-welfare)
 - [Animal Charity Evaluators](https://animalcharityevaluators.org/)
 
@@ -10311,7 +10288,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.072 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.069 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aparelhos e equipamentos
@@ -10390,7 +10367,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Arnaldo Antunes](https://en.wikipedia.org/wiki/Arnaldo_Antunes)
 - [Ary Barroso](https://en.wikipedia.org/wiki/Ary_Barroso) ★ 🪦
 - [Baco Exu do Blues](https://en.wikipedia.org/wiki/Baco_Exu_do_Blues)
-- [Baden Powell](https://en.wikipedia.org/wiki/Baden_Powell) 🪦
+- [Baden Powell](https://en.wikipedia.org/wiki/Baden_Powell_(guitarist)) 🪦
 - [Barão Vermelho](https://en.wikipedia.org/wiki/Bar%C3%A3o_Vermelho) ★
 - [Belchior](https://en.wikipedia.org/wiki/Belchior_(singer)) ★ 🪦
 - [Beth Carvalho](https://en.wikipedia.org/wiki/Beth_Carvalho) ★ 🪦
@@ -10521,11 +10498,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Roberta Miranda](https://en.wikipedia.org/wiki/Roberta_Miranda)
 - [Roberto Carlos](https://en.wikipedia.org/wiki/Roberto_Carlos_(singer))
 - [Roberto Menescal](https://en.wikipedia.org/wiki/Roberto_Menescal)
-- [Sabotage](https://en.wikipedia.org/wiki/Sabotage) 🪦
+- [Sabotage](https://en.wikipedia.org/wiki/Sabotage_(rapper)) 🪦
 - [Sandra de Sá](https://en.wikipedia.org/wiki/Sandra_de_S%C3%A1)
 - [Sandy](https://en.wikipedia.org/wiki/Sandy_(Brazilian_singer))
 - [Secos & Molhados](https://en.wikipedia.org/wiki/Secos_%26_Molhados) 🪦
-- [Sepultura](https://en.wikipedia.org/wiki/Sepultura)
+- [Sepultura](https://en.wikipedia.org/wiki/Sepultura) 🪦
 - [Seu Jorge](https://en.wikipedia.org/wiki/Seu_Jorge)
 - [Sidney Magal](https://en.wikipedia.org/wiki/Sidney_Magal)
 - [Sivuca](https://en.wikipedia.org/wiki/Sivuca) 🪦
@@ -10622,7 +10599,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Genius](https://genius.com)
 - [IMSLP](https://imslp.org) ★
 - [Letras](https://www.letras.mus.br/)
-- [MuseScore.com](https://musescore.org) ★
+- [MuseScore.com](https://musescore.com/) ★
 - [Musicnotes](https://www.musicnotes.com/)
 - [Musixmatch](https://www.musixmatch.com/)
 - [Mutopia Project](https://www.mutopiaproject.org/)
@@ -11243,7 +11220,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Juno Awards](https://www.junoawards.ca/)
 - [Latin Grammy](https://www.latingrammy.com/) ★
 - [Mercury Prize](https://www.mercuryprize.com)
-- [MTV Video Music Awards](https://www.mtv.com/vma)
+- [MTV Video Music Awards](https://www.cbs.com/shows/vmas/)
 - [MTV Video Music Brasil](https://en.wikipedia.org/wiki/MTV_Video_Music_Brazil) 🪦
 - [Oscar de Melhor Canção Original](https://www.oscars.org/)
 - [Polar Music Prize](https://www.polarmusicprize.org/) ★
@@ -11310,7 +11287,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Revistas e crítica
 
 - [Bandcamp Daily](https://daily.bandcamp.com/)
-- [BBC Music](https://www.bbc.co.uk/music)
+- [BBC Music](https://www.bbc.com/culture/music)
 - [Billboard](https://billboard.com) ★
 - [Bizz](https://pt.wikipedia.org/wiki/Bizz) 🪦
 - [BrooklynVegan](https://brooklynvegan.com)
@@ -11328,7 +11305,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Q](https://en.wikipedia.org/wiki/Q_(magazine)) 🪦
 - [Rolling Stone](https://www.rollingstone.com/) ★
 - [Rolling Stone Brasil](https://rollingstone.com.br/)
-- [Spin](https://www.spin.com/)
+- [Spin](https://www.spinmagazine.com/)
 - [Stereogum](https://www.stereogum.com/)
 - [The Fader](https://www.thefader.com/)
 - [The Quietus](https://thequietus.com/)
@@ -11347,7 +11324,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Radio Caroline](https://www.radiocaroline.co.uk/)
 - [Radio Paradise](https://www.radioparadise.com/)
 - [Rádio Cultura FM](https://cultura.uol.com.br/radio/)
-- [Rádio Nacional](https://radios.ebc.com.br/)
+- [Rádio Nacional](https://radionacional.ebc.com.br/)
 - [SiriusXM](https://www.siriusxm.com/)
 - [SomaFM](https://somafm.com/)
 - [Triple J](https://www.abc.net.au/triplej/) ★
@@ -11365,7 +11342,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Coke Studio Pakistan](https://www.youtube.com/@cokestudio)
 - [COLORS](https://colorsxstudios.com/)
 - [Cultura Livre](https://www.youtube.com/@culturalivre)
-- [Ensaio (TV Cultura)](https://cultura.uol.com.br/programas/ensaio/)
+- [Ensaio (TV Cultura)](https://pt.wikipedia.org/wiki/Ensaio_(programa_de_televis%C3%A3o))
 - [Estúdio Showlivre](https://www.youtube.com/@showlivre) ★
 - [Fazendinha Sessions](https://www.youtube.com/@fazendinhasessions)
 - [Filtr Brasil](https://www.youtube.com/@FiltrMusicBR)
@@ -11423,20 +11400,18 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Sites e blogs brasileiros
 
 - [A Pista](https://apistajornal.com/)
-- [AltPop](https://altpop.net/)
 - [Artescétera](https://artescetera.com.br/)
 - [Atitude Rock'n'Roll](https://atituderocknroll.com.br/)
 - [Billboard Brasil](https://billboard.com.br/)
-- [Cifra Club News](https://cifraclubnews.com.br/)
+- [Cifra Club News](https://www.cifraclub.com.br/blog/)
 - [Downstage](https://downstage.com.br/)
-- [Female Rock Squad](https://femalerocksquad.com/)
+- [Female Rock Squad](https://www.femalerocksquad.com/)
 - [Fita Bruta](https://fitabruta.com.br/)
 - [Gramofone Ativo](https://gramofoneativo.com/)
 - [Guitarload](https://guitarload.com.br/)
 - [Hits Perdidos](https://hitsperdidos.com/)
 - [La Cumbuca](https://lacumbuca.com/)
 - [Monkeybuzz](https://monkeybuzz.com.br/) ★
-- [MTV Brasil (site)](https://mtv.com.br/)
 - [Mundo de Músicas](https://mundodemusicas.com/)
 - [Mundo Metal](https://mundometalbr.com/)
 - [Music Cult](https://musicult.com.br/)
@@ -11456,7 +11431,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Scream & Yell](https://screamyell.com.br/) ★
 - [Tenho Mais Discos Que Amigos!](https://tenhomaisdiscosqueamigos.com/) ★
 - [Tracklist](https://tracklist.com.br/)
-- [Um Outro Lado da Música](https://umoutroladodamusicaa.com/)
 - [Venenos do Rock](https://www.venenosdorock.com.br/)
 - [Whiplash](https://whiplash.net/) ★
 - [Wikimetal](https://wikimetal.com.br/)
@@ -11590,14 +11564,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Filosofia do Início](https://www.youtube.com/@filosofiadoinicio)
 - [Academy of Ideas](https://www.youtube.com/@academyofideas)
 - [Einzelgänger](https://www.youtube.com/@Einzelganger)
-- [Jeffrey Kaplan](https://www.youtube.com/results?search_query=Jeffrey+Kaplan+philosophy)
+- [Jeffrey Kaplan](https://www.youtube.com/@profjeffreykaplan)
 
 ## Cursos e aulas
 
 ### Cursos online
 
 - [Justice (Michael Sandel, Harvard)](https://www.edx.org/learn/justice/harvard-university-justice) ★
-- [Death (Shelly Kagan, Open Yale)](https://oyc.yale.edu/philosophy/phil-176) ★
+- [Death (Shelly Kagan, Open Yale)](https://oyc.yale.edu/death/phil-176) ★
 - [Introduction to Philosophy (Edinburgh)](https://www.coursera.org/learn/philosophy)
 - [MIT OpenCourseWare (Filosofia)](https://ocw.mit.edu/search/?d=Linguistics%20and%20Philosophy)
 - [Open Yale Courses (Filosofia)](https://oyc.yale.edu/philosophy)
@@ -11609,7 +11583,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Philosophy for Children (P4C)](https://en.wikipedia.org/wiki/Philosophy_for_Children)
 - [PLATO (Philosophy Learning and Teaching Organization)](https://www.plato-philosophy.org/)
 - [Teaching Philosophy (periódico)](https://www.pdcnet.org/teachphil)
-- [Olimpíada de Filosofia](https://www.olimpiadadefilosofia.com.br/)
+- [Olimpíada Nacional de Filosofia (Onfil)](https://onfilbr.org/)
 
 ## Organizações e sociedades
 
@@ -11622,13 +11596,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Australasian Association of Philosophy](https://aap.org.au/)
 - [British Philosophical Association](https://bpa.ac.uk/)
 - [FISP (Federação Internacional de Sociedades de Filosofia)](https://www.fisp.org/)
-- [Institut International de Philosophie](https://www.iiphilo.org/)
-- [Society for Women in Philosophy](https://www.swipinfo.org/)
+- [Institut International de Philosophie](https://institutinternationaldephilosophie.org/)
+- [Society for Women in Philosophy](https://en.wikipedia.org/wiki/Society_for_Women_in_Philosophy)
 
 ### Brasileiras
 
 - [ANPOF](https://anpof.org.br/) ★
-- [Sociedade Brasileira de Filosofia Analítica](https://www.sbfa.com.br/)
+- [Sociedade Brasileira de Filosofia Analítica](https://sites.google.com/view/sbfa-sbpha)
 - [Sociedade Brasileira de Lógica](https://www.sbl.org.br/)
 - [CLE Unicamp (Centro de Lógica e Epistemologia)](https://www.cle.unicamp.br/)
 - [NULFA](https://nulfa.weebly.com/)
@@ -12297,8 +12271,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx)
 - [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche) ★
 - [Henry Sidgwick](https://en.wikipedia.org/wiki/Henry_Sidgwick)
-- [Charles Sanders Peirce](https://en.wikipedia.org/wiki/Charles_Sanders_Peirce)
-- [William James](https://en.wikipedia.org/wiki/William_James)
+- [Charles Sanders Peirce](https://en.wikipedia.org/wiki/Charles_Sanders_Peirce) 🪦
+- [William James](https://en.wikipedia.org/wiki/William_James) 🪦
 - [Harriet Taylor Mill](https://en.wikipedia.org/wiki/Harriet_Taylor_Mill)
 
 ### Século XX
@@ -12326,7 +12300,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Derek Parfit](https://en.wikipedia.org/wiki/Derek_Parfit) 🪦
 - [Daniel Dennett](https://en.wikipedia.org/wiki/Daniel_Dennett) 🪦
 - [Saul Kripke](https://en.wikipedia.org/wiki/Saul_Kripke) 🪦
-- [Jürgen Habermas](https://en.wikipedia.org/wiki/J%C3%BCrgen_Habermas)
+- [Jürgen Habermas](https://en.wikipedia.org/wiki/J%C3%BCrgen_Habermas) 🪦
 
 ### Contemporâneos
 
@@ -12387,8 +12361,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 270 itens · atualizada em 2026-12-23.
-Legenda: ★ destaque da curadoria.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-23.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aplicativos de Idiomas
 
@@ -12401,7 +12375,6 @@ Legenda: ★ destaque da curadoria.
 - [HelloTalk](https://www.hellotalk.com/)
 - [italki](https://www.italki.com/)
 - [LingQ](https://www.lingq.com/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [Tandem](https://www.tandem.net/)
 - [Pimsleur](https://www.pimsleur.com/)
 - [Mondly](https://www.mondly.com/)
@@ -12448,19 +12421,18 @@ Legenda: ★ destaque da curadoria.
 ## Escuta (Listening)
 
 - [BBC Learning English Podcasts](https://www.bbc.co.uk/learningenglish)
-- [Coffee Break Languages](https://radiolingua.com/)
-- [Duolingo Podcasts](https://podcast.duolingo.com/)
+- [Coffee Break Languages](https://coffeebreaklanguages.com/)
+- [Duolingo Podcasts](https://podcast.duolingo.com/) 🪦
 - [ESLPod](https://www.eslpod.com/)
 - [LingQ Listening](https://www.lingq.com/)
 - [News in Slow](https://www.newsinslow.com/)
 - [Podcasts in English](https://www.podcastsinenglish.com/)
 - [Slow English](https://slowenglish.info/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [TED Talks](https://www.ted.com/talks)
 - [VOA Learning English](https://learningenglish.voanews.com/)
 - [Language Reactor](https://www.languagereactor.com/)
 - [Dreaming Spanish](https://www.dreaming.com/)
-- [Easy Languages](https://www.youtube.com/results?search_query=Easy+Languages)
+- [Easy Languages](https://www.easy-languages.org/)
 
 ## Fala (Speaking)
 
@@ -12469,7 +12441,6 @@ Legenda: ★ destaque da curadoria.
 - [HelloTalk](https://www.hellotalk.com/)
 - [italki](https://www.italki.com/)
 - [Preply Speaking Practice](https://preply.com/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [Speaky](https://www.speaky.com/)
 - [SpeakyPlanet](https://www.speakyplanet.com/)
 - [Tandem](https://www.tandem.net/)
@@ -12537,7 +12508,7 @@ Legenda: ★ destaque da curadoria.
 - [MyLanguageExchange](https://www.mylanguageexchange.com/)
 - [Polyglot Club](https://polyglotclub.com/)
 - [Reddit Language Exchange](https://www.reddit.com/r/Language_Exchange/)
-- [Speaky](https://www.gospeaky.com/)
+- [Speaky](https://www.speaky.com/)
 - [Tandem](https://www.tandem.net/)
 
 ## Técnicas e métodos de estudo
@@ -12547,9 +12518,8 @@ Legenda: ★ destaque da curadoria.
 - [Fluent Forever Method](https://fluent-forever.com/method/)
 - [Graded Readers](https://en.wikipedia.org/wiki/Graded_reader)
 - [Guided Reading](https://en.wikipedia.org/wiki/Guided_reading)
-- [Listening-Reading Method](https://en.wikipedia.org/wiki/Listening%E2%80%93reading)
 - [Mass Immersion Approach](https://www.mattvsjapan.com/)
-- [Shadowing Technique](https://en.wikipedia.org/wiki/Language_shadowing)
+- [Shadowing Technique](https://en.wikipedia.org/wiki/Speech_shadowing)
 - [Spaced Repetition](https://en.wikipedia.org/wiki/Spaced_repetition)
 
 ## Tradutores
@@ -12576,7 +12546,7 @@ Legenda: ★ destaque da curadoria.
 - [IELTS](https://www.ielts.org/)
 - [JLPT](https://www.jlpt.jp/e/)
 - [TestDaF](https://www.testdaf.de/)
-- [TOEFL](https://www.ets.org/toefl)
+- [TOEFL](https://www.toefl.org/)
 - [TOPIK](https://www.topik.go.kr/)
 - [PTE Academic](https://www.pearsonpte.com/)
 - [Celpe-Bras](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras)
@@ -12590,7 +12560,7 @@ Legenda: ★ destaque da curadoria.
 - [Inlingua](https://www.inlingua.com/)
 - [Instituto Cervantes](https://cervantes.org/es)
 - [International House](https://www.ihworld.com/)
-- [Kaplan International](https://www.kaplaninternational.com/)
+- [Positively Languages (ex-Kaplan)](https://positivelylanguages.com/)
 - [Wall Street English](https://www.wallstreetenglish.com/)
 
 ## Professores privados
@@ -12657,11 +12627,8 @@ Legenda: ★ destaque da curadoria.
 
 - [Anfier Voice Translator](https://anfier.com/)
 - [Google Pixel Buds Translate](https://support.google.com/googlepixelbuds/answer/7573100)
-- [Jarvisen Translator](https://jarvisen.com/)
-- [Langogo Translator](https://www.langogo.ai/)
 - [Pocketalk Translator](https://www.pocketalk.com/)
 - [Timekettle WT2 Plus](https://www.timekettle.co/)
-- [Travis Touch Go](https://www.travistranslator.com/)
 - [Vasco Translator](https://vasco-translator.com/)
 
 ## Agências de imersão e intercâmbio
@@ -12834,7 +12801,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Museu das Missões](https://museudasmissoes.museus.gov.br/)
 - [Museu do Amanhã](https://museudoamanha.org.br/)
 - [Museu Goeldi](https://www.gov.br/museugoeldi/)
-- [Museu Nacional de Belas Artes](https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes): EN: National Museum of Fine Arts
+- [Museu Nacional de Belas Artes](https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes_(Brasil)): EN: National Museum of Fine Arts
 - [Instituto Ricardo Brennand](https://www.institutoricardobrennand.org.br/)
 - [Museu do Índio](https://www.gov.br/museudoindio/)
 - [Museu da Inconfidência](https://museudainconfidencia.museus.gov.br/)
@@ -12846,7 +12813,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The American Historical Review](https://academic.oup.com/ahr) ★
 - [Past & Present](https://academic.oup.com/past) ★
 - [Annales. Histoire, Sciences Sociales](https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales)
-- [Journal of World History](https://muse.jhu.edu/journal/112)
+- [Journal of World History](https://muse.jhu.edu/journal/106)
 - [History and Theory](https://onlinelibrary.wiley.com/journal/14682303)
 - [The English Historical Review](https://academic.oup.com/ehr)
 - [Journal of Global History](https://www.cambridge.org/core/journals/journal-of-global-history)
@@ -12920,7 +12887,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Khan Academy: História do Mundo](https://www.khanacademy.org/humanities/world-history) ★: EN: Khan Academy: World History
 - [Big History Project](https://www.oerproject.com/big-history)
 - [World History Project (OER)](https://www.oerproject.com/world-history)
-- [The Great Courses / Wondrium (História)](https://www.wondrium.com/)
+- [The Great Courses Plus (ex-Wondrium)](https://plus.thegreatcourses.com/)
 - [Univesp TV (História)](https://www.youtube.com/@univesptv)
 
 ### Recursos para ensino
@@ -12946,7 +12913,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Brasileiras
 
-- [ANPUH (Associação Nacional de História)](https://anpuh.org.br/) ★: EN: ANPUH (Brazilian National History Association)
+- [ANPUH (Associação Nacional de História)](https://anpuh.org/) ★: EN: ANPUH (Brazilian National History Association)
 - [IHGB (Instituto Histórico e Geográfico Brasileiro)](https://ihgb.org.br/) ★: EN: IHGB (Brazilian Historical and Geographical Institute)
 - [IPHAN](https://www.gov.br/iphan/) ★: EN: IPHAN (National Historic and Artistic Heritage Institute)
 - [Ibram (Instituto Brasileiro de Museus)](https://www.gov.br/museus/)
@@ -13100,7 +13067,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Renascimento](https://pt.wikipedia.org/wiki/Renascimento) ★: EN: Renaissance
 - [Imprensa de Gutenberg](https://pt.wikipedia.org/wiki/Prensa_m%C3%B3vel) ★: EN: Printing press
 - [Era dos Descobrimentos](https://pt.wikipedia.org/wiki/Era_dos_Descobrimentos) ★: EN: Age of Discovery
-- [Viagens de Colombo](https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus): EN: Voyages of Christopher Columbus
+- [Viagens de Colombo](https://pt.wikipedia.org/wiki/Viagens_de_Crist%C3%B3v%C3%A3o_Colombo): EN: Voyages of Christopher Columbus
 - [Tratado de Tordesilhas](https://pt.wikipedia.org/wiki/Tratado_de_Tordesilhas): EN: Treaty of Tordesillas
 - [Reforma Protestante](https://pt.wikipedia.org/wiki/Reforma_Protestante) ★: EN: Reformation
 - [Contrarreforma](https://pt.wikipedia.org/wiki/Contrarreforma): EN: Counter-Reformation
@@ -13210,16 +13177,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Povos indígenas do Brasil](https://pt.wikipedia.org/wiki/Povos_ind%C3%ADgenas_do_Brasil) ★: EN: Indigenous peoples in Brazil
 - [Tupis](https://pt.wikipedia.org/wiki/Tupis): EN: Tupi people
 - [Marajoara](https://pt.wikipedia.org/wiki/Marajoaras): EN: Marajoara culture
-- [Chegada dos portugueses (1500)](https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral): EN: Pedro Álvares Cabral
+- [Chegada dos portugueses (1500)](https://pt.wikipedia.org/wiki/Descoberta_do_Brasil): EN: Pedro Álvares Cabral
 - [Brasil Colônia](https://pt.wikipedia.org/wiki/Brasil_Col%C3%B4nia) ★: EN: Colonial Brazil
 - [Capitanias hereditárias](https://pt.wikipedia.org/wiki/Capitanias_do_Brasil): EN: Captaincies of Brazil
-- [Ciclo do pau-brasil](https://pt.wikipedia.org/wiki/Paubrasilia_echinata): EN: Paubrasilia
+- [Ciclo do pau-brasil](https://pt.wikipedia.org/wiki/Ciclo_do_pau-brasil): EN: Paubrasilia
 - [Ciclo do açúcar](https://pt.wikipedia.org/wiki/Ciclo_do_a%C3%A7%C3%BAcar): EN: Brazilian sugar cycle
 - [Escravidão no Brasil](https://pt.wikipedia.org/wiki/Escravid%C3%A3o_no_Brasil) ★: EN: Slavery in Brazil
 - [Quilombo dos Palmares](https://pt.wikipedia.org/wiki/Quilombo_dos_Palmares) ★: EN: Palmares
 - [Bandeirantes](https://pt.wikipedia.org/wiki/Bandeirantes)
 - [Missões jesuíticas](https://pt.wikipedia.org/wiki/Miss%C3%B5es_jesu%C3%ADticas_na_Am%C3%A9rica): EN: Jesuit reduction
-- [Invasões holandesas](https://pt.wikipedia.org/wiki/Nova_Holanda): EN: Dutch Brazil
+- [Invasões holandesas](https://pt.wikipedia.org/wiki/Invas%C3%B5es_holandesas_no_Brasil): EN: Dutch Brazil
 - [Ciclo do ouro](https://pt.wikipedia.org/wiki/Ciclo_do_ouro): EN: Brazilian gold rush
 - [Inconfidência Mineira](https://pt.wikipedia.org/wiki/Inconfid%C3%AAncia_Mineira) ★
 - [Conjuração Baiana](https://pt.wikipedia.org/wiki/Conjura%C3%A7%C3%A3o_Baiana): EN: 1798 Revolt of the Alfaiates
@@ -13239,7 +13206,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Revolução Farroupilha](https://pt.wikipedia.org/wiki/Guerra_dos_Farrapos): EN: Ragamuffin War
 - [Segundo Reinado](https://pt.wikipedia.org/wiki/Segundo_reinado): EN: Second reign
 - [Guerra do Paraguai](https://pt.wikipedia.org/wiki/Guerra_do_Paraguai) ★: EN: Paraguayan War
-- [Lei do Ventre Livre](https://pt.wikipedia.org/wiki/Abolicionismo_no_Brasil%23Lei_do_Ventre_Livre): EN: Rio Branco Law
+- [Lei do Ventre Livre](https://pt.wikipedia.org/wiki/Lei_do_Ventre_Livre): EN: Rio Branco Law
 - [Lei Áurea](https://pt.wikipedia.org/wiki/Lei_%C3%81urea) ★
 - [Imigração no Brasil](https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_no_Brasil): EN: Immigration to Brazil
 - [Proclamação da República](https://pt.wikipedia.org/wiki/Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_do_Brasil) ★: EN: Proclamation of the Republic
@@ -13260,7 +13227,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Estado Novo](https://pt.wikipedia.org/wiki/Estado_Novo_(Brasil)) ★
 - [Força Expedicionária Brasileira](https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira): EN: Brazilian Expeditionary Force
 - [República Populista](https://pt.wikipedia.org/wiki/Per%C3%ADodo_Populista): EN: Fourth Brazilian Republic
-- [Construção de Brasília](https://pt.wikipedia.org/wiki/Bras%C3%ADlia): EN: Brasília
+- [Construção de Brasília](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Bras%C3%ADlia): EN: Brasília
 - [Golpe de 1964](https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964) ★: EN: 1964 Brazilian coup d'état
 - [Ditadura militar](https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira) ★: EN: Military dictatorship in Brazil
 - [AI-5](https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_5): EN: Institutional Act Number Five
@@ -13309,7 +13276,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [A Arte da Guerra](https://pt.wikipedia.org/wiki/A_Arte_da_Guerra): EN: The Art of War
 - [Falange](https://pt.wikipedia.org/wiki/Falange_(infantaria)): EN: Phalanx
 - [Legião romana](https://pt.wikipedia.org/wiki/Legi%C3%A3o_romana): EN: Roman legion
-- [Cavalaria medieval](https://pt.wikipedia.org/wiki/Cavaleiro): EN: Knight
+- [Cavalaria medieval](https://pt.wikipedia.org/wiki/Cavalaria_medieval): EN: Knight
 - [Pólvora](https://pt.wikipedia.org/wiki/P%C3%B3lvora): EN: Gunpowder
 - [Guerra de trincheiras](https://pt.wikipedia.org/wiki/Guerra_de_trincheiras): EN: Trench warfare
 - [Blitzkrieg](https://pt.wikipedia.org/wiki/Blitzkrieg)
@@ -13337,7 +13304,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [História da ciência](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_ci%C3%AAncia): EN: History of science
 - [História da arte](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_arte_(disciplina)): EN: Art history
 - [História das religiões](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_das_religi%C3%B5es): EN: History of religion
-- [História do tempo presente](https://en.wikipedia.org/wiki/Contemporary_history): EN: Contemporary history
+- [História do tempo presente](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_tempo_presente): EN: Contemporary history
 - [História contrafactual](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_contrafactual): EN: Counterfactual history
 
 ### Métodos e conceitos
@@ -13661,7 +13628,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Civilisation (Kenneth Clark)](https://pt.wikipedia.org/wiki/Civilisation_(s%C3%A9rie_de_document%C3%A1rio)): EN: Civilisation
 - [Cosmos (Carl Sagan)](https://pt.wikipedia.org/wiki/Cosmos): EN: Cosmos: A Personal Voyage
 - [Cabra Marcado para Morrer](https://pt.wikipedia.org/wiki/Cabra_Marcado_para_Morrer) ★: EN: Twenty Years Later (Cabra Marcado para Morrer)
-- [Jango (Silvio Tendler)](https://pt.wikipedia.org/wiki/Jango_(desambigua%C3%A7%C3%A3o)): EN: Jango
+- [Jango (Silvio Tendler)](https://pt.wikipedia.org/wiki/Jango_(filme)): EN: Jango
 - [O Dia que Durou 21 Anos](https://pt.wikipedia.org/wiki/O_Dia_Que_Durou_21_Anos)
 - [Democracia em Vertigem](https://pt.wikipedia.org/wiki/Democracia_em_Vertigem): EN: The Edge of Democracy
 
@@ -13749,7 +13716,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Guias de falácias
 
-- [Fallacy Guide](https://www.fallacyguide.com/)
+- [Fallacy Guide](https://fallacyguide.com/)
 - [Your Logical Fallacy Is](https://yourlogicalfallacyis.com/) ★
 - [Stephen's Guide to the Logical Fallacies](https://www.fallacies.ca/)
 - [List of Fallacies (Wikipedia)](https://en.wikipedia.org/wiki/List_of_fallacies) ★
@@ -14022,7 +13989,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Sínteses](https://sinteses.org/)
 - [Garagem PSI](https://www.garagempsi.com.br/)
 - [Verywell Mind](https://www.verywellmind.com/)
-- [Society of Clinical Psychology](https://div12.org/)
+- [Society of Clinical Psychology](https://societyofclinicalpsychology.org/)
 - [The Depression Project](https://thedepressionproject.com/)
 - [Psicometria Online](https://psicometriaonline.com.br/)
 - [Center for Open Science](https://cos.io/) ★
@@ -14115,7 +14082,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Evidence-Based Dentistry (periódico)](https://www.nature.com/ebd/)
 - [Cochrane Oral Health](https://oralhealth.cochrane.org/)
 - [Associação Brasileira de Ensino Odontológico](https://abeno.org.br/)
-- [Centre for Evidence-based Dentistry](https://www.cebd.org/)
+- [Centre for Evidence-based Dentistry](https://www.dundee.ac.uk/centre-evidence-based-dentistry)
 - [American Dental Association](https://www.ada.org/)
 
 ### Pessoas
@@ -14175,7 +14142,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Physicians Committee for Responsible Medicine](https://www.pcrm.org/)
 - [Associação Brasileira de Nutrição Esportiva](https://abne.org.br/)
 - [NutriRECS](https://www.nutrirecs.com/)
-- [Nupens USP](https://www.fsp.usp.br/nupens/)
+- [Nupens USP](https://nupens.fsp.usp.br/)
 - [Examine](https://examine.com/) ★
 - [The Nutrition Source (Harvard)](https://nutritionsource.hsph.harvard.edu/)
 
@@ -14192,7 +14159,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Organizações
 
 - [Sentience Institute](https://www.sentienceinstitute.org/) ★
-- [Senciencia](https://senciencia.org/)
+- [Senciência](https://senciencia.org/)
 - [Center for Reducing Suffering](https://centerforreducingsuffering.org/)
 - [Faunalytics](https://faunalytics.org/)
 - [Animal Ethics](https://www.animal-ethics.org/) ★
@@ -14372,7 +14339,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Douglas Rodrigues](https://www.instagram.com/douglasrodrigues42)
 - [Marcelo Gleiser](https://en.wikipedia.org/wiki/Marcelo_Gleiser) ★
 - [Pedro Loos](https://pt.wikipedia.org/wiki/Pedro_Loos)
-- [Atila Iamarino](https://en.wikipedia.org/wiki/Atila_Iamarino) ★
+- [Atila Iamarino](https://pt.wikipedia.org/wiki/Atila_Iamarino) ★
 - [Pirula](https://en.wikipedia.org/wiki/Pirula_(YouTuber))
 - [Bernardo Esteves](https://en.wikipedia.org/wiki/Bernardo_Esteves)
 - [Iberê Thenório](https://pt.wikipedia.org/wiki/Iber%C3%AA_Then%C3%B3rio)
@@ -14534,7 +14501,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Brasil
 
-- [Naruhodo!](https://www.b9.com.br/shows/naruhodo/) ★
+- [Naruhodo!](https://www.b9.com.br/naruhodo/) ★
 - [Ciência Suja](https://www.cienciasuja.com.br/) ★
 - [Dragões de Garagem](https://dragoesdegaragem.com/)
 - [PBECast](https://institutodepbe.com.br/pbecast/)
@@ -14545,7 +14512,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável sobre a vida profissional: sites de vagas e freelance, trabalho remoto, currículo e portfólio, entrevistas, salários, recrutamento, qualificação, direitos trabalhistas e conceitos de carreira.
 
-Biblioteca temática da BiblioVerse (The Job Library), com curadoria humana. Página: https://biblioverse.org/job/ · 320 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Job Library), com curadoria humana. Página: https://biblioverse.org/job/ · 319 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -14649,7 +14616,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Reed](https://www.reed.co.uk/)
 - [Welcome to the Jungle](https://www.welcometothejungle.com/) ★
 - [EURES](https://eures.europa.eu/)
-- [Seek](https://www.seek.com.au/)
+- [Seek](https://au.seek.com/)
 - [Naukri](https://www.naukri.com/)
 
 ### Brasil
@@ -14858,7 +14825,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Preparação para entrevistas
 
 - [Glassdoor (entrevistas)](https://www.glassdoor.com/Interview/) ★
-- [Google Interview Warmup](https://grow.google/certificates/interview-warmup/) ★
 - [Big Interview](https://www.biginterview.com/)
 - [Yoodli](https://yoodli.ai/)
 - [interviewing.io](https://interviewing.io/)
@@ -14997,7 +14963,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The Muse](https://www.themuse.com/) ★
 - [Harvard Business Review](https://hbr.org/)
 - [Fast Company — Work Life](https://www.fastcompany.com/work-life)
-- [WorkLife com Adam Grant (podcast)](https://www.ted.com/podcasts/worklife)
+- [WorkLife com Molly Graham (podcast)](https://www.ted.com/podcasts/worklife)
 - [Você S/A](https://vocesa.abril.com.br/)
 - [Exame — Carreira](https://exame.com/carreira/)
 - [InfoMoney — Carreira](https://www.infomoney.com.br/carreira/)
@@ -15140,7 +15106,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Notion](https://www.notion.com/) ★
 - [Obsidian](https://obsidian.md/) ★
 - [Evernote](https://evernote.com/)
-- [Microsoft OneNote](https://www.onenote.com/)
+- [Microsoft OneNote](https://onenote.cloud.microsoft/)
 - [Google Keep](https://workspace.google.com/products/keep/)
 - [Logseq](https://logseq.com/)
 - [Roam Research](https://roamresearch.com/)
@@ -15249,7 +15215,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Twist](https://twist.com/)
 - [Otter.ai](https://otter.ai/)
 - [Fireflies.ai](https://fireflies.ai/)
-- [Superhuman (e-mail)](https://superhuman.com/)
+- [Superhuman (e-mail)](https://superhuman.com/mail)
 - [Spark Mail](https://sparkmailapp.com/)
 
 ### Quadros brancos e diagramas
@@ -15276,7 +15242,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Zapier](https://zapier.com/) ★
 - [Make](https://www.make.com/)
 - [n8n](https://n8n.io/)
-- [IFTTT](https://ifttt.com/)
+- [IFTTT](https://ifttt.ai/)
 - [Power Automate](https://www.microsoft.com/power-platform/products/power-automate)
 - [Raycast](https://www.raycast.com/)
 - [Alfred](https://www.alfredapp.com/)
@@ -15445,7 +15411,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Brand24](https://brand24.com/)
 - [Meta Business Suite](https://business.facebook.com/)
 - [YouTube Studio](https://studio.youtube.com/)
-- [CrowdTangle](https://en.wikipedia.org/wiki/CrowdTangle) 🪦
+- [CrowdTangle](https://web.archive.org/web/2023/https://www.crowdtangle.com/) 🪦
 
 ## Analytics de sites
 
@@ -15493,7 +15459,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Chitchat](https://chitchat.gg/)
 - [CooMeet](https://coomeet.com/)
 - [Flingster](https://flingster.com/)
-- [Omegle](https://omegle.fun/) 🪦
+- [Omegle](https://en.wikipedia.org/wiki/Omegle) 🪦
 - [Paltalk](https://paltalk.com/)
 - [Shagle](https://shagle.com/)
 - [TinyChat](https://tinychat.com/)
@@ -15607,7 +15573,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Debate
 
 - [Argüman](https://arguman.org/)
-- [Debate.org](https://debate.org/) 🪦
+- [Debate.org](https://web.archive.org/web/2022/https://debate.org/) 🪦
 - [Kialo](https://kialo.com/)
 
 ## Emprego
@@ -15625,7 +15591,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Marfin](https://marfin.co/)
 - [Peerlist](https://peerlist.io/)
 - [Seek](https://seek.com/)
-- [Shapr](https://shapr.co/)
+- [Shapr](https://en.wikipedia.org/wiki/Shapr) 🪦
 - [Trampos](https://trampos.co/)
 - [Upwork](https://upwork.com/)
 - [Vagas](https://vagas.com.br/)
@@ -15647,12 +15613,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Endomondo](https://en.wikipedia.org/wiki/Endomondo) 🪦
 - [Fancred](https://web.archive.org/web/2016/https://fancred.com/) 🪦
-- [Futeboxd](https://web.archive.org/web/2024/https://futeboxd.com/) 🪦
+- [Futeboxd](https://web.archive.org/web/20250423082443/https://www.futeboxd.com/) 🪦
 - [Futez](https://futez.com.br/)
 - [Garmin Connect](https://connect.garmin.com/)
 - [Nike Run Club](https://nike.com/nrc-app) ★
 - [Runkeeper](https://runkeeper.com/)
-- [Runtastic (Adidas Running)](https://runtastic.com/)
+- [adidas Running (ex-Runtastic)](https://apps.apple.com/us/app/adidas-running-run-tracker/id336599882)
 - [Sportidia](https://sportidia.com/)
 - [SportsYapper](https://sportsyapper.com/)
 - [Strava](https://strava.com/) ★
@@ -15695,7 +15661,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Kevin Systrom](https://en.wikipedia.org/wiki/Kevin_Systrom)
 - [Mark Zuckerberg](https://en.wikipedia.org/wiki/Mark_Zuckerberg)
 - [Reid Hoffman](https://en.wikipedia.org/wiki/Reid_Hoffman)
-- [Susan Wojcicki](https://en.wikipedia.org/wiki/Susan_Wojcicki)
+- [Susan Wojcicki](https://en.wikipedia.org/wiki/Susan_Wojcicki) 🪦
 - [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee)
 - [Zhang Yiming](https://en.wikipedia.org/wiki/Zhang_Yiming)
 - [Jimmy Wales](https://en.wikipedia.org/wiki/Jimmy_Wales)
@@ -15775,7 +15741,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ello](https://en.wikipedia.org/wiki/Ello_(social_network)) 🪦
 - [Facebook](https://facebook.com/) ★
 - [Gojek](https://gojek.com/)
-- [Hi5](https://hi5.com/)
+- [Hi5](https://en.wikipedia.org/wiki/Hi5) 🪦
 - [MeWe](https://mewe.com/)
 - [Mixi](https://mixi.jp/)
 - [Orkut](https://pt.wikipedia.org/wiki/Orkut) 🪦
@@ -15940,7 +15906,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Indeed Company Reviews](https://indeed.com/companies)
 - [Reclame Aqui](https://reclameaqui.com.br/)
 - [ResellerRatings](https://resellerratings.com/)
-- [Sitejabber](https://sitejabber.com/)
+- [SmartCustomer (ex-Sitejabber)](https://www.smartcustomer.com/)
 - [Trustpilot](https://trustpilot.com/) ★
 - [TrustRadius](https://trustradius.com/)
 - [Yelp](https://yelp.com/)
@@ -15949,7 +15915,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Answers](https://answers.com/)
 - [Ask Metafilter](https://ask.metafilter.com/)
-- [Blurtit](https://blurtit.com/)
+- [Blurtit](https://en.wikipedia.org/wiki/Blurtit) 🪦
 - [Fluther](https://fluther.com/)
 - [Quora](https://quora.com/) ★
 - [Stack Exchange](https://stackexchange.com/)
@@ -15957,10 +15923,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Perguntas pessoais
 
-- [ASKfm](https://ask.fm/) 🪦
+- [ASKfm](https://en.wikipedia.org/wiki/ASKfm) 🪦
 - [CuriousCat](https://fanlore.org/wiki/CuriousCat) 🪦
 - [NGL](https://ngl.link/) ★
-- [Sarahah](https://sarahah.com/)
+- [Sarahah](https://en.wikipedia.org/wiki/Sarahah) 🪦
 - [Spring.me (Formspring)](https://en.wikipedia.org/wiki/Formspring) 🪦
 - [Tellonym](https://tellonym.me/)
 - [Yik Yak](https://yikyak.com/)
@@ -15986,7 +15952,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Badoo](https://badoo.com/)
 - [Boo](https://boo.world/)
 - [Bumble](https://bumble.com/) ★
-- [Coffee Meets Bagel](https://ww.coffeemeetsbagel.com/)
+- [Coffee Meets Bagel](https://coffeemeetsbagel.com/)
 - [eHarmony](https://eharmony.com/)
 - [Facebook Dating](https://facebook.com/dating)
 - [Feeld](https://feeld.co/)
@@ -16013,7 +15979,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Peertube Live](https://joinpeertube.org/)
 - [Periscope](https://en.wikipedia.org/wiki/Periscope_(service)) 🪦
 - [TikTok Live](https://tiktok.com/live)
-- [Trovo](https://trovo.live/)
+- [Trovo](https://en.wikipedia.org/wiki/Trovo_Live) 🪦
 - [Twitch](https://twitch.tv/) ★
 - [Vimeo Livestream](https://livestream.com/)
 - [YouNow](https://younow.com/)
@@ -16135,7 +16101,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Library Genesis](https://en.wikipedia.org/wiki/Library_Genesis): Biblioteca-sombra de livros e artigos. Link para o artigo da Wikipédia.
 - [Sci-Hub](https://en.wikipedia.org/wiki/Sci-Hub): Biblioteca-sombra de artigos científicos. Link para o artigo da Wikipédia.
 - [Z-Library](https://en.wikipedia.org/wiki/Z-Library): Biblioteca-sombra de livros. Link para o artigo da Wikipédia.
-- [Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive): Buscador de bibliotecas-sombra. Link para o artigo da Wikipédia.
+- [Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive) 🪦: Buscador de bibliotecas-sombra. Link para o artigo da Wikipédia.
 - [The Pirate Bay](https://en.wikipedia.org/wiki/The_Pirate_Bay): Site de torrents. Link para o artigo da Wikipédia.
 - [YTS (YIFY)](https://en.wikipedia.org/wiki/YIFY): Grupo de distribuição de filmes por torrent. Link para o artigo da Wikipédia.
 - [FitGirl Repacks](https://en.wikipedia.org/wiki/FitGirl_Repacks): Distribuidor de jogos piratas. Link para o artigo da Wikipédia.
@@ -16565,7 +16531,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Drew Binsky](https://www.youtube.com/@drewbinsky)
 - [Mark Wiens](https://www.youtube.com/@MarkWiens)
 - [Lost LeBlanc](https://www.youtube.com/@LostLeBlanc)
-- [Estevam Pelo Mundo](https://www.youtube.com/results?search_query=Estevam+Pelo+Mundo) ★
+- [Estevam Pelo Mundo](https://www.youtube.com/@Estevam) ★
 
 ## Destinos
 
@@ -16615,7 +16581,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Saúde do viajante
 
 - [CDC Travelers' Health](https://wwwnc.cdc.gov/travel) ★
-- [Fit for Travel (NHS)](https://www.fitfortravel.nhs.uk/)
+- [TravelHealthPro (NaTHNaC)](https://travelhealthpro.org.uk/)
 
 ### Alertas e segurança
 
@@ -16632,7 +16598,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Sherpa](https://www.joinsherpa.com/)
 - [iVisa](https://www.ivisa.com/)
 - [ESTA (site oficial)](https://esta.cbp.dhs.gov/)
-- [ETIAS (site oficial)](https://travel-europe.europa.eu/etias_en)
+- [ETIAS (site oficial)](https://travel-europe.europa.eu/en/etias)
 - [Passaporte (Polícia Federal)](https://www.gov.br/pf/pt-br/assuntos/passaporte)
 
 ### Seguro viagem
@@ -16713,7 +16679,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável para evitar golpes, fraudes e scams: tipos de golpe, apostas e jogos de azar, ferramentas para verificar sites, perfis e investimentos, onde denunciar, guias oficiais, proteção digital, livros, documentários e quem desmascara golpes.
 
-Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 334 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 339 itens · atualizada em 2026-11-13.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -16824,7 +16790,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Golpe da maquininha (visor quebrado ou adulterada)](https://www.serasa.com.br/premium/blog/golpe-da-maquininha-saiba-como-funciona-e-proteja-se/) ★
 - [Golpe do presente de aniversário (falsa entrega com taxa)](https://blog.pagbank.com.br/golpe-do-presente)
 - [Golpe do bolo de aniversário](https://www.serasa.com.br/premium/blog/golpe-do-bolo-aniversario/)
-- [Golpe do WhatsApp (novo número, falso parente e clonagem)](https://www.serasa.com.br/premium/blog/golpes-de-whatsapp-saiba-e-previna-se/) ★
+- [Golpe do WhatsApp (novo número, falso parente e clonagem)](https://www.serasa.com.br/premium/blog/golpe-do-whatsapp-o-que-fazer/) ★
 - [Golpes do Pix (tipos mais comuns)](https://www.serasa.com.br/premium/blog/golpe-do-pix-conheca-os-tipos/) ★
 - [Golpe do Pix errado (falsa devolução)](https://meutudo.com.br/blog/golpe-do-pix-errado/)
 - [Golpe do Pix multiplicador](https://www.serasa.com.br/premium/blog/golpe-pix-multiplicador/)
@@ -16869,15 +16835,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Regulação e sites autorizados
 
 - [Lei das Bets](https://pt.wikipedia.org/wiki/Lei_das_Bets) ★
-- [Secretaria de Prêmios e Apostas (bets autorizadas)](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas) ★
+- [Secretaria de Prêmios e Apostas (Ministério da Fazenda)](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas) ★
 - [Loterias Caixa](https://loterias.caixa.gov.br/)
 - [UK Gambling Commission](https://www.gamblingcommission.gov.uk/)
+- [MP 1.394/2026: a proibição das bets no Brasil](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/medida-provisoria-ndeg-1-394-2026-entenda-as-novas-regras-para-as-apostas-de-quota-fixa)
 
 ### Ajuda e bloqueio de apostas
 
 - [Gamblers Anonymous](https://www.gamblersanonymous.org/) ★
-- [Jogadores Anônimos](https://pt.wikipedia.org/wiki/Jogadores_An%C3%B4nimos)
-- [GambleAware](https://www.gambleaware.org/)
+- [Jogadores Anônimos](https://jogadoresanonimos.com.br/)
+- [GambleAware](https://www.gambleaware.org/) 🪦
 - [GamCare](https://www.gamcare.org.uk/)
 - [Gambling Therapy](https://www.gamblingtherapy.org/)
 - [Gamban](https://gamban.com/) ★
@@ -16934,7 +16901,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Banco Central — Encontre uma instituição](https://www.bcb.gov.br/estabilidadefinanceira/encontreinstituicao) ★
 - [Investor.gov (SEC)](https://www.investor.gov/)
 - [FINRA BrokerCheck](https://brokercheck.finra.org/)
-- [FCA ScamSmart](https://www.fca.org.uk/scamsmart)
+- [FCA — Proteja-se de golpes (Reino Unido)](https://www.fca.org.uk/consumers/protect-yourself-scams)
 - [FCA Financial Services Register](https://register.fca.org.uk/)
 - [IOSCO I-SCAN](https://www.iosco.org/i-scan/)
 
@@ -16979,14 +16946,18 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [SaferNet — Denuncie](https://new.safernet.org.br/denuncie) ★
 - [Registrato (Banco Central)](https://www.bcb.gov.br/cidadaniafinanceira/registrato) ★
 - [Reclamação ao Banco Central](https://www.bcb.gov.br/meubc/registrar_reclamacao)
-- [CERT.br (incidentes de segurança)](https://www.cert.br/)
+- [CERT.br (incidentes de segurança)](https://cert.br/reportar/)
 - [Consumidor.gov.br](https://www.consumidor.gov.br/)
+- [Sofri um golpe, e agora? (Ministério da Justiça)](https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora)
+- [Registrar ocorrência policial online (Delegacia Virtual)](https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online)
+- [CVM — Denúncia (investimentos)](https://www.gov.br/cvm/pt-br/canais_atendimento/delacao-anonima)
+- [Celular Seguro (bloqueio após roubo ou perda)](https://celularseguro.mj.gov.br/)
 
 ### Internacional
 
 - [FBI IC3](https://www.ic3.gov/) ★
 - [FTC ReportFraud](https://reportfraud.ftc.gov/) ★
-- [Action Fraud (Reino Unido)](https://www.actionfraud.police.uk/)
+- [Report Fraud (Reino Unido)](https://www.reportfraud.police.uk/)
 - [Scamwatch (Austrália)](https://www.scamwatch.gov.au/) ★
 - [Canadian Anti-Fraud Centre](https://antifraudcentre-centreantifraude.ca/)
 - [econsumer.gov](https://www.econsumer.gov/)
@@ -17067,7 +17038,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Navegação e bloqueio
 
 - [Malwarebytes](https://www.malwarebytes.com/) ★
-- [uBlock Origin](https://ublockorigin.com/) ★
+- [uBlock Origin](https://github.com/gorhill/uBlock) ★
 - [Bitdefender](https://www.bitdefender.com/)
 - [NextDNS](https://nextdns.io/)
 - [Quad9](https://www.quad9.net/)
@@ -17139,7 +17110,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cabelo](https://www.instagram.com/thecabelo) ★
 - [Coffeezilla](https://www.youtube.com/@Coffeezilla) ★
 - [Jim Browning](https://www.youtube.com/@JimBrowning)
-- [Kitboga](https://www.youtube.com/results?search_query=Kitboga)
+- [Kitboga](https://www.youtube.com/@KitbogaShow)
 - [Scammer Payback](https://www.youtube.com/@ScammerPayback)
 - [Mark Rober](https://www.youtube.com/@MarkRober)
 - [Folding Ideas (Dan Olson)](https://www.youtube.com/@FoldingIdeas)
@@ -17292,7 +17263,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Geocentrismo moderno](https://pt.wikipedia.org/wiki/Geocentrismo): EN: Modern geocentrism
 - [Terra jovem](https://pt.wikipedia.org/wiki/Criacionismo_da_Terra_Jovem): EN: Young Earth creationism
 - [Design inteligente](https://pt.wikipedia.org/wiki/Design_inteligente): EN: Intelligent design
-- [Universo elétrico](https://en.wikipedia.org/wiki/Electric_universe): EN: Electric Universe
+- [Universo elétrico](https://en.wikipedia.org/wiki/Plasma_cosmology): EN: Electric Universe
 
 ### Física e energia
 
@@ -17409,7 +17380,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Círculos nas plantações](https://pt.wikipedia.org/wiki/C%C3%ADrculos_nas_planta%C3%A7%C3%B5es): EN: Crop circles
 - [Homens de preto](https://pt.wikipedia.org/wiki/Homens_de_preto): EN: Men in black
 - [Caso Betty e Barney Hill](https://pt.wikipedia.org/wiki/Betty_e_Barney_Hill): EN: Barney and Betty Hill
-- [Autópsia alienígena](https://en.wikipedia.org/wiki/Alien_Autopsy): EN: Alien autopsy
+- [Autópsia alienígena](https://en.wikipedia.org/wiki/Alien_Autopsy_(1995_film)): EN: Alien autopsy
 - [Ufologia](https://pt.wikipedia.org/wiki/Ufologia): EN: Ufology
 
 ### Fantasmas e mediunidade
@@ -17436,7 +17407,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Precognição](https://pt.wikipedia.org/wiki/Precogni%C3%A7%C3%A3o): EN: Precognition
 - [Projeção astral](https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_da_consci%C3%AAncia): EN: Astral projection
 - [Visão remota](https://pt.wikipedia.org/wiki/Vis%C3%A3o_remota): EN: Remote viewing
-- [Projeto Stargate](https://en.wikipedia.org/wiki/Stargate_Project): EN: Stargate Project
+- [Projeto Stargate](https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)): EN: Stargate Project
 - [Aura](https://pt.wikipedia.org/wiki/Aura)
 - [Parapsicologia](https://pt.wikipedia.org/wiki/Parapsicologia): EN: Parapsychology
 - [Desafio Paranormal de 1 Milhão de Dólares](https://en.wikipedia.org/wiki/One_Million_Dollar_Paranormal_Challenge) ★: EN: One Million Dollar Paranormal Challenge
@@ -17665,7 +17636,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Michael Shermer](https://pt.wikipedia.org/wiki/Michael_Shermer)
 - [Harry Houdini](https://pt.wikipedia.org/wiki/Harry_Houdini) 🪦
 - [Martin Gardner](https://pt.wikipedia.org/wiki/Martin_Gardner) 🪦
-- [Joe Nickell](https://pt.wikipedia.org/wiki/Joe_Nickell)
+- [Joe Nickell](https://pt.wikipedia.org/wiki/Joe_Nickell) 🪦
 - [Richard Wiseman](https://pt.wikipedia.org/wiki/Richard_Wiseman)
 - [Ben Goldacre](https://pt.wikipedia.org/wiki/Ben_Goldacre)
 - [Edzard Ernst](https://pt.wikipedia.org/wiki/Edzard_Ernst)
@@ -17701,7 +17672,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Ceticismo e ciência
 
-- [O Mundo Assombrado pelos Demônios (Carl Sagan)](https://pt.wikipedia.org/wiki/The_Demon-Haunted_World) ★: EN: The Demon-Haunted World (Carl Sagan)
+- [O Mundo Assombrado pelos Demônios (Carl Sagan)](https://en.wikipedia.org/wiki/The_Demon-Haunted_World) ★: EN: The Demon-Haunted World (Carl Sagan)
 - [Por que as pessoas acreditam em coisas estranhas (Michael Shermer)](https://en.wikipedia.org/wiki/Why_People_Believe_Weird_Things): EN: Why People Believe Weird Things (Michael Shermer)
 - [Ciência Picareta (Ben Goldacre)](https://en.wikipedia.org/wiki/Bad_Science_(Goldacre_book)) ★: EN: Bad Science (Ben Goldacre)
 - [Truque ou Tratamento (Singh e Ernst)](https://en.wikipedia.org/wiki/Trick_or_Treatment%3F): EN: Trick or Treatment (Singh & Ernst)
@@ -17711,7 +17682,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ciência no Cotidiano (Pasternak e Orsi)](https://www.goodreads.com/search?q=Ci%C3%AAncia+no+Cotidiano+Pasternak+Orsi): EN: Science in Everyday Life (Pasternak & Orsi)
 - [Mercadores da Dúvida (Oreskes e Conway)](https://en.wikipedia.org/wiki/Merchants_of_Doubt) ★: EN: Merchants of Doubt (Oreskes & Conway)
 - [O Andar do Bêbado (Leonard Mlodinow)](https://pt.wikipedia.org/wiki/O_Andar_do_B%C3%AAbado): EN: The Drunkard's Walk (Leonard Mlodinow)
-- [Paranormality (Richard Wiseman)](https://pt.wikipedia.org/wiki/Paranormal)
+- [Paranormality (Richard Wiseman)](https://en.wikipedia.org/wiki/Paranormality_(book))
 - [Bad Pharma (Ben Goldacre)](https://pt.wikipedia.org/wiki/Farmac%C3%AAuticas_da_Treta)
 
 ### Conspirações e desinformação
@@ -17722,7 +17693,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The Paranoid Style in American Politics (Richard Hofstadter)](https://en.wikipedia.org/wiki/The_Paranoid_Style_in_American_Politics) ★
 - [Os Engenheiros do Caos (Giuliano da Empoli)](https://www.goodreads.com/search?q=Os+Engenheiros+do+Caos): EN: The Engineers of Chaos (Giuliano da Empoli)
 - [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/search?q=A+M%C3%A1quina+do+%C3%93dio+Patr%C3%ADcia+Campos+Mello): EN: The Hate Machine (Patrícia Campos Mello)
-- [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger_(disambiguation))
+- [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger:_A_Trip_into_the_Mirror_World)
 - [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/search?q=A+Culture+of+Conspiracy+Barkun)
 - [Conspiracy Theories: A Very Short Introduction](https://www.goodreads.com/search?q=Conspiracy+Theories+A+Very+Short+Introduction)
 - [Extraordinary Popular Delusions and the Madness of Crowds (Charles Mackay)](https://pt.wikipedia.org/wiki/Memorando_de_Extraordin%C3%A1rios_Engodos_Populares_e_a_Loucura_das_Multid%C3%B5es)
@@ -17769,7 +17740,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia.
 
-Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 712 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 706 itens · atualizada em 2026-11-13.
 Legenda: ★ destaque da curadoria.
 
 ## Crimes famosos
@@ -17905,9 +17876,8 @@ Legenda: ★ destaque da curadoria.
 - [Assassinato do indígena Galdino](https://pt.wikipedia.org/wiki/Assassinato_do_ind%C3%ADgena_Galdino): EN: Murder of Galdino Jesus dos Santos
 - [Caso Ives Ota](https://pt.wikipedia.org/wiki/Caso_Ives_Ota): EN: Ives Ota case
 - [Caso Farah Jorge Farah](https://pt.wikipedia.org/wiki/Farah_Jorge_Farah): EN: Farah Jorge Farah case
-- [Caso Pedreiro Amasiado (1992)](https://www.google.com/search?q=Caso+Pedreiro+Amasiado+1992): EN: Pedreiro Amasiado case (1992)
-- [Caso Ana Clara Gomes (2021)](https://www.google.com/search?q=Caso+Ana+Clara+Gomes+2021): EN: Ana Clara Gomes case (2021)
-- [Caso Cláudia Pinho Hartleben (2015)](https://www.google.com/search?q=Caso+Cl%C3%A1udia+Pinho+Hartleben+2015): EN: Cláudia Pinho Hartleben case (2015)
+- [Caso Ana Clara Gomes (2021)](https://sbtnews.sbt.com.br/noticia/crime/160359-preso-policial-suspeito-de-ter-matado-menina-de-cinco-anos-no-rio-de-janeiro): EN: Ana Clara Gomes case (2021)
+- [Caso Cláudia Pinho Hartleben (2015)](https://www.mprs.mp.br/noticias/criminal/40499/): EN: Cláudia Pinho Hartleben case (2015)
 - [Caso Isabella Nardoni](https://pt.wikipedia.org/wiki/Assassinato_de_Isabella_Nardoni) ★: EN: Isabella Nardoni case
 - [Caso Richthofen e irmãos Cravinhos](https://pt.wikipedia.org/wiki/Caso_Richthofen) ★: EN: Richthofen and Cravinhos case
 - [Caso Eloá Pimentel](https://pt.wikipedia.org/wiki/Sequestro_e_assassinato_de_Elo%C3%A1_Cristina): EN: Eloá Pimentel case
@@ -17974,15 +17944,11 @@ Legenda: ★ destaque da curadoria.
 
 ### Chacinas e massacres
 
-- [Massacre do Colégio Santa Teresa (1963)](https://www.google.com/search?q=Massacre+do+Col%C3%A9gio+Santa+Teresa+1963): EN: Santa Teresa School massacre (1963)
-- [Massacre do Colégio Nossa Senhora de Fátima (1963)](https://www.google.com/search?q=Massacre+Col%C3%A9gio+Nossa+Senhora+de+F%C3%A1tima+1963): EN: Nossa Senhora de Fátima School massacre (1963)
-- [Chacina da Praça da Sé (1978)](https://www.google.com/search?q=Chacina+da+Pra%C3%A7a+da+S%C3%A9+1978): EN: Praça da Sé massacre (1978)
-- [Massacre do Colégio João Pessoa (1985)](https://www.google.com/search?q=Massacre+do+Col%C3%A9gio+Jo%C3%A3o+Pessoa+1985): EN: João Pessoa School massacre (1985)
-- [Chacina do Jardim Rosana (1990)](https://www.google.com/search?q=Chacina+do+Jardim+Rosana+1990): EN: Jardim Rosana massacre (1990)
+- [Massacre da Praça da Sé (2004)](https://www.metropoles.com/sao-paulo/massacre-da-se-20-anos-depois-o-que-aconteceu-com-autores-de-chacina): EN: Praça da Sé massacre (2004)
+- [Chacina do Jardim Rosana (2013)](https://apublica.org/2013/02/tempo-de-terror-rosana/): EN: Jardim Rosana massacre (2013)
 - [Chacina da Favela Nova Brasília (1994)](https://pt.wikipedia.org/wiki/Caso_Favela_Nova_Bras%C3%ADlia_versus_Brasil): EN: Favela Nova Brasília massacre (1994)
-- [Chacina de Porto Seguro (1994)](https://www.google.com/search?q=Chacina+de+Porto+Seguro+1994): EN: Porto Seguro massacre (1994)
 - [Massacre no cinema do Morumbi Shopping (1999)](https://pt.wikipedia.org/wiki/Massacre_no_Morumbi_Shopping): EN: Morumbi Shopping cinema shooting (1999)
-- [Chacina da Via Show (2003)](https://www.google.com/search?q=Chacina+da+Via+Show+2003): EN: Via Show massacre (2003)
+- [Chacina da Via Show (2003)](https://www.correio24horas.com.br/brasil/justica-condena-pm-pela-morte-de-4-jovens-em-saida-de-festa-no-rio-1022): EN: Via Show massacre (2003)
 - [Chacina de Unaí (2004)](https://pt.wikipedia.org/wiki/Chacina_de_Una%C3%AD): EN: Unaí massacre (2004)
 - [Chacina da Baixada Fluminense (2005)](https://pt.wikipedia.org/wiki/Chacina_da_Baixada): EN: Baixada Fluminense massacre (2005)
 - [Barbárie de Queimadas (2012)](https://pt.wikipedia.org/wiki/Barb%C3%A1rie_de_Queimadas): EN: Queimadas barbarity (2012)
@@ -18142,9 +18108,8 @@ Legenda: ★ destaque da curadoria.
 
 - [Tragédia do Cine Oberdan (1938, falso incêndio)](https://pt.wikipedia.org/wiki/Trag%C3%A9dia_do_Cine_Oberdan): EN: Cine Oberdan tragedy (1938, false fire alarm)
 - [Incêndio na Boate Canecão Mineiro (2001)](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Canec%C3%A3o_Mineiro): EN: Canecão Mineiro nightclub fire (2001)
-- [Incêndio na Favela do Coque (2014)](https://www.google.com/search?q=Inc%C3%AAndio+Favela+do+Coque+2014): EN: Favela do Coque fire (2014)
 - [Incêndio na Creche Gente Inocente (Janaúba, 2017)](https://pt.wikipedia.org/wiki/Massacre_de_Jana%C3%BAba): EN: Gente Inocente daycare fire (Janaúba, 2017)
-- [Incêndio no Hospital Badim (2019)](https://www.google.com/search?q=Inc%C3%AAndio+Hospital+Badim+2019): EN: Badim Hospital fire (2019)
+- [Incêndio no Hospital Badim (2019)](https://istoedinheiro.com.br/sobe-para-19-numero-de-mortos-no-incendio-de-hospital-no-rio): EN: Badim Hospital fire (2019)
 - [Incêndio na boate Kiss](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_na_boate_Kiss) ★: EN: Kiss nightclub fire
 - [Incêndio do Edifício Joelma](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Joelma) ★: EN: Joelma Building fire
 - [Incêndio do Edifício Andraus](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Andraus): EN: Andraus Building fire
@@ -18212,7 +18177,7 @@ Legenda: ★ destaque da curadoria.
 - [Massacre de Srebrenica](https://pt.wikipedia.org/wiki/Massacre_de_Srebrenica): EN: Srebrenica massacre
 - [Holodomor](https://pt.wikipedia.org/wiki/Holodomor)
 - [Genocídio dos hererós e namaquas](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_dos_herer%C3%B3s_e_namaquas): EN: Herero and Nama genocide
-- [Genocídio de Darfur](https://en.wikipedia.org/wiki/Darfur_genocide): EN: Darfur genocide
+- [Genocídio de Darfur](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_de_Darfur): EN: Darfur genocide
 - [Genocídio rohingya](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_ruainga): EN: Rohingya genocide
 - [Genocídio yazidi](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_iazidi): EN: Yazidi genocide
 - [Genocídio de Bangladesh (1971)](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_em_Bangladesh_em_1971): EN: 1971 Bangladesh genocide
@@ -18524,8 +18489,8 @@ Legenda: ★ destaque da curadoria.
 ### Documentários
 
 - [Making a Murderer](https://pt.wikipedia.org/wiki/Making_a_Murderer) ★
-- [The Jinx](https://pt.wikipedia.org/wiki/Jinx) ★
-- [The Staircase](https://en.wikipedia.org/wiki/Staircase_(disambiguation))
+- [The Jinx](https://en.wikipedia.org/wiki/The_Jinx_(TV_series)) ★
+- [The Staircase](https://pt.wikipedia.org/wiki/The_Staircase)
 - [Wild Wild Country](https://pt.wikipedia.org/wiki/Wild_Wild_Country)
 - [A Máfia dos Tigres](https://pt.wikipedia.org/wiki/Tiger_King:_Murder,_Mayhem_and_Madness): EN: Tiger King
 - [Don't F**k with Cats](https://pt.wikipedia.org/wiki/Don't_F%2A%2Ak_with_Cats:_Hunting_an_Internet_Killer)
@@ -18693,13 +18658,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Counter-Strike 2](https://pt.wikipedia.org/wiki/Counter-Strike_2) ★
 - [Valorant](https://pt.wikipedia.org/wiki/Valorant) ★
-- [Overwatch 2](https://pt.wikipedia.org/wiki/Overwatch_2)
+- [Overwatch](https://pt.wikipedia.org/wiki/Overwatch_2)
 - [Rainbow Six Siege](https://pt.wikipedia.org/wiki/Tom_Clancy's_Rainbow_Six_Siege)
 - [Call of Duty](https://pt.wikipedia.org/wiki/Call_of_Duty)
 - [Halo Infinite](https://pt.wikipedia.org/wiki/Halo_Infinite)
 - [Marvel Rivals](https://pt.wikipedia.org/wiki/Marvel_Rivals)
 - [Point Blank](https://pt.wikipedia.org/wiki/Point_Blank_(jogo_eletr%C3%B4nico))
-- [CrossFire](https://pt.wikipedia.org/wiki/Crossfire)
+- [CrossFire](https://pt.wikipedia.org/wiki/CrossFire_(jogo_eletr%C3%B4nico))
 - [Quake Champions](https://en.wikipedia.org/wiki/Quake_Champions)
 - [Team Fortress 2](https://pt.wikipedia.org/wiki/Team_Fortress_2)
 
@@ -18708,7 +18673,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fortnite](https://pt.wikipedia.org/wiki/Fortnite) ★
 - [PUBG: Battlegrounds](https://pt.wikipedia.org/wiki/PlayerUnknown's_Battlegrounds)
 - [Apex Legends](https://pt.wikipedia.org/wiki/Apex_Legends)
-- [Call of Duty: Warzone](https://en.wikipedia.org/wiki/Call_of_Duty:_Warzone)
+- [Call of Duty: Warzone](https://en.wikipedia.org/wiki/Call_of_Duty:_Warzone_(2022_video_game))
 
 ### Luta
 
@@ -18764,8 +18729,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [LCK (Coreia)](https://pt.wikipedia.org/wiki/League_of_Legends_Champions_Korea): EN: LCK (Korea)
 - [LPL (China)](https://pt.wikipedia.org/wiki/League_of_Legends_Pro_League)
 - [LEC (Europa)](https://pt.wikipedia.org/wiki/League_of_Legends_EMEA_Championship): EN: LEC (Europe)
-- [LTA (Américas)](https://pt.wikipedia.org/wiki/League_of_Legends_Championship_of_The_Americas): EN: LTA (Americas)
+- [LTA (Américas)](https://pt.wikipedia.org/wiki/League_of_Legends_Championship_of_The_Americas) 🪦: EN: LTA (Americas)
 - [CBLOL](https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_League_of_Legends) ★
+- [LCS](https://pt.wikipedia.org/wiki/League_Championship_Series)
 
 ### Counter-Strike
 
@@ -18773,12 +18739,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [IEM Katowice](https://pt.wikipedia.org/wiki/Intel_Extreme_Masters)
 - [ESL Pro League](https://pt.wikipedia.org/wiki/ESL_Pro_League)
 - [BLAST Premier](https://pt.wikipedia.org/wiki/Blast_Premier)
-- [PGL](https://en.wikipedia.org/wiki/PGL_Travel)
+- [PGL](https://en.wikipedia.org/wiki/PGL_Esports)
 
 ### Dota 2
 
 - [The International](https://pt.wikipedia.org/wiki/The_International_(Dota_2)) ★
-- [Dota Pro Circuit](https://pt.wikipedia.org/wiki/Circuito_Profissional_de_Dota)
+- [Dota Pro Circuit](https://pt.wikipedia.org/wiki/Circuito_Profissional_de_Dota) 🪦
 - [DreamLeague](https://pt.wikipedia.org/wiki/DreamHack)
 
 ### Valorant
@@ -18799,13 +18765,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Copa do Mundo de Fortnite](https://en.wikipedia.org/wiki/Fortnite_World_Cup) ★: EN: Fortnite World Cup
 - [Fortnite Champion Series](https://en.wikipedia.org/wiki/Fortnite_Championship_Series)
 - [Free Fire World Series](https://pt.wikipedia.org/wiki/Free_Fire_World_Series) ★
-- [MLBB M-Series](https://en.wikipedia.org/wiki/M_series)
+- [MLBB M-Series](https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang_World_Championship)
 - [Apex Legends Global Series](https://en.wikipedia.org/wiki/Apex_Legends_Global_Series)
 
 ### Outros jogos
 
 - [Rocket League Championship Series](https://pt.wikipedia.org/wiki/Rocket_League_Championship_Series)
-- [Overwatch League](https://en.wikipedia.org/wiki/Overwatch_League)
+- [Overwatch League](https://en.wikipedia.org/wiki/Overwatch_League) 🪦
 - [Call of Duty League](https://en.wikipedia.org/wiki/Call_of_Duty_League)
 - [Six Invitational (Rainbow Six)](https://en.wikipedia.org/wiki/Six_Invitational)
 - [FIFAe World Cup](https://pt.wikipedia.org/wiki/FIFAe_World_Cup)
@@ -18923,7 +18889,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [brTT](https://pt.wikipedia.org/wiki/BrTT) ★
 - [Bengi](https://liquipedia.net/leagueoflegends/Bengi)
 - [Mata](https://liquipedia.net/leagueoflegends/Mata)
-- [Remilia](https://en.wikipedia.org/wiki/Remilia)
+- [Remilia](https://en.wikipedia.org/wiki/Remilia) 🪦
 
 ### Counter-Strike
 
@@ -18946,7 +18912,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [N0tail](https://en.wikipedia.org/wiki/N0tail) ★
 - [Puppey](https://en.wikipedia.org/wiki/Puppey)
-- [Dendi](https://en.wikipedia.org/wiki/Dendi)
+- [Dendi](https://en.wikipedia.org/wiki/Dendi_(gamer))
 - [KuroKy](https://en.wikipedia.org/wiki/KuroKy)
 - [Miracle-](https://en.wikipedia.org/wiki/Miracle-)
 - [Topson](https://en.wikipedia.org/wiki/Topson)
@@ -18981,7 +18947,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [aspas](https://liquipedia.net/valorant/Aspas)
 - [Scump](https://en.wikipedia.org/wiki/Scump)
 - [Crimsix](https://en.wikipedia.org/wiki/Crimsix)
-- [Bugha](https://en.wikipedia.org/wiki/Bu%C4%9Fa)
+- [Bugha](https://en.wikipedia.org/wiki/Bugha_(gamer))
 - [Nobru (Free Fire)](https://pt.wikipedia.org/wiki/Nobru)
 - [ZmjjKK](https://liquipedia.net/valorant/ZmjjKK)
 - [Demon1](https://liquipedia.net/valorant/Demon1)
@@ -19010,7 +18976,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Thresh](https://en.wikipedia.org/wiki/Dennis_Fong)
 - [Grubby](https://en.wikipedia.org/wiki/Grubby)
 - [Sky (Li Xiaofeng)](https://en.wikipedia.org/wiki/Sky_(gamer))
-- [Moon (Warcraft III)](https://en.wikipedia.org/wiki/Moon_(gamer))
 - [Blinky (GeoGuessr)](https://liquipedia.net/geoguessr/Blinky)
 
 ### Mobile
@@ -19065,7 +19030,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mais Esports](https://maisesports.com.br/)
 - [Draft5](https://draft5.gg/)
 - [The Enemy](https://www.theenemy.com.br/esports)
-- [The Clutch](https://theclutch.com.br/)
+- [The Clutch](https://web.archive.org/web/2023/https://theclutch.com.br/) 🪦
 - [Dust2 Brasil (Counter-Strike)](https://www.dust2.com.br/)
 - [VZone (Valorant Zone)](https://vzone.gg/)
 - [Millenium Brasil](https://br.millenium.gg/)
@@ -19119,7 +19084,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Dota 2 Esports (Valve)](https://www.dota2.com/esports)
 - [CBLOL (YouTube)](https://www.youtube.com/@CBLOL)
 - [ESL (YouTube)](https://www.youtube.com/@ESLCS)
-- [BLAST (YouTube)](https://www.youtube.com/@BLASTCS)
+- [BLAST (YouTube)](https://www.youtube.com/@BLASTPremier)
 
 ### Streamers e comunicadores
 

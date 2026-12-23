@@ -6,36 +6,36 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.813 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.778 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (723 itens)
-- [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.013 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (717 itens)
+- [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.012 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
 
 ## Bibliotecas: Criatividade
 
 - [Biblioteca de Arte](https://biblioverse.org/art/llms.txt): Conceitos, técnicas, movimentos, artistas e museus. (395 itens)
-- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.289 itens)
+- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.274 itens)
 - [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.065 itens)
 - [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (915 itens)
 
 ## Bibliotecas: Cultura e lazer
 
 - [Biblioteca de eSports](https://biblioverse.org/esports/llms.txt): Jogos competitivos, campeonatos, equipes, lendas e transmissões. (341 itens)
-- [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (730 itens)
+- [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (729 itens)
 - [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
-- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.072 itens)
+- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.069 itens)
 - [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (295 itens)
-- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (712 itens)
+- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (706 itens)
 
 ## Bibliotecas: Conhecimento
 
 - [Biblioteca de Dados](https://biblioverse.org/data/llms.txt): Fontes de dados, visualização e análise. (797 itens)
 - [Biblioteca de História](https://biblioverse.org/history/llms.txt): Períodos, civilizações, fontes e referências para estudar história. (779 itens)
-- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (270 itens)
+- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (263 itens)
 
 ## Bibliotecas: Pensamento Livre
 
@@ -45,8 +45,8 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Bibliotecas: Vida prática
 
-- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (334 itens)
-- [Biblioteca de Emprego](https://biblioverse.org/job/llms.txt): Sites de vagas, currículo e carreira. (320 itens)
+- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (339 itens)
+- [Biblioteca de Emprego](https://biblioverse.org/job/llms.txt): Sites de vagas, currículo e carreira. (319 itens)
 - [Biblioteca de Organização](https://biblioverse.org/management/llms.txt): Apps e métodos de produtividade e gestão. (282 itens)
 - [Biblioteca de Viagem](https://biblioverse.org/travel/llms.txt): Ferramentas para planejar viagens e intercâmbio. (396 itens)
 
@@ -62,11 +62,11 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Esportes
 
-- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.200 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
+- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.700 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
 - [FPS Hall of Fame](https://fpshalloffame.biblioverse.org/pt/): Títulos mundiais, MVPs, melhores do ano e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, com fonte para cada número.
 - [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
 - [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
-- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
+- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 394 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
 
 ## Projetos especiais: Para iniciantes
 
@@ -87,7 +87,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Música
 
-- [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.700 artistas, instrumentistas, músicas, discos, prêmios e realities.
+- [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +2.500 artistas, instrumentistas, músicas, discos, prêmios e realities.
 - [Tipos de Rock](https://typesofrock.biblioverse.org): 97 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
 
 ## Projetos especiais: Direitos humanos

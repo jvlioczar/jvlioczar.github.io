@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável para evitar golpes, fraudes e scams: tipos de golpe, apostas e jogos de azar, ferramentas para verificar sites, perfis e investimentos, onde denunciar, guias oficiais, proteção digital, livros, documentários e quem desmascara golpes.
 
-Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 334 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 339 itens · atualizada em 2026-11-13.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -113,7 +113,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Golpe da maquininha (visor quebrado ou adulterada)](https://www.serasa.com.br/premium/blog/golpe-da-maquininha-saiba-como-funciona-e-proteja-se/) ★
 - [Golpe do presente de aniversário (falsa entrega com taxa)](https://blog.pagbank.com.br/golpe-do-presente)
 - [Golpe do bolo de aniversário](https://www.serasa.com.br/premium/blog/golpe-do-bolo-aniversario/)
-- [Golpe do WhatsApp (novo número, falso parente e clonagem)](https://www.serasa.com.br/premium/blog/golpes-de-whatsapp-saiba-e-previna-se/) ★
+- [Golpe do WhatsApp (novo número, falso parente e clonagem)](https://www.serasa.com.br/premium/blog/golpe-do-whatsapp-o-que-fazer/) ★
 - [Golpes do Pix (tipos mais comuns)](https://www.serasa.com.br/premium/blog/golpe-do-pix-conheca-os-tipos/) ★
 - [Golpe do Pix errado (falsa devolução)](https://meutudo.com.br/blog/golpe-do-pix-errado/)
 - [Golpe do Pix multiplicador](https://www.serasa.com.br/premium/blog/golpe-pix-multiplicador/)
@@ -158,15 +158,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Regulação e sites autorizados
 
 - [Lei das Bets](https://pt.wikipedia.org/wiki/Lei_das_Bets) ★
-- [Secretaria de Prêmios e Apostas (bets autorizadas)](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas) ★
+- [Secretaria de Prêmios e Apostas (Ministério da Fazenda)](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas) ★
 - [Loterias Caixa](https://loterias.caixa.gov.br/)
 - [UK Gambling Commission](https://www.gamblingcommission.gov.uk/)
+- [MP 1.394/2026: a proibição das bets no Brasil](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/medida-provisoria-ndeg-1-394-2026-entenda-as-novas-regras-para-as-apostas-de-quota-fixa)
 
 ### Ajuda e bloqueio de apostas
 
 - [Gamblers Anonymous](https://www.gamblersanonymous.org/) ★
-- [Jogadores Anônimos](https://pt.wikipedia.org/wiki/Jogadores_An%C3%B4nimos)
-- [GambleAware](https://www.gambleaware.org/)
+- [Jogadores Anônimos](https://jogadoresanonimos.com.br/)
+- [GambleAware](https://www.gambleaware.org/) 🪦
 - [GamCare](https://www.gamcare.org.uk/)
 - [Gambling Therapy](https://www.gamblingtherapy.org/)
 - [Gamban](https://gamban.com/) ★
@@ -223,7 +224,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Banco Central — Encontre uma instituição](https://www.bcb.gov.br/estabilidadefinanceira/encontreinstituicao) ★
 - [Investor.gov (SEC)](https://www.investor.gov/)
 - [FINRA BrokerCheck](https://brokercheck.finra.org/)
-- [FCA ScamSmart](https://www.fca.org.uk/scamsmart)
+- [FCA — Proteja-se de golpes (Reino Unido)](https://www.fca.org.uk/consumers/protect-yourself-scams)
 - [FCA Financial Services Register](https://register.fca.org.uk/)
 - [IOSCO I-SCAN](https://www.iosco.org/i-scan/)
 
@@ -268,14 +269,18 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [SaferNet — Denuncie](https://new.safernet.org.br/denuncie) ★
 - [Registrato (Banco Central)](https://www.bcb.gov.br/cidadaniafinanceira/registrato) ★
 - [Reclamação ao Banco Central](https://www.bcb.gov.br/meubc/registrar_reclamacao)
-- [CERT.br (incidentes de segurança)](https://www.cert.br/)
+- [CERT.br (incidentes de segurança)](https://cert.br/reportar/)
 - [Consumidor.gov.br](https://www.consumidor.gov.br/)
+- [Sofri um golpe, e agora? (Ministério da Justiça)](https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora)
+- [Registrar ocorrência policial online (Delegacia Virtual)](https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online)
+- [CVM — Denúncia (investimentos)](https://www.gov.br/cvm/pt-br/canais_atendimento/delacao-anonima)
+- [Celular Seguro (bloqueio após roubo ou perda)](https://celularseguro.mj.gov.br/)
 
 ### Internacional
 
 - [FBI IC3](https://www.ic3.gov/) ★
 - [FTC ReportFraud](https://reportfraud.ftc.gov/) ★
-- [Action Fraud (Reino Unido)](https://www.actionfraud.police.uk/)
+- [Report Fraud (Reino Unido)](https://www.reportfraud.police.uk/)
 - [Scamwatch (Austrália)](https://www.scamwatch.gov.au/) ★
 - [Canadian Anti-Fraud Centre](https://antifraudcentre-centreantifraude.ca/)
 - [econsumer.gov](https://www.econsumer.gov/)
@@ -356,7 +361,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Navegação e bloqueio
 
 - [Malwarebytes](https://www.malwarebytes.com/) ★
-- [uBlock Origin](https://ublockorigin.com/) ★
+- [uBlock Origin](https://github.com/gorhill/uBlock) ★
 - [Bitdefender](https://www.bitdefender.com/)
 - [NextDNS](https://nextdns.io/)
 - [Quad9](https://www.quad9.net/)
@@ -428,7 +433,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cabelo](https://www.instagram.com/thecabelo) ★
 - [Coffeezilla](https://www.youtube.com/@Coffeezilla) ★
 - [Jim Browning](https://www.youtube.com/@JimBrowning)
-- [Kitboga](https://www.youtube.com/results?search_query=Kitboga)
+- [Kitboga](https://www.youtube.com/@KitbogaShow)
 - [Scammer Payback](https://www.youtube.com/@ScammerPayback)
 - [Mark Rober](https://www.youtube.com/@MarkRober)
 - [Folding Ideas (Dan Olson)](https://www.youtube.com/@FoldingIdeas)

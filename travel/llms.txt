@@ -421,7 +421,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Drew Binsky](https://www.youtube.com/@drewbinsky)
 - [Mark Wiens](https://www.youtube.com/@MarkWiens)
 - [Lost LeBlanc](https://www.youtube.com/@LostLeBlanc)
-- [Estevam Pelo Mundo](https://www.youtube.com/results?search_query=Estevam+Pelo+Mundo) ★
+- [Estevam Pelo Mundo](https://www.youtube.com/@Estevam) ★
 
 ## Destinos
 
@@ -471,7 +471,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Saúde do viajante
 
 - [CDC Travelers' Health](https://wwwnc.cdc.gov/travel) ★
-- [Fit for Travel (NHS)](https://www.fitfortravel.nhs.uk/)
+- [TravelHealthPro (NaTHNaC)](https://travelhealthpro.org.uk/)
 
 ### Alertas e segurança
 
@@ -488,7 +488,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Sherpa](https://www.joinsherpa.com/)
 - [iVisa](https://www.ivisa.com/)
 - [ESTA (site oficial)](https://esta.cbp.dhs.gov/)
-- [ETIAS (site oficial)](https://travel-europe.europa.eu/etias_en)
+- [ETIAS (site oficial)](https://travel-europe.europa.eu/en/etias)
 - [Passaporte (Polícia Federal)](https://www.gov.br/pf/pt-br/assuntos/passaporte)
 
 ### Seguro viagem

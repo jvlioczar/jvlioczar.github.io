@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.289 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.274 itens · atualizada em 2026-12-23.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -41,7 +41,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Easil](https://about.easil.com/)
 - [Edit.org](https://edit.org/)
 - [Fotor](https://www.fotor.com/)
-- [Freepik](https://www.freepik.com/)
+- [Magnific (ex-Freepik)](https://www.magnific.com/)
 - [Glorify](https://glorify.com/)
 - [Infography](https://www.infography.in/)
 - [iPiccy](https://ipiccy.com/)
@@ -68,7 +68,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Flair](https://flair.ai/)
 - [LiveSurface](https://www.livesurface.com/) ★
 - [Mock Mock](https://www.mockmock.pro/)
-- [Mockapus](https://mokapus.artlebedev.ru/en)
+- [Mokapus](https://mokapus.artlebedev.ru/en)
 - [MockFlow](https://mockflow.com/)
 - [MockupBro](https://mockupbro.com/pt)
 - [Mockuuups](https://mockuuups.studio/) ★
@@ -146,7 +146,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Kotobee](https://www.kotobee.com/)
 - [Madmagz](https://madmagz.com/)
 - [Mag+](https://www.magplus.com/)
-- [Microsoft Publisher](https://www.microsoft.com/microsoft-365/publisher)
+- [Microsoft Publisher](https://www.microsoft.com/microsoft-365/publisher) 🪦
 - [PageMaker](https://en.wikipedia.org/wiki/Aldus_PageMaker) 🪦
 - [PageSuite](https://www.pagesuite.com/)
 - [QuarkXPress](https://www.quark.com/products/quarkxpress) ★
@@ -178,11 +178,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Adobe After Effects](https://www.adobe.com/products/aftereffects.html)
 - [Adobe Premiere](https://www.adobe.com/products/premiere.html) ★
 - [CapCut](https://www.capcut.com/) ★
-- [Davinci Resolve](https://www.movavi.com/support/how-to/how-to-use-davinci-resolve/) ★
+- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) ★
 - [Kdenlive](https://kdenlive.org/)
 - [Olive Video Editor](https://www.olivevideoeditor.org/)
 - [OpenShot](https://www.openshot.org/)
-- [Premiere Rush](https://www.adobe.com/products/premiere-rush.html)
+- [Premiere Rush](https://www.adobe.com/products/premiere-rush.html) 🪦
 - [Remotion](https://www.remotion.dev/)
 - [Shotcut](https://www.shotcut.org/)
 - [Vegas Pro](https://www.vegascreativesoftware.com/vegas-pro/)
@@ -330,7 +330,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Color Hunt](https://colorhunt.co/)
 - [Color Leap](https://colorleap.app/home)
 - [Colorffy](https://colorffy.com/)
-- [Colors Vizualizer](https://colors-visualizer.vercel.app/)
+- [Colors Visualizer](https://colors-visualizer.vercel.app/)
 - [ColorSpace](https://mycolor.space/)
 - [CSS Gradient](https://cssgradient.io/)
 - [Flat UI Colors](https://flatuicolors.com/)
@@ -353,7 +353,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Affinity](https://www.affinity.studio/)
 - [Corel](https://www.corel.com/en/all-products/)
 - [Foundry](https://www.foundry.com/)
-- [Freepik AI Suite](https://www.freepik.com/pikaso/explore)
+- [Magnific AI Suite](https://www.magnific.com/)
 - [Quark](https://www.quark.com/)
 - [Topaz Labs](https://www.topazlabs.com/)
 
@@ -365,12 +365,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Burst](https://www.shopify.com/stock-photos)
 - [Commons Wikimedia](https://commons.wikimedia.org/wiki/Commons:Featured_pictures)
 - [Creative Commons](https://search.creativecommons.org/)
-- [EyeEm](https://www.eyeem.com/)
+- [EyeEm](https://en.wikipedia.org/wiki/EyeEm) 🪦
+- [FreePhotos](https://freephotos.cc/)
 - [Foca Stock](https://focastock.com/)
 - [Foodiesfeed](https://foodiesfeed.com/)
 - [Free Nature Stock](https://freenaturestock.com/)
 - [FreeImages](https://web.archive.org/web/2022/https://www.freeimages.com/) 🪦
 - [Freerange](https://freerangestock.com/)
+- [LibreStock](https://librestock.com/)
 - [Gratisography](https://gratisography.com/) ★
 - [ISO Republic](https://isorepublic.com/)
 - [Jay Mantri](https://jaymantri.com/)
@@ -381,14 +383,17 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [NegativeSpace](https://negativespace.co/)
 - [New Old Stock](https://nos.twnsnd.co/)
 - [Pexels](https://www.pexels.com/) ★
+- [Nappy](https://nappy.co/)
 - [Picjumbo](https://picjumbo.com/)
 - [Pixabay](https://pixabay.com/) ★
 - [Rgbstock](https://www.rgbstock.com/)
-- [Shopify Stock](https://www.shopify.com/stock-photos)
 - [Startup Stock Photos](https://startupstockphotos.com/)
+- [ShotStash](https://shotstash.com/)
 - [StockSnap](https://stocksnap.io/)
 - [Stockvault](https://www.stockvault.net/)
+- [Stock Up](https://stockup.sitebuilderreport.com/)
 - [Textures](https://www.textures.com/)
+- [The Noun Project Photos](https://thenounproject.com/photos/)
 - [Unsplash](https://unsplash.com/) ★
 
 ### Bancos de ilustrações
@@ -396,12 +401,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Blush Design](https://blush.design/)
 - [CocoMaterial](https://cocomaterial.com/)
 - [Free Illustrations](https://freeillustrations.xyz/)
-- [Freepik](https://www.freepik.com/images) ★
+- [Magnific (ex-Freepik)](https://www.magnific.com/images) ★
 - [Get Illustrations](https://getillustrations.com/)
 - [Illustration So](https://illustration.so/)
 - [Noun Project](https://thenounproject.com/) ★
 - [Open Doodles](https://opendoodles.com/)
-- [Picographic](https://pictographic.ai/) ★
+- [Pictographic](https://pictographic.ai/) ★
 - [Pixabay](https://pixabay.com/) ★
 - [Reshot](https://web.archive.org/web/2023/https://www.reshot.com/) 🪦
 - [Resource Boy](https://resourceboy.com/)
@@ -414,7 +419,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [3Dicons](https://3dicons.co/)
 - [Blendicons](https://blendicons.com/)
-- [Boxicons](https://remixicon.com/)
+- [Boxicons](https://boxicons.com/)
 - [CSS*GG](https://css.gg/)
 - [Flaticon](https://www.flaticon.com/) ★
 - [Fonts Google Icons](https://fonts.google.com/icons)
@@ -439,17 +444,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Bancos de mockups
 
 - [Behance Free Mockup Projects](https://www.behance.net/search/projects?search=free+mockup)
-- [Foca Stock](https://focastock.com/)
-- [Foodiesfeed](https://www.foodiesfeed.com/)
 - [Free Mockup Zone](https://freemockupzone.com/)
-- [FreePhotos](https://freephotos.cc/)
-- [Freepik Mockups](https://www.freepik.com/mockups)
+- [Magnific Mockups](https://www.magnific.com/mockups)
 - [Good Mockups](https://goodmockups.com/)
 - [Graphberry Mockups](https://www.graphberry.com/category/mock-ups)
 - [Graphic Burger](https://graphicburger.com/)
-- [LibreStock](https://librestock.com/)
 - [ls Graphics Mockups](https://www.ls.graphics/free-mockups) ★
-- [Minimal Mockups](https://www.anthonyboyd.graphics/) ★
+- [Minimal Mockups](https://minimalmockups.com/) ★
 - [Mocku](https://www.hellomocku.com/graphics/) ★
 - [Mockup Ceacle](https://mockup.ceacle.com/search?q=%22free%22)
 - [Mockup Cloud](https://www.mockupcloud.com/free)
@@ -457,15 +458,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mockup World HQ](https://www.mockupworldhq.com/)
 - [Mockups Design](https://mockups-design.com/) ★
 - [Mr.Mockup Freebies](https://mrmockup.com/freebies)
-- [Nappy](https://nappy.co/)
 - [Pacdora](https://www.pacdora.com/)
 - [PhotoStock](https://photostockeditor.com/)
-- [picjumbo](https://picjumbo.com/)
 - [Pixeden](https://www.pixeden.com/) ★
-- [ShotStash](https://shotstash.com/)
 - [Sports Templates Free](https://sportstemplates.net/free-templates)
-- [Stock Up](https://stockup.sitebuilderreport.com/)
-- [The Noun Project Photos](https://thenounproject.com/photos/)
 - [Unblast Mockups](https://unblast.com/mockups)
 - [Yellow Images Free](https://yellowimages.com/all/objects/free-mockups)
 
@@ -548,7 +544,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Death To Stock](https://www.deathtothestockphoto.com/)
 - [Deposit Photos](https://depositphotos.com/)
 - [Dreamstime](https://www.dreamstime.com/)
-- [EyeEm](https://www.eyeem.com/)
+- [EyeEm](https://en.wikipedia.org/wiki/EyeEm) 🪦
 - [Getty Images](https://www.gettyimages.com/) ★
 - [iStock](https://www.istockphoto.com/)
 - [Shutterstock](https://www.shutterstock.com/) ★
@@ -563,22 +559,21 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Blush Design](https://blush.design/)
 - [DrawKit](https://www.drawkit.com/)
 - [GetIllustrations](https://www.getillustrations.com/) ★
-- [Icon Finder](https://www.iconfinder.com/illustrations)
+- [Iconfinder](https://web.archive.org/web/2025/https://www.iconfinder.com/illustrations) 🪦
 - [LogoArchive Shop](https://www.logoarchive.shop/)
 - [Nice Illustrations](https://niceillustrations.com/)
 - [Overflow Design](https://www.overflow.design/)
 - [Pixel True](https://www.pixeltrue.com/)
-- [Skribbl](https://weareskribbl.com/)
 - [Streamline](https://home.streamlinehq.com/)
 - [The Doodle Library](https://www.thedoodlelibrary.com/)
 
 ### Bancos de ícones
 
 - [Amicons](https://amicons.design/)
-- [Boxicons](https://remixicon.com/)
+- [Boxicons](https://boxicons.com/)
 - [Figicon](https://www.figicon.com/)
 - [Font Awesome](https://fontawesome.com/)
-- [Icon Finder](https://www.iconfinder.com/)
+- [Iconfinder](https://web.archive.org/web/2025/https://www.iconfinder.com/) 🪦
 - [Iconbuddy](https://iconbuddy.com/)
 - [Icons8](https://icons8.com/)
 - [Iconsax](https://iconsax.io/)
@@ -588,8 +583,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Streamline](https://home.streamlinehq.com/)
 - [UI8](https://ui8.net/)
 - [Uicons](https://www.uicons.com/)
-- [Uxercon](https://www.uxercon.com/)
-- [Web In Motion](https://www.webinmotion.co/)
 
 ### Bancos de padrões e texturas
 
@@ -604,7 +597,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [099 Supply](https://099.supply/)
 - [Layers](https://layers.design/) ★
-- [Lovely and SpotlessGraphics](https://www.ls.graphics/) ★
+- [ls.graphics](https://www.ls.graphics/) ★
 - [Mockey](https://mockey.ai/)
 - [Mockup Republic](https://mockuprepublic.com/)
 - [Darkroom](https://darkroom.au/) ★
@@ -628,8 +621,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Font Bundles](https://fontbundles.net/)
 - [Fontfabric](https://www.fontfabric.com/)
 - [Fonts Ninja](https://fonts.ninja/)
-- [Fonts.com](https://www.fonts.com/)
-- [FontShop](https://www.fontshop.com/)
+- [Fonts.com](https://www.fonts.com/) 🪦
+- [FontShop](https://www.fontshop.com/) 🪦
 - [Fontspring](https://www.fontspring.com/)
 - [Fontstore](https://www.fontstore.com/)
 - [Future Fonts](https://www.futurefonts.com/)
@@ -637,7 +630,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mojomox Fonts](https://fonts.mojomox.com/)
 - [Monotype Fonts](https://www.monotypefonts.com/) ★
 - [MyFonts](https://www.myfonts.com/) ★
-- [Typeeverything](https://typeverything.com/) ★
+- [Typeverything](https://typeverything.com/) ★
 - [YouWorkForThem](https://www.youworkforthem.com/fonts) ★
 
 ### Serviços de design
@@ -711,7 +704,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Curations Supply](https://curations.supply/)
 - [Dark Mode Design](https://www.darkmodedesign.com/)
 - [Design Vault](https://designvault.io/)
-- [Designispiration](https://www.designspiration.com/)
+- [Designspiration](https://www.designspiration.com/)
 - [Doing Cool Stuff](https://web.archive.org/web/2023/https://www.doingcoolstuff.xyz/) 🪦
 - [Dribbble](https://dribbble.com/)
 - [Footer Design](https://www.footer.design/)
@@ -741,7 +734,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Typ.io](https://typ.io/)
 - [UI Sources](https://uisources.com/)
 - [Unsection](https://unsection.com/)
-- [Bestfolios](https://bestfolios.com/)
 - [Visual Journal](https://visualjournal.it/) ★
 - [Web Design Inspiration](https://webdesigninspiration.io/)
 - [Are.na](https://www.are.na/)
@@ -770,7 +762,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Design Shack](https://designshack.net/)
 - [Designer Daily Report](https://designerdailyreport.com/)
 - [Designerd](https://www.designerd.com.br/)
-- [Eye On Design](https://eyeondesign.aiga.org/)
 - [Fast Company Branding](https://www.fastcompany.com/section/branding)
 - [Fubiz](https://www.fubiz.net/) ★
 - [Google Design](https://design.google/)
@@ -786,7 +777,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Stories](https://dribbble.com/stories)
 - [The Art Story](https://www.theartstory.org/)
 - [The Design Blog](https://thedsgnblog.com/) ★
-- [The Stock](https://thestocks.im/)
+- [The Stocks](https://thestocks.im/)
 - [Walter Mattos Blog](https://waltermattos.com/blog)
 - [Revista Recorte](https://revistarecorte.com.br/)
 
@@ -877,12 +868,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BOOOOOOOM](https://www.booooooom.com/tag/illustration/) ★
 - [Colossal Illustration](https://www.thisiscolossal.com/category/illustration/)
 - [Directory of Illustration](https://www.directoryofillustration.com/)
-- [Drawn!](https://drawn.ca/)
+- [Drawn!](https://web.archive.org/web/2012/http://blog.drawn.ca/) 🪦
 - [Illustration Age](https://illustrationage.com/)
 - [Illustrators’ Lounge](https://illustratorslounge.com/)
 - [Inkygoodness](https://www.inkygoodness.com/)
 - [It’s Nice That Illustration](https://www.itsnicethat.com/illustration)
-- [Juxtapoz](https://www.juxtapoz.com/illustration/) ★
+- [Juxtapoz](https://www.juxtapoz.com/illustration/) ★ 🪦
 - [Muddy Colors](https://www.muddycolors.com/)
 - [Old Book Illustrations](https://www.oldbookillustrations.com/)
 - [Picturebook Makers](https://blog.picturebookmakers.com/)
@@ -898,7 +889,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Greyscalegorilla](https://greyscalegorilla.com/blog/)
 - [Layer Lemonade](https://www.layerlemonade.com/)
 - [Motion Design School Blog](https://motiondesign.school/blog/)
-- [Motion Graphic Blog](https://motiondesign.school/blog/)
 - [Motionographer](https://motionographer.com/) ★
 - [School of Motion](https://www.schoolofmotion.com/blog)
 - [Stash](https://www.stashmedia.tv/) ★
@@ -938,7 +928,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Envato Tuts+](https://tutsplus.com/) ★
 - [Photoshop Cafe](https://photoshopcafe.com/tutorials.htm)
 - [Spoon Graphics](https://blog.spoongraphics.co.uk/)
-- [Tutsplus](https://tutsplus.com/)
 - [Proper Prompts](https://www.properprompts.ai/)
 
 ### UX/UI
@@ -975,7 +964,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [It's Centred That](https://avark.agency/designers-eye/)
 - [Kern Type](https://type.method.ac/)
 - [Logo Design Quiz](https://www.jpink.co.uk/logo_quiz/)
-- [Pixel Game](https://pixact.ly/)
 - [Shape Type](https://shape.method.ac/)
 - [The Bézier Game](https://bezier.method.ac/)
 - [The Boolean Game](https://boolean.method.ac/)
@@ -995,7 +983,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Bureau Borsche](https://bureauborsche.com/)
 - [Collins](https://www.wearecollins.com/)
 - [Designit](https://www.designit.com/)
-- [DesignStudio](https://design.studio/)
+- [Further (ex-DesignStudio)](https://design.studio/)
 - [Fjord (Accenture Song)](https://www.accenture.com/us-en/about/accenture-song-index)
 - [Forma](https://www.forma.co/)
 - [Frog Design](https://www.frog.co/)
@@ -1033,7 +1021,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [29LT](https://www.29lt.com/)
 - [ArabicType](https://arabictype.com/)
 - [atipo](https://atipo.es/)
-- [Colophon Foundry](https://www.colophon-foundry.org/)
+- [Colophon Foundry](https://www.colophon-foundry.org/) 🪦
 - [Commercial Type](https://commercialtype.com/) ★
 - [Dalton Maag](https://www.daltonmaag.com/)
 - [Ek Type](https://ektype.in/)
@@ -1053,7 +1041,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Klim Type Foundry](https://klim.co.nz/)
 - [Latinotype](https://www.latinotype.com/)
 - [Lineto](https://lineto.com/)
-- [Linotype](https://www.linotype.com/) ★
+- [Linotype](https://www.linotype.com/) ★ 🪦
 - [LucasFonts](https://www.lucasfonts.com/)
 - [Martype Co](https://www.behance.net/martypeco)
 - [Monotype](https://www.monotype.com/) ★
@@ -1065,7 +1053,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Stempel](https://en.wikipedia.org/wiki/Stempel_Type_Foundry) 🪦
 - [Storm Type](https://www.stormtype.com/)
 - [The Designers Foundry](https://thedesignersfoundry.com/)
-- [TypeTogether](https://typography.com/)
+- [TypeTogether](https://www.typetogether.com/)
 - [Typeverything](https://typeverything.com/)
 - [Typofonderie](https://typofonderie.com/)
 - [Typotheque](https://www.typotheque.com/)
@@ -1097,8 +1085,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Momkai](https://www.momkai.com/) ★
 - [Paiheme Studio](https://paihemestudio.com/)
 - [Red Nose Studio](https://www.rednosestudio.com/)
-- [Rilla Alexander](https://www.rillaalexander.com/)
-- [Studio Muti](https://www.studiomuti.co.za/)
+- [Rilla Alexander](https://www.byrilla.com/)
+- [Studio Muti](https://studiomuti.co.za/)
 - [Superfiction](https://sf-superfiction.com/)
 - [The Brave Union](https://www.thebraveunion.com/)
 - [Thunder Rockets](https://www.behance.net/thunderockets)
@@ -1165,7 +1153,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nonverbal Club](https://nonverbalclub.pt/en)
 - [OK-RM](https://ok-rm.co.uk/) ★
 - [Other Means](https://othermeans.us/)
-- [Passport](https://wearepassport.com/)
 - [Plutão Livros](https://www.plutaolivros.com.br/)
 - [Priest + Grace](https://www.priestandgrace.com/)
 - [RNDR](https://rndr.studio/)
@@ -1175,7 +1162,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Studio Lin](https://studiolin.org/) ★
 - [Studio Mathias Clottu](https://mathiasclottu.com/)
 - [Studio Mut](https://www.studiomut.com/)
-- [Studio Zosia](https://studiozosia.com/)
+- [Zosia Atelier](https://zosiaatelier.com/)
 - [Tereza Bettinardi](https://terezabettinardi.com/) ★
 - [The Rodina](https://therodina.com/) ★
 - [TheFlatStudios](https://theflatstudios.com/)
@@ -1231,7 +1218,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Designit](https://www.designit.com/)
 - [Fantasy](https://www.fantasy.co/)
 - [Fireart Studio](https://fireart.studio/)
-- [Firstborn](https://www.firstborn.com/)
 - [Fjord (Accenture Song)](https://www.accenture.com/us-en/about/accenture-song-index)
 - [Frog](https://www.frog.co/)
 - [Huge](https://www.hugeinc.com/) ★
@@ -1290,7 +1276,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Design Resources](https://designresourc.es/)
 - [Mobbin](https://mobbin.com/)
 - [Panda](https://app.usepanda.com/)
-- [Dexiner](https://dexigner.com/directory/)
+- [Dexigner](https://www.dexigner.com/directory/)
 - [The Design Library](https://biblioverse.org/design/)
 - [The Stocks](https://thestocks.im/)
 - [The Type Founders](https://thetypefounders.com/)
@@ -1303,7 +1289,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Advocate Art](https://www.advocate-art.com/)
 - [Agency Rush](https://agencyrush.com/)
-- [Anna Goodson Illustration Agency](https://www.annagoodson.com/)
+- [Anna Goodson Illustration Agency](https://www.agoodson.com/)
 - [Arena Illustration](https://www.arenaillustration.com/)
 - [Astound Publishing](https://www.astound.us/)
 - [Bernstein & Andriulli](https://www.ba-reps.com/)
@@ -1343,7 +1329,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Art](https://en.wikipedia.org/wiki/Art)
 - [Art Direction](https://en.wikipedia.org/wiki/Art_direction)
 - [Bauhaus](https://en.wikipedia.org/wiki/Bauhaus)
-- [Branding](https://en.wikipedia.org/wiki/Branding)
+- [Branding](https://en.wikipedia.org/wiki/Brand_management)
 - [Color Psychology](https://en.wikipedia.org/wiki/Color_psychology)
 - [Color Theory](https://en.wikipedia.org/wiki/Color_theory)
 - [Composition](https://en.wikipedia.org/wiki/Composition_(visual_arts))
@@ -1426,7 +1412,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Tereza Bettinardi](https://www.behance.net/terezabettinardi) ★
 - [Eduardo Bajzek](https://www.instagram.com/bajzek/)
 - [Henrique de França](https://www.instagram.com/henrique_defranca/)
-- [Eduardo Belga](https://www.ebelga.com/)
 - [Cipe Pineles](https://en.wikipedia.org/wiki/Cipe_Pineles) ★
 - [Alexey Brodovitch](https://en.wikipedia.org/wiki/Alexey_Brodovitch) ★
 
@@ -1443,7 +1428,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Motion Designers
 
 - [Carlos Meira](https://www.carlosmeira.com/) ★
-- [Buck Design](https://www.buck.tv/) ★
+- [BUCK](https://buck.co/) ★
 - [Ash Thorp](https://www.ashthorp.com/) ★
 - [Gmunk](https://www.gmunk.com/)
 - [Ordinary Folk](https://www.ordinaryfolk.co/)
@@ -1467,7 +1452,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Jonathan Ive](https://en.wikipedia.org/wiki/Jony_Ive) ★
 - [Yves Béhar](https://www.fuseproject.com/) ★
 - [Karim Rashid](https://www.karimrashid.com/)
-- [Marc Newson](https://www.marc-newson.com/)
+- [Marc Newson](https://marc-newson.com/)
 
 ### Designers de Informação
 
@@ -1495,8 +1480,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cristiano Siqueira](https://www.behance.net/crisvector) ★
 - [Nate Williams](https://www.n8w.com/) ★
 - [Bill Thornton](https://www.billthornton.com/)
-- [Tom Anders Watkins](https://www.taw.studio/)
-- [Bart Crosby](https://www.crosbyas.com/)
+- [Tom Anders Watkins](https://www.behance.net/tomanders)
+- [Bart Crosby](https://a-g-i.org/user/bartcrosby/)
 
 ### AI Designers
 

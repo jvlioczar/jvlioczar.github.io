@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável sobre a vida profissional: sites de vagas e freelance, trabalho remoto, currículo e portfólio, entrevistas, salários, recrutamento, qualificação, direitos trabalhistas e conceitos de carreira.
 
-Biblioteca temática da BiblioVerse (The Job Library), com curadoria humana. Página: https://biblioverse.org/job/ · 320 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Job Library), com curadoria humana. Página: https://biblioverse.org/job/ · 319 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -106,7 +106,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Reed](https://www.reed.co.uk/)
 - [Welcome to the Jungle](https://www.welcometothejungle.com/) ★
 - [EURES](https://eures.europa.eu/)
-- [Seek](https://www.seek.com.au/)
+- [Seek](https://au.seek.com/)
 - [Naukri](https://www.naukri.com/)
 
 ### Brasil
@@ -315,7 +315,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Preparação para entrevistas
 
 - [Glassdoor (entrevistas)](https://www.glassdoor.com/Interview/) ★
-- [Google Interview Warmup](https://grow.google/certificates/interview-warmup/) ★
 - [Big Interview](https://www.biginterview.com/)
 - [Yoodli](https://yoodli.ai/)
 - [interviewing.io](https://interviewing.io/)
@@ -454,7 +453,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The Muse](https://www.themuse.com/) ★
 - [Harvard Business Review](https://hbr.org/)
 - [Fast Company — Work Life](https://www.fastcompany.com/work-life)
-- [WorkLife com Adam Grant (podcast)](https://www.ted.com/podcasts/worklife)
+- [WorkLife com Molly Graham (podcast)](https://www.ted.com/podcasts/worklife)
 - [Você S/A](https://vocesa.abril.com.br/)
 - [Exame — Carreira](https://exame.com/carreira/)
 - [InfoMoney — Carreira](https://www.infomoney.com.br/carreira/)

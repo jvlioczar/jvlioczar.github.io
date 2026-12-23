@@ -97,7 +97,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [List25](https://list25.com/)
 - [Listal](https://www.listal.com/)
 - [List Challenges](https://www.listchallenges.com/) ★
-- [Listly](https://list.ly/)
+- [Listly](https://list.ly/) 🪦
 - [BuzzFeed](https://www.buzzfeed.com/) ★
 - [Shortlist](https://www.shortlist.com/)
 - [TheMost10](https://www.themost10.com/)
@@ -113,7 +113,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Top 10 Mais](https://top10mais.org/)
 - [Lista 10](https://lista10.org/)
 - [Hipercultura](https://www.hipercultura.com/)
-- [Superlistas (Superinteressante)](https://super.abril.com.br/blogs/superlistas/)
+- [Superlistas (Superinteressante)](https://super.abril.com.br/coluna/superlistas/)
 - [Top 10 de A a Z](https://top10az.com.br/)
 - [Big Listas da Net](https://biglistasdanet.blogspot.com/)
 - [Adedonha Brasil](https://adedonhabrasil.blogspot.com/)
@@ -285,7 +285,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Interbrand Best Global Brands](https://interbrand.com/best-global-brands/) ★
 - [Kantar BrandZ (Kantar Group)](https://www.kantar.com/campaigns/brandz/global) ★
 - [Brand Finance (Global 500)](https://brandirectory.com/) ★
-- [Forbes — As marcas mais valiosas do mundo](https://www.forbes.com/the-worlds-most-valuable-brands/)
+- [Forbes — As marcas mais valiosas do mundo (2020)](https://www.forbes.com/the-worlds-most-valuable-brands/)
 - [Fortune — As empresas mais admiradas do mundo](https://fortune.com/ranking/worlds-most-admired-companies/)
 - [Ranking the Brands (SyncForce)](https://www.rankingthebrands.com/) ★
 
@@ -327,8 +327,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Índice de Desenvolvimento Humano (IDH)](https://hdr.undp.org/) ★
 - [World Happiness Report](https://worldhappiness.report/) ★
-- [Global Innovation Index](https://www.wipo.int/global_innovation_index/en/)
-- [Índice Big Mac](https://www.economist.com/big-mac-index)
+- [Global Innovation Index](https://www.wipo.int/en/web/global-innovation-index/)
+- [Índice Big Mac](https://www.economist.com/interactive/big-mac-index)
 - [Henley Passport Index](https://www.henleyglobal.com/passport-index)
 - [Doing Business](https://en.wikipedia.org/wiki/Ease_of_doing_business_index) 🪦
 - [Numbeo — Qualidade de vida por país](https://www.numbeo.com/quality-of-life/rankings_by_country.jsp)
@@ -415,7 +415,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Criadores e influenciadores
 
 - [Social Blade](https://socialblade.com/) ★
-- [HypeAuditor (top Instagram)](https://hypeauditor.com/top-instagram/) ★
+- [HypeAuditor (top Instagram)](https://influencers.hypeauditor.com/top-instagram/) ★
 - [StarNgage](https://starngage.com/plus/en-us/influencer/ranking)
 - [Tokfluence](https://tokfluence.com/top?limit=100)
 - [Playboard](https://playboard.co/)
@@ -427,7 +427,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Sites, apps e tendências
 
 - [Similarweb Top Websites](https://www.similarweb.com/pt/top-websites/) ★
-- [Semrush Top Websites](https://pt.semrush.com/website/top/)
+- [Semrush Top Websites](https://pt.semrush.com/trending-websites/global/all)
 - [Sites mais visitados](https://en.wikipedia.org/wiki/List_of_most-visited_websites)
 - [Cloudflare Radar (domínios)](https://radar.cloudflare.com/domains)
 - [Tranco List](https://tranco-list.eu/)
@@ -454,7 +454,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Tecnologia e IA
 
-- [LMArena (ranking de IAs)](https://lmarena.ai/leaderboard) ★
+- [LMArena (ranking de IAs)](https://arena.ai/leaderboard) ★
 - [Artificial Analysis](https://artificialanalysis.ai/)
 - [Índice TIOBE](https://www.tiobe.com/tiobe-index/) ★
 - [DB-Engines Ranking](https://db-engines.com/en/ranking)
@@ -471,7 +471,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fishcount](https://fishcount.org.uk/)
 - [Plant Based Data](https://plantbaseddata.org/)
 - [Reducing Suffering](https://reducing-suffering.org/)
-- [Rethink Priorities — Welfare Range Table](https://rethinkpriorities.org/publications/the-welfare-range-table)
+- [Rethink Priorities — Welfare Range Table](https://rethinkpriorities.org/research-area/the-welfare-range-table/)
 - [Our World in Data — Bem-estar animal](https://ourworldindata.org/animal-welfare)
 - [Animal Charity Evaluators](https://animalcharityevaluators.org/)
 

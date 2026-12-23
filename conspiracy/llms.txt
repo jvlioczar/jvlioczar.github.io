@@ -124,7 +124,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Geocentrismo moderno](https://pt.wikipedia.org/wiki/Geocentrismo): EN: Modern geocentrism
 - [Terra jovem](https://pt.wikipedia.org/wiki/Criacionismo_da_Terra_Jovem): EN: Young Earth creationism
 - [Design inteligente](https://pt.wikipedia.org/wiki/Design_inteligente): EN: Intelligent design
-- [Universo elétrico](https://en.wikipedia.org/wiki/Electric_universe): EN: Electric Universe
+- [Universo elétrico](https://en.wikipedia.org/wiki/Plasma_cosmology): EN: Electric Universe
 
 ### Física e energia
 
@@ -241,7 +241,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Círculos nas plantações](https://pt.wikipedia.org/wiki/C%C3%ADrculos_nas_planta%C3%A7%C3%B5es): EN: Crop circles
 - [Homens de preto](https://pt.wikipedia.org/wiki/Homens_de_preto): EN: Men in black
 - [Caso Betty e Barney Hill](https://pt.wikipedia.org/wiki/Betty_e_Barney_Hill): EN: Barney and Betty Hill
-- [Autópsia alienígena](https://en.wikipedia.org/wiki/Alien_Autopsy): EN: Alien autopsy
+- [Autópsia alienígena](https://en.wikipedia.org/wiki/Alien_Autopsy_(1995_film)): EN: Alien autopsy
 - [Ufologia](https://pt.wikipedia.org/wiki/Ufologia): EN: Ufology
 
 ### Fantasmas e mediunidade
@@ -268,7 +268,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Precognição](https://pt.wikipedia.org/wiki/Precogni%C3%A7%C3%A3o): EN: Precognition
 - [Projeção astral](https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_da_consci%C3%AAncia): EN: Astral projection
 - [Visão remota](https://pt.wikipedia.org/wiki/Vis%C3%A3o_remota): EN: Remote viewing
-- [Projeto Stargate](https://en.wikipedia.org/wiki/Stargate_Project): EN: Stargate Project
+- [Projeto Stargate](https://en.wikipedia.org/wiki/Stargate_Project_(U.S._Army_unit)): EN: Stargate Project
 - [Aura](https://pt.wikipedia.org/wiki/Aura)
 - [Parapsicologia](https://pt.wikipedia.org/wiki/Parapsicologia): EN: Parapsychology
 - [Desafio Paranormal de 1 Milhão de Dólares](https://en.wikipedia.org/wiki/One_Million_Dollar_Paranormal_Challenge) ★: EN: One Million Dollar Paranormal Challenge
@@ -497,7 +497,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Michael Shermer](https://pt.wikipedia.org/wiki/Michael_Shermer)
 - [Harry Houdini](https://pt.wikipedia.org/wiki/Harry_Houdini) 🪦
 - [Martin Gardner](https://pt.wikipedia.org/wiki/Martin_Gardner) 🪦
-- [Joe Nickell](https://pt.wikipedia.org/wiki/Joe_Nickell)
+- [Joe Nickell](https://pt.wikipedia.org/wiki/Joe_Nickell) 🪦
 - [Richard Wiseman](https://pt.wikipedia.org/wiki/Richard_Wiseman)
 - [Ben Goldacre](https://pt.wikipedia.org/wiki/Ben_Goldacre)
 - [Edzard Ernst](https://pt.wikipedia.org/wiki/Edzard_Ernst)
@@ -533,7 +533,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Ceticismo e ciência
 
-- [O Mundo Assombrado pelos Demônios (Carl Sagan)](https://pt.wikipedia.org/wiki/The_Demon-Haunted_World) ★: EN: The Demon-Haunted World (Carl Sagan)
+- [O Mundo Assombrado pelos Demônios (Carl Sagan)](https://en.wikipedia.org/wiki/The_Demon-Haunted_World) ★: EN: The Demon-Haunted World (Carl Sagan)
 - [Por que as pessoas acreditam em coisas estranhas (Michael Shermer)](https://en.wikipedia.org/wiki/Why_People_Believe_Weird_Things): EN: Why People Believe Weird Things (Michael Shermer)
 - [Ciência Picareta (Ben Goldacre)](https://en.wikipedia.org/wiki/Bad_Science_(Goldacre_book)) ★: EN: Bad Science (Ben Goldacre)
 - [Truque ou Tratamento (Singh e Ernst)](https://en.wikipedia.org/wiki/Trick_or_Treatment%3F): EN: Trick or Treatment (Singh & Ernst)
@@ -543,7 +543,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ciência no Cotidiano (Pasternak e Orsi)](https://www.goodreads.com/search?q=Ci%C3%AAncia+no+Cotidiano+Pasternak+Orsi): EN: Science in Everyday Life (Pasternak & Orsi)
 - [Mercadores da Dúvida (Oreskes e Conway)](https://en.wikipedia.org/wiki/Merchants_of_Doubt) ★: EN: Merchants of Doubt (Oreskes & Conway)
 - [O Andar do Bêbado (Leonard Mlodinow)](https://pt.wikipedia.org/wiki/O_Andar_do_B%C3%AAbado): EN: The Drunkard's Walk (Leonard Mlodinow)
-- [Paranormality (Richard Wiseman)](https://pt.wikipedia.org/wiki/Paranormal)
+- [Paranormality (Richard Wiseman)](https://en.wikipedia.org/wiki/Paranormality_(book))
 - [Bad Pharma (Ben Goldacre)](https://pt.wikipedia.org/wiki/Farmac%C3%AAuticas_da_Treta)
 
 ### Conspirações e desinformação
@@ -554,7 +554,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The Paranoid Style in American Politics (Richard Hofstadter)](https://en.wikipedia.org/wiki/The_Paranoid_Style_in_American_Politics) ★
 - [Os Engenheiros do Caos (Giuliano da Empoli)](https://www.goodreads.com/search?q=Os+Engenheiros+do+Caos): EN: The Engineers of Chaos (Giuliano da Empoli)
 - [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/search?q=A+M%C3%A1quina+do+%C3%93dio+Patr%C3%ADcia+Campos+Mello): EN: The Hate Machine (Patrícia Campos Mello)
-- [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger_(disambiguation))
+- [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger:_A_Trip_into_the_Mirror_World)
 - [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/search?q=A+Culture+of+Conspiracy+Barkun)
 - [Conspiracy Theories: A Very Short Introduction](https://www.goodreads.com/search?q=Conspiracy+Theories+A+Very+Short+Introduction)
 - [Extraordinary Popular Delusions and the Madness of Crowds (Charles Mackay)](https://pt.wikipedia.org/wiki/Memorando_de_Extraordin%C3%A1rios_Engodos_Populares_e_a_Loucura_das_Multid%C3%B5es)

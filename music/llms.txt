@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.072 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.069 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aparelhos e equipamentos
@@ -81,7 +81,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Arnaldo Antunes](https://en.wikipedia.org/wiki/Arnaldo_Antunes)
 - [Ary Barroso](https://en.wikipedia.org/wiki/Ary_Barroso) ★ 🪦
 - [Baco Exu do Blues](https://en.wikipedia.org/wiki/Baco_Exu_do_Blues)
-- [Baden Powell](https://en.wikipedia.org/wiki/Baden_Powell) 🪦
+- [Baden Powell](https://en.wikipedia.org/wiki/Baden_Powell_(guitarist)) 🪦
 - [Barão Vermelho](https://en.wikipedia.org/wiki/Bar%C3%A3o_Vermelho) ★
 - [Belchior](https://en.wikipedia.org/wiki/Belchior_(singer)) ★ 🪦
 - [Beth Carvalho](https://en.wikipedia.org/wiki/Beth_Carvalho) ★ 🪦
@@ -212,11 +212,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Roberta Miranda](https://en.wikipedia.org/wiki/Roberta_Miranda)
 - [Roberto Carlos](https://en.wikipedia.org/wiki/Roberto_Carlos_(singer))
 - [Roberto Menescal](https://en.wikipedia.org/wiki/Roberto_Menescal)
-- [Sabotage](https://en.wikipedia.org/wiki/Sabotage) 🪦
+- [Sabotage](https://en.wikipedia.org/wiki/Sabotage_(rapper)) 🪦
 - [Sandra de Sá](https://en.wikipedia.org/wiki/Sandra_de_S%C3%A1)
 - [Sandy](https://en.wikipedia.org/wiki/Sandy_(Brazilian_singer))
 - [Secos & Molhados](https://en.wikipedia.org/wiki/Secos_%26_Molhados) 🪦
-- [Sepultura](https://en.wikipedia.org/wiki/Sepultura)
+- [Sepultura](https://en.wikipedia.org/wiki/Sepultura) 🪦
 - [Seu Jorge](https://en.wikipedia.org/wiki/Seu_Jorge)
 - [Sidney Magal](https://en.wikipedia.org/wiki/Sidney_Magal)
 - [Sivuca](https://en.wikipedia.org/wiki/Sivuca) 🪦
@@ -313,7 +313,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Genius](https://genius.com)
 - [IMSLP](https://imslp.org) ★
 - [Letras](https://www.letras.mus.br/)
-- [MuseScore.com](https://musescore.org) ★
+- [MuseScore.com](https://musescore.com/) ★
 - [Musicnotes](https://www.musicnotes.com/)
 - [Musixmatch](https://www.musixmatch.com/)
 - [Mutopia Project](https://www.mutopiaproject.org/)
@@ -934,7 +934,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Juno Awards](https://www.junoawards.ca/)
 - [Latin Grammy](https://www.latingrammy.com/) ★
 - [Mercury Prize](https://www.mercuryprize.com)
-- [MTV Video Music Awards](https://www.mtv.com/vma)
+- [MTV Video Music Awards](https://www.cbs.com/shows/vmas/)
 - [MTV Video Music Brasil](https://en.wikipedia.org/wiki/MTV_Video_Music_Brazil) 🪦
 - [Oscar de Melhor Canção Original](https://www.oscars.org/)
 - [Polar Music Prize](https://www.polarmusicprize.org/) ★
@@ -1001,7 +1001,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Revistas e crítica
 
 - [Bandcamp Daily](https://daily.bandcamp.com/)
-- [BBC Music](https://www.bbc.co.uk/music)
+- [BBC Music](https://www.bbc.com/culture/music)
 - [Billboard](https://billboard.com) ★
 - [Bizz](https://pt.wikipedia.org/wiki/Bizz) 🪦
 - [BrooklynVegan](https://brooklynvegan.com)
@@ -1019,7 +1019,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Q](https://en.wikipedia.org/wiki/Q_(magazine)) 🪦
 - [Rolling Stone](https://www.rollingstone.com/) ★
 - [Rolling Stone Brasil](https://rollingstone.com.br/)
-- [Spin](https://www.spin.com/)
+- [Spin](https://www.spinmagazine.com/)
 - [Stereogum](https://www.stereogum.com/)
 - [The Fader](https://www.thefader.com/)
 - [The Quietus](https://thequietus.com/)
@@ -1038,7 +1038,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Radio Caroline](https://www.radiocaroline.co.uk/)
 - [Radio Paradise](https://www.radioparadise.com/)
 - [Rádio Cultura FM](https://cultura.uol.com.br/radio/)
-- [Rádio Nacional](https://radios.ebc.com.br/)
+- [Rádio Nacional](https://radionacional.ebc.com.br/)
 - [SiriusXM](https://www.siriusxm.com/)
 - [SomaFM](https://somafm.com/)
 - [Triple J](https://www.abc.net.au/triplej/) ★
@@ -1056,7 +1056,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Coke Studio Pakistan](https://www.youtube.com/@cokestudio)
 - [COLORS](https://colorsxstudios.com/)
 - [Cultura Livre](https://www.youtube.com/@culturalivre)
-- [Ensaio (TV Cultura)](https://cultura.uol.com.br/programas/ensaio/)
+- [Ensaio (TV Cultura)](https://pt.wikipedia.org/wiki/Ensaio_(programa_de_televis%C3%A3o))
 - [Estúdio Showlivre](https://www.youtube.com/@showlivre) ★
 - [Fazendinha Sessions](https://www.youtube.com/@fazendinhasessions)
 - [Filtr Brasil](https://www.youtube.com/@FiltrMusicBR)
@@ -1114,20 +1114,18 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Sites e blogs brasileiros
 
 - [A Pista](https://apistajornal.com/)
-- [AltPop](https://altpop.net/)
 - [Artescétera](https://artescetera.com.br/)
 - [Atitude Rock'n'Roll](https://atituderocknroll.com.br/)
 - [Billboard Brasil](https://billboard.com.br/)
-- [Cifra Club News](https://cifraclubnews.com.br/)
+- [Cifra Club News](https://www.cifraclub.com.br/blog/)
 - [Downstage](https://downstage.com.br/)
-- [Female Rock Squad](https://femalerocksquad.com/)
+- [Female Rock Squad](https://www.femalerocksquad.com/)
 - [Fita Bruta](https://fitabruta.com.br/)
 - [Gramofone Ativo](https://gramofoneativo.com/)
 - [Guitarload](https://guitarload.com.br/)
 - [Hits Perdidos](https://hitsperdidos.com/)
 - [La Cumbuca](https://lacumbuca.com/)
 - [Monkeybuzz](https://monkeybuzz.com.br/) ★
-- [MTV Brasil (site)](https://mtv.com.br/)
 - [Mundo de Músicas](https://mundodemusicas.com/)
 - [Mundo Metal](https://mundometalbr.com/)
 - [Music Cult](https://musicult.com.br/)
@@ -1147,7 +1145,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Scream & Yell](https://screamyell.com.br/) ★
 - [Tenho Mais Discos Que Amigos!](https://tenhomaisdiscosqueamigos.com/) ★
 - [Tracklist](https://tracklist.com.br/)
-- [Um Outro Lado da Música](https://umoutroladodamusicaa.com/)
 - [Venenos do Rock](https://www.venenosdorock.com.br/)
 - [Whiplash](https://whiplash.net/) ★
 - [Wikimetal](https://wikimetal.com.br/)

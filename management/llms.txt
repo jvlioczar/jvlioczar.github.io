@@ -108,7 +108,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Notion](https://www.notion.com/) ★
 - [Obsidian](https://obsidian.md/) ★
 - [Evernote](https://evernote.com/)
-- [Microsoft OneNote](https://www.onenote.com/)
+- [Microsoft OneNote](https://onenote.cloud.microsoft/)
 - [Google Keep](https://workspace.google.com/products/keep/)
 - [Logseq](https://logseq.com/)
 - [Roam Research](https://roamresearch.com/)
@@ -217,7 +217,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Twist](https://twist.com/)
 - [Otter.ai](https://otter.ai/)
 - [Fireflies.ai](https://fireflies.ai/)
-- [Superhuman (e-mail)](https://superhuman.com/)
+- [Superhuman (e-mail)](https://superhuman.com/mail)
 - [Spark Mail](https://sparkmailapp.com/)
 
 ### Quadros brancos e diagramas
@@ -244,7 +244,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Zapier](https://zapier.com/) ★
 - [Make](https://www.make.com/)
 - [n8n](https://n8n.io/)
-- [IFTTT](https://ifttt.com/)
+- [IFTTT](https://ifttt.ai/)
 - [Power Automate](https://www.microsoft.com/power-platform/products/power-automate)
 - [Raycast](https://www.raycast.com/)
 - [Alfred](https://www.alfredapp.com/)

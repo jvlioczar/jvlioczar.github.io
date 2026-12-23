@@ -19,13 +19,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Counter-Strike 2](https://pt.wikipedia.org/wiki/Counter-Strike_2) ★
 - [Valorant](https://pt.wikipedia.org/wiki/Valorant) ★
-- [Overwatch 2](https://pt.wikipedia.org/wiki/Overwatch_2)
+- [Overwatch](https://pt.wikipedia.org/wiki/Overwatch_2)
 - [Rainbow Six Siege](https://pt.wikipedia.org/wiki/Tom_Clancy's_Rainbow_Six_Siege)
 - [Call of Duty](https://pt.wikipedia.org/wiki/Call_of_Duty)
 - [Halo Infinite](https://pt.wikipedia.org/wiki/Halo_Infinite)
 - [Marvel Rivals](https://pt.wikipedia.org/wiki/Marvel_Rivals)
 - [Point Blank](https://pt.wikipedia.org/wiki/Point_Blank_(jogo_eletr%C3%B4nico))
-- [CrossFire](https://pt.wikipedia.org/wiki/Crossfire)
+- [CrossFire](https://pt.wikipedia.org/wiki/CrossFire_(jogo_eletr%C3%B4nico))
 - [Quake Champions](https://en.wikipedia.org/wiki/Quake_Champions)
 - [Team Fortress 2](https://pt.wikipedia.org/wiki/Team_Fortress_2)
 
@@ -34,7 +34,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fortnite](https://pt.wikipedia.org/wiki/Fortnite) ★
 - [PUBG: Battlegrounds](https://pt.wikipedia.org/wiki/PlayerUnknown's_Battlegrounds)
 - [Apex Legends](https://pt.wikipedia.org/wiki/Apex_Legends)
-- [Call of Duty: Warzone](https://en.wikipedia.org/wiki/Call_of_Duty:_Warzone)
+- [Call of Duty: Warzone](https://en.wikipedia.org/wiki/Call_of_Duty:_Warzone_(2022_video_game))
 
 ### Luta
 
@@ -90,8 +90,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [LCK (Coreia)](https://pt.wikipedia.org/wiki/League_of_Legends_Champions_Korea): EN: LCK (Korea)
 - [LPL (China)](https://pt.wikipedia.org/wiki/League_of_Legends_Pro_League)
 - [LEC (Europa)](https://pt.wikipedia.org/wiki/League_of_Legends_EMEA_Championship): EN: LEC (Europe)
-- [LTA (Américas)](https://pt.wikipedia.org/wiki/League_of_Legends_Championship_of_The_Americas): EN: LTA (Americas)
+- [LTA (Américas)](https://pt.wikipedia.org/wiki/League_of_Legends_Championship_of_The_Americas) 🪦: EN: LTA (Americas)
 - [CBLOL](https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_League_of_Legends) ★
+- [LCS](https://pt.wikipedia.org/wiki/League_Championship_Series)
 
 ### Counter-Strike
 
@@ -99,12 +100,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [IEM Katowice](https://pt.wikipedia.org/wiki/Intel_Extreme_Masters)
 - [ESL Pro League](https://pt.wikipedia.org/wiki/ESL_Pro_League)
 - [BLAST Premier](https://pt.wikipedia.org/wiki/Blast_Premier)
-- [PGL](https://en.wikipedia.org/wiki/PGL_Travel)
+- [PGL](https://en.wikipedia.org/wiki/PGL_Esports)
 
 ### Dota 2
 
 - [The International](https://pt.wikipedia.org/wiki/The_International_(Dota_2)) ★
-- [Dota Pro Circuit](https://pt.wikipedia.org/wiki/Circuito_Profissional_de_Dota)
+- [Dota Pro Circuit](https://pt.wikipedia.org/wiki/Circuito_Profissional_de_Dota) 🪦
 - [DreamLeague](https://pt.wikipedia.org/wiki/DreamHack)
 
 ### Valorant
@@ -125,13 +126,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Copa do Mundo de Fortnite](https://en.wikipedia.org/wiki/Fortnite_World_Cup) ★: EN: Fortnite World Cup
 - [Fortnite Champion Series](https://en.wikipedia.org/wiki/Fortnite_Championship_Series)
 - [Free Fire World Series](https://pt.wikipedia.org/wiki/Free_Fire_World_Series) ★
-- [MLBB M-Series](https://en.wikipedia.org/wiki/M_series)
+- [MLBB M-Series](https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang_World_Championship)
 - [Apex Legends Global Series](https://en.wikipedia.org/wiki/Apex_Legends_Global_Series)
 
 ### Outros jogos
 
 - [Rocket League Championship Series](https://pt.wikipedia.org/wiki/Rocket_League_Championship_Series)
-- [Overwatch League](https://en.wikipedia.org/wiki/Overwatch_League)
+- [Overwatch League](https://en.wikipedia.org/wiki/Overwatch_League) 🪦
 - [Call of Duty League](https://en.wikipedia.org/wiki/Call_of_Duty_League)
 - [Six Invitational (Rainbow Six)](https://en.wikipedia.org/wiki/Six_Invitational)
 - [FIFAe World Cup](https://pt.wikipedia.org/wiki/FIFAe_World_Cup)
@@ -249,7 +250,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [brTT](https://pt.wikipedia.org/wiki/BrTT) ★
 - [Bengi](https://liquipedia.net/leagueoflegends/Bengi)
 - [Mata](https://liquipedia.net/leagueoflegends/Mata)
-- [Remilia](https://en.wikipedia.org/wiki/Remilia)
+- [Remilia](https://en.wikipedia.org/wiki/Remilia) 🪦
 
 ### Counter-Strike
 
@@ -272,7 +273,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [N0tail](https://en.wikipedia.org/wiki/N0tail) ★
 - [Puppey](https://en.wikipedia.org/wiki/Puppey)
-- [Dendi](https://en.wikipedia.org/wiki/Dendi)
+- [Dendi](https://en.wikipedia.org/wiki/Dendi_(gamer))
 - [KuroKy](https://en.wikipedia.org/wiki/KuroKy)
 - [Miracle-](https://en.wikipedia.org/wiki/Miracle-)
 - [Topson](https://en.wikipedia.org/wiki/Topson)
@@ -307,7 +308,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [aspas](https://liquipedia.net/valorant/Aspas)
 - [Scump](https://en.wikipedia.org/wiki/Scump)
 - [Crimsix](https://en.wikipedia.org/wiki/Crimsix)
-- [Bugha](https://en.wikipedia.org/wiki/Bu%C4%9Fa)
+- [Bugha](https://en.wikipedia.org/wiki/Bugha_(gamer))
 - [Nobru (Free Fire)](https://pt.wikipedia.org/wiki/Nobru)
 - [ZmjjKK](https://liquipedia.net/valorant/ZmjjKK)
 - [Demon1](https://liquipedia.net/valorant/Demon1)
@@ -336,7 +337,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Thresh](https://en.wikipedia.org/wiki/Dennis_Fong)
 - [Grubby](https://en.wikipedia.org/wiki/Grubby)
 - [Sky (Li Xiaofeng)](https://en.wikipedia.org/wiki/Sky_(gamer))
-- [Moon (Warcraft III)](https://en.wikipedia.org/wiki/Moon_(gamer))
 - [Blinky (GeoGuessr)](https://liquipedia.net/geoguessr/Blinky)
 
 ### Mobile
@@ -391,7 +391,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mais Esports](https://maisesports.com.br/)
 - [Draft5](https://draft5.gg/)
 - [The Enemy](https://www.theenemy.com.br/esports)
-- [The Clutch](https://theclutch.com.br/)
+- [The Clutch](https://web.archive.org/web/2023/https://theclutch.com.br/) 🪦
 - [Dust2 Brasil (Counter-Strike)](https://www.dust2.com.br/)
 - [VZone (Valorant Zone)](https://vzone.gg/)
 - [Millenium Brasil](https://br.millenium.gg/)
@@ -445,7 +445,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Dota 2 Esports (Valve)](https://www.dota2.com/esports)
 - [CBLOL (YouTube)](https://www.youtube.com/@CBLOL)
 - [ESL (YouTube)](https://www.youtube.com/@ESLCS)
-- [BLAST (YouTube)](https://www.youtube.com/@BLASTCS)
+- [BLAST (YouTube)](https://www.youtube.com/@BLASTPremier)
 
 ### Streamers e comunicadores
 

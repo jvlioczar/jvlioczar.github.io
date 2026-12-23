@@ -176,8 +176,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Uniswap](https://uniswap.org/) ★
 - [Curve](https://www.curve.finance/)
-- [PancakeSwap](https://pancakeswap.finance/)
-- [Balancer](https://balancer.fi/)
+- [Pancake (ex-PancakeSwap)](https://pancake.xyz/)
+- [Balancer](https://balancer.fi/) 🪦
 - [SushiSwap](https://www.sushi.com/)
 - [Jupiter](https://jup.ag/)
 - [Raydium](https://raydium.io/)
@@ -212,7 +212,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [dYdX](https://www.dydx.xyz/)
 - [GMX](https://gmx.io/)
 - [Synthetix](https://synthetix.io/)
-- [Drift](https://www.drift.trade/)
+- [Drift (Velocity)](https://www.bankless.com/read/news/velocity-winds-down-solana-perps-exchange-once-known-as-drift) 🪦
 - [Polymarket](https://polymarket.com/) ★
 - [Augur](https://en.wikipedia.org/wiki/Augur_(software)) 🪦
 
@@ -248,7 +248,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Mercado Bitcoin](https://www.mercadobitcoin.com.br/) ★
 - [Foxbit](https://foxbit.com.br/)
-- [NovaDAX](https://www.novadax.com.br/)
+- [NovaDAX](https://www.moneytimes.com.br/novadax-ira-encerrar-operacao-no-brasil-ate-quando-cliente-posso-sacar-minhas-criptomoedas-veja-rens/) 🪦
 - [Bitypreço](https://bitypreco.com/)
 - [Mynt (BTG Pactual)](https://www.mynt.com.br/)
 - [Nubank Cripto](https://nubank.com.br/sobre-cripto)
@@ -269,7 +269,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Autocustódia
 
-- [MetaMask](https://metamask.io/) ★
+- [MetaMask](https://metamask.com/) ★
 - [Phantom](https://phantom.com/) ★
 - [Rabby](https://rabby.io/)
 - [Trust Wallet](https://trustwallet.com/)
@@ -362,7 +362,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [DefiLlama](https://defillama.com/) ★
 - [Dune](https://dune.com/) ★
-- [L2BEAT](https://l2beat.com/) ★
+- [ETHBEAT (ex-L2BEAT)](https://ethbeat.org/) ★
 - [Nansen](https://www.nansen.ai/)
 - [Glassnode](https://glassnode.com/)
 - [Token Terminal](https://tokenterminal.com/)
@@ -434,7 +434,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [CertiK](https://www.certik.com/)
 - [Consensys Diligence](https://diligence.security/)
 - [Cantina (Spearbit)](https://www.cantina.security/)
-- [Code4rena](https://code4rena.com/)
+- [Code4rena](https://code4rena.com/) 🪦
 - [Sherlock](https://www.sherlock.xyz/)
 - [Immunefi](https://immunefi.com/)
 - [SlowMist](https://www.slowmist.com/)
@@ -464,7 +464,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Fundos de venture
 
-- [a16z crypto](https://a16zcrypto.com/) ★
+- [a16z Frontier (ex-a16z crypto)](https://a16zfrontier.com/) ★
 - [Paradigm](https://www.paradigm.xyz/)
 - [Pantera Capital](https://panteracapital.com/)
 - [Multicoin Capital](https://multicoin.capital/)

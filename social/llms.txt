@@ -30,7 +30,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Brand24](https://brand24.com/)
 - [Meta Business Suite](https://business.facebook.com/)
 - [YouTube Studio](https://studio.youtube.com/)
-- [CrowdTangle](https://en.wikipedia.org/wiki/CrowdTangle) 🪦
+- [CrowdTangle](https://web.archive.org/web/2023/https://www.crowdtangle.com/) 🪦
 
 ## Analytics de sites
 
@@ -78,7 +78,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Chitchat](https://chitchat.gg/)
 - [CooMeet](https://coomeet.com/)
 - [Flingster](https://flingster.com/)
-- [Omegle](https://omegle.fun/) 🪦
+- [Omegle](https://en.wikipedia.org/wiki/Omegle) 🪦
 - [Paltalk](https://paltalk.com/)
 - [Shagle](https://shagle.com/)
 - [TinyChat](https://tinychat.com/)
@@ -192,7 +192,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Debate
 
 - [Argüman](https://arguman.org/)
-- [Debate.org](https://debate.org/) 🪦
+- [Debate.org](https://web.archive.org/web/2022/https://debate.org/) 🪦
 - [Kialo](https://kialo.com/)
 
 ## Emprego
@@ -210,7 +210,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Marfin](https://marfin.co/)
 - [Peerlist](https://peerlist.io/)
 - [Seek](https://seek.com/)
-- [Shapr](https://shapr.co/)
+- [Shapr](https://en.wikipedia.org/wiki/Shapr) 🪦
 - [Trampos](https://trampos.co/)
 - [Upwork](https://upwork.com/)
 - [Vagas](https://vagas.com.br/)
@@ -232,12 +232,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Endomondo](https://en.wikipedia.org/wiki/Endomondo) 🪦
 - [Fancred](https://web.archive.org/web/2016/https://fancred.com/) 🪦
-- [Futeboxd](https://web.archive.org/web/2024/https://futeboxd.com/) 🪦
+- [Futeboxd](https://web.archive.org/web/20250423082443/https://www.futeboxd.com/) 🪦
 - [Futez](https://futez.com.br/)
 - [Garmin Connect](https://connect.garmin.com/)
 - [Nike Run Club](https://nike.com/nrc-app) ★
 - [Runkeeper](https://runkeeper.com/)
-- [Runtastic (Adidas Running)](https://runtastic.com/)
+- [adidas Running (ex-Runtastic)](https://apps.apple.com/us/app/adidas-running-run-tracker/id336599882)
 - [Sportidia](https://sportidia.com/)
 - [SportsYapper](https://sportsyapper.com/)
 - [Strava](https://strava.com/) ★
@@ -280,7 +280,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Kevin Systrom](https://en.wikipedia.org/wiki/Kevin_Systrom)
 - [Mark Zuckerberg](https://en.wikipedia.org/wiki/Mark_Zuckerberg)
 - [Reid Hoffman](https://en.wikipedia.org/wiki/Reid_Hoffman)
-- [Susan Wojcicki](https://en.wikipedia.org/wiki/Susan_Wojcicki)
+- [Susan Wojcicki](https://en.wikipedia.org/wiki/Susan_Wojcicki) 🪦
 - [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee)
 - [Zhang Yiming](https://en.wikipedia.org/wiki/Zhang_Yiming)
 - [Jimmy Wales](https://en.wikipedia.org/wiki/Jimmy_Wales)
@@ -360,7 +360,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ello](https://en.wikipedia.org/wiki/Ello_(social_network)) 🪦
 - [Facebook](https://facebook.com/) ★
 - [Gojek](https://gojek.com/)
-- [Hi5](https://hi5.com/)
+- [Hi5](https://en.wikipedia.org/wiki/Hi5) 🪦
 - [MeWe](https://mewe.com/)
 - [Mixi](https://mixi.jp/)
 - [Orkut](https://pt.wikipedia.org/wiki/Orkut) 🪦
@@ -525,7 +525,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Indeed Company Reviews](https://indeed.com/companies)
 - [Reclame Aqui](https://reclameaqui.com.br/)
 - [ResellerRatings](https://resellerratings.com/)
-- [Sitejabber](https://sitejabber.com/)
+- [SmartCustomer (ex-Sitejabber)](https://www.smartcustomer.com/)
 - [Trustpilot](https://trustpilot.com/) ★
 - [TrustRadius](https://trustradius.com/)
 - [Yelp](https://yelp.com/)
@@ -534,7 +534,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Answers](https://answers.com/)
 - [Ask Metafilter](https://ask.metafilter.com/)
-- [Blurtit](https://blurtit.com/)
+- [Blurtit](https://en.wikipedia.org/wiki/Blurtit) 🪦
 - [Fluther](https://fluther.com/)
 - [Quora](https://quora.com/) ★
 - [Stack Exchange](https://stackexchange.com/)
@@ -542,10 +542,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Perguntas pessoais
 
-- [ASKfm](https://ask.fm/) 🪦
+- [ASKfm](https://en.wikipedia.org/wiki/ASKfm) 🪦
 - [CuriousCat](https://fanlore.org/wiki/CuriousCat) 🪦
 - [NGL](https://ngl.link/) ★
-- [Sarahah](https://sarahah.com/)
+- [Sarahah](https://en.wikipedia.org/wiki/Sarahah) 🪦
 - [Spring.me (Formspring)](https://en.wikipedia.org/wiki/Formspring) 🪦
 - [Tellonym](https://tellonym.me/)
 - [Yik Yak](https://yikyak.com/)
@@ -571,7 +571,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Badoo](https://badoo.com/)
 - [Boo](https://boo.world/)
 - [Bumble](https://bumble.com/) ★
-- [Coffee Meets Bagel](https://ww.coffeemeetsbagel.com/)
+- [Coffee Meets Bagel](https://coffeemeetsbagel.com/)
 - [eHarmony](https://eharmony.com/)
 - [Facebook Dating](https://facebook.com/dating)
 - [Feeld](https://feeld.co/)
@@ -598,7 +598,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Peertube Live](https://joinpeertube.org/)
 - [Periscope](https://en.wikipedia.org/wiki/Periscope_(service)) 🪦
 - [TikTok Live](https://tiktok.com/live)
-- [Trovo](https://trovo.live/)
+- [Trovo](https://en.wikipedia.org/wiki/Trovo_Live) 🪦
 - [Twitch](https://twitch.tv/) ★
 - [Vimeo Livestream](https://livestream.com/)
 - [YouNow](https://younow.com/)
@@ -720,7 +720,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Library Genesis](https://en.wikipedia.org/wiki/Library_Genesis): Biblioteca-sombra de livros e artigos. Link para o artigo da Wikipédia.
 - [Sci-Hub](https://en.wikipedia.org/wiki/Sci-Hub): Biblioteca-sombra de artigos científicos. Link para o artigo da Wikipédia.
 - [Z-Library](https://en.wikipedia.org/wiki/Z-Library): Biblioteca-sombra de livros. Link para o artigo da Wikipédia.
-- [Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive): Buscador de bibliotecas-sombra. Link para o artigo da Wikipédia.
+- [Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive) 🪦: Buscador de bibliotecas-sombra. Link para o artigo da Wikipédia.
 - [The Pirate Bay](https://en.wikipedia.org/wiki/The_Pirate_Bay): Site de torrents. Link para o artigo da Wikipédia.
 - [YTS (YIFY)](https://en.wikipedia.org/wiki/YIFY): Grupo de distribuição de filmes por torrent. Link para o artigo da Wikipédia.
 - [FitGirl Repacks](https://en.wikipedia.org/wiki/FitGirl_Repacks): Distribuidor de jogos piratas. Link para o artigo da Wikipédia.

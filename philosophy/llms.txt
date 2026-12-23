@@ -96,14 +96,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Filosofia do Início](https://www.youtube.com/@filosofiadoinicio)
 - [Academy of Ideas](https://www.youtube.com/@academyofideas)
 - [Einzelgänger](https://www.youtube.com/@Einzelganger)
-- [Jeffrey Kaplan](https://www.youtube.com/results?search_query=Jeffrey+Kaplan+philosophy)
+- [Jeffrey Kaplan](https://www.youtube.com/@profjeffreykaplan)
 
 ## Cursos e aulas
 
 ### Cursos online
 
 - [Justice (Michael Sandel, Harvard)](https://www.edx.org/learn/justice/harvard-university-justice) ★
-- [Death (Shelly Kagan, Open Yale)](https://oyc.yale.edu/philosophy/phil-176) ★
+- [Death (Shelly Kagan, Open Yale)](https://oyc.yale.edu/death/phil-176) ★
 - [Introduction to Philosophy (Edinburgh)](https://www.coursera.org/learn/philosophy)
 - [MIT OpenCourseWare (Filosofia)](https://ocw.mit.edu/search/?d=Linguistics%20and%20Philosophy)
 - [Open Yale Courses (Filosofia)](https://oyc.yale.edu/philosophy)
@@ -115,7 +115,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Philosophy for Children (P4C)](https://en.wikipedia.org/wiki/Philosophy_for_Children)
 - [PLATO (Philosophy Learning and Teaching Organization)](https://www.plato-philosophy.org/)
 - [Teaching Philosophy (periódico)](https://www.pdcnet.org/teachphil)
-- [Olimpíada de Filosofia](https://www.olimpiadadefilosofia.com.br/)
+- [Olimpíada Nacional de Filosofia (Onfil)](https://onfilbr.org/)
 
 ## Organizações e sociedades
 
@@ -128,13 +128,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Australasian Association of Philosophy](https://aap.org.au/)
 - [British Philosophical Association](https://bpa.ac.uk/)
 - [FISP (Federação Internacional de Sociedades de Filosofia)](https://www.fisp.org/)
-- [Institut International de Philosophie](https://www.iiphilo.org/)
-- [Society for Women in Philosophy](https://www.swipinfo.org/)
+- [Institut International de Philosophie](https://institutinternationaldephilosophie.org/)
+- [Society for Women in Philosophy](https://en.wikipedia.org/wiki/Society_for_Women_in_Philosophy)
 
 ### Brasileiras
 
 - [ANPOF](https://anpof.org.br/) ★
-- [Sociedade Brasileira de Filosofia Analítica](https://www.sbfa.com.br/)
+- [Sociedade Brasileira de Filosofia Analítica](https://sites.google.com/view/sbfa-sbpha)
 - [Sociedade Brasileira de Lógica](https://www.sbl.org.br/)
 - [CLE Unicamp (Centro de Lógica e Epistemologia)](https://www.cle.unicamp.br/)
 - [NULFA](https://nulfa.weebly.com/)
@@ -803,8 +803,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx)
 - [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche) ★
 - [Henry Sidgwick](https://en.wikipedia.org/wiki/Henry_Sidgwick)
-- [Charles Sanders Peirce](https://en.wikipedia.org/wiki/Charles_Sanders_Peirce)
-- [William James](https://en.wikipedia.org/wiki/William_James)
+- [Charles Sanders Peirce](https://en.wikipedia.org/wiki/Charles_Sanders_Peirce) 🪦
+- [William James](https://en.wikipedia.org/wiki/William_James) 🪦
 - [Harriet Taylor Mill](https://en.wikipedia.org/wiki/Harriet_Taylor_Mill)
 
 ### Século XX
@@ -832,7 +832,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Derek Parfit](https://en.wikipedia.org/wiki/Derek_Parfit) 🪦
 - [Daniel Dennett](https://en.wikipedia.org/wiki/Daniel_Dennett) 🪦
 - [Saul Kripke](https://en.wikipedia.org/wiki/Saul_Kripke) 🪦
-- [Jürgen Habermas](https://en.wikipedia.org/wiki/J%C3%BCrgen_Habermas)
+- [Jürgen Habermas](https://en.wikipedia.org/wiki/J%C3%BCrgen_Habermas) 🪦
 
 ### Contemporâneos
 

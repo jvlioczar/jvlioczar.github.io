@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável do essencial da programação por categoria: linguagens, formatos, protocolos, conceitos, ferramentas e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.013 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.012 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Algoritmos
@@ -41,7 +41,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lightbot](https://lightbot.com/)
 - [Mimo](https://mimo.org/) ★
 - [Programming Hero](https://www.programming-hero.com/)
-- [Py](https://apps.apple.com/us/app/py-learn-to-code/id1111105894)
 - [Sololearn](https://www.sololearn.com/) ★
 - [Swift Playgrounds](https://www.apple.com/swift/playgrounds/)
 
@@ -103,7 +102,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [OpenCV](https://opencv.org/)
 - [pandas](https://pandas.pydata.org/) ★
 - [Plotly](https://plotly.com/)
-- [Polars](https://pola.rs/)
+- [Polars](https://polars.io/)
 - [PyTorch](https://pytorch.org/) ★
 - [scikit-learn](https://scikit-learn.org/)
 - [SciPy](https://scipy.org/)
@@ -205,7 +204,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Alura](https://www.alura.com.br/)
 - [Boot.dev](https://www.boot.dev/)
-- [Code.org](https://code.org/)
+- [CodeAI (ex-Code.org)](https://code.org/)
 - [Codecademy](https://www.codecademy.com/) ★
 - [Coursera](https://www.coursera.org/)
 - [CS50 (Harvard)](https://cs50.harvard.edu/) ★
@@ -214,7 +213,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [DIO](https://www.dio.me/)
 - [edX](https://www.edx.org/)
 - [freeCodeCamp](https://www.freecodecamp.org/) ★
-- [Frontend Masters](https://frontendmasters.com/)
+- [Master.dev (ex-Frontend Masters)](https://master.dev/)
 - [Khan Academy](https://www.khanacademy.org/computing)
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
 - [Pluralsight](https://www.pluralsight.com/)
@@ -290,7 +289,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [WebStorm](https://www.jetbrains.com/webstorm/)
 - [Xcode](https://developer.apple.com/xcode/)
 - [Zed](https://zed.dev/)
-- [Windsurf](https://windsurf.com/)
+- [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop)
 
 ## Editores online e playgrounds
 
@@ -397,7 +396,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Larry Tesler](https://en.wikipedia.org/wiki/Larry_Tesler) 🪦
 - [Larry Wall](https://en.wikipedia.org/wiki/Larry_Wall)
 - [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) ★
-- [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) ★
+- [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) ★ 🪦
 - [Martin Fowler](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))
 - [Niklaus Wirth](https://en.wikipedia.org/wiki/Niklaus_Wirth) 🪦
 - [Ole-Johan Dahl](https://en.wikipedia.org/wiki/Ole-Johan_Dahl) 🪦
@@ -707,7 +706,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lua](https://www.lua.org/) ★
 - [MATLAB](https://www.mathworks.com/products/matlab.html)
 - [Modula-2](https://en.wikipedia.org/wiki/Modula-2)
-- [Mojo](https://www.modular.com/mojo)
+- [Mojo](https://mojolang.org/)
 - [Nim](https://nim-lang.org/)
 - [Objective-C](https://en.wikipedia.org/wiki/Objective-C)
 - [OCaml](https://ocaml.org/)
@@ -794,7 +793,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Internet Archive](https://archive.org/)
 - [ISO](https://www.iso.org/)
 - [Linux Foundation](https://www.linuxfoundation.org/)
-- [Mozilla Foundation](https://foundation.mozilla.org/) ★
+- [Mozilla Foundation](https://www.mozillafoundation.org/) ★
 - [Open Source Initiative](https://opensource.org/)
 - [OpenJS Foundation](https://openjsf.org/)
 - [Python Software Foundation](https://www.python.org/psf-landing/)
@@ -848,7 +847,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Programação visual e educativa
 
 - [Alice](https://en.wikipedia.org/wiki/Alice_(software))
-- [Blockly](https://developers.google.com/blockly)
+- [Blockly](https://docs.blockly.com/)
 - [Kodu Game Lab](https://en.wikipedia.org/wiki/Kodu_Game_Lab)
 - [LabVIEW](https://www.ni.com/labview)
 - [Lego Mindstorms](https://en.wikipedia.org/wiki/Lego_Mindstorms) 🪦
@@ -952,7 +951,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fish](https://fishshell.com/)
 - [GNOME Terminal](https://help.gnome.org/users/gnome-terminal/stable/)
 - [iTerm2](https://iterm2.com/)
-- [Konsole](https://konsole.kde.org/)
+- [Konsole](https://apps.kde.org/konsole/)
 - [KornShell](https://en.wikipedia.org/wiki/KornShell)
 - [Nushell](https://www.nushell.sh/)
 - [PowerShell](https://learn.microsoft.com/powershell/) ★
@@ -974,7 +973,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [GNU Make](https://www.gnu.org/software/make/)
 - [Home Assistant](https://www.home-assistant.io/)
 - [Huginn](https://github.com/huginn/huginn)
-- [IFTTT](https://ifttt.com/) ★
+- [IFTTT](https://ifttt.ai/) ★
 - [Make](https://www.make.com/)
 - [Microsoft Power Automate](https://www.microsoft.com/power-platform/products/power-automate)
 - [n8n](https://n8n.io/) ★
@@ -1139,7 +1138,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Q Developer](https://aws.amazon.com/q/developer/)
 - [Rork](https://rork.com/)
 - [Screenshot to Code](https://screenshottocode.com/)
-- [Stitch](https://stitch.withgoogle.com/)
+- [Stitch](https://stitch.google.com/)
 - [Tiptap](https://tiptap.dev/)
 - [UIBrainX](https://softlite.io/uibrainx/)
 - [Unicorn Platform](https://unicornplatform.com/)
@@ -1156,5 +1155,5 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Qodo](https://www.qodo.ai/)
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Cursor](https://cursor.com/) ★
-- [Windsurf](https://windsurf.com/) ★
+- [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) ★
 - [WebMCP](https://webmcp.com/)

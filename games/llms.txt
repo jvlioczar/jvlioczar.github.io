@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável do essencial dos games por categoria: lojas, consoles, jogos, gêneros, conceitos, esports, eventos, mídia e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 730 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 729 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Arcades e computadores clássicos
@@ -176,7 +176,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ludum Dare](https://ldjam.com) ★
 - [Mixamo](https://www.mixamo.com/)
 - [OpenGameArt](https://opengameart.org/)
-- [SBGames](https://www.sbgames.org/)
+- [SBGames](https://sol.sbc.org.br/index.php/sbgames)
 - [Tiled](https://www.mapeditor.org/)
 - [Unity Learn](https://learn.unity.com/)
 - [Wwise](https://www.audiokinetic.com/wwise/overview)
@@ -187,10 +187,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Behold Studios](https://www.beholdstudios.com.br/)
 - [Gazeus Games](https://www.gazeus.com/)
 - [Hoplon Infotainment](https://pt.wikipedia.org/wiki/Hoplon_Infotainment) 🪦
-- [Hue Games](https://huegames.com.br/)
 - [JoyMasher](https://www.joymasher.com/)
 - [Long Hat House](https://www.longhathouse.com/)
-- [QUByte Interactive](https://www.qubyte.com.br/)
+- [QUByte Interactive](https://www.qubyteinteractive.com/)
 - [Tapps Games](https://tappsgames.com/)
 - [Tectoy](https://www.tectoy.com.br/) ★
 - [Wildlife Studios](https://wildlifestudios.com/) ★
@@ -260,9 +259,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Free Fire World Series](https://en.wikipedia.org/wiki/Free_Fire_World_Series)
 - [Intel Extreme Masters](https://intelextrememasters.com/)
 - [League of Legends World Championship](https://lolesports.com/) ★
-- [Overwatch Champions Series](https://overwatch.blizzard.com/esports/)
+- [Overwatch Champions Series](https://esports.overwatch.com/en-us)
 - [Overwatch League](https://en.wikipedia.org/wiki/Overwatch_League) 🪦
-- [PGL](https://www.pgl.co.uk/)
+- [PGL](https://www.pglesports.com/)
 - [Rocket League Championship Series](https://esports.rocketleague.com/)
 - [The International (Dota 2)](https://www.dota2.com/international/)
 - [Valorant Champions](https://valorantesports.com/) ★
@@ -277,8 +276,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [E3](https://en.wikipedia.org/wiki/E3) 🪦
 - [Game Developers Conference](https://www.gdconf.com)
 - [Games Done Quick](https://gamesdonequick.com/)
-- [Gamescom](https://www.gamescom-cologne.com) ★
-- [Gamescom Latam](https://gamescom-latam.com/)
+- [Gamescom](https://www.gamescom.global/en) ★
+- [Gamescom Latam](https://latam.gamescom.global/)
 - [IndieCade](https://www.indiecade.com/)
 - [Nintendo Direct](https://www.nintendo.com/nintendo-direct/)
 - [PAX](https://www.paxsite.com/)
@@ -420,7 +419,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Dandara](https://en.wikipedia.org/wiki/Dandara_(video_game)) ★
 - [Dolmen](https://en.wikipedia.org/wiki/Dolmen_(video_game))
 - [Enigma do Medo](https://pt.wikipedia.org/wiki/Enigma_do_Medo)
-- [Horizon Chase Turbo](https://www.horizonchase.com/) ★
+- [Horizon Chase Turbo](https://en.wikipedia.org/wiki/Horizon_Chase) ★
 - [Knights of Pen and Paper](https://en.wikipedia.org/wiki/Knights_of_Pen_and_Paper)
 - [Mullet MadJack](https://en.wikipedia.org/wiki/Mullet_MadJack)
 - [Mônica no Castelo do Dragão](https://en.wikipedia.org/wiki/Wonder_Boy_in_Monster_Land)
@@ -477,7 +476,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html)
 - [Overwatch](https://overwatch.blizzard.com/)
 - [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) ★
-- [Pokémon Go](https://pokemongolive.com/)
+- [Pokémon Go](https://pokemongo.com/)
 - [Pokémon Red e Blue](https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow)
 - [Pong](https://en.wikipedia.org/wiki/Pong)
 - [Portal](https://en.wikipedia.org/wiki/Portal_(video_game))
@@ -572,7 +571,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Adobe Flash](https://en.wikipedia.org/wiki/Adobe_Flash) 🪦
 - [Bevy](https://bevy.org/)
-- [Cocos](https://cocos2d-x.org/)
+- [Cocos](https://www.cocos.com/en)
 - [Construct](https://www.construct.net/)
 - [CryEngine](https://www.cryengine.com/)
 - [Decima](https://en.wikipedia.org/wiki/Decima_(game_engine))
@@ -764,12 +763,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [B4 Esports](https://www.instagram.com/b4ofc/)
 - [Bilibili Gaming](https://en.wikipedia.org/wiki/Bilibili_Gaming)
 - [Cloud9](https://cloud9.gg/)
-- [Complexity Gaming](https://complexity.gg/)
+- [Complexity Gaming](https://en.wikipedia.org/wiki/Complexity_Gaming) 🪦
 - [Corinthians Esports](https://www.instagram.com/corinthiansesports/)
-- [Dplus KIA](https://dwgkia.gg/)
+- [Dplus KIA](https://dpluskia.gg/)
 - [DRX](https://www.drx.gg/)
 - [EDward Gaming](https://en.wikipedia.org/wiki/Edward_Gaming)
-- [Evil Geniuses](https://www.evilgeniuses.gg/)
+- [Evil Geniuses](https://en.wikipedia.org/wiki/Evil_Geniuses) 🪦
 - [FaZe Clan](https://fazeclan.com/)
 - [Flamengo Esports](https://www.instagram.com/flaesports/)
 - [Fluxo W7M](https://lolesports.com/en-US/teams/fluxo) ★
@@ -781,14 +780,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Hanwha Life Esports](https://hle.kr)
 - [Hero Base](https://herobase.com.br/)
 - [Heroic](https://heroic.gg/)
-- [INTZ](https://intz.com.br/)
+- [INTZ](https://liquipedia.net/leagueoflegends/INTZ)
 - [JD Gaming](https://en.wikipedia.org/wiki/JD_Gaming)
 - [Karmine Corp](https://www.karminecorp.fr/)
 - [KT Rolster](https://en.wikipedia.org/wiki/KT_Rolster)
 - [LOUD](https://loud.gg/) ★
 - [MIBR](https://www.mibr.gg) ★
 - [MOUZ](https://www.mouz.gg/)
-- [Movistar KOI](https://koisquad.com)
+- [Movistar KOI](https://movistarkoi.gg/)
 - [Natus Vincere](https://navi.gg/)
 - [NRG](https://nrg.gg)
 - [OG](https://ogs.gg)
@@ -810,5 +809,5 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Top Esports](https://en.wikipedia.org/wiki/Top_Esports)
 - [TSM](https://tsm.gg/)
 - [Virtus.pro](https://virtus.pro/)
-- [Vivo Keyd Stars](https://www.keydstars.com/)
+- [Vivo Keyd Stars](https://keydstars.com.br/)
 - [Weibo Gaming](https://en.wikipedia.org/wiki/Weibo_Gaming)

@@ -96,7 +96,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Museu das Missões](https://museudasmissoes.museus.gov.br/)
 - [Museu do Amanhã](https://museudoamanha.org.br/)
 - [Museu Goeldi](https://www.gov.br/museugoeldi/)
-- [Museu Nacional de Belas Artes](https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes): EN: National Museum of Fine Arts
+- [Museu Nacional de Belas Artes](https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes_(Brasil)): EN: National Museum of Fine Arts
 - [Instituto Ricardo Brennand](https://www.institutoricardobrennand.org.br/)
 - [Museu do Índio](https://www.gov.br/museudoindio/)
 - [Museu da Inconfidência](https://museudainconfidencia.museus.gov.br/)
@@ -108,7 +108,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The American Historical Review](https://academic.oup.com/ahr) ★
 - [Past & Present](https://academic.oup.com/past) ★
 - [Annales. Histoire, Sciences Sociales](https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales)
-- [Journal of World History](https://muse.jhu.edu/journal/112)
+- [Journal of World History](https://muse.jhu.edu/journal/106)
 - [History and Theory](https://onlinelibrary.wiley.com/journal/14682303)
 - [The English Historical Review](https://academic.oup.com/ehr)
 - [Journal of Global History](https://www.cambridge.org/core/journals/journal-of-global-history)
@@ -182,7 +182,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Khan Academy: História do Mundo](https://www.khanacademy.org/humanities/world-history) ★: EN: Khan Academy: World History
 - [Big History Project](https://www.oerproject.com/big-history)
 - [World History Project (OER)](https://www.oerproject.com/world-history)
-- [The Great Courses / Wondrium (História)](https://www.wondrium.com/)
+- [The Great Courses Plus (ex-Wondrium)](https://plus.thegreatcourses.com/)
 - [Univesp TV (História)](https://www.youtube.com/@univesptv)
 
 ### Recursos para ensino
@@ -208,7 +208,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Brasileiras
 
-- [ANPUH (Associação Nacional de História)](https://anpuh.org.br/) ★: EN: ANPUH (Brazilian National History Association)
+- [ANPUH (Associação Nacional de História)](https://anpuh.org/) ★: EN: ANPUH (Brazilian National History Association)
 - [IHGB (Instituto Histórico e Geográfico Brasileiro)](https://ihgb.org.br/) ★: EN: IHGB (Brazilian Historical and Geographical Institute)
 - [IPHAN](https://www.gov.br/iphan/) ★: EN: IPHAN (National Historic and Artistic Heritage Institute)
 - [Ibram (Instituto Brasileiro de Museus)](https://www.gov.br/museus/)
@@ -362,7 +362,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Renascimento](https://pt.wikipedia.org/wiki/Renascimento) ★: EN: Renaissance
 - [Imprensa de Gutenberg](https://pt.wikipedia.org/wiki/Prensa_m%C3%B3vel) ★: EN: Printing press
 - [Era dos Descobrimentos](https://pt.wikipedia.org/wiki/Era_dos_Descobrimentos) ★: EN: Age of Discovery
-- [Viagens de Colombo](https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus): EN: Voyages of Christopher Columbus
+- [Viagens de Colombo](https://pt.wikipedia.org/wiki/Viagens_de_Crist%C3%B3v%C3%A3o_Colombo): EN: Voyages of Christopher Columbus
 - [Tratado de Tordesilhas](https://pt.wikipedia.org/wiki/Tratado_de_Tordesilhas): EN: Treaty of Tordesillas
 - [Reforma Protestante](https://pt.wikipedia.org/wiki/Reforma_Protestante) ★: EN: Reformation
 - [Contrarreforma](https://pt.wikipedia.org/wiki/Contrarreforma): EN: Counter-Reformation
@@ -472,16 +472,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Povos indígenas do Brasil](https://pt.wikipedia.org/wiki/Povos_ind%C3%ADgenas_do_Brasil) ★: EN: Indigenous peoples in Brazil
 - [Tupis](https://pt.wikipedia.org/wiki/Tupis): EN: Tupi people
 - [Marajoara](https://pt.wikipedia.org/wiki/Marajoaras): EN: Marajoara culture
-- [Chegada dos portugueses (1500)](https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral): EN: Pedro Álvares Cabral
+- [Chegada dos portugueses (1500)](https://pt.wikipedia.org/wiki/Descoberta_do_Brasil): EN: Pedro Álvares Cabral
 - [Brasil Colônia](https://pt.wikipedia.org/wiki/Brasil_Col%C3%B4nia) ★: EN: Colonial Brazil
 - [Capitanias hereditárias](https://pt.wikipedia.org/wiki/Capitanias_do_Brasil): EN: Captaincies of Brazil
-- [Ciclo do pau-brasil](https://pt.wikipedia.org/wiki/Paubrasilia_echinata): EN: Paubrasilia
+- [Ciclo do pau-brasil](https://pt.wikipedia.org/wiki/Ciclo_do_pau-brasil): EN: Paubrasilia
 - [Ciclo do açúcar](https://pt.wikipedia.org/wiki/Ciclo_do_a%C3%A7%C3%BAcar): EN: Brazilian sugar cycle
 - [Escravidão no Brasil](https://pt.wikipedia.org/wiki/Escravid%C3%A3o_no_Brasil) ★: EN: Slavery in Brazil
 - [Quilombo dos Palmares](https://pt.wikipedia.org/wiki/Quilombo_dos_Palmares) ★: EN: Palmares
 - [Bandeirantes](https://pt.wikipedia.org/wiki/Bandeirantes)
 - [Missões jesuíticas](https://pt.wikipedia.org/wiki/Miss%C3%B5es_jesu%C3%ADticas_na_Am%C3%A9rica): EN: Jesuit reduction
-- [Invasões holandesas](https://pt.wikipedia.org/wiki/Nova_Holanda): EN: Dutch Brazil
+- [Invasões holandesas](https://pt.wikipedia.org/wiki/Invas%C3%B5es_holandesas_no_Brasil): EN: Dutch Brazil
 - [Ciclo do ouro](https://pt.wikipedia.org/wiki/Ciclo_do_ouro): EN: Brazilian gold rush
 - [Inconfidência Mineira](https://pt.wikipedia.org/wiki/Inconfid%C3%AAncia_Mineira) ★
 - [Conjuração Baiana](https://pt.wikipedia.org/wiki/Conjura%C3%A7%C3%A3o_Baiana): EN: 1798 Revolt of the Alfaiates
@@ -501,7 +501,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Revolução Farroupilha](https://pt.wikipedia.org/wiki/Guerra_dos_Farrapos): EN: Ragamuffin War
 - [Segundo Reinado](https://pt.wikipedia.org/wiki/Segundo_reinado): EN: Second reign
 - [Guerra do Paraguai](https://pt.wikipedia.org/wiki/Guerra_do_Paraguai) ★: EN: Paraguayan War
-- [Lei do Ventre Livre](https://pt.wikipedia.org/wiki/Abolicionismo_no_Brasil%23Lei_do_Ventre_Livre): EN: Rio Branco Law
+- [Lei do Ventre Livre](https://pt.wikipedia.org/wiki/Lei_do_Ventre_Livre): EN: Rio Branco Law
 - [Lei Áurea](https://pt.wikipedia.org/wiki/Lei_%C3%81urea) ★
 - [Imigração no Brasil](https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_no_Brasil): EN: Immigration to Brazil
 - [Proclamação da República](https://pt.wikipedia.org/wiki/Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_do_Brasil) ★: EN: Proclamation of the Republic
@@ -522,7 +522,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Estado Novo](https://pt.wikipedia.org/wiki/Estado_Novo_(Brasil)) ★
 - [Força Expedicionária Brasileira](https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira): EN: Brazilian Expeditionary Force
 - [República Populista](https://pt.wikipedia.org/wiki/Per%C3%ADodo_Populista): EN: Fourth Brazilian Republic
-- [Construção de Brasília](https://pt.wikipedia.org/wiki/Bras%C3%ADlia): EN: Brasília
+- [Construção de Brasília](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Bras%C3%ADlia): EN: Brasília
 - [Golpe de 1964](https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964) ★: EN: 1964 Brazilian coup d'état
 - [Ditadura militar](https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira) ★: EN: Military dictatorship in Brazil
 - [AI-5](https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_5): EN: Institutional Act Number Five
@@ -571,7 +571,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [A Arte da Guerra](https://pt.wikipedia.org/wiki/A_Arte_da_Guerra): EN: The Art of War
 - [Falange](https://pt.wikipedia.org/wiki/Falange_(infantaria)): EN: Phalanx
 - [Legião romana](https://pt.wikipedia.org/wiki/Legi%C3%A3o_romana): EN: Roman legion
-- [Cavalaria medieval](https://pt.wikipedia.org/wiki/Cavaleiro): EN: Knight
+- [Cavalaria medieval](https://pt.wikipedia.org/wiki/Cavalaria_medieval): EN: Knight
 - [Pólvora](https://pt.wikipedia.org/wiki/P%C3%B3lvora): EN: Gunpowder
 - [Guerra de trincheiras](https://pt.wikipedia.org/wiki/Guerra_de_trincheiras): EN: Trench warfare
 - [Blitzkrieg](https://pt.wikipedia.org/wiki/Blitzkrieg)
@@ -599,7 +599,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [História da ciência](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_ci%C3%AAncia): EN: History of science
 - [História da arte](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_arte_(disciplina)): EN: Art history
 - [História das religiões](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_das_religi%C3%B5es): EN: History of religion
-- [História do tempo presente](https://en.wikipedia.org/wiki/Contemporary_history): EN: Contemporary history
+- [História do tempo presente](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_tempo_presente): EN: Contemporary history
 - [História contrafactual](https://pt.wikipedia.org/wiki/Hist%C3%B3ria_contrafactual): EN: Counterfactual history
 
 ### Métodos e conceitos
@@ -923,7 +923,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Civilisation (Kenneth Clark)](https://pt.wikipedia.org/wiki/Civilisation_(s%C3%A9rie_de_document%C3%A1rio)): EN: Civilisation
 - [Cosmos (Carl Sagan)](https://pt.wikipedia.org/wiki/Cosmos): EN: Cosmos: A Personal Voyage
 - [Cabra Marcado para Morrer](https://pt.wikipedia.org/wiki/Cabra_Marcado_para_Morrer) ★: EN: Twenty Years Later (Cabra Marcado para Morrer)
-- [Jango (Silvio Tendler)](https://pt.wikipedia.org/wiki/Jango_(desambigua%C3%A7%C3%A3o)): EN: Jango
+- [Jango (Silvio Tendler)](https://pt.wikipedia.org/wiki/Jango_(filme)): EN: Jango
 - [O Dia que Durou 21 Anos](https://pt.wikipedia.org/wiki/O_Dia_Que_Durou_21_Anos)
 - [Democracia em Vertigem](https://pt.wikipedia.org/wiki/Democracia_em_Vertigem): EN: The Edge of Democracy
 

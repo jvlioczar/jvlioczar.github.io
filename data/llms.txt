@@ -88,7 +88,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [LIS Cross-National Data Center](https://www.lisdatacenter.org)
 - [SWIID — Standardized World Income Inequality Database](https://fsolt.org/swiid/)
 - [Dollar Street (Gapminder)](https://www.gapminder.org/dollar-street)
-- [Global Wealth Report (UBS)](https://www.ubs.com/global/en/family-office-uhnw/reports/global-wealth-report.html)
+- [Global Wealth Report (UBS)](https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html)
 - [Oxfam — Desigualdade](https://www.oxfam.org/en/research): EN: Oxfam — Inequality research
 
 ## Índices e rankings globais
@@ -96,13 +96,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Índice de Desenvolvimento Humano (IDH)](https://hdr.undp.org/data-center/human-development-index) ★: EN: Human Development Index (HDI)
 - [World Happiness Report](https://worldhappiness.report) ★
 - [V-Dem — Varieties of Democracy](https://www.v-dem.net) ★
-- [Democracy Index (EIU)](https://www.eiu.com/n/campaigns/democracy-index-2024/)
+- [Democracy Index (EIU)](https://www.eiu.com/n/campaigns/democracy-index-2025/)
 - [Freedom in the World (Freedom House)](https://freedomhouse.org/report/freedom-world)
 - [Índice de Percepção da Corrupção (Transparência Internacional)](https://www.transparency.org/en/cpi): EN: Corruption Perceptions Index (Transparency International)
 - [Global Peace Index](https://www.visionofhumanity.org/maps/)
 - [Global Terrorism Index](https://www.visionofhumanity.org/maps/global-terrorism-index/)
 - [Classificação Mundial da Liberdade de Imprensa (RSF)](https://rsf.org/en/index): EN: World Press Freedom Index (RSF)
-- [Global Gender Gap Report (WEF)](https://www.weforum.org/publications/global-gender-gap-report-2025/)
+- [Global Gender Gap Report (WEF)](https://www.weforum.org/publications/global-gender-gap-report-2026/)
 - [Social Progress Index](https://www.socialprogress.org)
 - [Sustainable Development Report (SDG Index)](https://dashboards.sdgindex.org)
 - [Global Innovation Index (OMPI)](https://www.wipo.int/global_innovation_index/en/): EN: Global Innovation Index (WIPO)
@@ -172,7 +172,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Global Health Data Exchange (GHDx)](https://ghdx.healthdata.org)
 - [UNAIDS — AIDSinfo](https://aidsinfo.unaids.org)
 - [CDC WONDER](https://wonder.cdc.gov)
-- [CDC — Dados e estatísticas](https://www.cdc.gov/datastatistics/): EN: CDC — Data & Statistics
+- [CDC — Dados e estatísticas](https://data.cdc.gov/): EN: CDC — Data & Statistics
 - [KFF Global Health Policy](https://www.kff.org/global-health-policy/)
 - [ClinicalTrials.gov](https://clinicaltrials.gov)
 - [NCD-RisC](https://www.ncdrisc.org)
@@ -561,7 +561,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Suécia — SCB](https://www.scb.se): EN: Sweden — SCB
 - [Suíça — Federal Statistical Office](https://www.bfs.admin.ch): EN: Switzerland — Federal Statistical Office
 - [Turquia — TurkStat](https://www.tuik.gov.tr): EN: Türkiye — TurkStat
-- [Ucrânia — Ukrstat](https://ukrstat.gov.ua): EN: Ukraine — Ukrstat
+- [Ucrânia — Ukrstat](https://stat.gov.ua/): EN: Ukraine — Ukrstat
 - [Reino Unido — ONS](https://www.ons.gov.uk) ★: EN: United Kingdom — ONS
 - [Ilhas Faroé — Hagstova Føroya](https://hagstova.fo): EN: Faroe Islands — Hagstova Føroya
 - [Groenlândia — Statistics Greenland](https://stat.gl): EN: Greenland — Statistics Greenland
@@ -733,7 +733,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Microsoft Excel](https://www.microsoft.com/microsoft-365/excel)
 - [Google Sheets](https://sheets.google.com)
 - [KNIME](https://www.knime.com)
-- [Polars](https://pola.rs/)
+- [Polars](https://polars.io/)
 - [Julia](https://julialang.org/)
 - [MATLAB](https://www.mathworks.com/products/matlab.html)
 - [SAS](https://www.sas.com/)
@@ -851,7 +851,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Correlação](https://pt.wikipedia.org/wiki/Correla%C3%A7%C3%A3o): EN: Correlation
 - [Correlação não implica causalidade](https://pt.wikipedia.org/wiki/Correla%C3%A7%C3%A3o_n%C3%A3o_implica_causalidade): EN: Correlation does not imply causation
 - [Regressão linear](https://pt.wikipedia.org/wiki/Regress%C3%A3o_linear): EN: Linear regression
-- [Amostragem](https://pt.wikipedia.org/wiki/Amostragem): EN: Sampling
+- [Amostragem](https://pt.wikipedia.org/wiki/Amostra_(estat%C3%ADstica)): EN: Sampling
 - [Margem de erro](https://pt.wikipedia.org/wiki/Margem_de_erro): EN: Margin of error
 - [Intervalo de confiança](https://pt.wikipedia.org/wiki/Intervalo_de_confian%C3%A7a): EN: Confidence interval
 - [Valor-p](https://pt.wikipedia.org/wiki/Valor-p): EN: p-value

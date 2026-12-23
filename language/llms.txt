@@ -2,8 +2,8 @@
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 270 itens · atualizada em 2026-12-23.
-Legenda: ★ destaque da curadoria.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-23.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aplicativos de Idiomas
 
@@ -16,7 +16,6 @@ Legenda: ★ destaque da curadoria.
 - [HelloTalk](https://www.hellotalk.com/)
 - [italki](https://www.italki.com/)
 - [LingQ](https://www.lingq.com/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [Tandem](https://www.tandem.net/)
 - [Pimsleur](https://www.pimsleur.com/)
 - [Mondly](https://www.mondly.com/)
@@ -63,19 +62,18 @@ Legenda: ★ destaque da curadoria.
 ## Escuta (Listening)
 
 - [BBC Learning English Podcasts](https://www.bbc.co.uk/learningenglish)
-- [Coffee Break Languages](https://radiolingua.com/)
-- [Duolingo Podcasts](https://podcast.duolingo.com/)
+- [Coffee Break Languages](https://coffeebreaklanguages.com/)
+- [Duolingo Podcasts](https://podcast.duolingo.com/) 🪦
 - [ESLPod](https://www.eslpod.com/)
 - [LingQ Listening](https://www.lingq.com/)
 - [News in Slow](https://www.newsinslow.com/)
 - [Podcasts in English](https://www.podcastsinenglish.com/)
 - [Slow English](https://slowenglish.info/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [TED Talks](https://www.ted.com/talks)
 - [VOA Learning English](https://learningenglish.voanews.com/)
 - [Language Reactor](https://www.languagereactor.com/)
 - [Dreaming Spanish](https://www.dreaming.com/)
-- [Easy Languages](https://www.youtube.com/results?search_query=Easy+Languages)
+- [Easy Languages](https://www.easy-languages.org/)
 
 ## Fala (Speaking)
 
@@ -84,7 +82,6 @@ Legenda: ★ destaque da curadoria.
 - [HelloTalk](https://www.hellotalk.com/)
 - [italki](https://www.italki.com/)
 - [Preply Speaking Practice](https://preply.com/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [Speaky](https://www.speaky.com/)
 - [SpeakyPlanet](https://www.speakyplanet.com/)
 - [Tandem](https://www.tandem.net/)
@@ -152,7 +149,7 @@ Legenda: ★ destaque da curadoria.
 - [MyLanguageExchange](https://www.mylanguageexchange.com/)
 - [Polyglot Club](https://polyglotclub.com/)
 - [Reddit Language Exchange](https://www.reddit.com/r/Language_Exchange/)
-- [Speaky](https://www.gospeaky.com/)
+- [Speaky](https://www.speaky.com/)
 - [Tandem](https://www.tandem.net/)
 
 ## Técnicas e métodos de estudo
@@ -162,9 +159,8 @@ Legenda: ★ destaque da curadoria.
 - [Fluent Forever Method](https://fluent-forever.com/method/)
 - [Graded Readers](https://en.wikipedia.org/wiki/Graded_reader)
 - [Guided Reading](https://en.wikipedia.org/wiki/Guided_reading)
-- [Listening-Reading Method](https://en.wikipedia.org/wiki/Listening%E2%80%93reading)
 - [Mass Immersion Approach](https://www.mattvsjapan.com/)
-- [Shadowing Technique](https://en.wikipedia.org/wiki/Language_shadowing)
+- [Shadowing Technique](https://en.wikipedia.org/wiki/Speech_shadowing)
 - [Spaced Repetition](https://en.wikipedia.org/wiki/Spaced_repetition)
 
 ## Tradutores
@@ -191,7 +187,7 @@ Legenda: ★ destaque da curadoria.
 - [IELTS](https://www.ielts.org/)
 - [JLPT](https://www.jlpt.jp/e/)
 - [TestDaF](https://www.testdaf.de/)
-- [TOEFL](https://www.ets.org/toefl)
+- [TOEFL](https://www.toefl.org/)
 - [TOPIK](https://www.topik.go.kr/)
 - [PTE Academic](https://www.pearsonpte.com/)
 - [Celpe-Bras](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras)
@@ -205,7 +201,7 @@ Legenda: ★ destaque da curadoria.
 - [Inlingua](https://www.inlingua.com/)
 - [Instituto Cervantes](https://cervantes.org/es)
 - [International House](https://www.ihworld.com/)
-- [Kaplan International](https://www.kaplaninternational.com/)
+- [Positively Languages (ex-Kaplan)](https://positivelylanguages.com/)
 - [Wall Street English](https://www.wallstreetenglish.com/)
 
 ## Professores privados
@@ -272,11 +268,8 @@ Legenda: ★ destaque da curadoria.
 
 - [Anfier Voice Translator](https://anfier.com/)
 - [Google Pixel Buds Translate](https://support.google.com/googlepixelbuds/answer/7573100)
-- [Jarvisen Translator](https://jarvisen.com/)
-- [Langogo Translator](https://www.langogo.ai/)
 - [Pocketalk Translator](https://www.pocketalk.com/)
 - [Timekettle WT2 Plus](https://www.timekettle.co/)
-- [Travis Touch Go](https://www.travistranslator.com/)
 - [Vasco Translator](https://vasco-translator.com/)
 
 ## Agências de imersão e intercâmbio

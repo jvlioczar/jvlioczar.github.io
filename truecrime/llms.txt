@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia.
 
-Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 712 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 706 itens · atualizada em 2026-11-13.
 Legenda: ★ destaque da curadoria.
 
 ## Crimes famosos
@@ -138,9 +138,8 @@ Legenda: ★ destaque da curadoria.
 - [Assassinato do indígena Galdino](https://pt.wikipedia.org/wiki/Assassinato_do_ind%C3%ADgena_Galdino): EN: Murder of Galdino Jesus dos Santos
 - [Caso Ives Ota](https://pt.wikipedia.org/wiki/Caso_Ives_Ota): EN: Ives Ota case
 - [Caso Farah Jorge Farah](https://pt.wikipedia.org/wiki/Farah_Jorge_Farah): EN: Farah Jorge Farah case
-- [Caso Pedreiro Amasiado (1992)](https://www.google.com/search?q=Caso+Pedreiro+Amasiado+1992): EN: Pedreiro Amasiado case (1992)
-- [Caso Ana Clara Gomes (2021)](https://www.google.com/search?q=Caso+Ana+Clara+Gomes+2021): EN: Ana Clara Gomes case (2021)
-- [Caso Cláudia Pinho Hartleben (2015)](https://www.google.com/search?q=Caso+Cl%C3%A1udia+Pinho+Hartleben+2015): EN: Cláudia Pinho Hartleben case (2015)
+- [Caso Ana Clara Gomes (2021)](https://sbtnews.sbt.com.br/noticia/crime/160359-preso-policial-suspeito-de-ter-matado-menina-de-cinco-anos-no-rio-de-janeiro): EN: Ana Clara Gomes case (2021)
+- [Caso Cláudia Pinho Hartleben (2015)](https://www.mprs.mp.br/noticias/criminal/40499/): EN: Cláudia Pinho Hartleben case (2015)
 - [Caso Isabella Nardoni](https://pt.wikipedia.org/wiki/Assassinato_de_Isabella_Nardoni) ★: EN: Isabella Nardoni case
 - [Caso Richthofen e irmãos Cravinhos](https://pt.wikipedia.org/wiki/Caso_Richthofen) ★: EN: Richthofen and Cravinhos case
 - [Caso Eloá Pimentel](https://pt.wikipedia.org/wiki/Sequestro_e_assassinato_de_Elo%C3%A1_Cristina): EN: Eloá Pimentel case
@@ -207,15 +206,11 @@ Legenda: ★ destaque da curadoria.
 
 ### Chacinas e massacres
 
-- [Massacre do Colégio Santa Teresa (1963)](https://www.google.com/search?q=Massacre+do+Col%C3%A9gio+Santa+Teresa+1963): EN: Santa Teresa School massacre (1963)
-- [Massacre do Colégio Nossa Senhora de Fátima (1963)](https://www.google.com/search?q=Massacre+Col%C3%A9gio+Nossa+Senhora+de+F%C3%A1tima+1963): EN: Nossa Senhora de Fátima School massacre (1963)
-- [Chacina da Praça da Sé (1978)](https://www.google.com/search?q=Chacina+da+Pra%C3%A7a+da+S%C3%A9+1978): EN: Praça da Sé massacre (1978)
-- [Massacre do Colégio João Pessoa (1985)](https://www.google.com/search?q=Massacre+do+Col%C3%A9gio+Jo%C3%A3o+Pessoa+1985): EN: João Pessoa School massacre (1985)
-- [Chacina do Jardim Rosana (1990)](https://www.google.com/search?q=Chacina+do+Jardim+Rosana+1990): EN: Jardim Rosana massacre (1990)
+- [Massacre da Praça da Sé (2004)](https://www.metropoles.com/sao-paulo/massacre-da-se-20-anos-depois-o-que-aconteceu-com-autores-de-chacina): EN: Praça da Sé massacre (2004)
+- [Chacina do Jardim Rosana (2013)](https://apublica.org/2013/02/tempo-de-terror-rosana/): EN: Jardim Rosana massacre (2013)
 - [Chacina da Favela Nova Brasília (1994)](https://pt.wikipedia.org/wiki/Caso_Favela_Nova_Bras%C3%ADlia_versus_Brasil): EN: Favela Nova Brasília massacre (1994)
-- [Chacina de Porto Seguro (1994)](https://www.google.com/search?q=Chacina+de+Porto+Seguro+1994): EN: Porto Seguro massacre (1994)
 - [Massacre no cinema do Morumbi Shopping (1999)](https://pt.wikipedia.org/wiki/Massacre_no_Morumbi_Shopping): EN: Morumbi Shopping cinema shooting (1999)
-- [Chacina da Via Show (2003)](https://www.google.com/search?q=Chacina+da+Via+Show+2003): EN: Via Show massacre (2003)
+- [Chacina da Via Show (2003)](https://www.correio24horas.com.br/brasil/justica-condena-pm-pela-morte-de-4-jovens-em-saida-de-festa-no-rio-1022): EN: Via Show massacre (2003)
 - [Chacina de Unaí (2004)](https://pt.wikipedia.org/wiki/Chacina_de_Una%C3%AD): EN: Unaí massacre (2004)
 - [Chacina da Baixada Fluminense (2005)](https://pt.wikipedia.org/wiki/Chacina_da_Baixada): EN: Baixada Fluminense massacre (2005)
 - [Barbárie de Queimadas (2012)](https://pt.wikipedia.org/wiki/Barb%C3%A1rie_de_Queimadas): EN: Queimadas barbarity (2012)
@@ -375,9 +370,8 @@ Legenda: ★ destaque da curadoria.
 
 - [Tragédia do Cine Oberdan (1938, falso incêndio)](https://pt.wikipedia.org/wiki/Trag%C3%A9dia_do_Cine_Oberdan): EN: Cine Oberdan tragedy (1938, false fire alarm)
 - [Incêndio na Boate Canecão Mineiro (2001)](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Canec%C3%A3o_Mineiro): EN: Canecão Mineiro nightclub fire (2001)
-- [Incêndio na Favela do Coque (2014)](https://www.google.com/search?q=Inc%C3%AAndio+Favela+do+Coque+2014): EN: Favela do Coque fire (2014)
 - [Incêndio na Creche Gente Inocente (Janaúba, 2017)](https://pt.wikipedia.org/wiki/Massacre_de_Jana%C3%BAba): EN: Gente Inocente daycare fire (Janaúba, 2017)
-- [Incêndio no Hospital Badim (2019)](https://www.google.com/search?q=Inc%C3%AAndio+Hospital+Badim+2019): EN: Badim Hospital fire (2019)
+- [Incêndio no Hospital Badim (2019)](https://istoedinheiro.com.br/sobe-para-19-numero-de-mortos-no-incendio-de-hospital-no-rio): EN: Badim Hospital fire (2019)
 - [Incêndio na boate Kiss](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_na_boate_Kiss) ★: EN: Kiss nightclub fire
 - [Incêndio do Edifício Joelma](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Joelma) ★: EN: Joelma Building fire
 - [Incêndio do Edifício Andraus](https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Andraus): EN: Andraus Building fire
@@ -445,7 +439,7 @@ Legenda: ★ destaque da curadoria.
 - [Massacre de Srebrenica](https://pt.wikipedia.org/wiki/Massacre_de_Srebrenica): EN: Srebrenica massacre
 - [Holodomor](https://pt.wikipedia.org/wiki/Holodomor)
 - [Genocídio dos hererós e namaquas](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_dos_herer%C3%B3s_e_namaquas): EN: Herero and Nama genocide
-- [Genocídio de Darfur](https://en.wikipedia.org/wiki/Darfur_genocide): EN: Darfur genocide
+- [Genocídio de Darfur](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_de_Darfur): EN: Darfur genocide
 - [Genocídio rohingya](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_ruainga): EN: Rohingya genocide
 - [Genocídio yazidi](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_iazidi): EN: Yazidi genocide
 - [Genocídio de Bangladesh (1971)](https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_em_Bangladesh_em_1971): EN: 1971 Bangladesh genocide
@@ -757,8 +751,8 @@ Legenda: ★ destaque da curadoria.
 ### Documentários
 
 - [Making a Murderer](https://pt.wikipedia.org/wiki/Making_a_Murderer) ★
-- [The Jinx](https://pt.wikipedia.org/wiki/Jinx) ★
-- [The Staircase](https://en.wikipedia.org/wiki/Staircase_(disambiguation))
+- [The Jinx](https://en.wikipedia.org/wiki/The_Jinx_(TV_series)) ★
+- [The Staircase](https://pt.wikipedia.org/wiki/The_Staircase)
 - [Wild Wild Country](https://pt.wikipedia.org/wiki/Wild_Wild_Country)
 - [A Máfia dos Tigres](https://pt.wikipedia.org/wiki/Tiger_King:_Murder,_Mayhem_and_Madness): EN: Tiger King
 - [Don't F**k with Cats](https://pt.wikipedia.org/wiki/Don't_F%2A%2Ak_with_Cats:_Hunting_an_Internet_Killer)

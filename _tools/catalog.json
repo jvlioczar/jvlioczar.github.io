@@ -1073,8 +1073,8 @@
         "it": "Musica brasiliana"
       },
       "summary": {
-        "pt": "O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.700 artistas, instrumentistas, músicas, discos, prêmios e realities.",
-        "en": "The bilingual catalogue of Brazilian music: 21 genre families, +1,700 artists, musicians, songs, albums, awards and TV talent shows."
+        "pt": "O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +2.500 artistas, instrumentistas, músicas, discos, prêmios e realities.",
+        "en": "The bilingual catalogue of Brazilian music: 21 genre families, +2,500 artists, musicians, songs, albums, awards and TV talent shows."
       },
       "logo": "images/projects/brazilianmusic.svg",
       "llms": true
@@ -1264,8 +1264,8 @@
         "it": "I club più grandi del calcio mondiale"
       },
       "summary": {
-        "pt": "Ranking de 383 clubes de 16 países pelos títulos mundiais, continentais e nacionais.",
-        "en": "A ranking of 383 clubs from 16 countries by their world, continental and national titles."
+        "pt": "Ranking de 394 clubes de 16 países pelos títulos mundiais, continentais e nacionais.",
+        "en": "A ranking of 394 clubs from 16 countries by their world, continental and national titles."
       },
       "logo": "images/projects/biggestclubs.svg"
     },
@@ -1283,8 +1283,8 @@
         "it": "Il Brasile in cima al mondo"
       },
       "summary": {
-        "pt": "Mais de 1.200 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.",
-        "en": "More than 1,200 world titles won by Brazil, from World Cups to major awards, each with a source."
+        "pt": "Mais de 1.700 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.",
+        "en": "More than 1,700 world titles won by Brazil, from World Cups to major awards, each with a source."
       },
       "logo": "images/projects/brasilnotopodomundo.svg",
       "llms": true
@@ -1321,7 +1321,7 @@
       },
       "summary": {
         "pt": "Um mapa de como amamos: 18 propriedades do amor, uma escala para medir o que você sente por alguém hoje, um teste de casal e testes de amor-próprio e autoconhecimento.",
-        "en": "A map of how we love: 18 properties of love, a scale for what you feel for someone today, a couple test and self-love and self-discovery tests (in Portuguese)."
+        "en": "A map of how we love: 18 properties of love, a scale for what you feel for someone today, a couple test and self-love and self-discovery tests."
       },
       "logo": "images/projects/lovetheory.svg",
       "aliases": [

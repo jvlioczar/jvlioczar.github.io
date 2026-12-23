@@ -13,7 +13,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Globo de Ouro](https://goldenglobes.com/) ★: EN: Golden Globe Awards
 - [BAFTA](https://www.bafta.org/) ★: EN: BAFTA Awards
 - [Critics Choice Awards](https://www.criticschoice.com/)
-- [Actor Awards (antigo SAG Awards)](https://www.sagawards.org/): EN: Actor Awards (formerly SAG Awards)
+- [Actor Awards (antigo SAG Awards)](https://www.actorawards.org/): EN: Actor Awards (formerly SAG Awards)
 - [Independent Spirit Awards](https://www.filmindependent.org/spirit-awards/)
 - [Prêmios do Cinema Europeu](https://europeanfilmacademy.org/): EN: European Film Awards
 - [César](https://www.academie-cinema.org/): EN: César Awards
@@ -50,7 +50,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Grande Prêmio do Cinema Brasileiro](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Grande_Otelo_do_Cinema_Brasileiro) ★: EN: Grande Prêmio do Cinema Brasileiro (Brazilian Film Academy)
 - [Festival de Gramado (Kikito)](https://pt.wikipedia.org/wiki/Festival_de_Gramado) ★: EN: Gramado Film Festival (Kikito)
-- [Festival de Brasília](https://festivaldebrasilia.com.br/): EN: Brasília Film Festival
+- [Festival de Brasília](https://festcinebrasilia.com.br/): EN: Brasília Film Festival
 - [Mostra Internacional de Cinema de São Paulo](https://mostra.org/): EN: São Paulo International Film Festival
 - [Festival do Rio](https://www.festivaldorio.com.br/): EN: Rio de Janeiro International Film Festival
 - [É Tudo Verdade (documentários)](https://etudoverdade.com.br/): EN: It's All True (documentaries)
@@ -63,12 +63,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Grammy Latino](https://www.latingrammy.com/) ★: EN: Latin Grammy Awards
 - [Polar Music Prize](https://www.polarmusicprize.org/) ★
 - [Brit Awards](https://www.brits.co.uk/)
-- [MTV Video Music Awards](https://www.mtv.com/vma)
+- [MTV Video Music Awards](https://www.cbs.com/shows/vmas/)
 - [American Music Awards](https://www.theamas.com/)
 - [Billboard Music Awards](https://pt.wikipedia.org/wiki/Billboard_Music_Awards)
 - [Mercury Prize](https://www.mercuryprize.com/)
 - [Polaris Music Prize](https://polarismusicprize.ca/)
-- [Ivor Novello Awards](https://ivorsacademy.com/awards/)
+- [Ivor Novello Awards](https://ivorsacademy.com/the-ivors/)
 - [Juno Awards](https://junoawards.ca/)
 - [CMA Awards (música country)](https://cmaawards.com/): EN: CMA Awards (country music)
 - [Gramophone Classical Music Awards](https://en.wikipedia.org/wiki/Gramophone_Classical_Music_Awards)
@@ -108,10 +108,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Nobel de Literatura](https://www.nobelprize.org/prizes/literature/) ★: EN: Nobel Prize in Literature
 - [Booker Prize](https://thebookerprizes.com/) ★
-- [International Booker Prize](https://thebookerprizes.com/the-international-booker-prize) ★
+- [International Booker Prize](https://thebookerprizes.com/international-booker-prize) ★
 - [Pulitzer de Ficção](https://www.pulitzer.org/prize-winners-by-category/219): EN: Pulitzer Prize for Fiction
 - [National Book Award](https://www.nationalbook.org/)
-- [Prêmio Goncourt](https://www.academie-goncourt.fr/): EN: Prix Goncourt
+- [Prêmio Goncourt](https://www.academiegoncourt.com/): EN: Prix Goncourt
 - [Prêmio Cervantes](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Miguel_de_Cervantes): EN: Miguel de Cervantes Prize
 - [Women's Prize for Fiction](https://womensprize.com/)
 - [Prêmio Literário Internacional de Dublin](https://dublinliteraryaward.ie/): EN: International Dublin Literary Award
@@ -123,7 +123,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Ficção científica, fantasia e mistério
 
 - [Prêmio Hugo](https://www.thehugoawards.org/) ★: EN: Hugo Award
-- [Prêmio Nebula](https://nebulas.sfwa.org/): EN: Nebula Award
+- [Prêmio Nebula](https://sfwa.org/nebulas/): EN: Nebula Award
 - [World Fantasy Award](https://pt.wikipedia.org/wiki/World_Fantasy_Award)
 - [Arthur C. Clarke Award](https://www.clarkeaward.com/)
 - [Bram Stoker Award (terror)](https://pt.wikipedia.org/wiki/Bram_Stoker_Awards): EN: Bram Stoker Award (horror)
@@ -160,7 +160,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Turner Prize](https://www.tate.org.uk/art/turner-prize) ★
 - [Bienal de Veneza (Leão de Ouro)](https://www.labiennale.org/en/art) ★: EN: Venice Biennale (Golden Lion)
 - [Praemium Imperiale](https://www.praemiumimperiale.org/) ★
-- [Hugo Boss Prize](https://en.wikipedia.org/wiki/Hugo_Boss_Prize)
+- [Hugo Boss Prize](https://en.wikipedia.org/wiki/Hugo_Boss_Prize) 🪦
 - [Archibald Prize (retrato, Austrália)](https://www.artgallery.nsw.gov.au/prizes/archibald/): EN: Archibald Prize (portraiture, Australia)
 - [Prêmio PIPA](https://www.premiopipa.com/) ★: EN: PIPA Prize
 
@@ -189,7 +189,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Red Dot Design Award](https://www.red-dot.org/) ★
 - [iF Design Award](https://ifdesign.com/) ★
 - [A' Design Award](https://competition.adesignaward.com/)
-- [IDEA (Industrial Designers Society of America)](https://www.idsa.org/awards-recognition/idea/)
+- [IDEA (Industrial Designers Society of America)](https://www.idsa.org/awards-recognitions/idea/)
 - [Good Design Award (Japão)](https://www.g-mark.org/): EN: Good Design Award (Japan)
 - [Compasso d'Oro](https://en.wikipedia.org/wiki/Compasso_d'Oro)
 - [European Design Awards](https://europeandesign.org/)
@@ -223,7 +223,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [London International Awards (LIA)](https://www.liaawards.com/)
 - [Andy Awards](https://www.andyawards.com/)
 - [Eurobest](https://www.eurobest.com/)
-- [Spikes Asia](https://www.spikes.asia/)
+- [LIONS Asia (antigo Spikes Asia)](https://www.lions.asia/): EN: LIONS Asia (formerly Spikes Asia)
 - [El Ojo de Iberoamérica](https://elojodeiberoamerica.com/)
 
 ### Publicidade no Brasil
@@ -244,12 +244,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lovie Awards](https://www.lovieawards.eu/)
 - [Shorty Awards (redes sociais)](https://shortyawards.com/): EN: Shorty Awards (social media)
 - [Prêmio iBest (Brasil)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_iBest): EN: iBest Award (Brazil)
-- [The Crunchies](https://pt.wikipedia.org/wiki/Crunchies)
+- [The Crunchies](https://pt.wikipedia.org/wiki/Crunchies) 🪦
 
 ### Inovação e tecnologia
 
-- [Millennium Technology Prize](https://taf.fi/millennium-technology-prize/) ★
-- [CES Innovation Awards](https://www.ces.tech/innovation-awards/)
+- [Millennium Technology Prize](https://millenniumprize.org/) ★
+- [CES Innovation Awards](https://www.ces.tech/ces-innovation-awards/)
 - [Innovation by Design (Fast Company)](https://www.fastcompany.com/innovation-by-design)
 - [Marconi Prize](https://marconisociety.org/)
 - [Medalha de Honra do IEEE](https://pt.wikipedia.org/wiki/Medalha_de_Honra_IEEE): EN: IEEE Medal of Honor
@@ -270,7 +270,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Games independentes e regionais
 
 - [Independent Games Festival (IGF)](https://igf.com/) ★
-- [BIG Festival (Brasil)](https://www.bigfestival.com.br/): EN: BIG Festival (Brazil)
+- [BIG Festival Awards (gamescom latam)](https://latam.gamescom.global/pt/)
 
 ## Jornalismo
 
@@ -350,7 +350,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [World Architecture Festival](https://www.worldarchitecturefestival.com/) ★
 - [Building of the Year (ArchDaily)](https://boty.archdaily.com/)
-- [CTBUH Awards (arranha-céus)](https://www.ctbuh.org/awards): EN: CTBUH Awards (skyscrapers)
+- [Prêmios do Council on Vertical Urbanism (antigo CTBUH)](https://verticalurbanism.org/get-involved/awards-program/): EN: Council on Vertical Urbanism Awards (formerly CTBUH)
 
 ## Moda e beleza
 
@@ -374,8 +374,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Restaurantes e chefs
 
 - [Guia Michelin (estrelas)](https://guide.michelin.com/) ★: EN: Michelin Guide (stars)
-- [The World's 50 Best Restaurants](https://www.theworlds50best.com/) ★
-- [Latin America's 50 Best Restaurants](https://www.theworlds50best.com/latinamerica/)
+- [The World's 50 Best Restaurants](https://www.the50.com/) ★
+- [Latin America's 50 Best Restaurants](https://www.the50.com/latinamerica/)
 - [Bocuse d'Or](https://www.bocusedor.com/)
 - [James Beard Awards](https://www.jamesbeard.org/awards)
 - [La Liste](https://www.laliste.com/)
@@ -407,7 +407,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Esportes no Brasil
 
 - [Prêmio Brasil Olímpico (COB)](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Brasil_Ol%C3%ADmpico) ★: EN: Brazil Olympic Award (COB)
-- [Bola de Prata](https://en.wikipedia.org/wiki/Bola_de_Prata): EN: Bola de Prata (Brazilian football award)
+- [Bola de Prata](https://pt.wikipedia.org/wiki/Bola_de_Prata): EN: Bola de Prata (Brazilian football award)
 - [Prêmio Craque do Brasileirão](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Craque_do_Brasileir%C3%A3o): EN: Craque do Brasileirão Award
 
 ## Paz, direitos humanos e meio ambiente
@@ -434,14 +434,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Skoll Award](https://pt.wikipedia.org/wiki/Skoll_Foundation): EN: Skoll Award for Social Innovation
 - [Empreendedor Social do Ano (Schwab Foundation)](https://www.schwabfound.org/): EN: Social Entrepreneurs of the Year (Schwab Foundation)
 - [Prêmio Empreendedor Social (Folha)](https://www1.folha.uol.com.br/empreendedorsocial/): EN: Social Entrepreneur Award (Folha, Brazil)
-- [Goalkeepers Global Goals Awards (Fundação Gates)](https://www.gatesfoundation.org/goalkeepers/): EN: Goalkeepers Global Goals Awards (Gates Foundation)
+- [Goalkeepers Global Goals Awards (Fundação Gates)](https://goalkeepers.gatesfoundation.org/): EN: Goalkeepers Global Goals Awards (Gates Foundation)
 
 ## Filosofia e humanidades
 
 ### Prêmios de humanidades
 
 - [Prêmios Princesa das Astúrias](https://pt.wikipedia.org/wiki/Pr%C3%A9mios_Princesa_das_Ast%C3%BArias) ★: EN: Princess of Asturias Awards
-- [Prêmio Holberg](https://holbergprisen.no/en) ★: EN: Holberg Prize
+- [Prêmio Holberg](https://holbergprize.org/) ★: EN: Holberg Prize
 - [Prêmio Berggruen](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Berggruen): EN: Berggruen Prize
 - [Prêmio Kluge](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kluge): EN: John W. Kluge Prize
 - [Prêmio Templeton](https://www.templetonprize.org/): EN: Templeton Prize
@@ -478,7 +478,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ig Nobel](https://improbable.com/ig/) ★: EN: Ig Nobel Prize
 - [Framboesa de Ouro](https://www.razzies.com/) ★: EN: Golden Raspberry Awards (Razzies)
 - [Darwin Awards](https://darwinawards.com/)
-- [Bad Sex in Fiction Award](https://en.wikipedia.org/wiki/Literary_Review)
+- [Bad Sex in Fiction Award](https://en.wikipedia.org/wiki/Literary_Review) 🪦
 - [Pigasus Award](https://pt.wikipedia.org/wiki/Pigasus_Award) 🪦
 - [Big Brother Awards](https://pt.wikipedia.org/wiki/Big_Brother_Awards)
 

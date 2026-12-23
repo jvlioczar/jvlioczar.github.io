@@ -2,8 +2,8 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 723 itens · atualizada em 2026-12-22.
-Legenda: ★ destaque da curadoria.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 717 itens · atualizada em 2026-12-22.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
 
@@ -63,7 +63,7 @@ Legenda: ★ destaque da curadoria.
 - [SlidesAI](https://slidesai.io/)
 - [Slidesgo](https://slidesgo.com/)
 - [Supademo](https://supademo.com/)
-- [Tome](https://tome.app/)
+- [Tome](https://web.archive.org/web/2024/https://tome.app/) 🪦
 - [Wonderslide](https://wonderslide.com/)
 - [Pitch](https://pitch.com/)
 
@@ -82,8 +82,8 @@ Legenda: ★ destaque da curadoria.
 - [Moises](https://moises.ai/) ★
 - [Musicfy](https://musicfy.lol/)
 - [MusicGen](https://labs.envato.com/music-gen)
-- [MusicLM](https://aitestkitchen.withgoogle.com/experiments/musiclm)
-- [Sonauto](https://sonauto.ai/)
+- [Google Flow Music](https://www.flowmusic.app/)
+- [Treblo (ex-Sonauto)](https://treblo.com/)
 - [Stable Audio](https://stability.ai/stable-audio)
 - [Suno](https://suno.com/) ★
 - [Udio](https://udio.com/) ★
@@ -129,14 +129,13 @@ Legenda: ★ destaque da curadoria.
 - [Hugging Face Models](https://huggingface.co/models?sort=likes)
 - [Kaggle Game Arena](https://kaggle.com/game-arena)
 - [LMArena](https://lmarena.ai/leaderboard) ★
-- [Papers with Code](https://paperswithcode.com)
+- [Papers with Code](https://web.archive.org/web/2025/https://paperswithcode.com/) 🪦
 - [Stanford HELM](https://crfm.stanford.edu/helm)
 - [SWE-bench](https://www.swebench.com/) ★
 
 ## Chat com IA
 
 - [OpenRouter](https://openrouter.ai/rankings)
-- [Bing Chat](https://bing.com/new)
 - [Character](https://character.ai/)
 - [ChatGPT](https://chatgpt.com/) ★
 - [Clarice](https://clarice.ai/)
@@ -144,15 +143,15 @@ Legenda: ★ destaque da curadoria.
 - [Cohere](https://dashboard.cohere.com/playground)
 - [Copilot](https://copilot.microsoft.com/) ★
 - [DeepSeek](https://deepseek.com/) ★
-- [Gemini (Bard)](https://gemini.google.com/) ★
+- [Gemini](https://gemini.google.com/) ★
 - [Granite](https://ibm.com/granite/playground/)
 - [Grok](https://grok.com/) ★
 - [Jamba](https://studio.ai21.com/)
 - [Kimi](https://kimi.com/)
-- [Le Chat](https://chat.mistral.ai/chat)
+- [Vibe (ex-Le Chat)](https://chat.mistral.ai/chat)
 - [Maritaca](https://chat.maritaca.ai/)
 - [Meta AI](https://meta.ai/) ★
-- [Nemotron](https://nemotron.one/chat/)
+- [Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/)
 - [Nova](https://nova.amazon.com/)
 - [Perplexity](https://perplexity.ai/) ★
 - [Pi](https://pi.ai/)
@@ -218,7 +217,7 @@ Legenda: ★ destaque da curadoria.
 - [Figma](https://figma.com) ★
 - [Flair.ai](https://flair.ai/)
 - [Flora](https://florafauna.ai/)
-- [Freepik](https://freepik.com/)
+- [Magnific (ex-Freepik)](https://www.magnific.com/)
 - [Ideogram](https://ideogram.ai/)
 - [Ilus AI](https://ilus.ai/)
 - [Image Farm](https://imagefarm.ai/)
@@ -282,8 +281,8 @@ Legenda: ★ destaque da curadoria.
 - [Khanmigo](https://khanmigo.ai/) ★
 - [MagicSchool](https://magicschool.ai/) ★
 - [Mini Course Generator](https://minicoursegenerator.com/)
-- [Quizlet Q-Chat](https://quizlet.com) ★
-- [ScribeHow](https://scribehow.com/)
+- [Quizlet Q-Chat](https://quizlet.com) ★ 🪦
+- [Scribe](https://scribe.com/)
 - [Vega](https://myvega.ai/)
 - [Wayground](https://wayground.com/)
 - [Edexia](https://www.edexia.ai/)
@@ -297,7 +296,7 @@ Legenda: ★ destaque da curadoria.
 - [Grammarly](https://grammarly.com/) ★
 - [Jetpack AI Assistant](https://jetpack.com/ai/)
 - [Microsoft Word Copilot](https://microsoft.com/en-us/microsoft-365)
-- [NotebookLM](https://notebooklm.google.com/) ★
+- [Gemini Notebook (ex-NotebookLM)](https://notebook.google.com/) ★
 - [Pinpoint](https://journaliststudio.google.com/pinpoint/)
 - [ProWritingAid](https://prowritingaid.com/)
 - [Quillbot](https://quillbot.com/) ★
@@ -311,7 +310,6 @@ Legenda: ★ destaque da curadoria.
 
 ## Fala com IA
 
-- [Ad Auris](https://adauris.ai/)
 - [Azure Speech Service](https://speech.microsoft.com/portal)
 - [Chatterbox](https://chatterboxai.net/)
 - [Descript](https://descript.com/) ★
@@ -321,16 +319,16 @@ Legenda: ★ destaque da curadoria.
 - [IBM Watson](https://ibm.com/br-pt/products/text-to-speech)
 - [Illuminate](https://illuminate.google.com/)
 - [Inworld TTS](https://inworld.ai/tts)
-- [Kokoro](https://kokorotts.net/)
-- [LMNT](https://lmnt.com/)
+- [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)
+- [LMNT](https://lmnt.com/) 🪦
 - [Luvvoice](https://luvvoice.com/)
 - [Murf](https://murf.ai/) ★
 - [Natural Readers](https://naturalreaders.com/)
 - [Octave](https://octavetts.com/)
-- [Play AI](https://play.ai/)
-- [PlayHT](https://play.ht/)
+- [Play AI](https://web.archive.org/web/2025/https://play.ai/) 🪦
+- [PlayHT](https://web.archive.org/web/2025/https://play.ht/) 🪦
 - [Polly](https://aws.amazon.com/polly/)
-- [Replica Studios](https://replicastudios.com)
+- [Replica Studios](https://web.archive.org/web/2024/https://replicastudios.com/) 🪦
 - [Resemble AI](https://resemble.ai)
 - [Speechify](https://speechify.com/) ★
 - [Speechma](https://speechma.com/)
@@ -398,8 +396,8 @@ Legenda: ★ destaque da curadoria.
 - [Asana](https://asana.com/)
 - [BeeDone](https://beedone.co/)
 - [ClickUp](https://clickup.com/) ★
-- [Clockwise](https://getclockwise.com/)
-- [Coda](https://coda.io/)
+- [Clockwise](https://getclockwise.com/) 🪦
+- [Superhuman Docs (ex-Coda)](https://coda.io/)
 - [Jira](https://atlassian.com/software/jira)
 - [Mapify](https://mapify.so/)
 - [monday.com](https://monday.com)
@@ -438,7 +436,7 @@ Legenda: ★ destaque da curadoria.
 - [Perplexity](https://perplexity.ai/)
 - [Scale AI](https://scale.com/)
 - [Stability AI](https://stability.ai)
-- [xAI](https://x.ai/)
+- [SpaceXSI (ex-xAI)](https://spacexsi.com/)
 - [Mistral AI](https://mistral.ai/)
 
 ## IA de uso geral
@@ -446,7 +444,7 @@ Legenda: ★ destaque da curadoria.
 - [ChatGPT](https://chatgpt.com/) ★
 - [Claude](https://claude.ai/) ★
 - [Fal](https://fal.ai/)
-- [Gemini (Bard)](https://gemini.google.com/) ★
+- [Gemini](https://gemini.google.com/) ★
 - [Genspark](https://genspark.ai/)
 - [Grok](https://grok.com/)
 - [Meta AI](https://meta.ai/)
@@ -459,14 +457,12 @@ Legenda: ★ destaque da curadoria.
 - [Duolingo](https://duolingo.com/) ★
 - [Elsa AI](https://elsaspeak.com)
 - [Falou](https://falou.com/)
-- [LangDay](https://langday.ai/)
 - [LanguaTalk](https://languatalk.com/)
 - [Lingvist](https://lingvist.com/)
 - [Memrise](https://memrise.com/)
 - [MosaLingua](https://mosalingua.com/)
 - [Praktika](https://praktika.ai/) ★
 - [Pronounce](https://getpronounce.com/)
-- [Speaking](https://play.google.com/store/apps/details?id=com.google.android.apps.translate)
 - [Talkpal](https://talkpal.ai/)
 - [Univerbal](https://univerbal.app/)
 - [Speak](https://www.speak.com/) ★
@@ -479,13 +475,13 @@ Legenda: ★ destaque da curadoria.
 - [Evoto](https://evoto.ai/)
 - [Firefly](https://firefly.adobe.com/) ★
 - [Flux](https://playground.bfl.ai/) ★
-- [Gemini (Bard)](https://gemini.google.com/) ★
+- [Gemini](https://gemini.google.com/) ★
 - [Grok](https://grok.com/)
 - [Ideogram](https://ideogram.ai/) ★
 - [Illustroke](https://illustroke.com/)
 - [Janus Pro](https://janusai.pro/)
 - [Kling](https://kling.ai/)
-- [Kolors](https://kolors-ai.com/)
+- [Kolors](https://github.com/Kwai-Kolors/Kolors)
 - [Kora](https://kora.enhancor.ai/)
 - [Krea](https://krea.ai/)
 - [Leonardo AI](https://leonardo.ai/)
@@ -494,10 +490,9 @@ Legenda: ★ destaque da curadoria.
 - [Logo Diffusion](https://logodiffusion.com/)
 - [Luma Photon](https://lumalabs.ai/)
 - [Mage](https://mage.space/)
-- [Magnific AI](https://magnific.ai/)
+- [Magnific AI](https://www.magnific.com/)
 - [Midjourney](https://midjourney.com/) ★
-- [Mixboard](https://mixboard.google.com/)
-- [NVIDIA Canvas](https://nvidia.com/studio/canvas/)
+- [Mixboard](https://web.archive.org/web/2026/https://mixboard.google.com/) 🪦
 - [OpenArt](https://openart.ai/)
 - [Photoroom](https://photoroom.com/)
 - [Playground](https://playground.com/)
@@ -506,8 +501,8 @@ Legenda: ★ destaque da curadoria.
 - [Runware](https://runware.ai/)
 - [RunDiffusion](https://rundiffusion.com/)
 - [Scenario](https://scenario.com/)
-- [Seedream](https://seedream.pro/)
-- [Sora (ended)](https://sora.com/)
+- [Seedream](https://seed.bytedance.com/en/seedream4_0)
+- [Sora](https://sora.com/) 🪦
 - [Spline](https://spline.design/)
 - [Stable Diffusion](https://stability.ai/stable-image)
 - [Topaz Labs](https://topazlabs.com/)
@@ -529,7 +524,7 @@ Legenda: ★ destaque da curadoria.
 ## Marketing com IA
 
 - [AI Ad Generator](https://adcreative.ai/)
-- [AI Sugests](https://ai-suggests.com/)
+- [AI Suggests](https://ai-suggests.com/)
 - [Anyword](https://anyword.com/)
 - [Attentive](https://attentive.com/)
 - [Bagel](https://bagel.ai/)
@@ -556,7 +551,7 @@ Legenda: ★ destaque da curadoria.
 
 ## Navegador com IA
 
-- [Arc](https://arc.net/)
+- [Arc](https://arc.net/) 🪦
 - [Brave](https://brave.com/)
 - [Browserbase](https://browserbase.com/)
 - [Comet](https://perplexity.ai/comet/) ★
@@ -577,7 +572,7 @@ Legenda: ★ destaque da curadoria.
 - [Canva Magic Studio](https://canva.com/ai/) ★
 - [ClipDrop](https://clipdrop.co/)
 - [Fotor](https://fotor.com/)
-- [Freepik AI](https://freepik.com/ai/) ★
+- [Magnific AI (ex-Freepik AI)](https://www.magnific.com/ai/) ★
 - [Higgsfield](https://higgsfield.ai/)
 - [Krea AI](https://krea.ai/)
 - [Labs Google](https://labs.google/)
@@ -605,7 +600,7 @@ Legenda: ★ destaque da curadoria.
 - [Alibaba Cloud AI](https://alibabacloud.com/solutions/ai)
 - [Amazon Web Services](https://aws.amazon.com/machine-learning/) ★
 - [Anthropic Claude](https://anthropic.com/claude) ★
-- [Baidu AI Cloud](https://cloud.baidu.com/product/ai.html)
+- [Baidu AI Cloud](https://cloud.baidu.com/)
 - [DataRobot](https://datarobot.com)
 - [Google Cloud Vertex AI](https://cloud.google.com/vertex-ai) ★
 - [H2O.ai](https://h2o.ai)
@@ -664,7 +659,7 @@ Legenda: ★ destaque da curadoria.
 - [Aider](https://aider.chat/)
 - [Amp](https://ampcode.com/)
 - [OpenHands](https://www.openhands.dev/)
-- [Continue](https://www.continue.dev/)
+- [Continue](https://www.continue.dev/) 🪦
 - [Qodo](https://www.qodo.ai/)
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Warp](https://www.warp.dev/)
@@ -680,11 +675,10 @@ Legenda: ★ destaque da curadoria.
 ## Prompting para IA
 
 - [AIPRM](https://aiprm.com/) ★
-- [OpenSea](https://opensea.io/)
 - [Optimize for GPT](https://platform.openai.com/chat/edit?models=gpt-5&optimize=true)
 - [PromptBase](https://promptbase.com/) ★
 - [PromptHub](https://prompthub.us/)
-- [PromptLayer](https://promptlayer.com/)
+- [PromptLayer](https://promptlayer.com/) 🪦
 - [PromptPerfect](https://promptperfect.jina.ai/)
 - [The Agency](https://github.com/msitarzewski/agency-agents)
 - [Proper Prompts](https://www.properprompts.ai/)
@@ -693,11 +687,11 @@ Legenda: ★ destaque da curadoria.
 
 ## Retratos com IA
 
-- [Gemini (Bard)](https://gemini.google.com/)
+- [Gemini](https://gemini.google.com/)
 - [Lensa](https://lensa-ai.com) ★
 - [Photo AI](https://photoai.com/) ★
 - [Remini](https://remini.ai/) ★
-- [Sora (ended)](https://sora.com/)
+- [Sora](https://sora.com/) 🪦
 
 ## Saúde com IA
 
@@ -752,13 +746,13 @@ Legenda: ★ destaque da curadoria.
 - [Inference](https://en.wikipedia.org/wiki/Inference): The act of AI applying what it has learned to respond or make decisions in real time
 - [Large Language Models](https://en.wikipedia.org/wiki/Large_language_model) ★: AIs trained on massive amounts of text to generate and understand natural language
 - [Machine learning](https://en.wikipedia.org/wiki/Machine_learning) ★: A subfield of AI that teaches systems to learn patterns from data
-- [Multimodal AI](https://en.wikipedia.org/wiki/Multimodal_artificial_intelligence): Models that process different types of input and output simultaneously (text, image, audio, etc.)
+- [Multimodal AI](https://en.wikipedia.org/wiki/Multimodal_learning): Models that process different types of input and output simultaneously (text, image, audio, etc.)
 - [Narrow AI](https://en.wikipedia.org/wiki/Artificial_intelligence#Narrow_vs._general_AI): AIs specialized in a specific task (e.g., movie recommendation, facial recognition)
 - [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network): Structures inspired by the human brain used to learn complex relationships between data
 - [Overfitting](https://en.wikipedia.org/wiki/Overfitting): When an AI learns the details of a dataset so well that it fails to generalize properly
 - [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering): The input (question or command) given to a language model
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
-- [Token](https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)): The minimal unit of text used by a language model (can be a word, part of a word, or even a character)
+- [Token](https://en.wikipedia.org/wiki/Large_language_model#Tokenization): The minimal unit of text used by a language model (can be a word, part of a word, or even a character)
 - [Training](https://en.wikipedia.org/wiki/Training,_validation,_and_test_sets): The process of feeding the AI with data so it can learn patterns
 
 ## Tradução com IA
@@ -786,7 +780,7 @@ Legenda: ★ destaque da curadoria.
 - [Rev](https://rev.ai/)
 - [Summarize](https://summarize.tech/)
 - [Transkriptor](https://transkriptor.com/)
-- [Voxtral](https://voxtral.org/)
+- [Voxtral](https://mistral.ai/news/voxtral)
 - [Zoom AI](https://zoom.us/)
 - [Granola](https://www.granola.ai/) ★
 - [Whisper](https://openai.com/index/whisper/)
@@ -811,7 +805,7 @@ Legenda: ★ destaque da curadoria.
 - [Haiper AI](https://haiper.ai/)
 - [Hera](https://hera.video/)
 - [Higgsfield](https://higgsfield.ai/) ★
-- [Hunyuan Video](https://hunyuanvideoai.com/)
+- [Hunyuan Video](https://github.com/Tencent-Hunyuan/HunyuanVideo)
 - [Kaiber](https://kaiber.ai/)
 - [Kapwing](https://kapwing.com)
 - [Kling AI](https://kling.ai/) ★
@@ -831,7 +825,7 @@ Legenda: ★ destaque da curadoria.
 - [Runway](https://runwayml.com/)
 - [Seedance](https://seed.bytedance.com/en/seedance) ★
 - [Seedream](https://seed.bytedance.com/en/)
-- [Sora (ended)](https://sora.com/)
+- [Sora](https://sora.com/) 🪦
 - [Topaz Labs](https://topazlabs.com/)
 - [Unboring Reface](https://reface.ai/unboring/animate)
 - [Veed](https://veed.io/)

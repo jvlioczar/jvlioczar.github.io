@@ -29,7 +29,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Composição](https://en.wikipedia.org/wiki/Composition_(visual_arts)) ★
 - [Regra dos terços](https://en.wikipedia.org/wiki/Rule_of_thirds) ★
 - [Proporção áurea](https://en.wikipedia.org/wiki/Golden_ratio)
-- [Linhas guia](https://en.wikipedia.org/wiki/Leading_lines)
+- [Linhas guia](https://en.wikipedia.org/wiki/Composition_(visual_arts)#Line_and_shape)
 - [Espaço negativo](https://en.wikipedia.org/wiki/Negative_space)
 - [Perspectiva](https://en.wikipedia.org/wiki/Perspective_(graphical))
 - [Proporção da imagem](https://en.wikipedia.org/wiki/Aspect_ratio_(image))
@@ -205,7 +205,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Arte e carreira
 
 - [Hasselblad Award](https://en.wikipedia.org/wiki/Hasselblad_Award) ★
-- [Prix Pictet](https://prixpictet.com/)
+- [Prix Pictet](https://prix.pictet.com)
 - [Deutsche Börse Photography Foundation Prize](https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse_Photography_Foundation_Prize)
 - [Leica Oskar Barnack Award](https://en.wikipedia.org/wiki/Leica_Oskar_Barnack_Award)
 - [Infinity Awards (ICP)](https://en.wikipedia.org/wiki/Infinity_Awards)
@@ -235,7 +235,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Halide](https://halide.cam/) ★
 - [ProCamera](https://www.procamera-app.com/)
-- [Obscura](https://obscura.camera/)
+- [Obscura](https://apps.apple.com/us/app/obscura-pro-camera/id1579306989)
 - [Blackmagic Camera](https://www.blackmagicdesign.com/products/blackmagiccamera) ★
 - [Open Camera](https://opencamera.org.uk/)
 - [Google Pixel Câmera](https://play.google.com/store/apps/details?id=com.google.android.GoogleCamera)
@@ -243,7 +243,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Câmeras com estilo analógico
 
 - [VSCO](https://www.vsco.co/) ★
-- [Hipstamatic](https://hipstamatic.com/)
+- [Hipstamatic](https://hipstamatic.app/)
 - [Lapse](https://www.lapse.com/)
 - [RNI Films](https://reallyniceimages.com/)
 
@@ -252,7 +252,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Google Fotos](https://photos.google.com/) ★
 - [Fotos do iCloud](https://www.icloud.com/photos/)
 - [Amazon Photos](https://www.amazon.com/photos)
-- [Ente Photos](https://ente.io/)
+- [Ente Photos](https://ente.com/)
 - [Immich](https://immich.app/)
 - [PhotoPrism](https://www.photoprism.app/)
 - [Mylio Photos](https://mylio.com/)
@@ -287,7 +287,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Edição com IA
 
 - [Adobe Firefly](https://firefly.adobe.com/) ★
-- [remove.bg](https://www.remove.bg/) ★
+- [remove.bg](https://www.canva.com/help/removebg-migrated-to-canva/) 🪦
 - [Photoroom](https://www.photoroom.com/)
 - [Clipdrop](https://clipdrop.co/)
 - [Cleanup.pictures](https://cleanup.pictures/)
@@ -299,7 +299,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Imagen AI](https://imagen-ai.com/)
 - [Aftershoot](https://aftershoot.com/)
 - [Evoto](https://www.evoto.ai/)
-- [Retouch4me](https://retouch4me.com/)
+- [Retouch4me](https://retouch4.me/)
 
 ## Softwares
 
@@ -315,7 +315,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Exposure X](https://exposure.software/)
 - [ACDSee Photo Studio](https://www.acdsee.com/)
 - [Corel PaintShop Pro](https://www.paintshoppro.com/)
-- [Pixelmator Pro](https://www.pixelmator.com/pro/)
+- [Pixelmator Pro](https://www.apple.com/pixelmator-pro/)
 - [Plano de Fotografia da Adobe](https://www.adobe.com/creativecloud/photography.html)
 - [Apple Aperture](https://en.wikipedia.org/wiki/Aperture_(software)) 🪦
 - [Picasa](https://en.wikipedia.org/wiki/Picasa) 🪦
@@ -327,7 +327,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [RawTherapee](https://rawtherapee.com/)
 - [ART (Another RawTherapee)](https://artraweditor.github.io/)
 - [digiKam](https://www.digikam.org/)
-- [Paint.NET](https://www.getpaint.net/)
+- [Paint.NET](https://paint.net/)
 - [Krita](https://krita.org/)
 - [LightZone](https://en.wikipedia.org/wiki/LightZone)
 
@@ -390,7 +390,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [YouPic](https://youpic.com/)
 - [1x](https://1x.com/)
 - [Photocrowd](https://www.photocrowd.com/)
-- [EyeEm](https://www.eyeem.com/)
+- [EyeEm](https://en.wikipedia.org/wiki/EyeEm) 🪦
 - [Pixelfed](https://pixelfed.org/)
 - [Vero](https://vero.co/)
 - [Cara](https://cara.app/)
@@ -464,7 +464,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Life of Pix](https://www.lifeofpix.com/)
 - [Picjumbo](https://picjumbo.com/)
 - [Foodiesfeed](https://www.foodiesfeed.com/)
-- [Reshot](https://www.reshot.com/)
+- [Reshot](https://elements.envato.com/learn/reshot-retiring) 🪦
 - [Wikimedia Commons](https://commons.wikimedia.org/)
 - [Openverse](https://openverse.org/)
 - [NASA Image Library](https://images.nasa.gov/)
@@ -564,7 +564,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Filme e analógico
 
-- [Kodak Professional](https://imaging.kodakalaris.com/) ★
+- [Kodak Professional](https://kodakprofessional.com/) ★
 - [Ilford Photo](https://www.ilfordphoto.com/) ★
 - [Lomography](https://www.lomography.com/)
 - [CineStill](https://cinestillfilm.com/)
@@ -716,7 +716,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Agence VU'](https://en.wikipedia.org/wiki/Agence_Vu)
 - [Contact Press Images](https://en.wikipedia.org/wiki/Contact_Press_Images)
 - [Panos Pictures](https://www.panos.co.uk/)
-- [Sygma](https://en.wikipedia.org/wiki/Sygma) 🪦
+- [Sygma](https://en.wikipedia.org/wiki/Sygma_(agency)) 🪦
 - [Artworld (agência de fotógrafos)](https://artworld.agency/)
 
 ### Museus e instituições
@@ -740,7 +740,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Visa pour l'Image](https://www.visapourlimage.com/)
 - [Photo London](https://photolondon.org/)
 - [The Photography Show](https://www.photographyshow.com/)
-- [PhotoPlus Expo](https://www.photoplusexpo.com/)
+- [PhotoPlus Expo](https://en.wikipedia.org/wiki/PhotoPlus) 🪦
 - [Photokina](https://en.wikipedia.org/wiki/Photokina) 🪦
 
 ## Fotógrafos
@@ -1150,7 +1150,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Claudia Andujar](https://pt.wikipedia.org/wiki/Claudia_Andujar) ★
 - [Maureen Bisilliat](https://pt.wikipedia.org/wiki/Maureen_Bisilliat)
 - [Walter Firmo](https://pt.wikipedia.org/wiki/Walter_Firmo)
-- [Evandro Teixeira](https://pt.wikipedia.org/wiki/Evandro_Teixeira) ★
+- [Evandro Teixeira](https://pt.wikipedia.org/wiki/Evandro_Teixeira) ★ 🪦
 - [Orlando Brito](https://pt.wikipedia.org/wiki/Orlando_Brito) 🪦
 - [Cristiano Mascaro](https://pt.wikipedia.org/wiki/Cristiano_Mascaro)
 - [Luiz Braga](https://pt.wikipedia.org/wiki/Luiz_Braga)

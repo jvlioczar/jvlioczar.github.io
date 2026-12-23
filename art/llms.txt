@@ -342,7 +342,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Andy Warhol](https://en.wikipedia.org/wiki/Andy_Warhol) ★ 🪦
 - [Roy Lichtenstein](https://en.wikipedia.org/wiki/Roy_Lichtenstein) 🪦
-- [David Hockney](https://en.wikipedia.org/wiki/David_Hockney)
+- [David Hockney](https://en.wikipedia.org/wiki/David_Hockney) 🪦
 - [Jeff Koons](https://en.wikipedia.org/wiki/Jeff_Koons)
 - [Takashi Murakami](https://en.wikipedia.org/wiki/Takashi_Murakami)
 - [KAWS](https://en.wikipedia.org/wiki/Kaws)
@@ -371,7 +371,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Contemporâneos
 
-- [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) ★
+- [Yayoi Kusama](https://en.wikipedia.org/wiki/Yayoi_Kusama) ★ 🪦
 - [Gerhard Richter](https://en.wikipedia.org/wiki/Gerhard_Richter)
 - [Kara Walker](https://en.wikipedia.org/wiki/Kara_Walker)
 - [Olafur Eliasson](https://en.wikipedia.org/wiki/Olafur_Eliasson)
@@ -449,7 +449,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Marco Bucci](https://www.youtube.com/@marcobucci)
 - [Sinix Design](https://www.youtube.com/@SinixDesign)
 - [Jazza](https://www.youtube.com/@Jazza)
-- [Bob Ross](https://www.youtube.com/results?search_query=Bob+Ross+The+Joy+of+Painting)
+- [Bob Ross](https://www.youtube.com/@bobross_thejoyofpainting) 🪦
 - [Jerry Saltz no Instagram](https://www.instagram.com/jerrysaltz/)
 
 ## Grupos e coletivos
@@ -488,7 +488,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [MASP](https://masp.com.br/) ★
 - [Pinacoteca de São Paulo](https://pinacoteca.org.br/) ★
 - [Inhotim](https://www.inhotim.org.br/) ★
-- [Museu Nacional de Belas Artes](https://mnba.gov.br/)
+- [Museu Nacional de Belas Artes](https://www.gov.br/museus/pt-br/museus-ibram/mnba)
 - [MAM São Paulo](https://mam.org.br/)
 - [MAM Rio](https://mam.rio/)
 - [Instituto Tomie Ohtake](https://www.institutotomieohtake.org.br/)
@@ -496,7 +496,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Bienais e feiras
 
 - [Bienal de Veneza](https://www.labiennale.org/) ★
-- [Bienal de São Paulo](https://www.bienal.org.br/) ★
+- [Bienal de São Paulo](https://bienal.org.br/) ★
 - [documenta](https://www.documenta.de/)
 - [Art Basel](https://www.artbasel.com/) ★
 - [Frieze](https://www.frieze.com/)

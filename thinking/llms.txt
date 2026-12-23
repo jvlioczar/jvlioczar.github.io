@@ -22,7 +22,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Guias de falácias
 
-- [Fallacy Guide](https://www.fallacyguide.com/)
+- [Fallacy Guide](https://fallacyguide.com/)
 - [Your Logical Fallacy Is](https://yourlogicalfallacyis.com/) ★
 - [Stephen's Guide to the Logical Fallacies](https://www.fallacies.ca/)
 - [List of Fallacies (Wikipedia)](https://en.wikipedia.org/wiki/List_of_fallacies) ★
@@ -295,7 +295,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Sínteses](https://sinteses.org/)
 - [Garagem PSI](https://www.garagempsi.com.br/)
 - [Verywell Mind](https://www.verywellmind.com/)
-- [Society of Clinical Psychology](https://div12.org/)
+- [Society of Clinical Psychology](https://societyofclinicalpsychology.org/)
 - [The Depression Project](https://thedepressionproject.com/)
 - [Psicometria Online](https://psicometriaonline.com.br/)
 - [Center for Open Science](https://cos.io/) ★
@@ -388,7 +388,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Evidence-Based Dentistry (periódico)](https://www.nature.com/ebd/)
 - [Cochrane Oral Health](https://oralhealth.cochrane.org/)
 - [Associação Brasileira de Ensino Odontológico](https://abeno.org.br/)
-- [Centre for Evidence-based Dentistry](https://www.cebd.org/)
+- [Centre for Evidence-based Dentistry](https://www.dundee.ac.uk/centre-evidence-based-dentistry)
 - [American Dental Association](https://www.ada.org/)
 
 ### Pessoas
@@ -448,7 +448,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Physicians Committee for Responsible Medicine](https://www.pcrm.org/)
 - [Associação Brasileira de Nutrição Esportiva](https://abne.org.br/)
 - [NutriRECS](https://www.nutrirecs.com/)
-- [Nupens USP](https://www.fsp.usp.br/nupens/)
+- [Nupens USP](https://nupens.fsp.usp.br/)
 - [Examine](https://examine.com/) ★
 - [The Nutrition Source (Harvard)](https://nutritionsource.hsph.harvard.edu/)
 
@@ -465,7 +465,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Organizações
 
 - [Sentience Institute](https://www.sentienceinstitute.org/) ★
-- [Senciencia](https://senciencia.org/)
+- [Senciência](https://senciencia.org/)
 - [Center for Reducing Suffering](https://centerforreducingsuffering.org/)
 - [Faunalytics](https://faunalytics.org/)
 - [Animal Ethics](https://www.animal-ethics.org/) ★
@@ -645,7 +645,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Douglas Rodrigues](https://www.instagram.com/douglasrodrigues42)
 - [Marcelo Gleiser](https://en.wikipedia.org/wiki/Marcelo_Gleiser) ★
 - [Pedro Loos](https://pt.wikipedia.org/wiki/Pedro_Loos)
-- [Atila Iamarino](https://en.wikipedia.org/wiki/Atila_Iamarino) ★
+- [Atila Iamarino](https://pt.wikipedia.org/wiki/Atila_Iamarino) ★
 - [Pirula](https://en.wikipedia.org/wiki/Pirula_(YouTuber))
 - [Bernardo Esteves](https://en.wikipedia.org/wiki/Bernardo_Esteves)
 - [Iberê Thenório](https://pt.wikipedia.org/wiki/Iber%C3%AA_Then%C3%B3rio)
@@ -807,7 +807,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Brasil
 
-- [Naruhodo!](https://www.b9.com.br/shows/naruhodo/) ★
+- [Naruhodo!](https://www.b9.com.br/naruhodo/) ★
 - [Ciência Suja](https://www.cienciasuja.com.br/) ★
 - [Dragões de Garagem](https://dragoesdegaragem.com/)
 - [PBECast](https://institutodepbe.com.br/pbecast/)
