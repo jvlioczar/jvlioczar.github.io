@@ -6,7 +6,7 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.811 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.812 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
@@ -28,7 +28,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (730 itens)
 - [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
 - [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.072 itens)
-- [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (294 itens)
+- [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (295 itens)
 - [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (712 itens)
 
 ## Bibliotecas: Conhecimento
@@ -9274,7 +9274,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados.
 
-Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 294 itens · atualizada em 2026-12-05.
+Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 295 itens · atualizada em 2026-12-05.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Cinema e TV
@@ -9467,6 +9467,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [European Design Awards](https://europeandesign.org/)
 - [Dezeen Awards](https://www.dezeen.com/awards/)
 - [Core77 Design Awards](https://designawards.core77.com/)
+- [Good Design Awards (Austrália)](https://good-design.org/): EN: Good Design Awards (Australia)
 
 ### Tipografia e design gráfico
 

@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados.
 
-Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 294 itens · atualizada em 2026-12-05.
+Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 295 itens · atualizada em 2026-12-05.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Cinema e TV
@@ -195,6 +195,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [European Design Awards](https://europeandesign.org/)
 - [Dezeen Awards](https://www.dezeen.com/awards/)
 - [Core77 Design Awards](https://designawards.core77.com/)
+- [Good Design Awards (Austrália)](https://good-design.org/): EN: Good Design Awards (Australia)
 
 ### Tipografia e design gráfico
 
