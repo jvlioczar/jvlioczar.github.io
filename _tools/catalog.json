@@ -935,14 +935,18 @@
       "key": "questaodeetica",
       "group": "animals",
       "icon": "👁️",
-      "url": "https://questaodeetica.biblioverse.org",
+      "url": {
+        "pt": "https://sentienceandethics.org/pt",
+        "en": "https://sentienceandethics.org",
+        "es": "https://sentienceandethics.org/es"
+      },
       "name": {
-        "pt": "Questão de Ética",
-        "en": "Questão de Ética",
-        "es": "Questão de Ética",
-        "fr": "Questão de Ética",
-        "de": "Questão de Ética",
-        "it": "Questão de Ética"
+        "pt": "Senciência e Ética",
+        "en": "Sentience and Ethics",
+        "es": "Sintiencia y Ética",
+        "fr": "Sentience and Ethics",
+        "de": "Sentience and Ethics",
+        "it": "Sentience and Ethics"
       },
       "summary": {
         "pt": "Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.",

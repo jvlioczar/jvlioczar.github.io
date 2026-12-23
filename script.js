@@ -155,7 +155,7 @@
     try{ localStorage.setItem('bv-lang', lang); }catch(e){}
   }
 
-  // Logos with their own dark-theme version (e.g. Questão de Ética in white)
+  // Logos with their own dark-theme version (e.g. Senciência e Ética in white)
   function swapThemeLogos(theme){
     document.querySelectorAll('img[data-src-dark]').forEach(img => {
       if(!img.hasAttribute('data-src-light')) img.setAttribute('data-src-light', img.getAttribute('src'));
