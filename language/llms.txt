@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 269 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 270 itens · atualizada em 2026-11-07.
 Legenda: ★ destaque da curadoria.
 
 ## Aplicativos de Idiomas
@@ -22,6 +22,7 @@ Legenda: ★ destaque da curadoria.
 - [Mondly](https://www.mondly.com/)
 - [LingoDeer](https://www.lingodeer.com/)
 - [Rosetta Stone](https://www.rosettastone.com/)
+- [SignLink](https://www.signlink.com.br/)
 
 ## Aprendizado com Repetição Espaçada
 
