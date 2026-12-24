@@ -987,6 +987,10 @@
       "group": "animals",
       "icon": "🥗",
       "url": "https://ethicalfood.biblioverse.org",
+      "barUrl": {
+        "pt": "https://ethicalfood.biblioverse.org/pt/",
+        "en": "https://ethicalfood.biblioverse.org"
+      },
       "name": {
         "pt": "Guia de Alimentos Éticos",
         "en": "Ethical Food Guide",
@@ -1025,6 +1029,10 @@
       "group": "ai",
       "icon": "🏛️",
       "url": "https://curatedai.biblioverse.org",
+      "barUrl": {
+        "pt": "https://curatedai.biblioverse.org/pt/",
+        "en": "https://curatedai.biblioverse.org"
+      },
       "name": {
         "pt": "Curated AI",
         "en": "Curated AI",
@@ -1045,6 +1053,10 @@
       "group": "music",
       "icon": "🎸",
       "url": "https://typesofrock.biblioverse.org",
+      "barUrl": {
+        "pt": "https://typesofrock.biblioverse.org/pt/",
+        "en": "https://typesofrock.biblioverse.org"
+      },
       "name": {
         "pt": "Tipos de Rock",
         "en": "Types of Rock",
@@ -1064,6 +1076,10 @@
       "group": "music",
       "icon": "🎶",
       "url": "https://brazilianmusic.biblioverse.org",
+      "barUrl": {
+        "pt": "https://brazilianmusic.biblioverse.org/pt/",
+        "en": "https://brazilianmusic.biblioverse.org"
+      },
       "name": {
         "pt": "Música Brasileira",
         "en": "Brazilian Music",
@@ -1084,6 +1100,10 @@
       "group": "travel",
       "icon": "🦜",
       "url": "https://brazilianculture.biblioverse.org",
+      "barUrl": {
+        "pt": "https://brazilianculture.biblioverse.org/pt/",
+        "en": "https://brazilianculture.biblioverse.org"
+      },
       "name": {
         "pt": "Cultura Brasileira",
         "en": "Brazilian Culture",
@@ -1103,6 +1123,10 @@
       "group": "travel",
       "icon": "🪃",
       "url": "https://australianculture.biblioverse.org",
+      "barUrl": {
+        "pt": "https://australianculture.biblioverse.org/pt/",
+        "en": "https://australianculture.biblioverse.org"
+      },
       "name": {
         "pt": "Cultura Australiana",
         "en": "Australian Culture",
@@ -1123,6 +1147,10 @@
       "group": "travel",
       "icon": "🦘",
       "url": "https://brasileirosnaaustralia.biblioverse.org",
+      "barUrl": {
+        "pt": "https://brasileirosnaaustralia.biblioverse.org",
+        "en": "https://brasileirosnaaustralia.biblioverse.org/en/"
+      },
       "name": {
         "pt": "Brasileiros na Austrália",
         "en": "Brazilians in Australia",
@@ -1143,6 +1171,10 @@
       "group": "travel",
       "icon": "🌱",
       "url": "https://brisbaneveganguide.com",
+      "barUrl": {
+        "pt": "https://brisbaneveganguide.com/pt/",
+        "en": "https://brisbaneveganguide.com"
+      },
       "name": {
         "pt": "Brisbane Vegan Guide",
         "en": "Brisbane Vegan Guide"
@@ -1221,6 +1253,10 @@
       "group": "sports",
       "icon": "🐐",
       "url": "https://goat.biblioverse.org",
+      "barUrl": {
+        "pt": "https://goat.biblioverse.org",
+        "en": "https://goat.biblioverse.org/en/"
+      },
       "name": {
         "pt": "GOATs",
         "en": "GOATs"
@@ -1255,6 +1291,10 @@
       "group": "sports",
       "icon": "🏆",
       "url": "https://biggestclubs.biblioverse.org",
+      "barUrl": {
+        "pt": "https://biggestclubs.biblioverse.org",
+        "en": "https://biggestclubs.biblioverse.org/en/"
+      },
       "name": {
         "pt": "Os Maiores Clubes do Futebol Mundial",
         "en": "The Biggest Clubs in World Football",

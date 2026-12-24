@@ -383,7 +383,9 @@ def render_superbars(libraries):
                       [{k: v for k, v in [('key', l['key']), ('aliases', l.get('aliases')), ('group', l['group']), ('icon', l['icon']),
                                         ('url', l['url']), ('name', l['short'])] if v} for l in libraries]),
         'specials': (CATALOG['groups']['projects'],
-                     [{k: p[k] for k in ('key', 'aliases', 'group', 'icon', 'url', 'name') if k in p} for p in CATALOG['projects']]),
+                     # barUrl: home page per language, used only by the bar (the hub links to url)
+                     [{k: p.get('barUrl', p[k]) if k == 'url' else p[k]
+                       for k in ('key', 'aliases', 'group', 'icon', 'url', 'name') if k in p} for p in CATALOG['projects']]),
     }
     core = read('_tools/superbar/core.js')
     for kind, (groups, items) in lists.items():

@@ -24,6 +24,9 @@
     // a pílula clareia ou escurece o fundo a partir da cor do texto, para funcionar em barras claras e escuras
     '.bvbar-pill{display:inline-flex;align-items:center;gap:6px;border:0;background:rgba(255,255,255,.16);background:color-mix(in srgb,currentColor 16%,transparent);height:26px;padding:0 10px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .15s;}',
     '.bvbar-pill:hover{background:rgba(255,255,255,.28);background:color-mix(in srgb,currentColor 28%,transparent);}',
+    // sem contraste suficiente sobre a pílula clareada, tone() a tinge na direção oposta à do texto
+    '.bvbar.tint-dark .bvbar-pill{background:rgba(0,0,0,.16);}.bvbar.tint-dark .bvbar-pill:hover{background:rgba(0,0,0,.28);}',
+    '.bvbar.tint-light .bvbar-pill{background:rgba(255,255,255,.16);}.bvbar.tint-light .bvbar-pill:hover{background:rgba(255,255,255,.28);}',
     '.bvbar-pill:focus-visible,.bvbar-home:focus-visible{outline:2px solid currentColor;outline-offset:2px;}',
     '.bvbar-spacer{flex:1;min-width:4px;}',
     '.bvbar-menu{flex:none;}',
@@ -32,9 +35,9 @@
     '.bvbar-backdrop{position:fixed;inset:0;background:rgba(5,8,15,.45);z-index:8999;opacity:0;pointer-events:none;transition:opacity .15s;}',
     '.bvbar-backdrop.is-open{opacity:1;pointer-events:auto;}',
     // painel: cores próprias, claro/escuro
-    '.bvbar-panel{--p-bg:#0f131b;--p-soft:#171c27;--p-text:#e6edf3;--p-muted:#a3adbd;--p-border:#262e3f;}',
-    'html[data-theme="light"] .bvbar-panel{--p-bg:#ffffff;--p-soft:#f2f5fa;--p-text:#0b1220;--p-muted:#55607a;--p-border:#dde4ef;}',
-    '@media (prefers-color-scheme:light){html:not([data-theme]) .bvbar-panel{--p-bg:#ffffff;--p-soft:#f2f5fa;--p-text:#0b1220;--p-muted:#55607a;--p-border:#dde4ef;}}',
+    '.bvbar-panel{--p-bg:#0f131b;--p-soft:#171c27;--p-text:#e6edf3;--p-muted:#a3adbd;--p-border:#262e3f;--p-link:#4f7cff;}',
+    'html[data-theme="light"] .bvbar-panel{--p-bg:#ffffff;--p-soft:#f2f5fa;--p-text:#0b1220;--p-muted:#55607a;--p-border:#dde4ef;--p-link:#3b66e6;}',
+    '@media (prefers-color-scheme:light){html:not([data-theme]) .bvbar-panel{--p-bg:#ffffff;--p-soft:#f2f5fa;--p-text:#0b1220;--p-muted:#55607a;--p-border:#dde4ef;--p-link:#3b66e6;}}',
     '.bvbar-panel{position:fixed;top:calc(var(--bvbar-h) + 8px);right:max(12px,env(safe-area-inset-right));width:min(780px,calc(100vw - 24px));',
     ' max-height:calc(100vh - var(--bvbar-h) - 24px);max-height:calc(100dvh - var(--bvbar-h) - 24px);overflow:auto;overscroll-behavior:contain;z-index:9001;',
     ' background:var(--p-bg);color:var(--p-text);border:1px solid var(--p-border);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:14px;',
@@ -61,13 +64,14 @@
     '.bvbar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px;}',
     '.bvbar-item{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;border-radius:12px;text-decoration:none;color:var(--p-text);border:1px solid transparent;background:var(--p-soft);font-size:13.5px;}',
     '.bvbar-item:hover,.bvbar-item:focus-visible{border-color:' + C.hover + ';outline:none;}',
+    '.bvbar-panel .bvbar-item:focus-visible{border-color:var(--p-text);}',
     '.bvbar-item .ico{font-size:18px;width:24px;text-align:center;flex:none;}',
     '.bvbar-item .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;}',
     '.bvbar-item .tag{font-size:10.5px;color:var(--p-muted);white-space:nowrap;flex:none;}',
     // o item atual leva a etiqueta "você está aqui" para a segunda linha
     '.bvbar-item:has(.tag){flex-wrap:wrap;row-gap:0;}',
     '.bvbar-item:has(.tag) .tag{flex-basis:100%;padding-left:34px;line-height:1.3;}',
-    '.bvbar-item.is-current{border-color:' + C.accent + ';background:rgba(122,92,255,.16);background:color-mix(in srgb,' + C.accent + ' 16%,transparent);}',
+    '.bvbar-item.is-current{border-color:' + C.accent + ';background:rgba(106,75,232,.16);background:color-mix(in srgb,' + C.accent + ' 16%,transparent);}',
     // botão que sugere a outra metade da BiblioVerse
     '.bvbar-cta{display:flex;align-items:center;gap:12px;margin-top:16px;padding:12px 14px;border-radius:12px;text-decoration:none;background:' + C.bg + ';color:' + C.fg + ';border:1px solid transparent;}',
     '.bvbar-cta:hover,.bvbar-cta:focus-visible{border-color:' + C.fg + ';outline:none;}',
@@ -103,6 +107,14 @@
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function pick(obj, L) { return (obj && (obj[L] || obj[FALLBACK_LANG] || obj.pt)) || ''; }
+
+  // Contraste (WCAG) entre cores calculadas pelo navegador; as cores da barra dos projetos variam por site
+  function rgbs(css) { return (css.match(/rgba?\([^)]*\)/g) || []).map(function (c) { return c.match(/[\d.]+/g).map(Number); }).filter(function (c) { return c[3] !== 0; }); }
+  function lum(c) {
+    var v = c.slice(0, 3).map(function (x) { x /= 255; return x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); });
+    return .2126 * v[0] + .7152 * v[1] + .0722 * v[2];
+  }
+  function ratio(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
 
   var forcedLang = null;
   function resolveLang(nav) {
@@ -143,7 +155,7 @@
     btn.setAttribute('aria-keyshortcuts', 'B');
     btn.innerHTML = BURGER;
     var btnLbl = el('span', 'lbl'); btn.appendChild(btnLbl);
-    btn.appendChild(el('span', 'bvbar-count', String(others)));
+    var countEl = el('span', 'bvbar-count', String(others)); btn.appendChild(countEl);
     nav.appendChild(btn);
 
     var backdrop = el('div', 'bvbar-backdrop');
@@ -173,6 +185,24 @@
       if (!v) return;
       nav.style.setProperty(p[1], v); panel.style.setProperty(p[1], v);
     });
+
+    // Mantém 4,5:1 na pílula e no número, seja qual for a cor do site
+    function tone() {
+      countEl.style.color = '';
+      var cs = getComputedStyle(nav), fg = rgbs(getComputedStyle(btn).color)[0], bg = rgbs(cs.backgroundImage);
+      if (!bg.length) bg = rgbs(cs.backgroundColor);
+      if (!fg || !bg.length) return;
+      var low = bg.some(function (c) { // pior caso: a pílula com o mouse em cima (28%)
+        return ratio(fg, c.slice(0, 3).map(function (x, i) { return x * .72 + fg[i] * .28; })) < 4.5;
+      });
+      btn.style.transition = 'none'; // troca sem animar
+      nav.classList.toggle('tint-dark', low && lum(fg) > .18); nav.classList.toggle('tint-light', low && lum(fg) <= .18);
+      void btn.offsetWidth; btn.style.transition = '';
+      var n = getComputedStyle(countEl), on = rgbs(n.backgroundColor)[0], ink = rgbs(n.color)[0];
+      if (!on || !ink || ratio(ink, on) >= 4.5) return;
+      var solid = bg.length === 1 && ratio(bg[0], on) >= 4.5; // a cor de fundo da barra, se servir
+      countEl.style.color = solid ? 'rgb(' + bg[0].slice(0, 3).join(',') + ')' : lum(on) > .18 ? '#0b1220' : '#fff';
+    }
 
     var items = [], lastLang = null;
     function render() {
@@ -266,15 +296,15 @@
     window.addEventListener('resize', function () {
       if (isOpen() && !window.matchMedia('(max-width:720px)').matches) document.documentElement.classList.remove('bvbar-lock');
     });
-    // Retraduz quando o site muda o idioma
-    var mo = new MutationObserver(function () { if (resolveLang(nav) !== lastLang) render(); });
-    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    // Retraduz quando o site muda o idioma; confere as cores quando ele muda o tema
+    var mo = new MutationObserver(function () { if (resolveLang(nav) !== lastLang) render(); tone(); });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['lang', 'data-theme', 'class'] });
     mo.observe(nav, { attributes: true, attributeFilter: ['data-lang'] });
 
     api.setLang = function (code) { forcedLang = code || null; render(); };
     api.open = open; api.close = shut; api.refresh = render;
     api.total = total; api.others = others;
-    render();
+    render(); tone();
   }
 
   var api = { kind: BAR.kind, version: 1, items: ITEMS, groups: GROUPS, text: TEXT,

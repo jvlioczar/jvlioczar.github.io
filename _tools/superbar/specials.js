@@ -18,7 +18,7 @@
  *   --bvbar-bg     fundo da barra e do botão das bibliotecas (cor ou gradiente)
  *   --bvbar-fg     texto e ícones sobre esse fundo
  *   --bvbar-accent destaques: número da pílula, item atual, bordas ao passar o mouse, rolagem.
- *                  Precisa contrastar com --bvbar-fg (o número da pílula usa as duas).
+ *                  Se não contrastar com --bvbar-fg (4,5:1), o número da pílula usa a cor de --bvbar-bg.
  *   Use no placeholder da barra o mesmo fundo de --bvbar-bg, para a cor não piscar ao carregar.
  *
  * ── ARQUIVO GERADO ───────────────────────────────────────────────────────────
@@ -29,7 +29,7 @@
  * ── COMO INSTALAR EM UM PROJETO (uma vez só) ─────────────────────────────────
  *   Logo após <body>:
  *   <nav id="bvbar" class="bvbar" data-current="CHAVE" aria-label="BiblioVerse"
- *        style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)">
+ *        style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)">
  *     <a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none">BiblioVerse</a>
  *   </nav>
  *   No <head>:
@@ -43,6 +43,7 @@
  * ── IDIOMA ───────────────────────────────────────────────────────────────────
  *   A barra lê o atributo lang do <html> e se retraduz sozinha quando ele muda.
  *   Para forçar: window.BiblioVerseBar.setLang('es'). Idiomas sem tradução usam o inglês.
+ *   Os links do painel levam à versão de cada site nesse idioma, se houver ("barUrl" ou "url" no catálogo).
  *
  * ── API ──────────────────────────────────────────────────────────────────────
  *   window.BiblioVerseBar = { kind: 'specials', version, items, projects, libs, groups, text, open, close, ... }
@@ -53,8 +54,8 @@
     kind: 'specials',
     ctaUrl: 'https://biblioverse.org/#bibliotecas',
     currentGroupFirst: true,
-    colors: { bg: 'var(--bvbar-bg,linear-gradient(90deg,#4f7cff,#7a5cff))', fg: 'var(--bvbar-fg,#fff)', accent: 'var(--bvbar-accent,#7a5cff)',
-              hover: 'var(--bvbar-accent,#7a5cff)', link: 'var(--p-text)', thumb: 'var(--bvbar-accent,#7a5cff)',
+    colors: { bg: 'var(--bvbar-bg,linear-gradient(90deg,#3b66e6,#6a4be8))', fg: 'var(--bvbar-fg,#fff)', accent: 'var(--bvbar-accent,#6a4be8)',
+              hover: 'var(--bvbar-accent,#6a4be8)', link: 'var(--p-text)', thumb: 'var(--bvbar-accent,#6a4be8)',
               countBg: 'var(--bvbar-fg,#fff)', ctaText: 'var(--bvbar-fg,#fff)' },
     text: {
       pt: { tagline: 'Um projeto {b}', others: 'Outros projetos', list: 'Projetos especiais', panel: 'Projetos especiais', moreOthers: 'Outros projetos especiais', moreIn: 'Mais em {g}', ctaTitle: 'Conheça as bibliotecas', ctaText: 'Bibliotecas temáticas com os melhores sites, apps e ferramentas.', close: 'Fechar', home: 'Página inicial da BiblioVerse', here: 'você está aqui', all: 'Conhecer a BiblioVerse', open: 'Abrir a lista de projetos especiais', by: 'Criado por' },

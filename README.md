@@ -41,4 +41,6 @@ as datas de "Última atualização" e do sitemap vêm do histórico de commits d
 
 `superbar_libraries.js` (bibliotecas) e `superbar_specials.js` (projetos especiais, carregada pelos
 sites de cada projeto) são arquivos gerados: os endereços e a API `window.BiblioVerseBar` não mudam.
+Os links do painel seguem o idioma da página: quando `url` de um projeto é um endereço só, mas o site tem
+outra versão de idioma, `barUrl` no catálogo guarda os endereços por idioma (só a barra o usa).
 `superbar.js` só carrega uma das duas, para sites antigos que ainda apontam para ele.

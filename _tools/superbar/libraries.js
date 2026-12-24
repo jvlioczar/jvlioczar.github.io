@@ -18,7 +18,7 @@
  * ── COMO INSTALAR EM UMA BIBLIOTECA (uma vez só) ─────────────────────────────
  *   Logo após <body>:
  *   <nav id="bvbar" class="bvbar" data-current="CHAVE" aria-label="BiblioVerse"
- *        style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#4f7cff,#7a5cff)">
+ *        style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)">
  *     <a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none">BiblioVerse</a>
  *   </nav>
  *   No <head>:
@@ -43,8 +43,8 @@
     kind: 'libraries',
     ctaUrl: 'https://biblioverse.org/#projetos',
     currentGroupFirst: false,
-    colors: { bg: 'linear-gradient(90deg,#4f7cff,#7a5cff)', fg: '#fff', accent: '#7a5cff', hover: '#4f7cff', link: '#4f7cff',
-              thumb: 'linear-gradient(180deg,#4f7cff,#7a5cff,#b445ff)', countBg: 'rgba(255,255,255,.92)', ctaText: 'rgba(255,255,255,.88)' },
+    colors: { bg: 'linear-gradient(90deg,#3b66e6,#6a4be8)', fg: '#fff', accent: '#6a4be8', hover: '#4f7cff', link: 'var(--p-link)',
+              thumb: 'linear-gradient(180deg,#4f7cff,#7a5cff,#b445ff)', countBg: 'rgba(255,255,255,.92)', ctaText: '#fff' },
     text: {
       pt: { tagline: 'Um projeto {b}', others: 'Outras bibliotecas', list: 'Bibliotecas', panel: 'Bibliotecas BiblioVerse', ctaTitle: 'Conheça os projetos especiais', ctaText: 'Guias e sites sobre ética, IA, música, cultura e esportes.', close: 'Fechar', home: 'Página inicial da BiblioVerse', here: 'você está aqui', all: 'Conhecer a BiblioVerse', open: 'Abrir a lista de bibliotecas', by: 'Criado por' },
       en: { tagline: 'A {b} project', others: 'Other libraries', list: 'Libraries', panel: 'BiblioVerse libraries', ctaTitle: 'Discover the special projects', ctaText: 'Guides and sites on ethics, AI, music, culture and sports.', close: 'Close', home: 'BiblioVerse home page', here: 'you are here', all: 'Visit BiblioVerse', open: 'Open the library list', by: 'Created by' },
