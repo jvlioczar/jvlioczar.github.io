@@ -1010,6 +1010,10 @@
       "group": "ai",
       "icon": "⏳",
       "url": "https://aihistory.biblioverse.org",
+      "barUrl": {
+        "pt": "https://aihistory.biblioverse.org/pt/",
+        "en": "https://aihistory.biblioverse.org"
+      },
       "name": {
         "pt": "Linha do Tempo da História da IA",
         "en": "AI History Timeline",
