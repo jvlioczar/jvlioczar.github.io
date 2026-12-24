@@ -6,11 +6,11 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.778 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.771 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (717 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (714 itens)
 - [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.012 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
@@ -18,18 +18,18 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 ## Bibliotecas: Criatividade
 
 - [Biblioteca de Arte](https://biblioverse.org/art/llms.txt): Conceitos, técnicas, movimentos, artistas e museus. (395 itens)
-- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.274 itens)
+- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.272 itens)
 - [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.065 itens)
 - [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (915 itens)
 
 ## Bibliotecas: Cultura e lazer
 
-- [Biblioteca de eSports](https://biblioverse.org/esports/llms.txt): Jogos competitivos, campeonatos, equipes, lendas e transmissões. (341 itens)
+- [Biblioteca de eSports](https://biblioverse.org/esports/llms.txt): Jogos competitivos, campeonatos, equipes, lendas e transmissões. (340 itens)
 - [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (729 itens)
 - [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
-- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.069 itens)
+- [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.068 itens)
 - [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (295 itens)
-- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (706 itens)
+- [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (705 itens)
 
 ## Bibliotecas: Conhecimento
 
@@ -39,13 +39,13 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Bibliotecas: Pensamento Livre
 
-- [Biblioteca de Conspirações](https://biblioverse.org/conspiracy/llms.txt): Teorias da conspiração, pseudociências e crenças falsas, e como desmenti-las. (447 itens)
+- [Biblioteca de Conspirações](https://biblioverse.org/conspiracy/llms.txt): Teorias da conspiração, pseudociências e crenças falsas, e como desmenti-las. (446 itens)
 - [Biblioteca de Filosofia](https://biblioverse.org/philosophy/llms.txt): Correntes, autores e referências da filosofia. (616 itens)
 - [Biblioteca da Racionalidade](https://biblioverse.org/thinking/llms.txt): Livros e recursos sobre pensamento crítico e vieses cognitivos. (619 itens)
 
 ## Bibliotecas: Vida prática
 
-- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (339 itens)
+- [Biblioteca Antigolpe](https://biblioverse.org/antiscam/llms.txt): Como identificar, verificar, denunciar e se proteger de golpes e fraudes. (341 itens)
 - [Biblioteca de Emprego](https://biblioverse.org/job/llms.txt): Sites de vagas, currículo e carreira. (319 itens)
 - [Biblioteca de Organização](https://biblioverse.org/management/llms.txt): Apps e métodos de produtividade e gestão. (282 itens)
 - [Biblioteca de Viagem](https://biblioverse.org/travel/llms.txt): Ferramentas para planejar viagens e intercâmbio. (396 itens)
@@ -62,11 +62,11 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Esportes
 
-- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): Mais de 1.700 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
+- [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): 1.793 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
 - [FPS Hall of Fame](https://fpshalloffame.biblioverse.org/pt/): Títulos mundiais, MVPs, melhores do ano e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, com fonte para cada número.
 - [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
 - [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
-- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 394 clubes de 16 países pelos títulos mundiais, continentais e nacionais.
+- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 451 clubes de 19 países pelos títulos mundiais, continentais e nacionais.
 
 ## Projetos especiais: Para iniciantes
 
@@ -87,12 +87,12 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Música
 
-- [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +2.500 artistas, instrumentistas, músicas, discos, prêmios e realities.
-- [Tipos de Rock](https://typesofrock.biblioverse.org): 97 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
+- [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.880 artistas, instrumentistas, músicas, discos, prêmios e realities.
+- [Tipos de Rock](https://typesofrock.biblioverse.org): 103 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
 
 ## Projetos especiais: Direitos humanos
 
-- [Guia de Argumentação Pelos Humanos](https://peloshumanos.biblioverse.org/llms.txt): Toda objeção à emancipação humana merece ser levada a sério: +210 argumentos contra a igual consideração entre as pessoas, na versão mais forte, com o que acertam e onde falham.
+- [Guia de Argumentação Pelos Humanos](https://peloshumanos.biblioverse.org/llms.txt): Toda objeção à emancipação humana merece ser levada a sério: 225 argumentos contra a igual consideração entre as pessoas, na versão mais forte, com o que acertam e onde falham.
 
 ## Projetos especiais: Relacionamentos
 
@@ -108,7 +108,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 717 itens · atualizada em 2026-12-22.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 714 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -118,7 +118,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [AutoGPT](https://agpt.co/)
 - [Claude](https://anthropic.com/solutions/agents) ★
 - [CrewAI](https://crewai.com/) ★
-- [Director](https://director.ai/)
+- [Browserbase Agents](https://www.browserbase.com/agents)
 - [Fin](https://fin.ai/)
 - [Forethought](https://forethought.ai/)
 - [Interakt](https://haptik.ai/interakt)
@@ -127,7 +127,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mindflow](https://mindflow.io/)
 - [MyShell](https://myshell.ai/)
 - [Relevance](https://relevanceai.com/agents)
-- [Runner H](https://runner.hcompany.ai/)
+- [H Company (ex-Runner H)](https://hcompany.ai/)
 - [Sierra](https://sierra.ai/)
 - [Lindy](https://www.lindy.ai/) ★
 - [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) ★
@@ -349,7 +349,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Maltego](https://maltego.com) ★
 - [White Bridge](https://whitebridge.ai/)
-- [Wilson](https://getwilson.ai/)
 
 ## Divulgadores de IAs
 
@@ -417,7 +416,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Fala com IA
 
 - [Azure Speech Service](https://speech.microsoft.com/portal)
-- [Chatterbox](https://chatterboxai.net/)
+- [Chatterbox](https://github.com/resemble-ai/chatterbox)
 - [Descript](https://descript.com/) ★
 - [ElevenLabs](https://elevenlabs.io/) ★
 - [FakeYou](https://fakeyou.com/)
@@ -430,7 +429,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Luvvoice](https://luvvoice.com/)
 - [Murf](https://murf.ai/) ★
 - [Natural Readers](https://naturalreaders.com/)
-- [Octave](https://octavetts.com/)
+- [Octave](https://www.hume.ai/blog/octave-the-first-text-to-speech-model-that-understands-what-its-saying) 🪦
 - [Play AI](https://web.archive.org/web/2025/https://play.ai/) 🪦
 - [PlayHT](https://web.archive.org/web/2025/https://play.ht/) 🪦
 - [Polly](https://aws.amazon.com/polly/)
@@ -441,7 +440,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [TopMediai](https://topmediai.com/)
 - [Voicemod](https://voicemod.net/en/ai-voices/)
 - [Wondercraft](https://wondercraft.ai/)
-- [Zonos](https://zonosai.com/)
+- [Zonos](https://github.com/Zyphra/Zonos)
 - [Cartesia](https://www.cartesia.ai/)
 
 ## Figuras-chave da IA
@@ -585,7 +584,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Grok](https://grok.com/)
 - [Ideogram](https://ideogram.ai/) ★
 - [Illustroke](https://illustroke.com/)
-- [Janus Pro](https://janusai.pro/)
+- [Janus Pro](https://github.com/deepseek-ai/Janus)
 - [Kling](https://kling.ai/)
 - [Kolors](https://github.com/Kwai-Kolors/Kolors)
 - [Kora](https://kora.enhancor.ai/)
@@ -666,7 +665,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Edge](https://microsoft.com/edge/)
 - [Firefox](https://firefox.com/)
 - [Exa](https://exa.ai/)
-- [Fellou](https://fellou.ai/)
 - [Opera One](https://opera.com/one)
 - [Polar](https://polarbrowser.com/)
 - [Sigma](https://sigmabrowser.com/)
@@ -733,7 +731,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cursor](https://cursor.com/) ★
 - [Devin](https://devin.ai/) ★
 - [Durable](https://durable.com/)
-- [Firebase Studio](https://firebase.studio/)
+- [Firebase Studio](https://firebase.studio/) 🪦
 - [Framer](https://framer.com/)
 - [GitHub Copilot](https://github.com/features/copilot) ★
 - [Google AI Code Generation](https://cloud.google.com/use-cases/ai-code-generation)
@@ -745,12 +743,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Magic Patterns](https://magicpatterns.com/)
 - [Mendable](https://mendable.ai/)
 - [New Relic](https://newrelic.com/)
-- [Q Developer](https://aws.amazon.com/q/developer/)
+- [Q Developer](https://aws.amazon.com/q/developer/) 🪦
 - [Replit](https://replit.com/)
 - [Rork](https://rork.com/)
 - [Screenshot to Code](https://screenshottocode.com/)
 - [Stitch](https://stitch.withgoogle.com/)
-- [Tabnine](https://tabnine.com/)
+- [Tabnine](https://www.tricentis.com/news/tricentis-acquires-tabnine) 🪦
 - [Tiptap](https://tiptap.dev/)
 - [UIBrainX](https://softlite.io/uibrainx/)
 - [Unicorn Platform](https://unicornplatform.com/)
@@ -758,7 +756,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Windsurf (Codeium)](https://windsurf.com/) ★
 - [Claude Code](https://claude.com/product/claude-code) ★
 - [v0](https://v0.app/)
-- [Gemini Code Assist](https://codeassist.google/)
+- [Gemini Code Assist (só para empresas)](https://codeassist.google/): EN: Gemini Code Assist (business only)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli)
 - [Google Antigravity](https://antigravity.google/)
 - [JetBrains AI](https://www.jetbrains.com/ai/)
@@ -774,7 +772,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [PlayerZero](https://playerzero.ai/)
 - [ThreeUI](https://threeui.com/)
 - [uberdesigner](https://uberdesigner.ai/)
-- [Profitize](https://profitize.com.br/)
 - [Lapa MCP](https://www.lapa.ninja/mcp/)
 - [One Page Love MCP](https://onepagelove.com/mcp)
 
@@ -916,7 +913,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Kapwing](https://kapwing.com)
 - [Kling AI](https://kling.ai/) ★
 - [Leonardo AI](https://leonardo.ai/)
-- [Live Portrait](https://liveportrait.org/)
+- [Live Portrait](https://liveportrait.github.io/)
 - [LTX](https://ltx.studio/)
 - [Luma Labs](https://lumalabs.ai/)
 - [Midjourney](https://midjourney.com/)
@@ -956,7 +953,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável do essencial da programação por categoria: linguagens, formatos, protocolos, conceitos, ferramentas e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.012 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.012 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Algoritmos
@@ -1341,7 +1338,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [John Backus](https://en.wikipedia.org/wiki/John_Backus) 🪦
 - [John McCarthy](https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)) 🪦
 - [John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) 🪦
-- [José Valim](https://en.wikipedia.org/wiki/Jos%C3%A9_Valim)
+- [José Valim](https://github.com/josevalim)
 - [Kathleen Booth](https://en.wikipedia.org/wiki/Kathleen_Booth) 🪦
 - [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) ★
 - [Kent Beck](https://en.wikipedia.org/wiki/Kent_Beck)
@@ -2078,7 +2075,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cerebras](https://cerebras.ai/)
 - [Cline](https://cline.bot/)
 - [Durable](https://durable.com/)
-- [Firebase Studio](https://firebase.studio/)
+- [Firebase Studio](https://firebase.studio/) 🪦
 - [Framer](https://framer.com/)
 - [Google AI Code Generation](https://cloud.google.com/use-cases/ai-code-generation)
 - [HeroUI](https://heroui.chat/)
@@ -2089,7 +2086,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Magic Patterns](https://magicpatterns.com/)
 - [Mendable](https://mendable.ai/)
 - [New Relic](https://newrelic.com/)
-- [Q Developer](https://aws.amazon.com/q/developer/)
+- [Q Developer](https://aws.amazon.com/q/developer/) 🪦
 - [Rork](https://rork.com/)
 - [Screenshot to Code](https://screenshottocode.com/)
 - [Stitch](https://stitch.google.com/)
@@ -2098,7 +2095,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Unicorn Platform](https://unicornplatform.com/)
 - [Wegic](https://wegic.ai/)
 - [v0](https://v0.app/)
-- [Gemini Code Assist](https://codeassist.google/)
+- [Gemini Code Assist (só para empresas)](https://codeassist.google/): EN: Gemini Code Assist (business only)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli)
 - [Google Antigravity](https://antigravity.google/)
 - [JetBrains AI](https://www.jetbrains.com/ai/)
@@ -2110,14 +2107,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Cursor](https://cursor.com/) ★
 - [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) ★
-- [WebMCP](https://webmcp.com/)
+- [WebMCP](https://webmachinelearning.github.io/webmcp/)
 
 
 # A Biblioteca de Dados
 
 > Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais. Ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Data Library), com curadoria humana. Página: https://biblioverse.org/data/ · 797 itens · atualizada em 2026-11-28.
+Biblioteca temática da BiblioVerse (The Data Library), com curadoria humana. Página: https://biblioverse.org/data/ · 797 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Dados gerais
@@ -2876,7 +2873,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer)
 - [AllSides — Notícias equilibradas](https://www.allsides.com/unbiased-balanced-news): EN: AllSides — Balanced news
 - [Ground News](https://ground.news)
-- [Agência Lupa](https://www.agencialupa.org)
+- [Lupa](https://www.agencialupa.org)
 - [Nexo Jornal — Gráficos](https://www.nexojornal.com.br/grafico): EN: Nexo Jornal — Charts
 - [Spurious Correlations](https://www.tylervigen.com/spurious-correlations)
 - [FiveThirtyEight](https://fivethirtyeight.com) 🪦
@@ -2900,20 +2897,20 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Livros essenciais
 
-- [Factfulness — Hans Rosling](https://openlibrary.org/search?q=Factfulness+Rosling) ★
-- [Como mentir com estatística — Darrell Huff](https://openlibrary.org/search?q=How+to+Lie+with+Statistics) ★: EN: How to Lie with Statistics — Darrell Huff
-- [A arte da estatística — David Spiegelhalter](https://openlibrary.org/search?q=The+Art+of+Statistics+Spiegelhalter): EN: The Art of Statistics — David Spiegelhalter
-- [O sinal e o ruído — Nate Silver](https://openlibrary.org/search?q=The+Signal+and+the+Noise): EN: The Signal and the Noise — Nate Silver
-- [Como os gráficos mentem — Alberto Cairo](https://openlibrary.org/search?q=How+Charts+Lie+Cairo): EN: How Charts Lie — Alberto Cairo
-- [The Visual Display of Quantitative Information — Edward Tufte](https://openlibrary.org/search?q=The+Visual+Display+of+Quantitative+Information)
-- [Not the End of the World — Hannah Ritchie](https://openlibrary.org/search?q=Not+the+End+of+the+World+Ritchie)
-- [Calling Bullshit — Bergstrom & West](https://openlibrary.org/search?q=Calling+Bullshit+Bergstrom)
-- [O detetive de dados — Tim Harford](https://openlibrary.org/search?q=The+Data+Detective+Harford): EN: The Data Detective — Tim Harford
-- [Algoritmos de destruição em massa — Cathy O'Neil](https://openlibrary.org/search?q=Weapons+of+Math+Destruction): EN: Weapons of Math Destruction — Cathy O'Neil
-- [Mulheres invisíveis — Caroline Criado Perez](https://openlibrary.org/search?q=Invisible+Women+Criado+Perez): EN: Invisible Women — Caroline Criado Perez
-- [Storytelling com dados — Cole Nussbaumer Knaflic](https://openlibrary.org/search?q=Storytelling+with+Data+Knaflic): EN: Storytelling with Data — Cole Nussbaumer Knaflic
-- [Estatística nua e crua — Charles Wheelan](https://openlibrary.org/search?q=Naked+Statistics+Wheelan): EN: Naked Statistics — Charles Wheelan
-- [O capital no século XXI — Thomas Piketty](https://openlibrary.org/search?q=Capital+in+the+Twenty-First+Century): EN: Capital in the Twenty-First Century — Thomas Piketty
+- [Factfulness — Hans Rosling](https://www.goodreads.com/book/show/34890015) ★
+- [Como mentir com estatística — Darrell Huff](https://www.goodreads.com/book/show/51291) ★: EN: How to Lie with Statistics — Darrell Huff
+- [A arte da estatística — David Spiegelhalter](https://www.goodreads.com/book/show/43722897): EN: The Art of Statistics — David Spiegelhalter
+- [O sinal e o ruído — Nate Silver](https://www.goodreads.com/book/show/13588394): EN: The Signal and the Noise — Nate Silver
+- [Como os gráficos mentem — Alberto Cairo](https://www.goodreads.com/book/show/43726576): EN: How Charts Lie — Alberto Cairo
+- [The Visual Display of Quantitative Information — Edward Tufte](https://www.goodreads.com/book/show/17744)
+- [Not the End of the World — Hannah Ritchie](https://www.goodreads.com/book/show/145624737)
+- [Calling Bullshit — Bergstrom & West](https://www.goodreads.com/book/show/48889983)
+- [O detetive de dados — Tim Harford](https://www.goodreads.com/book/show/53605067): EN: The Data Detective — Tim Harford
+- [Algoritmos de destruição em massa — Cathy O'Neil](https://www.goodreads.com/book/show/28186015): EN: Weapons of Math Destruction — Cathy O'Neil
+- [Mulheres invisíveis — Caroline Criado Perez](https://www.goodreads.com/book/show/41104077): EN: Invisible Women — Caroline Criado Perez
+- [Storytelling com dados — Cole Nussbaumer Knaflic](https://www.goodreads.com/book/show/26535513): EN: Storytelling with Data — Cole Nussbaumer Knaflic
+- [Estatística nua e crua — Charles Wheelan](https://www.goodreads.com/book/show/17986418): EN: Naked Statistics — Charles Wheelan
+- [O capital no século XXI — Thomas Piketty](https://www.goodreads.com/book/show/18736925): EN: Capital in the Twenty-First Century — Thomas Piketty
 
 ## Podcasts e canais
 
@@ -3048,7 +3045,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de Web3: conceitos de blockchain, criptomoedas, DeFi, corretoras, carteiras, NFTs, ferramentas, regulação, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Web3 Library), com curadoria humana. Página: https://biblioverse.org/web3/ · 480 itens · atualizada em 2026-11-21.
+Biblioteca temática da BiblioVerse (The Web3 Library), com curadoria humana. Página: https://biblioverse.org/web3/ · 480 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -3412,7 +3409,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nansen](https://www.nansen.ai/)
 - [Glassnode](https://glassnode.com/)
 - [Token Terminal](https://tokenterminal.com/)
-- [Artemis](https://www.artemis.xyz/)
+- [Artemis](https://classic.artemis.ai/)
 - [Arkham](https://arkm.com/)
 - [ultrasound.money](https://ultrasound.money/)
 - [growthepie](https://www.growthepie.com/)
@@ -3659,30 +3656,30 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Bitcoin
 
-- [Andreas Antonopoulos - Mastering Bitcoin](https://www.goodreads.com/search?q=Andreas+Antonopoulos+Mastering+Bitcoin) ★
+- [Andreas Antonopoulos - Mastering Bitcoin](https://www.goodreads.com/book/show/21820378) ★
 - [Saifedean Ammous - The Bitcoin Standard](https://en.wikipedia.org/wiki/The_Bitcoin_Standard)
-- [Nathaniel Popper - Digital Gold](https://www.goodreads.com/search?q=Nathaniel+Popper+Digital+Gold)
-- [Jonathan Bier - The Blocksize War](https://www.goodreads.com/search?q=Jonathan+Bier+The+Blocksize+War)
-- [Fernando Ulrich - Bitcoin: A Moeda na Era Digital](https://www.goodreads.com/search?q=Fernando+Ulrich+Bitcoin+a+moeda+na+era+digital)
-- [Narayanan et al. - Bitcoin and Cryptocurrency Technologies](https://www.goodreads.com/search?q=Bitcoin+and+Cryptocurrency+Technologies+Narayanan)
+- [Nathaniel Popper - Digital Gold](https://www.goodreads.com/book/show/23546676)
+- [Jonathan Bier - The Blocksize War](https://www.goodreads.com/book/show/57429394)
+- [Fernando Ulrich - Bitcoin: A Moeda na Era Digital](https://www.goodreads.com/book/show/21915232)
+- [Narayanan et al. - Bitcoin and Cryptocurrency Technologies](https://www.goodreads.com/book/show/29452533)
 
 ### Ethereum e Web3
 
-- [Antonopoulos & Wood - Mastering Ethereum](https://www.goodreads.com/search?q=Mastering+Ethereum+Antonopoulos+Wood) ★
-- [Camila Russo - The Infinite Machine](https://www.goodreads.com/search?q=Camila+Russo+The+Infinite+Machine)
-- [Chris Dixon - Read Write Own](https://www.goodreads.com/search?q=Chris+Dixon+Read+Write+Own)
-- [Don & Alex Tapscott - Blockchain Revolution](https://www.goodreads.com/search?q=Tapscott+Blockchain+Revolution)
-- [Vigna & Casey - The Age of Cryptocurrency](https://www.goodreads.com/search?q=The+Age+of+Cryptocurrency+Vigna+Casey)
+- [Antonopoulos & Wood - Mastering Ethereum](https://www.goodreads.com/book/show/33584554) ★
+- [Camila Russo - The Infinite Machine](https://www.goodreads.com/book/show/50175330)
+- [Chris Dixon - Read Write Own](https://www.goodreads.com/book/show/178628338)
+- [Don & Alex Tapscott - Blockchain Revolution](https://www.goodreads.com/book/show/25894041)
+- [Vigna & Casey - The Age of Cryptocurrency](https://www.goodreads.com/book/show/22174460)
 
 ### História e escândalos
 
-- [Laura Shin - The Cryptopians](https://www.goodreads.com/search?q=Laura+Shin+The+Cryptopians) ★
+- [Laura Shin - The Cryptopians](https://www.goodreads.com/book/show/57356067) ★
 - [Zeke Faux - Number Go Up](https://en.wikipedia.org/wiki/Number_Go_Up)
 - [Michael Lewis - Going Infinite](https://en.wikipedia.org/wiki/Going_Infinite)
 - [Ben Mezrich - Bitcoin Billionaires](https://en.wikipedia.org/wiki/Bitcoin_Billionaires)
-- [Andy Greenberg - Tracers in the Dark](https://www.goodreads.com/search?q=Andy+Greenberg+Tracers+in+the+Dark)
-- [Finn Brunton - Digital Cash](https://www.goodreads.com/search?q=Finn+Brunton+Digital+Cash)
-- [David Gerard - Attack of the 50 Foot Blockchain](https://www.goodreads.com/search?q=David+Gerard+Attack+of+the+50+Foot+Blockchain)
+- [Andy Greenberg - Tracers in the Dark](https://www.goodreads.com/book/show/60462182)
+- [Finn Brunton - Digital Cash](https://www.goodreads.com/book/show/42585104)
+- [David Gerard - Attack of the 50 Foot Blockchain](https://www.goodreads.com/book/show/35525995)
 
 ## Pessoas
 
@@ -3768,7 +3765,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.274 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.272 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -3938,6 +3935,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Capture One](https://www.captureone.com/) ★
 - [Luminar Neo](https://skylum.com/luminar)
 - [darktable](https://www.darktable.org/)
+- [PhotoStock Tools](https://photostockeditor.com/)
 
 ### Softwares para edição de vídeo
 
@@ -4025,7 +4023,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [FlutterFlow](https://www.flutterflow.io/)
 - [Framer](https://www.framer.com/)
 - [Justinmind](https://www.justinmind.com/)
-- [Layer](https://layer.cafe/)
 - [Leadpages](https://www.leadpages.com/)
 - [Marvel](https://marvelapp.com/)
 - [Maze](https://maze.co/)
@@ -4225,7 +4222,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mockups Design](https://mockups-design.com/) ★
 - [Mr.Mockup Freebies](https://mrmockup.com/freebies)
 - [Pacdora](https://www.pacdora.com/)
-- [PhotoStock](https://photostockeditor.com/)
 - [Pixeden](https://www.pixeden.com/) ★
 - [Sports Templates Free](https://sportstemplates.net/free-templates)
 - [Unblast Mockups](https://unblast.com/mockups)
@@ -4469,12 +4465,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Curated Inspiration](https://craftwork.design/curated/websites) ★
 - [Curations Supply](https://curations.supply/)
 - [Dark Mode Design](https://www.darkmodedesign.com/)
-- [Design Vault](https://designvault.io/)
+- [ScreensDesign (ex-Design Vault e UI Sources)](https://screensdesign.com/)
 - [Designspiration](https://www.designspiration.com/)
 - [Doing Cool Stuff](https://web.archive.org/web/2023/https://www.doingcoolstuff.xyz/) 🪦
 - [Dribbble](https://dribbble.com/)
 - [Footer Design](https://www.footer.design/)
-- [Godly](https://godly.website/)
+- [Recent (ex-Godly)](https://recent.design/)
 - [Good Eye For](https://goodeyefor.org/) ★
 - [Hover States](https://www.hoverstat.es/)
 - [Huds+Guis](https://www.hudsandguis.com/)
@@ -4498,7 +4494,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The FWA](https://thefwa.com/) ★
 - [Tumblr](https://www.tumblr.com/tagged/design)
 - [Typ.io](https://typ.io/)
-- [UI Sources](https://uisources.com/)
 - [Unsection](https://unsection.com/)
 - [Visual Journal](https://visualjournal.it/) ★
 - [Web Design Inspiration](https://webdesigninspiration.io/)
@@ -4919,7 +4914,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nonverbal Club](https://nonverbalclub.pt/en)
 - [OK-RM](https://ok-rm.co.uk/) ★
 - [Other Means](https://othermeans.us/)
-- [Plutão Livros](https://www.plutaolivros.com.br/)
+- [Plutão Livros](https://web.archive.org/web/20250828082854/https://www.plutaolivros.com.br/)
 - [Priest + Grace](https://www.priestandgrace.com/)
 - [RNDR](https://rndr.studio/)
 - [Siamo Studio](https://siamo.studio/)
@@ -5134,12 +5129,19 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Artistas Tradicionais
 
-- [Kim Jung Gi](https://www.instagram.com/kimjunggi_art/) ★
-- [Moebius (Jean Giraud)](https://www.moebius.fr/) ★
+- [Kim Jung Gi](https://www.instagram.com/kimjunggi_art/) ★ 🪦
+- [Moebius (Jean Giraud)](https://www.moebius.fr/) ★ 🪦
 - [James Jean](https://www.jamesjean.com/) ★
 - [Amilcar Pinna](https://www.instagram.com/milkar79/)
 - [Mattias Adolfsson](https://www.instagram.com/mattiasink/)
 - [Gustavo Duarte](https://www.instagram.com/_gustavoduarte/)
+- [Eduardo Bajzek](https://www.instagram.com/bajzek/)
+- [Henrique de França](https://www.instagram.com/henrique_defranca/)
+- [Mateus Santolouco](https://www.instagram.com/santolouco_art/)
+- [Roger Cruz](https://www.instagram.com/rogercruzart/)
+- [Sam Hart](https://www.instagram.com/samrahart/)
+- [J Scott Campbell](https://www.instagram.com/jscottcampbellart/)
+- [Hiro Kawahara](https://www.instagram.com/hirokawahara/)
 
 ### Ilustradores Digitais
 
@@ -5150,6 +5152,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Rune Bennicke](https://www.instagram.com/flipbooksnstuff/)
 - [Loish](https://www.loish.net/) ★
 - [Sachin Teng](https://www.sachinteng.com/)
+- [Mauro Souza](https://www.estudio22.com.br/)
+- [Waldomiro Neto](https://www.behance.net/waldomironeto)
+- [Rayner Alencar](https://www.instagram.com/rayneralencar/)
+- [Leandro Francisca](https://www.instagram.com/leandrofca/)
+- [Adilson Farias](https://www.instagram.com/adilsonfarias/)
 
 ### Fotógrafos
 
@@ -5176,20 +5183,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Designers Editoriais
 
 - [Tereza Bettinardi](https://www.behance.net/terezabettinardi) ★
-- [Eduardo Bajzek](https://www.instagram.com/bajzek/)
-- [Henrique de França](https://www.instagram.com/henrique_defranca/)
-- [Cipe Pineles](https://en.wikipedia.org/wiki/Cipe_Pineles) ★
-- [Alexey Brodovitch](https://en.wikipedia.org/wiki/Alexey_Brodovitch) ★
+- [Cipe Pineles](https://en.wikipedia.org/wiki/Cipe_Pineles) ★ 🪦
+- [Alexey Brodovitch](https://en.wikipedia.org/wiki/Alexey_Brodovitch) ★ 🪦
 
 ### Tipógrafos
 
 - [Jessica Hische](https://jessicahische.is/) ★
 - [Erik Spiekermann](https://spiekermann.com/) ★
 - [Jonathan Hoefler](https://www.typography.com/) ★
-- [Mateus Santolouco](https://www.instagram.com/santolouco_art/)
-- [Roger Cruz](https://www.instagram.com/rogercruzart/)
-- [Sam Hart](https://www.instagram.com/samrahart/)
-- [J Scott Campbell](https://www.instagram.com/jscottcampbellart/)
 
 ### Motion Designers
 
@@ -5201,14 +5202,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Designers de UX/UI
 
-- [Mauro Souza](https://www.estudio22.com.br/)
-- [Hiro Kawahara](https://www.instagram.com/hirokawahara/)
-- [Waldomiro Neto](https://www.behance.net/waldomironeto)
 - [Tiago Lacerda](https://www.behance.net/elcerdo)
-- [Rayner Alencar](https://www.instagram.com/rayneralencar/)
-- [Leandro Francisca](https://www.instagram.com/leandrofca/)
 - [Bruna Oliveira](https://www.behance.net/bybruhart)
-- [Adilson Farias](https://www.instagram.com/adilsonfarias/)
 - [Tobias van Schneider](https://www.vanschneider.com/) ★
 - [Pavithra Aravindan](https://dribbble.com/pavithraa)
 
@@ -5256,7 +5251,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ariadna Giménez](https://instagram.com/khoba_____/)
 - [David Szauder](https://instagram.com/davidszauder/)
 - [Francisco Aguirre](https://instagram.com/_franciscoaguirre_/)
-- [Harold Cohen](https://en.wikipedia.org/wiki/Harold_Cohen_(artist))
+- [Harold Cohen](https://en.wikipedia.org/wiki/Harold_Cohen_(artist)) 🪦
 - [High Taid](https://instagram.com/high.taid)
 - [Jay Pirabakaran](https://instagram.com/jayprints)
 - [Julie Wieland](https://instagram.com/juliewdesign/)
@@ -5300,7 +5295,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de fotografia: conceitos, técnicas, estilos, aplicativos de fotos e de edição, softwares, redes sociais e sites de portfólio para fotógrafos, equipamentos, premiações, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Photography Library), com curadoria humana. Página: https://biblioverse.org/photography/ · 1.065 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The Photography Library), com curadoria humana. Página: https://biblioverse.org/photography/ · 1.065 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -5974,13 +5969,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Jamie Windsor](https://www.youtube.com/@JamieWindsor)
 - [Sean Tucker](https://www.youtube.com/@seantucker)
 - [Nigel Danson](https://www.youtube.com/@NigelDanson)
-- [Thomas Heaton](https://www.youtube.com/results?search_query=Thomas+Heaton+photography)
-- [Mads Peter Iversen](https://www.youtube.com/results?search_query=Mads+Peter+Iversen)
-- [The Art of Photography (Ted Forbes)](https://www.youtube.com/results?search_query=The+Art+of+Photography+Ted+Forbes)
-- [Tony & Chelsea Northrup](https://www.youtube.com/results?search_query=Tony+and+Chelsea+Northrup)
-- [Willem Verbeeck](https://www.youtube.com/results?search_query=Willem+Verbeeck)
-- [Simon d'Entremont](https://www.youtube.com/results?search_query=Simon+d%27Entremont)
-- [Matti Haapoja](https://www.youtube.com/results?search_query=Matti+Haapoja)
+- [Thomas Heaton](https://www.youtube.com/@ThomasHeatonPhoto)
+- [Mads Peter Iversen](https://www.youtube.com/@MadsPeterIversen)
+- [The Art of Photography (Ted Forbes)](https://www.youtube.com/@theartofphotography)
+- [Tony & Chelsea Northrup](https://www.youtube.com/@TonyAndChelsea)
+- [Willem Verbeeck](https://www.youtube.com/@WillemVerb)
+- [Simon d'Entremont](https://www.youtube.com/@simon_dentremont)
+- [Matti Haapoja](https://www.youtube.com/@MattiHaapoja)
 
 ### Canais brasileiros no YouTube
 
@@ -6659,15 +6654,15 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Técnica
 
-- [Bryan Peterson - Understanding Exposure](https://www.goodreads.com/search?q=Bryan+Peterson+Understanding+Exposure) ★
-- [Michael Freeman - The Photographer's Eye](https://www.goodreads.com/search?q=Michael+Freeman+The+Photographer%27s+Eye) ★
-- [Hunter, Biver & Fuqua - Light Science & Magic](https://www.goodreads.com/search?q=Light+Science+and+Magic)
-- [Ansel Adams - The Camera / The Negative / The Print](https://www.goodreads.com/search?q=Ansel+Adams+The+Negative)
-- [Michael Langford - Basic Photography](https://www.goodreads.com/search?q=Michael+Langford+Basic+Photography)
-- [Scott Kelby - The Digital Photography Book](https://www.goodreads.com/search?q=Scott+Kelby+The+Digital+Photography+Book)
-- [Henry Carroll - Read This If You Want to Take Great Photographs](https://www.goodreads.com/search?q=Henry+Carroll+Read+This+If+You+Want+to+Take+Great+Photographs)
-- [Joe McNally - The Moment It Clicks](https://www.goodreads.com/search?q=Joe+McNally+The+Moment+It+Clicks)
-- [Bruce Barnbaum - The Art of Photography](https://www.goodreads.com/search?q=Bruce+Barnbaum+The+Art+of+Photography)
+- [Bryan Peterson - Understanding Exposure](https://www.goodreads.com/book/show/142239) ★
+- [Michael Freeman - The Photographer's Eye](https://www.goodreads.com/book/show/513523) ★
+- [Hunter, Biver & Fuqua - Light Science & Magic](https://www.goodreads.com/book/show/290153)
+- [Ansel Adams - The Camera / The Negative / The Print](https://www.goodreads.com/book/show/20502)
+- [Michael Langford - Basic Photography](https://www.goodreads.com/book/show/1539278)
+- [Scott Kelby - The Digital Photography Book](https://www.goodreads.com/book/show/92833)
+- [Henry Carroll - Read This If You Want to Take Great Photographs](https://www.goodreads.com/book/show/18269594)
+- [Joe McNally - The Moment It Clicks](https://www.goodreads.com/book/show/2287650)
+- [Bruce Barnbaum - The Art of Photography](https://www.goodreads.com/book/show/9536015)
 
 ### Teoria e crítica
 
@@ -6676,33 +6671,33 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Walter Benjamin - A Obra de Arte na Era de sua Reprodutibilidade Técnica](https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction)
 - [John Berger - Modos de Ver](https://en.wikipedia.org/wiki/Ways_of_Seeing)
 - [Susan Sontag - Diante da Dor dos Outros](https://en.wikipedia.org/wiki/Regarding_the_Pain_of_Others)
-- [Vilém Flusser - Filosofia da Caixa Preta](https://www.goodreads.com/search?q=Vil%C3%A9m+Flusser+Filosofia+da+Caixa+Preta)
-- [Philippe Dubois - O Ato Fotográfico](https://www.goodreads.com/search?q=Philippe+Dubois+O+Ato+Fotogr%C3%A1fico)
-- [Boris Kossoy - Fotografia & História](https://www.goodreads.com/search?q=Boris+Kossoy+Fotografia+e+Hist%C3%B3ria)
-- [John Szarkowski - The Photographer's Eye](https://www.goodreads.com/search?q=John+Szarkowski+The+Photographer%27s+Eye)
-- [Stephen Shore - The Nature of Photographs](https://www.goodreads.com/search?q=Stephen+Shore+The+Nature+of+Photographs)
+- [Vilém Flusser - Filosofia da Caixa Preta](https://www.goodreads.com/book/show/9902690)
+- [Philippe Dubois - O Ato Fotográfico](https://www.goodreads.com/book/show/33505006)
+- [Boris Kossoy - Fotografia & História](https://www.goodreads.com/book/show/108651184)
+- [John Szarkowski - The Photographer's Eye](https://www.goodreads.com/book/show/431366)
+- [Stephen Shore - The Nature of Photographs](https://www.goodreads.com/book/show/374658)
 
 ### Fotolivros clássicos
 
 - [Robert Frank - The Americans](https://en.wikipedia.org/wiki/The_Americans_(photography)) ★
-- [Henri Cartier-Bresson - The Decisive Moment](https://www.goodreads.com/search?q=Henri+Cartier-Bresson+The+Decisive+Moment) ★
-- [Walker Evans - American Photographs](https://www.goodreads.com/search?q=Walker+Evans+American+Photographs)
+- [Henri Cartier-Bresson - The Decisive Moment](https://www.goodreads.com/book/show/6048685) ★
+- [Walker Evans - American Photographs](https://www.goodreads.com/book/show/17594164)
 - [Edward Steichen - The Family of Man](https://en.wikipedia.org/wiki/The_Family_of_Man)
-- [William Eggleston - William Eggleston's Guide](https://www.goodreads.com/search?q=William+Eggleston%27s+Guide)
-- [Stephen Shore - Uncommon Places](https://www.goodreads.com/search?q=Stephen+Shore+Uncommon+Places)
+- [William Eggleston - William Eggleston's Guide](https://www.goodreads.com/book/show/573428)
+- [Stephen Shore - Uncommon Places](https://www.goodreads.com/book/show/216271)
 - [Nan Goldin - The Ballad of Sexual Dependency](https://en.wikipedia.org/wiki/The_Ballad_of_Sexual_Dependency)
-- [Martin Parr - The Last Resort](https://www.goodreads.com/search?q=Martin+Parr+The+Last+Resort)
-- [Sebastião Salgado - Trabalhadores](https://www.goodreads.com/search?q=Sebasti%C3%A3o+Salgado+Workers)
-- [Sebastião Salgado - Gênesis](https://www.goodreads.com/search?q=Sebasti%C3%A3o+Salgado+Genesis)
-- [Claudia Andujar - A Luta Yanomami](https://www.goodreads.com/search?q=Claudia+Andujar+A+Luta+Yanomami)
-- [Vivian Maier - Street Photographer](https://www.goodreads.com/search?q=Vivian+Maier+Street+Photographer)
+- [Martin Parr - The Last Resort](https://www.goodreads.com/book/show/6547674)
+- [Sebastião Salgado - Trabalhadores](https://www.goodreads.com/book/show/886973)
+- [Sebastião Salgado - Gênesis](https://www.goodreads.com/book/show/23460459)
+- [Claudia Andujar - A Luta Yanomami](https://www.goodreads.com/book/show/48494901)
+- [Vivian Maier - Street Photographer](https://www.goodreads.com/book/show/11208649)
 
 
 # A Biblioteca de Mídia Impressa
 
 > Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 915 itens · atualizada em 2026-11-08.
+Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 915 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -7135,7 +7130,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Editora MOL](https://www.weforum.org/organizations/editora-mol)
 - [Globo Livros](https://globolivros.globo.com/)
 - [Lote 42](https://lote42.com.br/)
-- [Plutão Livros](https://www.google.com/search?q=Plut%C3%A3o+Livros+editora)
+- [Plutão Livros](https://web.archive.org/web/20250828082854/https://www.plutaolivros.com.br/)
 - [Grupo Abril](https://grupoabril.com.br/) ★
 - [Editora Globo](https://pt.wikipedia.org/wiki/Editora_Globo)
 - [Phaidon](https://www.phaidon.com/) ★
@@ -7788,22 +7783,22 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros essenciais
 
-- [Robert Bringhurst - Elementos do Estilo Tipográfico](https://www.goodreads.com/search?q=Robert+Bringhurst+The+Elements+of+Typographic+Style) ★
-- [Josef Müller-Brockmann - Grid Systems](https://www.goodreads.com/search?q=Josef+M%C3%BCller-Brockmann+Grid+Systems) ★
-- [Ellen Lupton - Pensar com Tipos](https://www.goodreads.com/search?q=Ellen+Lupton+Thinking+with+Type) ★
-- [Jan Tschichold - A Forma do Livro](https://www.goodreads.com/search?q=Jan+Tschichold+The+Form+of+the+Book)
-- [Timothy Samara - Grid: Construção e Desconstrução](https://www.goodreads.com/search?q=Timothy+Samara+Making+and+Breaking+the+Grid)
-- [Andrew Haslam - O Livro e o Designer](https://www.goodreads.com/search?q=Andrew+Haslam+Book+Design)
-- [Yolanda Zappaterra - Editorial Design](https://www.goodreads.com/search?q=Yolanda+Zappaterra+Editorial+Design)
-- [Richard Hendel - O Design do Livro](https://www.goodreads.com/search?q=Richard+Hendel+On+Book+Design)
-- [Emanuel Araújo - A Construção do Livro](https://www.goodreads.com/search?q=Emanuel+Ara%C3%BAjo+A+Constru%C3%A7%C3%A3o+do+Livro)
-- [Jost Hochuli - O Detalhe na Tipografia](https://www.goodreads.com/search?q=Jost+Hochuli+Detail+in+Typography)
+- [Robert Bringhurst - Elementos do Estilo Tipográfico](https://www.goodreads.com/book/show/44735) ★
+- [Josef Müller-Brockmann - Grid Systems](https://www.goodreads.com/book/show/60664913) ★
+- [Ellen Lupton - Pensar com Tipos](https://www.goodreads.com/book/show/69736) ★
+- [Jan Tschichold - A Forma do Livro](https://www.goodreads.com/book/show/2051482)
+- [Timothy Samara - Grid: Construção e Desconstrução](https://www.goodreads.com/book/show/218062)
+- [Andrew Haslam - O Livro e o Designer](https://www.goodreads.com/book/show/246375)
+- [Yolanda Zappaterra - Editorial Design](https://www.goodreads.com/book/show/5686996)
+- [Richard Hendel - O Design do Livro](https://www.goodreads.com/book/show/246377)
+- [Emanuel Araújo - A Construção do Livro](https://www.goodreads.com/book/show/17843324)
+- [Jost Hochuli - O Detalhe na Tipografia](https://www.goodreads.com/book/show/2318174)
 - [The Chicago Manual of Style](https://en.wikipedia.org/wiki/The_Chicago_Manual_of_Style)
-- [Philip B. Meggs - História do Design Gráfico](https://www.goodreads.com/search?q=Philip+Meggs+History+of+Graphic+Design) ★
-- [Jan Tschichold - A Nova Tipografia](https://www.goodreads.com/search?q=Jan+Tschichold+The+New+Typography)
-- [Erik Spiekermann - Stop Stealing Sheep](https://www.goodreads.com/search?q=Erik+Spiekermann+Stop+Stealing+Sheep)
-- [Robin Williams - Design para Quem Não É Designer](https://www.goodreads.com/search?q=Robin+Williams+The+Non-Designer%27s+Design+Book)
-- [Jeremy Leslie - magCulture: New Magazine Design](https://www.goodreads.com/search?q=Jeremy+Leslie+magCulture)
+- [Philip B. Meggs - História do Design Gráfico](https://www.goodreads.com/book/show/641593) ★
+- [Jan Tschichold - A Nova Tipografia](https://www.goodreads.com/book/show/119149)
+- [Erik Spiekermann - Stop Stealing Sheep](https://www.goodreads.com/book/show/378165)
+- [Robin Williams - Design para Quem Não É Designer](https://www.goodreads.com/book/show/41597)
+- [Jeremy Leslie - magCulture: New Magazine Design](https://www.goodreads.com/book/show/136056676)
 
 ### Blogs e inspiração
 
@@ -7850,7 +7845,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de arte: conceitos, técnicas, materiais, movimentos artísticos, artistas, curadores, críticos, influenciadores, grupos, museus, bienais, redes sociais, cursos e livros.
 
-Biblioteca temática da BiblioVerse (The Art Library), com curadoria humana. Página: https://biblioverse.org/art/ · 395 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Art Library), com curadoria humana. Página: https://biblioverse.org/art/ · 395 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -8413,30 +8408,30 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### História e teoria da arte
 
-- [Ernst Gombrich - A História da Arte](https://www.goodreads.com/search?q=Gombrich+The+Story+of+Art) ★
-- [John Berger - Modos de Ver](https://www.goodreads.com/search?q=John+Berger+Ways+of+Seeing) ★
-- [Giorgio Vasari - Vidas dos Artistas](https://www.goodreads.com/search?q=Vasari+Lives+of+the+Artists)
-- [Wassily Kandinsky - Do Espiritual na Arte](https://www.goodreads.com/search?q=Kandinsky+Concerning+the+Spiritual+in+Art)
-- [Rudolf Arnheim - Arte e Percepção Visual](https://www.goodreads.com/search?q=Rudolf+Arnheim+Art+and+Visual+Perception)
-- [Will Gompertz - Isso é Arte?](https://www.goodreads.com/search?q=Will+Gompertz+What+Are+You+Looking+At)
-- [Victoria Finlay - Color: A Natural History of the Palette](https://www.goodreads.com/search?q=Victoria+Finlay+Color+A+Natural+History)
+- [Ernst Gombrich - A História da Arte](https://www.goodreads.com/book/show/222078) ★
+- [John Berger - Modos de Ver](https://www.goodreads.com/book/show/2784) ★
+- [Giorgio Vasari - Vidas dos Artistas](https://www.goodreads.com/book/show/233389)
+- [Wassily Kandinsky - Do Espiritual na Arte](https://www.goodreads.com/book/show/857502)
+- [Rudolf Arnheim - Arte e Percepção Visual](https://www.goodreads.com/book/show/1294306)
+- [Will Gompertz - Isso é Arte?](https://www.goodreads.com/book/show/15929764)
+- [Victoria Finlay - Color: A Natural History of the Palette](https://www.goodreads.com/book/show/19596)
 
 ### Técnica e criatividade
 
-- [Betty Edwards - Desenhando com o Lado Direito do Cérebro](https://www.goodreads.com/search?q=Betty+Edwards+Drawing+on+the+Right+Side+of+the+Brain) ★
-- [Johannes Itten - A Arte da Cor](https://www.goodreads.com/search?q=Johannes+Itten+The+Art+of+Color)
-- [Josef Albers - A Interação da Cor](https://www.goodreads.com/search?q=Josef+Albers+Interaction+of+Color)
-- [James Gurney - Color and Light](https://www.goodreads.com/search?q=James+Gurney+Color+and+Light)
-- [Andrew Loomis - Figure Drawing for All It's Worth](https://www.goodreads.com/search?q=Andrew+Loomis+Figure+Drawing+for+All+It%27s+Worth)
-- [Julia Cameron - O Caminho do Artista](https://www.goodreads.com/search?q=Julia+Cameron+The+Artist%27s+Way)
-- [Austin Kleon - Roube Como um Artista](https://www.goodreads.com/search?q=Austin+Kleon+Steal+Like+an+Artist)
+- [Betty Edwards - Desenhando com o Lado Direito do Cérebro](https://www.goodreads.com/book/show/627206) ★
+- [Johannes Itten - A Arte da Cor](https://www.goodreads.com/book/show/967310)
+- [Josef Albers - A Interação da Cor](https://www.goodreads.com/book/show/111113)
+- [James Gurney - Color and Light](https://www.goodreads.com/book/show/8384010)
+- [Andrew Loomis - Figure Drawing for All It's Worth](https://www.goodreads.com/book/show/147941)
+- [Julia Cameron - O Caminho do Artista](https://www.goodreads.com/book/show/615570)
+- [Austin Kleon - Roube Como um Artista](https://www.goodreads.com/book/show/13099738)
 
 
 # A Biblioteca de Games
 
 > Catálogo pesquisável do essencial dos games por categoria: lojas, consoles, jogos, gêneros, conceitos, esports, eventos, mídia e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 729 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 729 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Arcades e computadores clássicos
@@ -9241,7 +9236,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Team Spirit](https://teamspirit.gg/)
 - [Team Vitality](https://vitality.gg/)
 - [Top Esports](https://en.wikipedia.org/wiki/Top_Esports)
-- [TSM](https://tsm.gg/)
+- [TSM](https://en.wikipedia.org/wiki/TSM_(esports))
 - [Virtus.pro](https://virtus.pro/)
 - [Vivo Keyd Stars](https://keydstars.com.br/)
 - [Weibo Gaming](https://en.wikipedia.org/wiki/Weibo_Gaming)
@@ -9251,7 +9246,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados.
 
-Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 295 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 295 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Cinema e TV
@@ -9456,7 +9451,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Design no Brasil
 
 - [BDA — Prêmio Brasileiro de Design](https://bdapremiobrasileirodesign.com.br/) ★: EN: BDA — Brazilian Design Award
-- [Prêmio Design Museu da Casa Brasileira](https://mcb.org.br/): EN: Museu da Casa Brasileira Design Award
+- [Prêmio Design Museu da Casa Brasileira](https://apacsp.org.br/especialmcb/): EN: Museu da Casa Brasileira Design Award
 - [Bienal Brasileira de Design Gráfico (ADG)](https://adg.org.br/): EN: Brazilian Graphic Design Biennial (ADG)
 
 ## Publicidade e marketing
@@ -9752,7 +9747,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação.
 
-Biblioteca temática da BiblioVerse (The List Library), com curadoria humana. Página: https://biblioverse.org/list/ · 343 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The List Library), com curadoria humana. Página: https://biblioverse.org/list/ · 343 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -10272,23 +10267,23 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros sobre listas e curadoria
 
-- [Umberto Eco - A Vertigem das Listas](https://www.goodreads.com/search?q=Umberto+Eco+The+Infinity+of+Lists) ★
-- [Atul Gawande - Checklist](https://www.goodreads.com/search?q=Atul+Gawande+The+Checklist+Manifesto) ★
-- [David Wallechinsky e Irving Wallace - The Book of Lists](https://www.goodreads.com/search?q=The+Book+of+Lists+Wallechinsky)
-- [Shaun Usher - Lists of Note](https://www.goodreads.com/search?q=Shaun+Usher+Lists+of+Note)
-- [Brian Christian e Tom Griffiths - Algoritmos para Viver](https://www.goodreads.com/search?q=Algorithms+to+Live+By)
+- [Umberto Eco - A Vertigem das Listas](https://www.goodreads.com/book/show/6695029) ★
+- [Atul Gawande - Checklist](https://www.goodreads.com/book/show/6667514) ★
+- [David Wallechinsky e Irving Wallace - The Book of Lists](https://www.goodreads.com/book/show/940251)
+- [Shaun Usher - Lists of Note](https://www.goodreads.com/book/show/23123095)
+- [Brian Christian e Tom Griffiths - Algoritmos para Viver](https://www.goodreads.com/book/show/25666050)
 
 ### Livros sobre votação e escolha
 
-- [Kenneth Arrow - Social Choice and Individual Values](https://www.goodreads.com/search?q=Kenneth+Arrow+Social+Choice+and+Individual+Values)
-- [William Poundstone - Gaming the Vote](https://www.goodreads.com/search?q=William+Poundstone+Gaming+the+Vote)
+- [Kenneth Arrow - Social Choice and Individual Values](https://www.goodreads.com/book/show/226774)
+- [William Poundstone - Gaming the Vote](https://www.goodreads.com/book/show/1382574)
 
 
 # A Biblioteca de Música
 
 > Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.069 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.068 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aparelhos e equipamentos
@@ -11076,7 +11071,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Rabeca](https://en.wikipedia.org/wiki/Rabeca)
 - [Reco-reco](https://en.wikipedia.org/wiki/Reco-reco)
 - [Repique](https://en.wikipedia.org/wiki/Repinique)
-- [Saltério](https://en.wikipedia.org/wiki/Hammered_dulcimer)
+- [Saltério](https://en.wikipedia.org/wiki/Psaltery)
 - [Sanfona de roda](https://en.wikipedia.org/wiki/Hurdy-gurdy)
 - [Saxofone](https://en.wikipedia.org/wiki/Saxophone)
 - [Shamisen](https://en.wikipedia.org/wiki/Shamisen)
@@ -11140,7 +11135,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lyria](https://deepmind.google/models/lyria/)
 - [Moises](https://moises.ai/)
 - [Mubert](https://mubert.com/)
-- [MusicLM](https://en.wikipedia.org/wiki/MusicLM)
 - [Soundraw](https://soundraw.io/)
 - [Stable Audio](https://stableaudio.com/)
 - [Suno](https://suno.com) ★
@@ -11222,7 +11216,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mercury Prize](https://www.mercuryprize.com)
 - [MTV Video Music Awards](https://www.cbs.com/shows/vmas/)
 - [MTV Video Music Brasil](https://en.wikipedia.org/wiki/MTV_Video_Music_Brazil) 🪦
-- [Oscar de Melhor Canção Original](https://www.oscars.org/)
+- [Oscar de Melhor Canção Original](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Original_Song)
 - [Polar Music Prize](https://www.polarmusicprize.org/) ★
 - [Prêmio da Música Brasileira](https://www.premiodamusica.com.br/)
 - [Prêmio Multishow](https://gshow.globo.com/multishow/premio-multishow/)
@@ -11470,7 +11464,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de filosofia: áreas (metafísica, epistemologia, lógica, ética, estética e mais), conceitos, escolas, obras, filósofos e recursos.
 
-Biblioteca temática da BiblioVerse (The Philosophy Library), com curadoria humana. Página: https://biblioverse.org/philosophy/ · 616 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Philosophy Library), com curadoria humana. Página: https://biblioverse.org/philosophy/ · 616 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Enciclopédias e referências
@@ -11614,7 +11608,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Metafísica](https://en.wikipedia.org/wiki/Metaphysics) ★
 - [Ontologia](https://en.wikipedia.org/wiki/Ontology) ★
 - [Existência](https://en.wikipedia.org/wiki/Existence)
-- [Ser](https://en.wikipedia.org/wiki/Being)
+- [Ser](https://pt.wikipedia.org/wiki/Ser)
 - [Substância](https://en.wikipedia.org/wiki/Substance_theory)
 - [Universais](https://en.wikipedia.org/wiki/Universal_(metaphysics))
 - [Nominalismo](https://en.wikipedia.org/wiki/Nominalism)
@@ -11800,7 +11794,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Definição de arte](https://en.wikipedia.org/wiki/Theory_of_art)
 - [Arte pela arte](https://en.wikipedia.org/wiki/Art_for_art's_sake)
 - [Teoria institucional da arte](https://en.wikipedia.org/wiki/Institutional_theory_of_art)
-- [Ontologia da arte](https://en.wikipedia.org/wiki/Philosophy_of_art)
+- [Ontologia da arte](https://plato.stanford.edu/entries/art-ontology-history/)
 - [Intencionalismo](https://en.wikipedia.org/wiki/Intentional_fallacy)
 
 ### Filosofias das artes
@@ -12187,13 +12181,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Introduções à filosofia
 
 - [Bertrand Russell - Os Problemas da Filosofia](https://en.wikipedia.org/wiki/The_Problems_of_Philosophy) ★
-- [Thomas Nagel - Que Quer Dizer Tudo Isto?](https://www.goodreads.com/search?q=Thomas+Nagel+What+Does+It+All+Mean)
-- [Simon Blackburn - Pense](https://www.goodreads.com/search?q=Simon+Blackburn+Think)
-- [Nigel Warburton - Uma Pequena História da Filosofia](https://www.goodreads.com/search?q=A+Little+History+of+Philosophy+Warburton)
+- [Thomas Nagel - Que Quer Dizer Tudo Isto?](https://www.goodreads.com/book/show/100021)
+- [Simon Blackburn - Pense](https://www.goodreads.com/book/show/1038873)
+- [Nigel Warburton - Uma Pequena História da Filosofia](https://www.goodreads.com/book/show/11527504)
 - [Jostein Gaarder - O Mundo de Sofia](https://en.wikipedia.org/wiki/Sophie's_World) ★
 - [Bertrand Russell - História da Filosofia Ocidental](https://en.wikipedia.org/wiki/A_History_of_Western_Philosophy)
-- [Julian Baggini - O Porco Filósofo](https://www.goodreads.com/search?q=The+Pig+That+Wants+to+Be+Eaten+Baggini)
-- [Desidério Murcho - Pensar Outra Vez](https://www.goodreads.com/search?q=Pensar+Outra+Vez+Desid%C3%A9rio+Murcho)
+- [Julian Baggini - O Porco Filósofo](https://www.goodreads.com/book/show/282758)
+- [Desidério Murcho - Pensar Outra Vez](https://www.goodreads.com/book/show/16282508)
 
 ## Filósofos
 
@@ -12361,7 +12355,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aplicativos de Idiomas
@@ -12707,7 +12701,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de história: da Pré-história ao século XXI, história do Brasil, guerras, patrimônio, obras fundamentais, historiadores, museus, acervos, podcasts e cursos.
 
-Biblioteca temática da BiblioVerse (The History Library), com curadoria humana. Página: https://biblioverse.org/history/ · 779 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The History Library), com curadoria humana. Página: https://biblioverse.org/history/ · 779 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Enciclopédias e referências
@@ -13696,7 +13690,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de pensamento crítico, racionalidade e práticas baseadas em evidências: livros, guias de falácias e vieses, organizações, pessoas, divulgação científica e filosófica.
 
-Biblioteca temática da BiblioVerse (The Rationality Library), com curadoria humana. Página: https://biblioverse.org/thinking/ · 619 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The Rationality Library), com curadoria humana. Página: https://biblioverse.org/thinking/ · 619 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Referências e guias
@@ -13708,7 +13702,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [RationalWiki](https://rationalwiki.org/)
 - [Quackwatch](https://quackwatch.org/)
 - [The Skeptic's Dictionary](https://www.skepdic.com/)
-- [Scholarpedia](https://www.scholarpedia.org/)
+- [Scholarpedia](http://www.scholarpedia.org/article/Main_Page)
 - [PhilPapers](https://philpapers.org/)
 - [Encyclopedia of Philosophy (Routledge)](https://www.rep.routledge.com/)
 - [LessWrong Wiki](https://www.lesswrong.com/wikitags)
@@ -13763,9 +13757,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Gerd Gigerenzer](https://en.wikipedia.org/wiki/Gerd_Gigerenzer)
 - [Keith Stanovich](https://en.wikipedia.org/wiki/Keith_Stanovich)
 - [Philip Tetlock](https://en.wikipedia.org/wiki/Philip_E._Tetlock)
-- [Hugo Mercier](https://scholar.google.com/scholar?q=%22Hugo+Mercier%22)
+- [Hugo Mercier](https://sites.google.com/site/hugomercier/)
 - [Dan Sperber](https://en.wikipedia.org/wiki/Dan_Sperber)
-- [Richard Paul](https://scholar.google.com/scholar?q=%22Richard+Paul%22) 🪦
+- [Richard Paul](https://www.criticalthinking.org/pages/dr-richard-paul/818) 🪦
 - [Linda Elder](https://en.wikipedia.org/wiki/Linda_Elder)
 - [Michael Shermer](https://en.wikipedia.org/wiki/Michael_Shermer)
 - [Steven Novella](https://en.wikipedia.org/wiki/Steven_Novella)
@@ -13783,46 +13777,46 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [John Dewey - How We Think](https://en.wikipedia.org/wiki/How_We_Think)
 - [Carol Tavris & Elliot Aronson - Mistakes Were Made (But Not by Me)](https://en.wikipedia.org/wiki/Mistakes_Were_Made_(But_Not_by_Me))
 - [Steven Pinker - Rationality](https://en.wikipedia.org/wiki/Rationality:_What_It_Is,_Why_It_Seems_Scarce,_Why_It_Matters) ★
-- [Holyoak & Morrison - The Cambridge Handbook of Thinking and Reasoning](https://www.goodreads.com/search?q=The%20Cambridge%20Handbook%20of%20Thinking%20and%20Reasoning%20Holyoak%20)
-- [Markus Knauff & Wolfgang Spohn - The Handbook of Rationality](https://www.goodreads.com/search?q=The%20Handbook%20of%20Rationality%20Markus%20Knauff%20)
+- [Holyoak & Morrison - The Cambridge Handbook of Thinking and Reasoning](https://www.goodreads.com/book/show/1447574)
+- [Markus Knauff & Wolfgang Spohn - The Handbook of Rationality](https://www.goodreads.com/book/show/57246273)
 - [Julia Galef - The Scout Mindset](https://en.wikipedia.org/wiki/The_Scout_Mindset) ★
 - [Daniel Kahneman - Thinking, Fast and Slow](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow) ★
 - [Kahneman, Sibony & Sunstein - Noise](https://en.wikipedia.org/wiki/Noise:_A_Flaw_in_Human_Judgment)
 - [Thaler & Sunstein - Nudge](https://en.wikipedia.org/wiki/Nudge_(book))
 - [Dan Ariely - Predictably Irrational](https://en.wikipedia.org/wiki/Predictably_Irrational)
 - [Michael Lewis - The Undoing Project](https://en.wikipedia.org/wiki/The_Undoing_Project)
-- [Hugo Mercier & Dan Sperber - The Enigma of Reason](https://www.goodreads.com/search?q=The%20Enigma%20of%20Reason%20Hugo%20Mercier%20)
-- [Sloman & Fernbach - The Knowledge Illusion](https://www.goodreads.com/search?q=The%20Knowledge%20Illusion%20Sloman%20)
-- [Stuart Sutherland - Irrationality](https://www.goodreads.com/search?q=Irrationality%20Stuart%20Sutherland)
+- [Hugo Mercier & Dan Sperber - The Enigma of Reason](https://www.goodreads.com/book/show/32336635)
+- [Sloman & Fernbach - The Knowledge Illusion](https://www.goodreads.com/book/show/30780235)
+- [Stuart Sutherland - Irrationality](https://www.goodreads.com/book/show/1051446)
 - [Robert Cialdini - Influence](https://en.wikipedia.org/wiki/Influence:_Science_and_Practice)
-- [Annie Duke - Thinking in Bets](https://www.goodreads.com/search?q=Thinking%20in%20Bets%20Annie%20Duke)
+- [Annie Duke - Thinking in Bets](https://www.goodreads.com/book/show/35957157)
 - [Michael Shermer - Why People Believe Weird Things](https://en.wikipedia.org/wiki/Why_People_Believe_Weird_Things)
-- [Eliezer Yudkowsky - Rationality: From AI to Zombies](https://www.goodreads.com/search?q=Rationality%3A%20From%20AI%20to%20Zombies%20Eliezer%20Yudkowsky)
-- [Keith Stanovich - What Intelligence Tests Miss](https://www.goodreads.com/search?q=What%20Intelligence%20Tests%20Miss%20Keith%20Stanovich)
+- [Eliezer Yudkowsky - Rationality: From AI to Zombies](https://www.goodreads.com/book/show/25131230)
+- [Keith Stanovich - What Intelligence Tests Miss](https://www.goodreads.com/book/show/6251150)
 
 ### Epistemologia e ciência
 
 - [David Hume - An Enquiry Concerning Human Understanding](https://en.wikipedia.org/wiki/An_Enquiry_Concerning_Human_Understanding) ★
 - [Ben Goldacre - Bad Science](https://en.wikipedia.org/wiki/Bad_Science_(Goldacre_book))
 - [Naomi Oreskes & Erik Conway - Merchants of Doubt](https://en.wikipedia.org/wiki/Merchants_of_Doubt) ★
-- [Mario Bunge - Pseudociência e Ideologia](https://www.goodreads.com/search?q=Pseudoci%C3%AAncia%20e%20Ideologia%20Mario%20Bunge)
-- [Bertrand Russell - Sceptical Essays](https://www.goodreads.com/search?q=Sceptical%20Essays%20Bertrand%20Russell)
+- [Mario Bunge - Pseudociência e Ideologia](https://www.goodreads.com/book/show/34350156)
+- [Bertrand Russell - Sceptical Essays](https://www.goodreads.com/book/show/144355)
 - [Carl Sagan - The Demon-Haunted World](https://en.wikipedia.org/wiki/The_Demon-Haunted_World) ★
 - [Karl Popper - The Logic of Scientific Discovery](https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery) ★
-- [Paul K. Moser - The Oxford Handbook of Epistemology](https://www.goodreads.com/search?q=The%20Oxford%20Handbook%20of%20Epistemology%20Paul%20K.%20Moser)
+- [Paul K. Moser - The Oxford Handbook of Epistemology](https://www.goodreads.com/book/show/1786231)
 - [Thomas Kuhn - The Structure of Scientific Revolutions](https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions) ★
-- [Karl Popper - Conjectures and Refutations](https://www.goodreads.com/search?q=Conjectures%20and%20Refutations%20Karl%20Popper)
+- [Karl Popper - Conjectures and Refutations](https://www.goodreads.com/book/show/61554)
 - [David Deutsch - The Beginning of Infinity](https://en.wikipedia.org/wiki/The_Beginning_of_Infinity)
 - [Alan Chalmers - What Is This Thing Called Science?](https://en.wikipedia.org/wiki/What_Is_This_Thing_Called_Science%3F)
 - [Paul Feyerabend - Against Method](https://en.wikipedia.org/wiki/Against_Method)
-- [Bergstrom & West - Calling Bullshit](https://www.goodreads.com/search?q=Calling%20Bullshit%20Bergstrom%20)
+- [Bergstrom & West - Calling Bullshit](https://www.goodreads.com/book/show/48889983)
 - [Ben Goldacre - Bad Pharma](https://en.wikipedia.org/wiki/Bad_Pharma)
-- [Stuart Ritchie - Science Fictions](https://www.goodreads.com/search?q=Science%20Fictions%20Stuart%20Ritchie)
-- [Richard Feynman - The Meaning of It All](https://www.goodreads.com/search?q=The%20Meaning%20of%20It%20All%20Richard%20Feynman)
+- [Stuart Ritchie - Science Fictions](https://www.goodreads.com/book/show/52199285)
+- [Richard Feynman - The Meaning of It All](https://www.goodreads.com/book/show/17375)
 
 ### Ética
 
-- [James Rachels - Created from Animals](https://www.goodreads.com/search?q=Created%20from%20Animals%20James%20Rachels)
+- [James Rachels - Created from Animals](https://www.goodreads.com/book/show/583681)
 - [John Stuart Mill - On Liberty](https://en.wikipedia.org/wiki/On_Liberty)
 - [Peter Singer - Practical Ethics](https://en.wikipedia.org/wiki/Practical_Ethics) ★
 - [Derek Parfit - Reasons and Persons](https://en.wikipedia.org/wiki/Reasons_and_Persons) ★
@@ -13830,61 +13824,61 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Peter Singer - Animal Liberation](https://en.wikipedia.org/wiki/Animal_Liberation_(book)) ★
 - [John Stuart Mill - Utilitarianism](https://en.wikipedia.org/wiki/Utilitarianism_(book))
 - [Henry Sidgwick - The Methods of Ethics](https://en.wikipedia.org/wiki/The_Methods_of_Ethics)
-- [Joshua Greene - Moral Tribes](https://www.goodreads.com/search?q=Moral%20Tribes%20Joshua%20Greene)
+- [Joshua Greene - Moral Tribes](https://www.goodreads.com/book/show/17707599)
 - [William MacAskill - Doing Good Better](https://en.wikipedia.org/wiki/Doing_Good_Better)
 - [William MacAskill - What We Owe the Future](https://en.wikipedia.org/wiki/What_We_Owe_the_Future)
 - [Toby Ord - The Precipice](https://en.wikipedia.org/wiki/The_Precipice:_Existential_Risk_and_the_Future_of_Humanity)
-- [Lazari-Radek & Singer - The Point of View of the Universe](https://www.goodreads.com/search?q=The%20Point%20of%20View%20of%20the%20Universe%20Lazari-Radek%20)
-- [Jonathan Birch - The Edge of Sentience](https://www.goodreads.com/search?q=The%20Edge%20of%20Sentience%20Jonathan%20Birch)
+- [Lazari-Radek & Singer - The Point of View of the Universe](https://www.goodreads.com/book/show/22699855)
+- [Jonathan Birch - The Edge of Sentience](https://www.goodreads.com/book/show/215505354)
 - [James Rachels - The Elements of Moral Philosophy](https://en.wikipedia.org/wiki/The_Elements_of_Moral_Philosophy)
 
 ### Lógica e argumentação
 
-- [Browne & Keeley - Asking the Right Questions](https://www.goodreads.com/search?q=Asking%20the%20Right%20Questions%20Browne%20)
-- [D.Q. McInerny - Being Logical](https://www.goodreads.com/search?q=Being%20Logical%20D.Q.%20McInerny)
+- [Browne & Keeley - Asking the Right Questions](https://www.goodreads.com/book/show/394398)
+- [D.Q. McInerny - Being Logical](https://www.goodreads.com/book/show/721564)
 - [Robert Thouless - Straight and Crooked Thinking](https://en.wikipedia.org/wiki/Straight_and_Crooked_Thinking)
 - [Ludwig Wittgenstein - Tractatus Logico-Philosophicus](https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus)
-- [Anthony Weston - A Rulebook for Arguments](https://www.goodreads.com/search?q=A%20Rulebook%20for%20Arguments%20Anthony%20Weston) ★
-- [Irving Copi - Introduction to Logic](https://www.goodreads.com/search?q=Introduction%20to%20Logic%20Irving%20Copi)
-- [Graham Priest - Logic, A Very Short Introduction](https://www.goodreads.com/search?q=Logic%2C%20A%20Very%20Short%20Introduction%20Graham%20Priest)
-- [Nigel Warburton - Thinking from A to Z](https://www.goodreads.com/search?q=Thinking%20from%20A%20to%20Z%20Nigel%20Warburton)
+- [Anthony Weston - A Rulebook for Arguments](https://www.goodreads.com/book/show/454614) ★
+- [Irving Copi - Introduction to Logic](https://www.goodreads.com/book/show/673485)
+- [Graham Priest - Logic, A Very Short Introduction](https://www.goodreads.com/book/show/703712)
+- [Nigel Warburton - Thinking from A to Z](https://www.goodreads.com/book/show/1038862)
 - [Ali Almossawi - An Illustrated Book of Bad Arguments](https://bookofbadarguments.com/)
-- [Desidério Murcho - Pensar Outra Vez](https://www.goodreads.com/search?q=Pensar%20Outra%20Vez%20Desid%C3%A9rio%20Murcho)
+- [Desidério Murcho - Pensar Outra Vez](https://www.goodreads.com/book/show/16282508)
 
 ### Números, estatística e incerteza
 
 - [Hans Rosling - Factfulness](https://en.wikipedia.org/wiki/Factfulness) ★
 - [Nassim Nicholas Taleb - Fooled by Randomness](https://en.wikipedia.org/wiki/Fooled_by_Randomness)
 - [Darrell Huff - How to Lie with Statistics](https://en.wikipedia.org/wiki/How_to_Lie_with_Statistics) ★
-- [Trisha Greenhalgh - How to Read a Paper](https://www.goodreads.com/search?q=How%20to%20Read%20a%20Paper%20Trisha%20Greenhalgh)
-- [Tetlock & Gardner - Superforecasting](https://www.goodreads.com/search?q=Superforecasting%20Tetlock%20)
+- [Trisha Greenhalgh - How to Read a Paper](https://www.goodreads.com/book/show/1019894)
+- [Tetlock & Gardner - Superforecasting](https://www.goodreads.com/book/show/23995360)
 - [Nate Silver - The Signal and the Noise](https://en.wikipedia.org/wiki/The_Signal_and_the_Noise) ★
-- [David Spiegelhalter - The Art of Statistics](https://www.goodreads.com/search?q=The%20Art%20of%20Statistics%20David%20Spiegelhalter)
-- [Gerd Gigerenzer - Risk Savvy](https://www.goodreads.com/search?q=Risk%20Savvy%20Gerd%20Gigerenzer)
-- [Gerd Gigerenzer - Calculated Risks](https://www.goodreads.com/search?q=Calculated%20Risks%20Gerd%20Gigerenzer)
+- [David Spiegelhalter - The Art of Statistics](https://www.goodreads.com/book/show/43722897)
+- [Gerd Gigerenzer - Risk Savvy](https://www.goodreads.com/book/show/18114056)
+- [Gerd Gigerenzer - Calculated Risks](https://www.goodreads.com/book/show/720043)
 - [John Allen Paulos - Innumeracy](https://en.wikipedia.org/wiki/Innumeracy_(book))
 - [Nassim Nicholas Taleb - The Black Swan](https://en.wikipedia.org/wiki/The_Black_Swan:_The_Impact_of_the_Highly_Improbable)
 - [Leonard Mlodinow - The Drunkard's Walk](https://en.wikipedia.org/wiki/The_Drunkard's_Walk)
 - [Judea Pearl - The Book of Why](https://en.wikipedia.org/wiki/The_Book_of_Why)
-- [Charles Wheelan - Naked Statistics](https://www.goodreads.com/search?q=Naked%20Statistics%20Charles%20Wheelan)
-- [Tim Harford - The Data Detective](https://www.goodreads.com/search?q=The%20Data%20Detective%20Tim%20Harford)
+- [Charles Wheelan - Naked Statistics](https://www.goodreads.com/book/show/17986418)
+- [Tim Harford - The Data Detective](https://www.goodreads.com/book/show/53605067)
 
 ### Política e sociedade
 
 - [John Rawls - A Theory of Justice](https://en.wikipedia.org/wiki/A_Theory_of_Justice) ★
 - [Jason Brennan - Against Democracy](https://en.wikipedia.org/wiki/Against_Democracy)
-- [Achen & Bartels - Democracy for Realists](https://www.goodreads.com/search?q=Democracy%20for%20Realists%20Achen%20)
-- [Deborah Stone - Policy Paradox](https://www.goodreads.com/search?q=Policy%20Paradox%20Deborah%20Stone)
-- [Magnus Vinding - Reasoned Politics](https://www.goodreads.com/search?q=Reasoned%20Politics%20Magnus%20Vinding)
+- [Achen & Bartels - Democracy for Realists](https://www.goodreads.com/book/show/27311899)
+- [Deborah Stone - Policy Paradox](https://www.goodreads.com/book/show/48569)
+- [Magnus Vinding - Reasoned Politics](https://www.goodreads.com/book/show/59471985)
 - [Hannah Arendt - The Human Condition](https://en.wikipedia.org/wiki/The_Human_Condition_(Arendt_book))
 - [Bryan Caplan - The Myth of the Rational Voter](https://en.wikipedia.org/wiki/The_Myth_of_the_Rational_Voter) ★
-- [John E. Roemer - Theories of Distributive Justice](https://www.goodreads.com/search?q=Theories%20of%20Distributive%20Justice%20John%20E.%20Roemer)
-- [Robert E. Goodin - The Oxford Handbook of Political Science](https://www.goodreads.com/search?q=The%20Oxford%20Handbook%20of%20Political%20Science%20Robert%20E.%20Goodin)
+- [John E. Roemer - Theories of Distributive Justice](https://www.goodreads.com/book/show/1455191)
+- [Robert E. Goodin - The Oxford Handbook of Political Science](https://www.goodreads.com/book/show/7576138)
 - [Jonathan Haidt - The Righteous Mind](https://en.wikipedia.org/wiki/The_Righteous_Mind) ★
 - [Karl Popper - The Open Society and Its Enemies](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies)
 - [Steven Pinker - Enlightenment Now](https://en.wikipedia.org/wiki/Enlightenment_Now)
 - [Steven Pinker - The Better Angels of Our Nature](https://en.wikipedia.org/wiki/The_Better_Angels_of_Our_Nature)
-- [Hélène Landemore - Democratic Reason](https://www.goodreads.com/search?q=Democratic%20Reason%20H%C3%A9l%C3%A8ne%20Landemore)
+- [Hélène Landemore - Democratic Reason](https://www.goodreads.com/book/show/14891887)
 
 ## Prática Baseada em Evidências
 
@@ -13928,9 +13922,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Dylan Wiliam](https://en.wikipedia.org/wiki/Dylan_Wiliam)
 - [Daniel Willingham](https://en.wikipedia.org/wiki/Daniel_T._Willingham)
 - [John Sweller](https://en.wikipedia.org/wiki/John_Sweller)
-- [Paul A. Kirschner](https://scholar.google.com/scholar?q=%22Paul+A.+Kirschner%22)
+- [Paul A. Kirschner](https://www.kirschnered.nl/)
 - [Daisy Christodoulou](https://en.wikipedia.org/wiki/Daisy_Christodoulou)
-- [Pooja Agarwal](https://scholar.google.com/scholar?q=%22Pooja+Agarwal%22)
+- [Pooja Agarwal](https://www.poojaagarwal.com/)
 - [Barak Rosenshine](https://en.wikipedia.org/wiki/Barak_Rosenshine) 🪦
 
 ## Política Baseada em Evidências
@@ -13958,21 +13952,21 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Pessoas
 
-- [Justin Parkhurst](https://scholar.google.com/scholar?q=%22Justin+Parkhurst%22)
+- [Justin Parkhurst](https://www.lse.ac.uk/people/justin-parkhurst)
 - [Donald T. Campbell](https://en.wikipedia.org/wiki/Donald_T._Campbell) 🪦
-- [Sandra M. Nutley](https://scholar.google.com/scholar?q=%22Sandra+M.+Nutley%22)
-- [Huw Davies](https://scholar.google.com/scholar?q=%22Huw+Davies%22)
-- [Kai Spiekermann](https://scholar.google.com/scholar?q=%22Kai+Spiekermann%22)
+- [Sandra M. Nutley](https://www.st-andrews.ac.uk/business-school/people/management/smn/)
+- [Huw Davies](https://www.st-andrews.ac.uk/business-school/people/management/hd/)
+- [Kai Spiekermann](https://kaispiekermann.net/)
 - [David Estlund](https://en.wikipedia.org/wiki/David_Estlund)
 - [Hélène Landemore](https://en.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Landemore)
 - [Joshua Cohen](https://en.wikipedia.org/wiki/Joshua_Cohen_(philosopher))
 - [Ricardo Paes de Barros](https://pt.wikipedia.org/wiki/Ricardo_Paes_de_Barros)
-- [Naercio Menezes Filho](https://scholar.google.com/scholar?q=%22Naercio+Menezes+Filho%22)
-- [Thomas Conti](https://scholar.google.com/scholar?q=%22Thomas+Conti%22)
+- [Naercio Menezes Filho](https://orcid.org/0000-0003-1241-6188)
+- [Thomas Conti](https://thomasvconti.com.br/)
 - [Victor Rangel](https://scholar.google.com/scholar?q=%22Victor+Rangel%22)
 - [Ana Luiza Pessanha](https://scholar.google.com/scholar?q=%22Ana+Luiza+Pessanha%22)
-- [Brian Head](https://scholar.google.com/scholar?q=%22Brian+Head%22)
-- [Gary Banks](https://scholar.google.com/scholar?q=%22Gary+Banks%22)
+- [Brian Head](https://about.uq.edu.au/experts/1860)
+- [Gary Banks](https://anzsog.edu.au/faculty-and-expert-contributors/gary-banks)
 - [Jason Brennan](https://en.wikipedia.org/wiki/Jason_Brennan)
 - [Larry Temkin](https://en.wikipedia.org/wiki/Larry_Temkin)
 - [Tony Atkinson](https://en.wikipedia.org/wiki/Anthony_Barnes_Atkinson) 🪦
@@ -13987,7 +13981,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Associação Brasileira de Psicologia Baseada em Evidências](https://abpbe.org/)
 - [Instituto de Psicologia Baseada em Evidências](https://inpbe.com/)
 - [Sínteses](https://sinteses.org/)
-- [Garagem PSI](https://www.garagempsi.com.br/)
+- [Garagem PSI](https://web.archive.org/web/20240816032239/https://www.garagempsi.com.br/)
 - [Verywell Mind](https://www.verywellmind.com/)
 - [Society of Clinical Psychology](https://societyofclinicalpsychology.org/)
 - [The Depression Project](https://thedepressionproject.com/)
@@ -14001,30 +13995,30 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Scott O. Lilienfeld](https://en.wikipedia.org/wiki/Scott_Lilienfeld) 🪦
 - [Aaron T. Beck](https://en.wikipedia.org/wiki/Aaron_T._Beck) ★ 🪦
 - [Paul Meehl](https://en.wikipedia.org/wiki/Paul_E._Meehl) 🪦
-- [Jan Leonardi](https://scholar.google.com/scholar?q=%22Jan+Leonardi%22)
-- [Ramiro Figueiredo Catelan](https://scholar.google.com/scholar?q=%22Ramiro+Figueiredo+Catelan%22)
+- [Jan Leonardi](https://doi.org/10.18761/PACCha0a1)
+- [Ramiro Figueiredo Catelan](https://orcid.org/0000-0002-8402-0812)
 - [Anelisa Vaz de Carvalho](https://scholar.google.com/scholar?q=%22Anelisa+Vaz+de+Carvalho%22)
-- [Bruno Figueiredo Damásio](https://scholar.google.com/scholar?q=%22Bruno+Figueiredo+Dam%C3%A1sio%22)
-- [Carmem Beatriz Neufeld](https://scholar.google.com/scholar?q=%22Carmem+Beatriz+Neufeld%22)
+- [Bruno Figueiredo Damásio](https://orcid.org/0000-0002-1150-092X)
+- [Carmem Beatriz Neufeld](https://orcid.org/0000-0003-1097-2973)
 - [Tobias de Medeiros Chaves Ferreira](https://scholar.google.com/scholar?q=%22Tobias+de+Medeiros+Chaves+Ferreira%22)
-- [Fernanda Brunkow](https://scholar.google.com/scholar?q=%22Fernanda+Brunkow%22)
+- [Fernanda Brunkow](https://orcid.org/0000-0002-3689-6625)
 - [Fernanda Landeiro](https://scholar.google.com/scholar?q=%22Fernanda+Landeiro%22)
-- [Filipe Luis Souza](https://scholar.google.com/scholar?q=%22Filipe+Luis+Souza%22)
-- [Igor Eckert](https://scholar.google.com/scholar?q=%22Igor+Eckert%22)
-- [Loren Beiram](https://scholar.google.com/scholar?q=%22Loren+Beiram%22)
-- [Roberta Ekuni](https://scholar.google.com/scholar?q=%22Roberta+Ekuni%22)
+- [Filipe Luis Souza](https://zenodo.org/records/10693246)
+- [Igor Eckert](https://orcid.org/0000-0002-5228-9059)
+- [Loren Beiram](https://orcid.org/0009-0004-4624-7778)
+- [Roberta Ekuni](https://orcid.org/0000-0003-1490-0184)
 - [Tammy Marchiori](https://scholar.google.com/scholar?q=%22Tammy+Marchiori%22)
 - [Anna Keila Hecke Polak](https://scholar.google.com/scholar?q=%22Anna+Keila+Hecke+Polak%22)
-- [Bernardo Mattos](https://scholar.google.com/scholar?q=%22Bernardo+Mattos%22)
+- [Bernardo Mattos](https://orcid.org/0000-0002-1068-1992)
 - [Júlia Amaral](https://scholar.google.com/scholar?q=%22J%C3%BAlia+Amaral%22)
 - [Iane Almeida](https://scholar.google.com/scholar?q=%22Iane+Almeida%22)
 - [Henrique Freire](https://scholar.google.com/scholar?q=%22Henrique+Freire%22)
-- [Thiago Mácimo](https://scholar.google.com/scholar?q=%22Thiago+M%C3%A1cimo%22)
+- [Thiago Mácimo](https://doi.org/10.18761/PACCha0a1)
 - [Jennifer Craco](https://www.instagram.com/psi.jennifercraco/)
 - [Letícia Duarte](https://scholar.google.com/scholar?q=%22Let%C3%ADcia+Duarte%22)
 - [Tanise Chites da Costa](https://scholar.google.com/scholar?q=%22Tanise+Chites+da+Costa%22)
 - [Freya Bizarro](https://scholar.google.com/scholar?q=%22Freya+Bizarro%22)
-- [Markus Knauff](https://scholar.google.com/scholar?q=%22Markus+Knauff%22)
+- [Markus Knauff](https://www.uni-giessen.de/en/faculties/f06/psy/departments/cognitive-science/about-us/team/prof-dr-markus-knauff)
 - [Joelma Poiqui](https://www.instagram.com/joelmapoiqui/)
 
 ## Medicina Baseada em Evidências
@@ -14051,8 +14045,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [John Wennberg](https://en.wikipedia.org/wiki/John_Wennberg) 🪦
 - [David M. Eddy](https://en.wikipedia.org/wiki/David_M._Eddy)
 - [Trisha Greenhalgh](https://en.wikipedia.org/wiki/Trisha_Greenhalgh)
-- [Álvaro Nagib Atallah](https://scholar.google.com/scholar?q=%22%C3%81lvaro+Nagib+Atallah%22)
-- [Luis Claudio Correia](https://scholar.google.com/scholar?q=%22Luis+Claudio+Correia%22)
+- [Álvaro Nagib Atallah](https://orcid.org/0000-0003-0890-594X)
+- [Luis Claudio Correia](http://medicinabaseadaemevidencias.blogspot.com/)
 - [Andrea Furlan](https://en.wikipedia.org/wiki/Andrea_Furlan)
 - [José Neto](https://scholar.google.com/scholar?q=%22Jos%C3%A9+Neto%22)
 - [Gregory Lewis](https://scholar.google.com/scholar?q=%22Gregory+Lewis%22)
@@ -14069,10 +14063,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Pessoas
 
-- [Bernadette Mazurek Melnyk](https://scholar.google.com/scholar?q=%22Bernadette+Mazurek+Melnyk%22)
-- [Ellen Fineout-Overholt](https://scholar.google.com/scholar?q=%22Ellen+Fineout-Overholt%22)
+- [Bernadette Mazurek Melnyk](https://orcid.org/0000-0002-4704-1198)
+- [Ellen Fineout-Overholt](https://orcid.org/0000-0002-5436-5561)
 - [Nicky Cullum](https://en.wikipedia.org/wiki/Nicky_Cullum)
-- [Cristina Maria Galvão](https://scholar.google.com/scholar?q=%22Cristina+Maria+Galv%C3%A3o%22)
+- [Cristina Maria Galvão](https://orcid.org/0000-0002-4141-7107)
 
 ## Odontologia Baseada em Evidências
 
@@ -14087,12 +14081,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Pessoas
 
-- [Ian Needleman](https://scholar.google.com/scholar?q=%22Ian+Needleman%22)
-- [Derek Richards](https://scholar.google.com/scholar?q=%22Derek+Richards%22)
-- [Alan Lawrence](https://scholar.google.com/scholar?q=%22Alan+Lawrence%22)
+- [Ian Needleman](https://orcid.org/0000-0003-4696-1651)
+- [Derek Richards](https://www.nationalelfservice.net/author/derek-richards/)
+- [Alan Lawrence](https://www.nature.com/articles/6400660) 🪦
 - [Michael Glick](https://en.wikipedia.org/wiki/Michael_Glick)
-- [Jaime Aparecido Cury](https://scholar.google.com/scholar?q=%22Jaime+Aparecido+Cury%22)
-- [Asbjørn Jokstad](https://scholar.google.com/scholar?q=%22Asbj%C3%B8rn+Jokstad%22)
+- [Jaime Aparecido Cury](https://orcid.org/0000-0003-1046-5605)
+- [Asbjørn Jokstad](https://jokstad.net/)
 - [Luiz Rodolfo](https://scholar.google.com/scholar?q=%22Luiz+Rodolfo%22)
 
 ## Fisioterapia Baseada em Evidências
@@ -14104,12 +14098,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Pessoas
 
-- [Chris Maher](https://scholar.google.com/scholar?q=%22Chris+Maher%22)
-- [Rob Herbert](https://scholar.google.com/scholar?q=%22Rob+Herbert%22)
-- [Bruno Tirotti Saragiotto](https://scholar.google.com/scholar?q=%22Bruno+Tirotti+Saragiotto%22)
-- [Lucíola da Cunha Menezes Costa](https://scholar.google.com/scholar?q=%22Luc%C3%ADola+da+Cunha+Menezes+Costa%22)
-- [Leonardo Oliveira Pena Costa](https://scholar.google.com/scholar?q=%22Leonardo+Oliveira+Pena+Costa%22)
-- [Tiê Parma Yamato](https://scholar.google.com/scholar?q=%22Ti%C3%AA+Parma+Yamato%22)
+- [Chris Maher](https://profiles.sydney.edu.au/christopher.maher)
+- [Rob Herbert](https://orcid.org/0000-0003-4188-9195)
+- [Bruno Tirotti Saragiotto](https://orcid.org/0000-0003-4409-8057)
+- [Lucíola da Cunha Menezes Costa](https://orcid.org/0000-0003-1859-2799)
+- [Leonardo Oliveira Pena Costa](https://orcid.org/0000-0003-3309-5619)
+- [Tiê Parma Yamato](https://orcid.org/0000-0002-5228-1292)
 
 ## Veterinária Baseada em Evidências
 
@@ -14121,15 +14115,15 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Pessoas
 
-- [Peter Cockcroft](https://scholar.google.com/scholar?q=%22Peter+Cockcroft%22)
-- [Mark Holmes](https://scholar.google.com/scholar?q=%22Mark+Holmes%22)
-- [Rachel Dean](https://scholar.google.com/scholar?q=%22Rachel+Dean%22)
-- [Alexandre Daniel](https://scholar.google.com/scholar?q=%22Alexandre+Daniel%22)
+- [Peter Cockcroft](https://orcid.org/0000-0003-0090-0706)
+- [Mark Holmes](https://www.vet.cam.ac.uk/people/mark-holmes)
+- [Rachel Dean](https://orcid.org/0000-0002-0796-2785)
+- [Alexandre Daniel](https://orcid.org/0000-0003-0520-614X)
 - [Renato Silvano Pulz](https://scholar.google.com/scholar?q=%22Renato+Silvano+Pulz%22)
-- [Siobhan Mullan](https://scholar.google.com/scholar?q=%22Siobhan+Mullan%22)
-- [Anne Fawcett](https://scholar.google.com/scholar?q=%22Anne+Fawcett%22)
-- [Barry Kipperman](https://scholar.google.com/scholar?q=%22Barry+Kipperman%22)
-- [Maira Rezende Formenton](https://scholar.google.com/scholar?q=%22Maira+Rezende+Formenton%22)
+- [Siobhan Mullan](https://people.ucd.ie/siobhan.mullan)
+- [Anne Quain](https://profiles.sydney.edu.au/anne.quain)
+- [Barry Kipperman](https://orcid.org/0000-0002-8647-7242)
+- [Maira Rezende Formenton](https://fisioanimal.com/home)
 - [Isabelle Tancioni](https://scholar.google.com/scholar?q=%22Isabelle+Tancioni%22)
 
 ## Nutrição Baseada em Evidências
@@ -14151,7 +14145,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Walter Willett](https://en.wikipedia.org/wiki/Walter_Willett) ★
 - [Michael Greger](https://en.wikipedia.org/wiki/Michael_Greger)
 - [Neal D. Barnard](https://en.wikipedia.org/wiki/Neal_D._Barnard)
-- [Eric Slywitch](https://scholar.google.com/scholar?q=%22Eric+Slywitch%22)
+- [Eric Slywitch](https://orcid.org/0000-0002-9533-6310)
 - [Carlos Monteiro](https://en.wikipedia.org/wiki/Carlos_Augusto_Monteiro)
 
 ## Ética Baseada em Evidências
@@ -14178,7 +14172,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Derek Parfit](https://en.wikipedia.org/wiki/Derek_Parfit) ★ 🪦
 - [James Rachels](https://en.wikipedia.org/wiki/James_Rachels) 🪦
 - [Ronald Anthony Hope](https://scholar.google.com/scholar?q=%22Ronald+Anthony+Hope%22)
-- [John McMillan](https://scholar.google.com/scholar?q=%22John+McMillan%22)
+- [John McMillan](https://orcid.org/0000-0002-7507-1861)
 - [Alasdair Cochrane](https://en.wikipedia.org/wiki/Alasdair_Cochrane)
 - [Vitor Douglas de Andrade](https://scholar.google.com/scholar?q=%22Vitor+Douglas+de+Andrade%22)
 - [Peter Railton](https://en.wikipedia.org/wiki/Peter_Railton)
@@ -14194,15 +14188,15 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Fiery Cushman](https://en.wikipedia.org/wiki/Fiery_Cushman)
 - [Molly Crockett](https://en.wikipedia.org/wiki/Molly_Crockett)
 - [John Broome](https://en.wikipedia.org/wiki/John_Broome_(philosopher))
-- [Krister Bykvist](https://scholar.google.com/scholar?q=%22Krister+Bykvist%22)
+- [Krister Bykvist](https://orcid.org/0000-0003-4370-7201)
 - [Kyle Johannsen](https://en.wikipedia.org/wiki/Kyle_Johannsen)
 - [Jonathan Birch](https://en.wikipedia.org/wiki/Jonathan_Birch_(philosopher))
 - [Jeff Sebo](https://en.wikipedia.org/wiki/Jeff_Sebo)
-- [Persis Eskander](https://scholar.google.com/scholar?q=%22Persis+Eskander%22)
+- [Persis Eskander](https://80000hours.org/podcast/episodes/persis-eskander-wild-animal-welfare/)
 - [Martha Nussbaum](https://en.wikipedia.org/wiki/Martha_Nussbaum)
-- [Jacob Barrett](https://scholar.google.com/scholar?q=%22Jacob+Barrett%22)
-- [Karri Heikkinen](https://scholar.google.com/scholar?q=%22Karri+Heikkinen%22)
-- [Toby Newberry](https://scholar.google.com/scholar?q=%22Toby+Newberry%22)
+- [Jacob Barrett](https://www.jacobbarrett.org/)
+- [Karri Heikkinen](https://orcid.org/0000-0003-0752-3640)
+- [Toby Newberry](https://ora.ox.ac.uk/objects/uuid:b6b3bc2e-ba48-41d2-af7e-83f07c1fe141)
 - [Oscar Horta](https://en.wikipedia.org/wiki/Oscar_Horta)
 
 ## Altruísmo eficaz
@@ -14230,12 +14224,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Toby Ord](https://en.wikipedia.org/wiki/Toby_Ord) ★
 - [Peter Singer](https://en.wikipedia.org/wiki/Peter_Singer) ★
 - [Holden Karnofsky](https://en.wikipedia.org/wiki/Holden_Karnofsky)
-- [Nick Beckstead](https://scholar.google.com/scholar?q=%22Nick+Beckstead%22)
+- [Nick Beckstead](https://www.nickbeckstead.com/)
 - [Hilary Greaves](https://en.wikipedia.org/wiki/Hilary_Greaves)
 - [Nick Bostrom](https://en.wikipedia.org/wiki/Nick_Bostrom)
 - [Brian Tomasik](https://en.wikipedia.org/wiki/Brian_Tomasik)
-- [Magnus Vinding](https://scholar.google.com/scholar?q=%22Magnus+Vinding%22)
-- [Tobias Baumann](https://scholar.google.com/scholar?q=%22Tobias+Baumann%22)
+- [Magnus Vinding](https://magnusvinding.com/)
+- [Tobias Baumann](https://centerforreducingsuffering.org/author/tobiasbaumann/)
 - [David Pearce](https://en.wikipedia.org/wiki/David_Pearce_(philosopher))
 - [Jacy Reese Anthis](https://en.wikipedia.org/wiki/Jacy_Reese_Anthis)
 
@@ -14346,9 +14340,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [André Bacchi](https://www.instagram.com/bacchi.andre)
 - [Luana Araújo](https://www.instagram.com/drluanaaraujo)
 - [Daniel Gontijo](https://x.com/profgontijo)
-- [Ruth Helena Bellinghini](https://scholar.google.com/scholar?q=%22Ruth+Helena+Bellinghini%22)
-- [Marcelo Takeshi Yamashita](https://scholar.google.com/scholar?q=%22Marcelo+Takeshi+Yamashita%22)
-- [Daniel Dahis](https://scholar.google.com/scholar?q=%22Daniel+Dahis%22)
+- [Ruth Helena Bellinghini](https://www.revistaquestaodeciencia.com.br/autor/ruth-helena-bellinghini)
+- [Marcelo Takeshi Yamashita](https://portaldocentes.unesp.br/portaldocentes/docentes/192609)
+- [Daniel Dahis](https://www.ufrgs.br/ppgbm/com-mais-de-meio-milhao-de-seguidores-pesquisador-daniel-dahis-fala-sobre-ciencia-e-comunicacao-em-seminario-aberto-a-comunidade-academica/)
 
 ## Divulgação filosófica
 
@@ -14388,7 +14382,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Marilena Chaui](https://en.wikipedia.org/wiki/Marilena_Chaui)
 - [Robert Todd Carroll](https://en.wikipedia.org/wiki/Robert_Todd_Carroll) 🪦
 - [David Chalmers](https://en.wikipedia.org/wiki/David_Chalmers)
-- [David Bourget](https://scholar.google.com/scholar?q=%22David+Bourget%22)
+- [David Bourget](https://www.dbourget.com/)
 
 ## Divulgação linguística
 
@@ -14458,7 +14452,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Snopes](https://www.snopes.com/)
 - [Full Fact](https://fullfact.org/)
-- [Agência Lupa](https://www.agencialupa.org/)
+- [Lupa](https://www.agencialupa.org/)
 - [Aos Fatos](https://www.aosfatos.org/)
 - [FactCheck.org](https://www.factcheck.org/)
 - [PolitiFact](https://www.politifact.com/)
@@ -14475,7 +14469,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BOOM (Índia)](https://www.boomlive.in/)
 - [Roundcheck (Nigéria)](https://roundcheck.com.ng/)
 - [FactCheckHub (Nigéria)](https://factcheckhub.com/)
-- [ABC News Fact Check (Austrália)](https://www.abc.net.au/news/factcheck)
+- [ABC News Fact Check (Austrália)](https://www.abc.net.au/news/factcheck) 🪦
 - [AAP FactCheck (Austrália)](https://www.aap.com.au/factcheck/)
 - [Annie Lab (Hong Kong)](https://annielab.org/)
 - [China Fact Check / 有据 (China)](https://chinafactcheck.com/)
@@ -14512,7 +14506,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável sobre a vida profissional: sites de vagas e freelance, trabalho remoto, currículo e portfólio, entrevistas, salários, recrutamento, qualificação, direitos trabalhistas e conceitos de carreira.
 
-Biblioteca temática da BiblioVerse (The Job Library), com curadoria humana. Página: https://biblioverse.org/job/ · 319 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Job Library), com curadoria humana. Página: https://biblioverse.org/job/ · 319 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -14970,16 +14964,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros
 
-- [Richard N. Bolles - What Color Is Your Parachute?](https://www.goodreads.com/search?q=What+Color+Is+Your+Parachute) ★
-- [Bill Burnett e Dave Evans - O Design da Sua Vida](https://www.goodreads.com/search?q=Designing+Your+Life+Burnett+Evans) ★
-- [Cal Newport - So Good They Can't Ignore You](https://www.goodreads.com/search?q=Cal+Newport+So+Good+They+Can%27t+Ignore+You)
-- [Reid Hoffman - Comece por Você](https://www.goodreads.com/search?q=Reid+Hoffman+The+Start-up+of+You)
-- [Herminia Ibarra - Working Identity](https://www.goodreads.com/search?q=Herminia+Ibarra+Working+Identity)
-- [Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes](https://www.goodreads.com/search?q=Covey+7+Habits+of+Highly+Effective+People)
-- [Dale Carnegie - Como Fazer Amigos e Influenciar Pessoas](https://www.goodreads.com/search?q=Dale+Carnegie+How+to+Win+Friends)
-- [Daniel Pink - Motivação 3.0](https://www.goodreads.com/search?q=Daniel+Pink+Drive)
-- [Chris Voss - Negocie Como Se Sua Vida Dependesse Disso](https://www.goodreads.com/search?q=Chris+Voss+Never+Split+the+Difference)
-- [Keith Ferrazzi - Never Eat Alone](https://www.goodreads.com/search?q=Keith+Ferrazzi+Never+Eat+Alone)
+- [Richard N. Bolles - What Color Is Your Parachute?](https://www.goodreads.com/book/show/6932) ★
+- [Bill Burnett e Dave Evans - O Design da Sua Vida](https://www.goodreads.com/book/show/26046333) ★
+- [Cal Newport - So Good They Can't Ignore You](https://www.goodreads.com/book/show/13525945)
+- [Reid Hoffman - Comece por Você](https://www.goodreads.com/book/show/19812285)
+- [Herminia Ibarra - Working Identity](https://www.goodreads.com/book/show/26089)
+- [Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes](https://www.goodreads.com/book/show/36072)
+- [Dale Carnegie - Como Fazer Amigos e Influenciar Pessoas](https://www.goodreads.com/book/show/4865)
+- [Daniel Pink - Motivação 3.0](https://www.goodreads.com/book/show/6452796)
+- [Chris Voss - Negocie Como Se Sua Vida Dependesse Disso](https://www.goodreads.com/book/show/123857637)
+- [Keith Ferrazzi - Never Eat Alone](https://www.goodreads.com/book/show/84699)
 
 ### Pessoas
 
@@ -15000,7 +14994,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável sobre organização: gestão do tempo, produtividade, apps de tarefas e notas, gestão de projetos e equipes, organização da casa e das finanças, metodologias, livros e pessoas.
 
-Biblioteca temática da BiblioVerse (The Organization Library), com curadoria humana. Página: https://biblioverse.org/management/ · 282 itens · atualizada em 2026-11-21.
+Biblioteca temática da BiblioVerse (The Organization Library), com curadoria humana. Página: https://biblioverse.org/management/ · 282 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -15026,7 +15020,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Organização pessoal e do lar
 
 - [Organização profissional (personal organizer)](https://en.wikipedia.org/wiki/Professional_organizing)
-- [Método KonMari](https://en.wikipedia.org/wiki/Marie_Kondo) ★
+- [Método KonMari](https://konmari.com/about-the-konmari-method/) ★
 - [Vida simples e minimalismo](https://en.wikipedia.org/wiki/Simple_living)
 - [Bullet Journal](https://en.wikipedia.org/wiki/Bullet_journal) ★
 - [Agenda e planner](https://en.wikipedia.org/wiki/Personal_organizer)
@@ -15112,7 +15106,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Roam Research](https://roamresearch.com/)
 - [Anytype](https://anytype.io/)
 - [Capacities](https://capacities.io/)
-- [Tana](https://tana.inc/)
+- [Tana Outliner](https://outliner.tana.inc/)
 - [Craft](https://www.craft.do/)
 - [Bear](https://bear.app/)
 - [Joplin](https://joplinapp.org/)
@@ -15137,10 +15131,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cal.com](https://cal.com/)
 - [Doodle](https://doodle.com/)
 - [When2meet](https://www.when2meet.com/)
-- [Amie](https://amie.so/)
 
 ### Planejamento com IA
 
+- [Amie](https://amie.so/)
 - [Motion](https://www.usemotion.com/) ★
 - [Reclaim.ai](https://reclaim.ai/)
 - [Sunsama](https://www.sunsama.com/)
@@ -15344,23 +15338,23 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros
 
-- [David Allen - A Arte de Fazer Acontecer (GTD)](https://www.goodreads.com/search?q=David+Allen+Getting+Things+Done) ★
-- [James Clear - Hábitos Atômicos](https://www.goodreads.com/search?q=James+Clear+Atomic+Habits) ★
-- [Cal Newport - Trabalho Focado](https://www.goodreads.com/search?q=Cal+Newport+Deep+Work) ★
-- [Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes](https://www.goodreads.com/search?q=Covey+7+Habits+of+Highly+Effective+People)
-- [Charles Duhigg - O Poder do Hábito](https://www.goodreads.com/search?q=Charles+Duhigg+The+Power+of+Habit)
-- [Greg McKeown - Essencialismo](https://www.goodreads.com/search?q=Greg+McKeown+Essentialism)
-- [Oliver Burkeman - Quatro Mil Semanas](https://www.goodreads.com/search?q=Oliver+Burkeman+Four+Thousand+Weeks)
-- [Tiago Forte - Criando um Segundo Cérebro](https://www.goodreads.com/search?q=Tiago+Forte+Building+a+Second+Brain)
-- [Sönke Ahrens - How to Take Smart Notes](https://www.goodreads.com/search?q=Sonke+Ahrens+How+to+Take+Smart+Notes)
-- [Marie Kondo - A Mágica da Arrumação](https://www.goodreads.com/search?q=Marie+Kondo+The+Life-Changing+Magic+of+Tidying+Up)
-- [Francesco Cirillo - The Pomodoro Technique](https://www.goodreads.com/search?q=Francesco+Cirillo+The+Pomodoro+Technique)
-- [Brian Tracy - Engula Aquele Sapo](https://www.goodreads.com/search?q=Brian+Tracy+Eat+That+Frog)
-- [Gary Keller - A Única Coisa](https://www.goodreads.com/search?q=Gary+Keller+The+One+Thing)
-- [John Doerr - Avalie o Que Importa](https://www.goodreads.com/search?q=John+Doerr+Measure+What+Matters)
-- [Jeff Sutherland - Scrum](https://www.goodreads.com/search?q=Jeff+Sutherland+Scrum+The+Art+of+Doing+Twice+the+Work)
-- [Peter Drucker - O Gestor Eficaz](https://www.goodreads.com/search?q=Peter+Drucker+The+Effective+Executive)
-- [Christian Barbosa - A Tríade do Tempo](https://www.goodreads.com/search?q=Christian+Barbosa+A+Triade+do+Tempo)
+- [David Allen - A Arte de Fazer Acontecer (GTD)](https://www.goodreads.com/book/show/1633) ★
+- [James Clear - Hábitos Atômicos](https://www.goodreads.com/book/show/40121378) ★
+- [Cal Newport - Trabalho Focado](https://www.goodreads.com/book/show/25744928) ★
+- [Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes](https://www.goodreads.com/book/show/36072)
+- [Charles Duhigg - O Poder do Hábito](https://www.goodreads.com/book/show/12609433)
+- [Greg McKeown - Essencialismo](https://www.goodreads.com/book/show/19776547)
+- [Oliver Burkeman - Quatro Mil Semanas](https://www.goodreads.com/book/show/54785515)
+- [Tiago Forte - Criando um Segundo Cérebro](https://www.goodreads.com/book/show/59616977)
+- [Sönke Ahrens - How to Take Smart Notes](https://www.goodreads.com/book/show/34507927)
+- [Marie Kondo - A Mágica da Arrumação](https://www.goodreads.com/book/show/22318578)
+- [Francesco Cirillo - The Pomodoro Technique](https://www.goodreads.com/book/show/18482790)
+- [Brian Tracy - Engula Aquele Sapo](https://www.goodreads.com/book/show/95887)
+- [Gary Keller - A Única Coisa](https://www.goodreads.com/book/show/16256798)
+- [John Doerr - Avalie o Que Importa](https://www.goodreads.com/book/show/39286958)
+- [Jeff Sutherland - Scrum](https://www.goodreads.com/book/show/19288230)
+- [Peter Drucker - O Gestor Eficaz](https://www.goodreads.com/book/show/48019)
+- [Christian Barbosa - A Tríade do Tempo](https://www.goodreads.com/book/show/13618175)
 
 ### Pessoas
 
@@ -15383,7 +15377,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores sites sociais por categoria: redes sociais, mensagens, fóruns, vídeo, avaliações, buscadores e ferramentas de análise. O projeto é minimalista e conta com uma biblioteca essencial sobre redes sociais, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 580 itens · atualizada em 2026-12-04.
+Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 580 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Altruísmo e petições
@@ -16112,7 +16106,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável para quem quer viajar: conceitos, guias e wikis, passagens e milhas, hospedagem, passeios, comunidades e blogs, principais destinos, saúde, segurança, vistos e ferramentas do viajante.
 
-Biblioteca temática da BiblioVerse (The Travel Library), com curadoria humana. Página: https://biblioverse.org/travel/ · 396 itens · atualizada em 2026-11-24.
+Biblioteca temática da BiblioVerse (The Travel Library), com curadoria humana. Página: https://biblioverse.org/travel/ · 396 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -16223,7 +16217,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Wanderlog](https://wanderlog.com/) ★
 - [TripIt](https://www.tripit.com/) ★
 - [Rome2Rio](https://www.rome2rio.com/) ★
-- [Google Travel](https://www.google.com/travel/)
+- [Google Travel (Explorar)](https://www.google.com/travel/explore): EN: Google Travel (Explore)
 - [Tripadvisor](https://www.tripadvisor.com/) ★
 - [Roadtrippers](https://roadtrippers.com/)
 - [Visit A City](https://www.visitacity.com/)
@@ -16649,16 +16643,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros de viagem
 
-- [Jack Kerouac - On the Road](https://www.goodreads.com/search?q=Jack+Kerouac+On+the+Road) ★
-- [Rolf Potts - Vagabonding](https://www.goodreads.com/search?q=Rolf+Potts+Vagabonding) ★
-- [Alain de Botton - A Arte de Viajar](https://www.goodreads.com/search?q=Alain+de+Botton+The+Art+of+Travel)
-- [Paul Theroux - The Great Railway Bazaar](https://www.goodreads.com/search?q=Paul+Theroux+The+Great+Railway+Bazaar)
-- [Bill Bryson - Uma Caminhada na Floresta](https://www.goodreads.com/search?q=Bill+Bryson+A+Walk+in+the+Woods)
-- [Jon Krakauer - Na Natureza Selvagem](https://www.goodreads.com/search?q=Jon+Krakauer+Into+the+Wild)
-- [Elizabeth Gilbert - Comer, Rezar, Amar](https://www.goodreads.com/search?q=Elizabeth+Gilbert+Eat+Pray+Love)
-- [Che Guevara - Diários de Motocicleta](https://www.goodreads.com/search?q=Che+Guevara+The+Motorcycle+Diaries)
-- [Amyr Klink - Cem Dias entre Céu e Mar](https://www.goodreads.com/search?q=Amyr+Klink+Cem+Dias+entre+C%C3%A9u+e+Mar)
-- [Marco Polo - As Viagens](https://www.goodreads.com/search?q=Marco+Polo+The+Travels)
+- [Jack Kerouac - On the Road](https://www.goodreads.com/book/show/70401) ★
+- [Rolf Potts - Vagabonding](https://www.goodreads.com/book/show/100247) ★
+- [Alain de Botton - A Arte de Viajar](https://www.goodreads.com/book/show/23422)
+- [Paul Theroux - The Great Railway Bazaar](https://www.goodreads.com/book/show/63689)
+- [Bill Bryson - Uma Caminhada na Floresta](https://www.goodreads.com/book/show/9791)
+- [Jon Krakauer - Na Natureza Selvagem](https://www.goodreads.com/book/show/60869516)
+- [Elizabeth Gilbert - Comer, Rezar, Amar](https://www.goodreads.com/book/show/19501)
+- [Che Guevara - Diários de Motocicleta](https://www.goodreads.com/book/show/172732)
+- [Amyr Klink - Cem Dias entre Céu e Mar](https://www.goodreads.com/book/show/1575430)
+- [Marco Polo - As Viagens](https://www.goodreads.com/book/show/574929)
 
 ### Viajantes e exploradores
 
@@ -16679,7 +16673,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável para evitar golpes, fraudes e scams: tipos de golpe, apostas e jogos de azar, ferramentas para verificar sites, perfis e investimentos, onde denunciar, guias oficiais, proteção digital, livros, documentários e quem desmascara golpes.
 
-Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 339 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 341 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -16780,7 +16774,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Gregor MacGregor e o país inventado de Poyais](https://en.wikipedia.org/wiki/Gregor_MacGregor) 🪦
 - [Bolha dos Mares do Sul](https://en.wikipedia.org/wiki/South_Sea_Company)
 - [Sheik dos Bitcoins (Francisley Valdevino da Silva)](https://www1.folha.uol.com.br/mercado/2022/11/sheik-dos-bitcoins-e-preso-pela-pf-por-suspeita-de-continuar-operando.shtml)
-- [Golpe da WLJC (Willian Bigode, Scarpa e Mayke)](https://bpmoney.com.br/negocios/scarpa-e-mayke-acusam-willian-bigode-de-golpe/)
+- [Caso XLand (investimento em criptomoedas)](https://www.gazetaesportiva.com/times/palmeiras/justica-condena-willian-bigode-e-empresas-a-devolverem-r-63-milhoes-a-gustavo-scarpa/)
 
 ### Golpes comuns no Brasil
 
@@ -16832,7 +16826,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Jogo patológico (vício em apostas)](https://en.wikipedia.org/wiki/Problem_gambling) ★
 - [Polymarket (mercado de previsões)](https://en.wikipedia.org/wiki/Polymarket)
 
-### Regulação e sites autorizados
+### Regulação
 
 - [Lei das Bets](https://pt.wikipedia.org/wiki/Lei_das_Bets) ★
 - [Secretaria de Prêmios e Apostas (Ministério da Fazenda)](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas) ★
@@ -16920,7 +16914,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Full Fact](https://fullfact.org/)
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer)
 - [Aos Fatos](https://www.aosfatos.org/) ★
-- [Agência Lupa](https://www.agencialupa.org/)
+- [Lupa](https://www.agencialupa.org/)
 - [Boatos.org](https://www.boatos.org/)
 - [E-farsas](https://www.e-farsas.com/)
 - [Projeto Comprova](https://projetocomprova.com.br/)
@@ -16933,7 +16927,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BOOM (Índia)](https://www.boomlive.in/)
 - [Roundcheck (Nigéria)](https://roundcheck.com.ng/)
 - [FactCheckHub (Nigéria)](https://factcheckhub.com/)
-- [ABC News Fact Check (Austrália)](https://www.abc.net.au/news/factcheck)
+- [ABC News Fact Check (Austrália)](https://www.abc.net.au/news/factcheck) 🪦
 - [AAP FactCheck (Austrália)](https://www.aap.com.au/factcheck/)
 - [Annie Lab (Hong Kong)](https://annielab.org/)
 - [China Fact Check / 有据 (China)](https://chinafactcheck.com/)
@@ -16943,13 +16937,15 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Brasil
 
-- [SaferNet — Denuncie](https://new.safernet.org.br/denuncie) ★
+- [SaferNet: denuncie crimes contra direitos humanos na internet](https://new.safernet.org.br/denuncie) ★
 - [Registrato (Banco Central)](https://www.bcb.gov.br/cidadaniafinanceira/registrato) ★
 - [Reclamação ao Banco Central](https://www.bcb.gov.br/meubc/registrar_reclamacao)
 - [CERT.br (incidentes de segurança)](https://cert.br/reportar/)
 - [Consumidor.gov.br](https://www.consumidor.gov.br/)
 - [Sofri um golpe, e agora? (Ministério da Justiça)](https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora)
 - [Registrar ocorrência policial online (Delegacia Virtual)](https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online)
+- [Como pedir a devolução de um Pix por golpe (MED)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/nova-regra-do-pix-amplia-prazo-para-contestar-golpe)
+- [Comunica PF (só crimes federais)](https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes)
 - [CVM — Denúncia (investimentos)](https://www.gov.br/cvm/pt-br/canais_atendimento/delacao-anonima)
 - [Celular Seguro (bloqueio após roubo ou perda)](https://celularseguro.mj.gov.br/)
 
@@ -17065,20 +17061,20 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros
 
-- [Robert Cialdini - As Armas da Persuasão](https://www.goodreads.com/search?q=Robert+Cialdini+Influence) ★
-- [Kevin Mitnick - A Arte de Enganar](https://www.goodreads.com/search?q=Kevin+Mitnick+The+Art+of+Deception) ★
-- [Maria Konnikova - The Confidence Game](https://www.goodreads.com/search?q=Maria+Konnikova+The+Confidence+Game) ★
-- [Frank Abagnale - Prenda-me Se For Capaz](https://www.goodreads.com/search?q=Frank+Abagnale+Catch+Me+If+You+Can)
-- [John Carreyrou - Bad Blood](https://www.goodreads.com/search?q=John+Carreyrou+Bad+Blood)
-- [Bethany McLean - The Smartest Guys in the Room](https://www.goodreads.com/search?q=Bethany+McLean+The+Smartest+Guys+in+the+Room)
-- [Zeke Faux - Number Go Up](https://www.goodreads.com/search?q=Zeke+Faux+Number+Go+Up)
-- [Dan Davies - Lying for Money](https://www.goodreads.com/search?q=Dan+Davies+Lying+for+Money)
-- [Brian Krebs - Spam Nation](https://www.goodreads.com/search?q=Brian+Krebs+Spam+Nation)
-- [Jordan Belfort - O Lobo de Wall Street](https://www.goodreads.com/search?q=Jordan+Belfort+The+Wolf+of+Wall+Street) ★
-- [Diana B. Henriques - The Wizard of Lies](https://www.goodreads.com/search?q=Diana+Henriques+The+Wizard+of+Lies)
-- [Harry Markopolos - No One Would Listen](https://www.goodreads.com/search?q=Harry+Markopolos+No+One+Would+Listen)
+- [Robert Cialdini - As Armas da Persuasão](https://www.goodreads.com/book/show/28815) ★
+- [Kevin Mitnick - A Arte de Enganar](https://www.goodreads.com/book/show/18160) ★
+- [Maria Konnikova - The Confidence Game](https://www.goodreads.com/book/show/25387895) ★
+- [Frank Abagnale - Prenda-me Se For Capaz](https://www.goodreads.com/book/show/138269)
+- [John Carreyrou - Bad Blood](https://www.goodreads.com/book/show/37976541)
+- [Bethany McLean - The Smartest Guys in the Room](https://www.goodreads.com/book/show/113576)
+- [Zeke Faux - Number Go Up](https://www.goodreads.com/book/show/123276708)
+- [Dan Davies - Lying for Money](https://www.goodreads.com/book/show/38605195)
+- [Brian Krebs - Spam Nation](https://www.goodreads.com/book/show/18509663)
+- [Jordan Belfort - O Lobo de Wall Street](https://www.goodreads.com/book/show/522776) ★
+- [Diana B. Henriques - The Wizard of Lies](https://www.goodreads.com/book/show/10517743)
+- [Harry Markopolos - No One Would Listen](https://www.goodreads.com/book/show/7740121)
 - [Michael Lewis - Going Infinite](https://en.wikipedia.org/wiki/Going_Infinite)
-- [David W. Maurer - The Big Con](https://www.goodreads.com/search?q=David+Maurer+The+Big+Con)
+- [David W. Maurer - The Big Con](https://www.goodreads.com/book/show/403452)
 
 ### Filmes e documentários
 
@@ -17141,7 +17137,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de crenças falsas: teorias da conspiração, negacionismo, pseudociências, medicina alternativa, paranormal, fraudes, seitas e desinformação — com organizações céticas, checagem de fatos, livros e podcasts para desmenti-las.
 
-Biblioteca temática da BiblioVerse (The Conspiracy Library), com curadoria humana. Página: https://biblioverse.org/conspiracy/ · 447 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Conspiracy Library), com curadoria humana. Página: https://biblioverse.org/conspiracy/ · 446 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Teorias da conspiração
@@ -17205,7 +17201,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Origem artificial do HIV](https://pt.wikipedia.org/wiki/Hip%C3%B3teses_rejeitadas_sobre_a_origem_da_AIDS): EN: HIV/AIDS origins conspiracy
 - [Flúor na água](https://en.wikipedia.org/wiki/Opposition_to_water_fluoridation): EN: Water fluoridation controversy
 - [Big Pharma esconde a cura do câncer](https://pt.wikipedia.org/wiki/Teoria_da_conspira%C3%A7%C3%A3o_da_Big_Pharma): EN: Big Pharma hides the cure
-- [Chips em vacinas](https://pt.wikipedia.org/wiki/Desinforma%C3%A7%C3%A3o_na_pandemia_de_COVID-19): EN: Vaccine microchips
+- [Chips em vacinas](https://www.aosfatos.org/noticias/vacinas-testadas-contra-covid-19-nao-usam-nanochip-para-rastrear-pessoas-pelo-5g/): EN: Vaccine microchips
 - [Morgellons](https://pt.wikipedia.org/wiki/Morgellons)
 
 ### Cultura pop e celebridades
@@ -17480,10 +17476,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Uri Geller](https://pt.wikipedia.org/wiki/Uri_Geller) ★
 - [Peter Popoff](https://en.wikipedia.org/wiki/Peter_Popoff)
-- [Zé Arigó](https://pt.wikipedia.org/wiki/Z%C3%A9_Arig%C3%B3)
+- [Zé Arigó](https://pt.wikipedia.org/wiki/Z%C3%A9_Arig%C3%B3) 🪦
 - [João de Deus](https://pt.wikipedia.org/wiki/Jo%C3%A3o_de_Deus_(m%C3%A9dium))
 - [Thomaz Green Morton](https://pt.wikipedia.org/wiki/Thomaz_Green_Morton)
-- [Sylvia Browne](https://en.wikipedia.org/wiki/Sylvia_Browne)
+- [Sylvia Browne](https://en.wikipedia.org/wiki/Sylvia_Browne) 🪦
 - [John Edward](https://pt.wikipedia.org/wiki/John_Edward)
 - [Kevin Trudeau](https://pt.wikipedia.org/wiki/Kevin_Trudeau)
 
@@ -17548,11 +17544,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Alex Jones (Infowars)](https://pt.wikipedia.org/wiki/Alex_Jones) ★
 - [David Icke](https://pt.wikipedia.org/wiki/David_Icke) ★
-- [Erich von Däniken](https://pt.wikipedia.org/wiki/Erich_von_D%C3%A4niken)
+- [Erich von Däniken](https://pt.wikipedia.org/wiki/Erich_von_D%C3%A4niken) 🪦
 - [Deepak Chopra](https://pt.wikipedia.org/wiki/Deepak_Chopra)
-- [Olavo de Carvalho](https://pt.wikipedia.org/wiki/Olavo_de_Carvalho)
+- [Olavo de Carvalho](https://pt.wikipedia.org/wiki/Olavo_de_Carvalho) 🪦
 - [Children's Health Defense (Robert F. Kennedy Jr.)](https://en.wikipedia.org/wiki/Children's_Health_Defense)
-- [Milton William Cooper](https://en.wikipedia.org/wiki/Milton_William_Cooper)
+- [Milton William Cooper](https://en.wikipedia.org/wiki/Milton_William_Cooper) 🪦
 - [Graham Hancock](https://pt.wikipedia.org/wiki/Graham_Hancock)
 - [Brasil Paralelo](https://pt.wikipedia.org/wiki/Brasil_Paralelo)
 - [PragerU](https://pt.wikipedia.org/wiki/PragerU)
@@ -17618,7 +17614,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [PolitiFact](https://www.politifact.com/)
 - [FactCheck.org](https://www.factcheck.org/)
 - [Full Fact](https://fullfact.org/)
-- [Agência Lupa](https://www.agencialupa.org/) ★
+- [Lupa](https://www.agencialupa.org/) ★
 - [Aos Fatos](https://www.aosfatos.org/) ★
 - [Boatos.org](https://www.boatos.org/)
 - [E-farsas](https://www.e-farsas.com/)
@@ -17665,7 +17661,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Bad News Game](https://www.getbadnews.com/)
 - [Lista de teorias da conspiração (Wikipédia)](https://pt.wikipedia.org/wiki/Lista_de_teorias_de_conspira%C3%A7%C3%A3o): EN: List of conspiracy theories (Wikipedia)
 - [Lista de tópicos caracterizados como pseudociência](https://pt.wikipedia.org/wiki/Lista_de_t%C3%B3picos_considerados_pseudoci%C3%AAncias): EN: List of topics characterized as pseudoscience
-- [As Maiores Teorias da Conspiração (As Superlistas)](https://assuperlistas.com/2026/03/11/as-maiores-teorias-da-conspiracao/): EN: The Biggest Conspiracy Theories (As Superlistas)
 - [An Organized Collection of Irrational Nonsense](https://ozgurnevres.com/organized-collection-irrational-nonsense/)
 
 ## Livros
@@ -17678,8 +17673,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Truque ou Tratamento (Singh e Ernst)](https://en.wikipedia.org/wiki/Trick_or_Treatment%3F): EN: Trick or Treatment (Singh & Ernst)
 - [Fads and Fallacies in the Name of Science (Martin Gardner)](https://pt.wikipedia.org/wiki/Manias_e_Crendices_em_Nome_da_Ci%C3%AAncia)
 - [Flim-Flam! (James Randi)](https://en.wikipedia.org/wiki/Flim-Flam!)
-- [Contra a Realidade (Pasternak e Orsi)](https://www.goodreads.com/search?q=Contra+a+Realidade+Pasternak+Orsi): EN: Against Reality (Pasternak & Orsi)
-- [Ciência no Cotidiano (Pasternak e Orsi)](https://www.goodreads.com/search?q=Ci%C3%AAncia+no+Cotidiano+Pasternak+Orsi): EN: Science in Everyday Life (Pasternak & Orsi)
+- [Contra a Realidade (Pasternak e Orsi)](https://www.goodreads.com/book/show/58876169): EN: Against Reality (Pasternak & Orsi)
+- [Ciência no Cotidiano (Pasternak e Orsi)](https://www.goodreads.com/book/show/53262632): EN: Science in Everyday Life (Pasternak & Orsi)
 - [Mercadores da Dúvida (Oreskes e Conway)](https://en.wikipedia.org/wiki/Merchants_of_Doubt) ★: EN: Merchants of Doubt (Oreskes & Conway)
 - [O Andar do Bêbado (Leonard Mlodinow)](https://pt.wikipedia.org/wiki/O_Andar_do_B%C3%AAbado): EN: The Drunkard's Walk (Leonard Mlodinow)
 - [Paranormality (Richard Wiseman)](https://en.wikipedia.org/wiki/Paranormality_(book))
@@ -17687,14 +17682,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Conspirações e desinformação
 
-- [Suspicious Minds (Rob Brotherton)](https://www.goodreads.com/search?q=Suspicious+Minds+Rob+Brotherton)
-- [Escape the Rabbit Hole (Mick West)](https://www.goodreads.com/search?q=Escape+the+Rabbit+Hole+Mick+West)
-- [Foolproof (Sander van der Linden)](https://www.goodreads.com/search?q=Foolproof+Sander+van+der+Linden)
+- [Suspicious Minds (Rob Brotherton)](https://www.goodreads.com/book/show/23848322)
+- [Escaping the Rabbit Hole (Mick West)](https://www.goodreads.com/book/show/37510834)
+- [Foolproof (Sander van der Linden)](https://www.goodreads.com/book/show/61089459)
 - [The Paranoid Style in American Politics (Richard Hofstadter)](https://en.wikipedia.org/wiki/The_Paranoid_Style_in_American_Politics) ★
-- [Os Engenheiros do Caos (Giuliano da Empoli)](https://www.goodreads.com/search?q=Os+Engenheiros+do+Caos): EN: The Engineers of Chaos (Giuliano da Empoli)
-- [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/search?q=A+M%C3%A1quina+do+%C3%93dio+Patr%C3%ADcia+Campos+Mello): EN: The Hate Machine (Patrícia Campos Mello)
+- [Os Engenheiros do Caos (Giuliano da Empoli)](https://www.goodreads.com/book/show/49038494): EN: The Engineers of Chaos (Giuliano da Empoli)
+- [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/book/show/54554559): EN: The Hate Machine (Patrícia Campos Mello)
 - [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger:_A_Trip_into_the_Mirror_World)
-- [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/search?q=A+Culture+of+Conspiracy+Barkun)
+- [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/book/show/761553)
 - [Conspiracy Theories: A Very Short Introduction](https://www.goodreads.com/search?q=Conspiracy+Theories+A+Very+Short+Introduction)
 - [Extraordinary Popular Delusions and the Madness of Crowds (Charles Mackay)](https://pt.wikipedia.org/wiki/Memorando_de_Extraordin%C3%A1rios_Engodos_Populares_e_a_Loucura_das_Multid%C3%B5es)
 
@@ -17740,7 +17735,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia.
 
-Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 706 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 705 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria.
 
 ## Crimes famosos
@@ -17909,7 +17904,7 @@ Legenda: ★ destaque da curadoria.
 - [Caso Antônia Ione Rodrigues da Silva (2025)](https://www.metropoles.com/distrito-federal/na-mira/faccionados-do-cv-matam-cozinheira-que-se-recusou-a-envenenar-pms): EN: Antônia Ione Rodrigues da Silva case (2025)
 - [Caso Juliana Garcia (61 socos em elevador, Natal, 2025)](https://sbtnews.sbt.com.br/noticia/brasil/acusado-de-espancar-namorada-vai-a-juri-popular-em-natal): EN: Juliana Garcia case (61 punches in an elevator, Natal, 2025)
 - [Caso Anna Gabriela Faria Lima e filho (Cotia, 2026)](https://sbtnews.sbt.com.br/noticia/brasil/policia-prende-suspeito-de-matar-ex-e-filho-na-grande-sp): EN: Anna Gabriela Faria Lima and son case (Cotia, 2026)
-- [Caso Lucas Portela (agressão a vizinhas em elevador, Tijuca, 2026)](https://sbtnews.sbt.com.br/noticia/brasil/quem-e-o-lutador-de-jiu-jitsu-preso-apos-espancar-vizinhas): EN: Lucas Portela case (elevator attack on two neighbours, Rio, 2026)
+- [Agressão a duas vizinhas em prédio no Maracanã, Rio (acusação em andamento, 2026)](https://sbtnews.sbt.com.br/noticia/brasil/quem-e-o-lutador-de-jiu-jitsu-preso-apos-espancar-vizinhas): EN: Attack on two neighbours in a Maracanã building, Rio (ongoing prosecution, 2026)
 
 ### Crimes políticos
 
@@ -17927,11 +17922,10 @@ Legenda: ★ destaque da curadoria.
 - [Operação Zelotes](https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Zelotes): EN: Operation Zealots
 - [Máfia da merenda (São Paulo)](https://pt.wikipedia.org/wiki/M%C3%A1fia_da_merenda): EN: School lunch mafia (São Paulo)
 - [Rachadinha](https://pt.wikipedia.org/wiki/Rachadinha): EN: Rachadinha (salary kickbacks)
-- [Caso Queiroz (rachadinha de Flávio Bolsonaro)](https://pt.wikipedia.org/wiki/Caso_Queiroz): EN: Queiroz case (Flávio Bolsonaro kickbacks)
+- [Caso Queiroz (investigação arquivada na esfera criminal em 2022)](https://pt.wikipedia.org/wiki/Caso_Queiroz): EN: Queiroz case (criminal investigation closed in 2022)
 - [Orçamento secreto](https://pt.wikipedia.org/wiki/Or%C3%A7amento_secreto): EN: Secret budget
 - [Fraudes no INSS (2025)](https://pt.wikipedia.org/wiki/Esquema_de_fraudes_no_INSS) ★: EN: INSS pension fraud scheme (2025)
 - [Escândalo do Banco Master (2025)](https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Master): EN: Banco Master scandal (2025)
-- [Autodeclaração de Flávio Bolsonaro como "presidente eleito" (2026)](https://www.correiobraziliense.com.br/politica/2026/10/7529703-flavio-bolsonaro-se-autodeclara-verdadeiro-presidente-eleito-do-brasil.html) ★: EN: Flávio Bolsonaro self-declares "president-elect" (2026)
 
 ### Assassinos em série brasileiros
 
@@ -17981,7 +17975,7 @@ Legenda: ★ destaque da curadoria.
 
 ### Ricos e impunidade
 
-- [Caso Thor Batista (atropelamento do ciclista Wanderson, 2012)](https://www.jornalopcao.com.br/ultimas-noticias/thor-batista-e-absolvido-por-morte-de-ciclista-28827/): EN: Thor Batista case (cyclist Wanderson run over, 2012)
+- [Caso Thor Batista (morte do ciclista Wanderson em 2012; absolvido em 2015)](https://www.jornalopcao.com.br/ultimas-noticias/thor-batista-e-absolvido-por-morte-de-ciclista-28827/): EN: Thor Batista case (death of cyclist Wanderson in 2012; acquitted in 2015)
 - [Caso Pimenta Neves (assassinato de Sandra Gomide, 2000)](https://pt.wikipedia.org/wiki/Pimenta_Neves): EN: Pimenta Neves case (murder of Sandra Gomide, 2000)
 - [Caso do Porsche (Fernando Sastre, 2024)](https://sbtnews.sbt.com.br/noticia/brasil/caso-porsche-motorista-e-condenado-a-17-anos-de-prisao): EN: Porsche case (Fernando Sastre, 2024)
 - [Edemar Cid Ferreira e o Banco Santos](https://pt.wikipedia.org/wiki/Edemar_Cid_Ferreira): EN: Edemar Cid Ferreira and Banco Santos
@@ -18228,7 +18222,7 @@ Legenda: ★ destaque da curadoria.
 - [Atrocidades no Estado Livre do Congo](https://pt.wikipedia.org/wiki/Atrocidades_no_Estado_Livre_do_Congo): EN: Atrocities in the Congo Free State
 - [Escolas residenciais indígenas (Canadá)](https://pt.wikipedia.org/wiki/Sistema_canadense_de_escolas_residenciais_ind%C3%ADgenas): EN: Canadian Indian residential school system
 - [Lavanderias de Madalena](https://en.wikipedia.org/wiki/Magdalene_laundries_in_Ireland): EN: Magdalene laundries
-- [Caso Argentina Casting (Gianfranco Gaspar Núñez, 2026)](https://www.lacapital.com.ar/la-ciudad/quien-es-gianfranco-gaspar-nunez-el-rosarino-detras-argentina-casting-detenido-explotacion-sexual-mujeres-n10255650.html): EN: Argentina Casting case (Gianfranco Gaspar Núñez, 2026)
+- [Caso Argentina Casting (acusação em andamento, 2026)](https://www.cadena3.com/noticia/sociedad/extienden-por-tres-meses-la-prision-preventiva-de-gianfranco-gaspar-nunez_559370): EN: Argentina Casting case (ongoing prosecution, 2026)
 
 ### Experimentos antiéticos
 
@@ -18427,28 +18421,28 @@ Legenda: ★ destaque da curadoria.
 - [Pela Bandeira do Paraíso (Jon Krakauer)](https://en.wikipedia.org/wiki/Under_the_Banner_of_Heaven): EN: Under the Banner of Heaven (Jon Krakauer)
 - [Eichmann em Jerusalém (Hannah Arendt)](https://pt.wikipedia.org/wiki/Eichmann_em_Jerusal%C3%A9m): EN: Eichmann in Jerusalem (Hannah Arendt)
 - [Divisão de Homicídios (David Simon) — DarkSide](https://en.wikipedia.org/wiki/Homicide:_A_Year_on_the_Killing_Streets): EN: Homicide: A Year on the Killing Streets (David Simon)
-- [Mindhunter Profile: Mundo Serial Killer (Robert K. Ressler) — DarkSide](https://www.goodreads.com/search?q=Whoever+Fights+Monsters+Ressler): EN: Whoever Fights Monsters (Robert K. Ressler)
-- [Serial Killers: Anatomia do Mal (Harold Schechter) — DarkSide](https://www.goodreads.com/search?q=The+Serial+Killer+Files+Harold+Schechter): EN: The Serial Killer Files (Harold Schechter)
-- [Enciclopédia Serial Killers (Harold Schechter e David Everitt) — DarkSide](https://www.goodreads.com/search?q=A+to+Z+Encyclopedia+of+Serial+Killers): EN: The A to Z Encyclopedia of Serial Killers (Harold Schechter & David Everitt)
-- [Ed Gein: O Psicopata (Harold Schechter) — DarkSide](https://www.goodreads.com/search?q=Deviant+Harold+Schechter+Ed+Gein): EN: Deviant: The Shocking True Story of Ed Gein (Harold Schechter)
-- [Lady Killers: Assassinas em Série (Tori Telfer) — DarkSide](https://www.goodreads.com/search?q=Lady+Killers+Tori+Telfer): EN: Lady Killers (Tori Telfer)
-- [Vítima: O Outro Lado do Assassinato (Gary Kinder) — DarkSide](https://www.goodreads.com/search?q=Victim+The+Other+Side+of+Murder+Gary+Kinder): EN: Victim: The Other Side of Murder (Gary Kinder)
-- [Ossos do Ofício (Sue Black) — DarkSide](https://www.goodreads.com/search?q=All+That+Remains+Sue+Black): EN: All That Remains (Sue Black)
+- [Mindhunter Profile: Mundo Serial Killer (Robert K. Ressler) — DarkSide](https://www.goodreads.com/book/show/79085): EN: Whoever Fights Monsters (Robert K. Ressler)
+- [Serial Killers: Anatomia do Mal (Harold Schechter) — DarkSide](https://www.goodreads.com/book/show/421357): EN: The Serial Killer Files (Harold Schechter)
+- [Enciclopédia Serial Killers (Harold Schechter e David Everitt) — DarkSide](https://www.goodreads.com/book/show/299091): EN: The A to Z Encyclopedia of Serial Killers (Harold Schechter & David Everitt)
+- [Ed Gein: O Psicopata (Harold Schechter) — DarkSide](https://www.goodreads.com/book/show/391281): EN: Deviant: The Shocking True Story of Ed Gein (Harold Schechter)
+- [Lady Killers: Assassinas em Série (Tori Telfer) — DarkSide](https://www.goodreads.com/book/show/34017047): EN: Lady Killers (Tori Telfer)
+- [Vítima: O Outro Lado do Assassinato (Gary Kinder) — DarkSide](https://www.goodreads.com/book/show/747599): EN: Victim: The Other Side of Murder (Gary Kinder)
+- [Ossos do Ofício (Sue Black) — DarkSide](https://www.goodreads.com/book/show/35212990): EN: All That Remains (Sue Black)
 
 ### Brasileiros
 
 - [Rota 66 (Caco Barcellos)](https://pt.wikipedia.org/wiki/Rota_66_(livro)) ★
 - [Abusado (Caco Barcellos)](https://pt.wikipedia.org/wiki/Abusado_-_O_Dono_do_Morro_Dona_Marta)
 - [Holocausto Brasileiro (Daniela Arbex)](https://pt.wikipedia.org/wiki/Holocausto_Brasileiro) ★: EN: Brazilian Holocaust (Daniela Arbex)
-- [Todo Dia a Mesma Noite (Daniela Arbex)](https://www.goodreads.com/search?q=Todo+Dia+a+Mesma+Noite+Daniela+Arbex): EN: Every Day the Same Night (Daniela Arbex)
-- [Arrastados (Daniela Arbex)](https://www.goodreads.com/search?q=Arrastados+Daniela+Arbex)
-- [Cova 312 (Daniela Arbex)](https://www.goodreads.com/search?q=Cova+312+Daniela+Arbex)
-- [Mentes Perigosas (Ana Beatriz Barbosa Silva)](https://www.goodreads.com/search?q=Mentes+Perigosas+Ana+Beatriz+Barbosa+Silva): EN: Dangerous Minds (Ana Beatriz Barbosa Silva)
-- [Suzane: Assassina e Manipuladora (Ullisses Campbell)](https://www.goodreads.com/search?q=Suzane+Assassina+e+Manipuladora)
-- [Elize Matsunaga: A Mulher que Esquartejou o Marido (Ullisses Campbell)](https://www.goodreads.com/search?q=Elize+Matsunaga+Ullisses+Campbell)
-- [O Caso Evandro (Ivan Mizanzuk)](https://www.goodreads.com/search?q=O+Caso+Evandro+Ivan+Mizanzuk): EN: The Evandro Case (Ivan Mizanzuk)
+- [Todo Dia a Mesma Noite (Daniela Arbex)](https://www.goodreads.com/book/show/36987591): EN: Every Day the Same Night (Daniela Arbex)
+- [Arrastados (Daniela Arbex)](https://www.goodreads.com/book/show/59830951)
+- [Cova 312 (Daniela Arbex)](https://www.goodreads.com/book/show/25504990)
+- [Mentes Perigosas (Ana Beatriz Barbosa Silva)](https://www.goodreads.com/book/show/6926864): EN: Dangerous Minds (Ana Beatriz Barbosa Silva)
+- [Suzane: Assassina e Manipuladora (Ullisses Campbell)](https://www.goodreads.com/book/show/50625217)
+- [Elize Matsunaga: A Mulher que Esquartejou o Marido (Ullisses Campbell)](https://www.goodreads.com/book/show/58820326)
+- [O Caso Evandro (Ivan Mizanzuk)](https://www.goodreads.com/book/show/58139635): EN: The Evandro Case (Ivan Mizanzuk)
 - [Estação Carandiru (Drauzio Varella)](https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Carandiru) ★: EN: Carandiru Station (Drauzio Varella)
-- [O Matador (Patrícia Melo)](https://www.goodreads.com/search?q=O+Matador+Patr%C3%ADcia+Melo): EN: The Killer (Patrícia Melo)
+- [O Matador (Patrícia Melo)](https://www.goodreads.com/book/show/2754239): EN: The Killer (Patrícia Melo)
 
 ## Filmes e séries
 
@@ -18522,7 +18516,7 @@ Legenda: ★ destaque da curadoria.
 - [Projeto Humanos: O Caso Evandro](https://www.projetohumanos.com.br/) ★: EN: Projeto Humanos: The Evandro Case
 - [Praia dos Ossos (Rádio Novelo)](https://radionovelo.com.br/originais/praiadosossos/) ★
 - [A Mulher da Casa Abandonada (Folha)](https://pt.wikipedia.org/wiki/A_Mulher_da_Casa_Abandonada)
-- [Modus Operandi](https://open.spotify.com/search/Modus%20Operandi%20podcast)
+- [Modus Operandi](https://open.spotify.com/show/1k2AsiW1iHQBnqOVcmmWDW)
 - [Rotten Mango](https://www.youtube.com/@RottenMango)
 
 ### Canais e influenciadores
@@ -18641,7 +18635,7 @@ Legenda: ★ destaque da curadoria.
 
 > Catálogo pesquisável de eSports: jogos competitivos por gênero (MOBA, FPS, battle royale, luta, esportes, estratégia e mobile), campeonatos por jogo, equipes por continente, lendas por jogo, enciclopédias, notícias, sites de dados e estatísticas e transmissão.
 
-Biblioteca temática da BiblioVerse (The eSports Library), com curadoria humana. Página: https://biblioverse.org/esports/ · 341 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The eSports Library), com curadoria humana. Página: https://biblioverse.org/esports/ · 340 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Jogos competitivos
@@ -18762,7 +18756,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Battle royale e mobile
 
-- [Copa do Mundo de Fortnite](https://en.wikipedia.org/wiki/Fortnite_World_Cup) ★: EN: Fortnite World Cup
+- [Copa do Mundo de Fortnite](https://en.wikipedia.org/wiki/Fortnite_World_Cup) ★ 🪦: EN: Fortnite World Cup
 - [Fortnite Champion Series](https://en.wikipedia.org/wiki/Fortnite_Championship_Series)
 - [Free Fire World Series](https://pt.wikipedia.org/wiki/Free_Fire_World_Series) ★
 - [MLBB M-Series](https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang_World_Championship)
@@ -18862,7 +18856,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Global Esports](https://liquipedia.net/valorant/Global_Esports) 🪦
 - [Top Esports](https://en.wikipedia.org/wiki/Top_Esports)
 - [Weibo Gaming](https://en.wikipedia.org/wiki/Weibo_Gaming)
-- [Royal Never Give Up (RNG)](https://en.wikipedia.org/wiki/Royal_Never_Give_Up)
+- [Royal Never Give Up (RNG)](https://en.wikipedia.org/wiki/Royal_Never_Give_Up) 🪦
 - [Invictus Gaming](https://en.wikipedia.org/wiki/Invictus_Gaming)
 - [FunPlus Phoenix](https://en.wikipedia.org/wiki/FunPlus_Phoenix)
 - [LNG Esports](https://en.wikipedia.org/wiki/LNG_Esports)
@@ -19011,7 +19005,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Notícias internacionais
 
 - [HLTV](https://www.hltv.org/) ★
-- [Dot Esports](https://dotesports.com/)
 - [Dexerto](https://www.dexerto.com/)
 - [Esports Insider](https://esportsinsider.com/)
 - [Esports.gg](https://esports.gg/)

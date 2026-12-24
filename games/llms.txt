@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável do essencial dos games por categoria: lojas, consoles, jogos, gêneros, conceitos, esports, eventos, mídia e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 729 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Games Library), com curadoria humana. Página: https://biblioverse.org/games/ · 729 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Arcades e computadores clássicos
@@ -807,7 +807,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Team Spirit](https://teamspirit.gg/)
 - [Team Vitality](https://vitality.gg/)
 - [Top Esports](https://en.wikipedia.org/wiki/Top_Esports)
-- [TSM](https://tsm.gg/)
+- [TSM](https://en.wikipedia.org/wiki/TSM_(esports))
 - [Virtus.pro](https://virtus.pro/)
 - [Vivo Keyd Stars](https://keydstars.com.br/)
 - [Weibo Gaming](https://en.wikipedia.org/wiki/Weibo_Gaming)

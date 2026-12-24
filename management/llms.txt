@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável sobre organização: gestão do tempo, produtividade, apps de tarefas e notas, gestão de projetos e equipes, organização da casa e das finanças, metodologias, livros e pessoas.
 
-Biblioteca temática da BiblioVerse (The Organization Library), com curadoria humana. Página: https://biblioverse.org/management/ · 282 itens · atualizada em 2026-11-21.
+Biblioteca temática da BiblioVerse (The Organization Library), com curadoria humana. Página: https://biblioverse.org/management/ · 282 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -28,7 +28,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Organização pessoal e do lar
 
 - [Organização profissional (personal organizer)](https://en.wikipedia.org/wiki/Professional_organizing)
-- [Método KonMari](https://en.wikipedia.org/wiki/Marie_Kondo) ★
+- [Método KonMari](https://konmari.com/about-the-konmari-method/) ★
 - [Vida simples e minimalismo](https://en.wikipedia.org/wiki/Simple_living)
 - [Bullet Journal](https://en.wikipedia.org/wiki/Bullet_journal) ★
 - [Agenda e planner](https://en.wikipedia.org/wiki/Personal_organizer)
@@ -114,7 +114,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Roam Research](https://roamresearch.com/)
 - [Anytype](https://anytype.io/)
 - [Capacities](https://capacities.io/)
-- [Tana](https://tana.inc/)
+- [Tana Outliner](https://outliner.tana.inc/)
 - [Craft](https://www.craft.do/)
 - [Bear](https://bear.app/)
 - [Joplin](https://joplinapp.org/)
@@ -139,10 +139,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cal.com](https://cal.com/)
 - [Doodle](https://doodle.com/)
 - [When2meet](https://www.when2meet.com/)
-- [Amie](https://amie.so/)
 
 ### Planejamento com IA
 
+- [Amie](https://amie.so/)
 - [Motion](https://www.usemotion.com/) ★
 - [Reclaim.ai](https://reclaim.ai/)
 - [Sunsama](https://www.sunsama.com/)
@@ -346,23 +346,23 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros
 
-- [David Allen - A Arte de Fazer Acontecer (GTD)](https://www.goodreads.com/search?q=David+Allen+Getting+Things+Done) ★
-- [James Clear - Hábitos Atômicos](https://www.goodreads.com/search?q=James+Clear+Atomic+Habits) ★
-- [Cal Newport - Trabalho Focado](https://www.goodreads.com/search?q=Cal+Newport+Deep+Work) ★
-- [Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes](https://www.goodreads.com/search?q=Covey+7+Habits+of+Highly+Effective+People)
-- [Charles Duhigg - O Poder do Hábito](https://www.goodreads.com/search?q=Charles+Duhigg+The+Power+of+Habit)
-- [Greg McKeown - Essencialismo](https://www.goodreads.com/search?q=Greg+McKeown+Essentialism)
-- [Oliver Burkeman - Quatro Mil Semanas](https://www.goodreads.com/search?q=Oliver+Burkeman+Four+Thousand+Weeks)
-- [Tiago Forte - Criando um Segundo Cérebro](https://www.goodreads.com/search?q=Tiago+Forte+Building+a+Second+Brain)
-- [Sönke Ahrens - How to Take Smart Notes](https://www.goodreads.com/search?q=Sonke+Ahrens+How+to+Take+Smart+Notes)
-- [Marie Kondo - A Mágica da Arrumação](https://www.goodreads.com/search?q=Marie+Kondo+The+Life-Changing+Magic+of+Tidying+Up)
-- [Francesco Cirillo - The Pomodoro Technique](https://www.goodreads.com/search?q=Francesco+Cirillo+The+Pomodoro+Technique)
-- [Brian Tracy - Engula Aquele Sapo](https://www.goodreads.com/search?q=Brian+Tracy+Eat+That+Frog)
-- [Gary Keller - A Única Coisa](https://www.goodreads.com/search?q=Gary+Keller+The+One+Thing)
-- [John Doerr - Avalie o Que Importa](https://www.goodreads.com/search?q=John+Doerr+Measure+What+Matters)
-- [Jeff Sutherland - Scrum](https://www.goodreads.com/search?q=Jeff+Sutherland+Scrum+The+Art+of+Doing+Twice+the+Work)
-- [Peter Drucker - O Gestor Eficaz](https://www.goodreads.com/search?q=Peter+Drucker+The+Effective+Executive)
-- [Christian Barbosa - A Tríade do Tempo](https://www.goodreads.com/search?q=Christian+Barbosa+A+Triade+do+Tempo)
+- [David Allen - A Arte de Fazer Acontecer (GTD)](https://www.goodreads.com/book/show/1633) ★
+- [James Clear - Hábitos Atômicos](https://www.goodreads.com/book/show/40121378) ★
+- [Cal Newport - Trabalho Focado](https://www.goodreads.com/book/show/25744928) ★
+- [Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes](https://www.goodreads.com/book/show/36072)
+- [Charles Duhigg - O Poder do Hábito](https://www.goodreads.com/book/show/12609433)
+- [Greg McKeown - Essencialismo](https://www.goodreads.com/book/show/19776547)
+- [Oliver Burkeman - Quatro Mil Semanas](https://www.goodreads.com/book/show/54785515)
+- [Tiago Forte - Criando um Segundo Cérebro](https://www.goodreads.com/book/show/59616977)
+- [Sönke Ahrens - How to Take Smart Notes](https://www.goodreads.com/book/show/34507927)
+- [Marie Kondo - A Mágica da Arrumação](https://www.goodreads.com/book/show/22318578)
+- [Francesco Cirillo - The Pomodoro Technique](https://www.goodreads.com/book/show/18482790)
+- [Brian Tracy - Engula Aquele Sapo](https://www.goodreads.com/book/show/95887)
+- [Gary Keller - A Única Coisa](https://www.goodreads.com/book/show/16256798)
+- [John Doerr - Avalie o Que Importa](https://www.goodreads.com/book/show/39286958)
+- [Jeff Sutherland - Scrum](https://www.goodreads.com/book/show/19288230)
+- [Peter Drucker - O Gestor Eficaz](https://www.goodreads.com/book/show/48019)
+- [Christian Barbosa - A Tríade do Tempo](https://www.goodreads.com/book/show/13618175)
 
 ### Pessoas
 

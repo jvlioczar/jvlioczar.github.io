@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.274 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.272 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -172,6 +172,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Capture One](https://www.captureone.com/) ★
 - [Luminar Neo](https://skylum.com/luminar)
 - [darktable](https://www.darktable.org/)
+- [PhotoStock Tools](https://photostockeditor.com/)
 
 ### Softwares para edição de vídeo
 
@@ -259,7 +260,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [FlutterFlow](https://www.flutterflow.io/)
 - [Framer](https://www.framer.com/)
 - [Justinmind](https://www.justinmind.com/)
-- [Layer](https://layer.cafe/)
 - [Leadpages](https://www.leadpages.com/)
 - [Marvel](https://marvelapp.com/)
 - [Maze](https://maze.co/)
@@ -459,7 +459,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mockups Design](https://mockups-design.com/) ★
 - [Mr.Mockup Freebies](https://mrmockup.com/freebies)
 - [Pacdora](https://www.pacdora.com/)
-- [PhotoStock](https://photostockeditor.com/)
 - [Pixeden](https://www.pixeden.com/) ★
 - [Sports Templates Free](https://sportstemplates.net/free-templates)
 - [Unblast Mockups](https://unblast.com/mockups)
@@ -703,12 +702,12 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Curated Inspiration](https://craftwork.design/curated/websites) ★
 - [Curations Supply](https://curations.supply/)
 - [Dark Mode Design](https://www.darkmodedesign.com/)
-- [Design Vault](https://designvault.io/)
+- [ScreensDesign (ex-Design Vault e UI Sources)](https://screensdesign.com/)
 - [Designspiration](https://www.designspiration.com/)
 - [Doing Cool Stuff](https://web.archive.org/web/2023/https://www.doingcoolstuff.xyz/) 🪦
 - [Dribbble](https://dribbble.com/)
 - [Footer Design](https://www.footer.design/)
-- [Godly](https://godly.website/)
+- [Recent (ex-Godly)](https://recent.design/)
 - [Good Eye For](https://goodeyefor.org/) ★
 - [Hover States](https://www.hoverstat.es/)
 - [Huds+Guis](https://www.hudsandguis.com/)
@@ -732,7 +731,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The FWA](https://thefwa.com/) ★
 - [Tumblr](https://www.tumblr.com/tagged/design)
 - [Typ.io](https://typ.io/)
-- [UI Sources](https://uisources.com/)
 - [Unsection](https://unsection.com/)
 - [Visual Journal](https://visualjournal.it/) ★
 - [Web Design Inspiration](https://webdesigninspiration.io/)
@@ -1153,7 +1151,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nonverbal Club](https://nonverbalclub.pt/en)
 - [OK-RM](https://ok-rm.co.uk/) ★
 - [Other Means](https://othermeans.us/)
-- [Plutão Livros](https://www.plutaolivros.com.br/)
+- [Plutão Livros](https://web.archive.org/web/20250828082854/https://www.plutaolivros.com.br/)
 - [Priest + Grace](https://www.priestandgrace.com/)
 - [RNDR](https://rndr.studio/)
 - [Siamo Studio](https://siamo.studio/)
@@ -1368,12 +1366,19 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Artistas Tradicionais
 
-- [Kim Jung Gi](https://www.instagram.com/kimjunggi_art/) ★
-- [Moebius (Jean Giraud)](https://www.moebius.fr/) ★
+- [Kim Jung Gi](https://www.instagram.com/kimjunggi_art/) ★ 🪦
+- [Moebius (Jean Giraud)](https://www.moebius.fr/) ★ 🪦
 - [James Jean](https://www.jamesjean.com/) ★
 - [Amilcar Pinna](https://www.instagram.com/milkar79/)
 - [Mattias Adolfsson](https://www.instagram.com/mattiasink/)
 - [Gustavo Duarte](https://www.instagram.com/_gustavoduarte/)
+- [Eduardo Bajzek](https://www.instagram.com/bajzek/)
+- [Henrique de França](https://www.instagram.com/henrique_defranca/)
+- [Mateus Santolouco](https://www.instagram.com/santolouco_art/)
+- [Roger Cruz](https://www.instagram.com/rogercruzart/)
+- [Sam Hart](https://www.instagram.com/samrahart/)
+- [J Scott Campbell](https://www.instagram.com/jscottcampbellart/)
+- [Hiro Kawahara](https://www.instagram.com/hirokawahara/)
 
 ### Ilustradores Digitais
 
@@ -1384,6 +1389,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Rune Bennicke](https://www.instagram.com/flipbooksnstuff/)
 - [Loish](https://www.loish.net/) ★
 - [Sachin Teng](https://www.sachinteng.com/)
+- [Mauro Souza](https://www.estudio22.com.br/)
+- [Waldomiro Neto](https://www.behance.net/waldomironeto)
+- [Rayner Alencar](https://www.instagram.com/rayneralencar/)
+- [Leandro Francisca](https://www.instagram.com/leandrofca/)
+- [Adilson Farias](https://www.instagram.com/adilsonfarias/)
 
 ### Fotógrafos
 
@@ -1410,20 +1420,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Designers Editoriais
 
 - [Tereza Bettinardi](https://www.behance.net/terezabettinardi) ★
-- [Eduardo Bajzek](https://www.instagram.com/bajzek/)
-- [Henrique de França](https://www.instagram.com/henrique_defranca/)
-- [Cipe Pineles](https://en.wikipedia.org/wiki/Cipe_Pineles) ★
-- [Alexey Brodovitch](https://en.wikipedia.org/wiki/Alexey_Brodovitch) ★
+- [Cipe Pineles](https://en.wikipedia.org/wiki/Cipe_Pineles) ★ 🪦
+- [Alexey Brodovitch](https://en.wikipedia.org/wiki/Alexey_Brodovitch) ★ 🪦
 
 ### Tipógrafos
 
 - [Jessica Hische](https://jessicahische.is/) ★
 - [Erik Spiekermann](https://spiekermann.com/) ★
 - [Jonathan Hoefler](https://www.typography.com/) ★
-- [Mateus Santolouco](https://www.instagram.com/santolouco_art/)
-- [Roger Cruz](https://www.instagram.com/rogercruzart/)
-- [Sam Hart](https://www.instagram.com/samrahart/)
-- [J Scott Campbell](https://www.instagram.com/jscottcampbellart/)
 
 ### Motion Designers
 
@@ -1435,14 +1439,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Designers de UX/UI
 
-- [Mauro Souza](https://www.estudio22.com.br/)
-- [Hiro Kawahara](https://www.instagram.com/hirokawahara/)
-- [Waldomiro Neto](https://www.behance.net/waldomironeto)
 - [Tiago Lacerda](https://www.behance.net/elcerdo)
-- [Rayner Alencar](https://www.instagram.com/rayneralencar/)
-- [Leandro Francisca](https://www.instagram.com/leandrofca/)
 - [Bruna Oliveira](https://www.behance.net/bybruhart)
-- [Adilson Farias](https://www.instagram.com/adilsonfarias/)
 - [Tobias van Schneider](https://www.vanschneider.com/) ★
 - [Pavithra Aravindan](https://dribbble.com/pavithraa)
 
@@ -1490,7 +1488,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ariadna Giménez](https://instagram.com/khoba_____/)
 - [David Szauder](https://instagram.com/davidszauder/)
 - [Francisco Aguirre](https://instagram.com/_franciscoaguirre_/)
-- [Harold Cohen](https://en.wikipedia.org/wiki/Harold_Cohen_(artist))
+- [Harold Cohen](https://en.wikipedia.org/wiki/Harold_Cohen_(artist)) 🪦
 - [High Taid](https://instagram.com/high.taid)
 - [Jay Pirabakaran](https://instagram.com/jayprints)
 - [Julie Wieland](https://instagram.com/juliewdesign/)

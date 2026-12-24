@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável do essencial da programação por categoria: linguagens, formatos, protocolos, conceitos, ferramentas e figuras-chave. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.012 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Coding Library), com curadoria humana. Página: https://biblioverse.org/code/ · 1.012 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Algoritmos
@@ -387,7 +387,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [John Backus](https://en.wikipedia.org/wiki/John_Backus) 🪦
 - [John McCarthy](https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)) 🪦
 - [John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) 🪦
-- [José Valim](https://en.wikipedia.org/wiki/Jos%C3%A9_Valim)
+- [José Valim](https://github.com/josevalim)
 - [Kathleen Booth](https://en.wikipedia.org/wiki/Kathleen_Booth) 🪦
 - [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) ★
 - [Kent Beck](https://en.wikipedia.org/wiki/Kent_Beck)
@@ -1124,7 +1124,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cerebras](https://cerebras.ai/)
 - [Cline](https://cline.bot/)
 - [Durable](https://durable.com/)
-- [Firebase Studio](https://firebase.studio/)
+- [Firebase Studio](https://firebase.studio/) 🪦
 - [Framer](https://framer.com/)
 - [Google AI Code Generation](https://cloud.google.com/use-cases/ai-code-generation)
 - [HeroUI](https://heroui.chat/)
@@ -1135,7 +1135,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Magic Patterns](https://magicpatterns.com/)
 - [Mendable](https://mendable.ai/)
 - [New Relic](https://newrelic.com/)
-- [Q Developer](https://aws.amazon.com/q/developer/)
+- [Q Developer](https://aws.amazon.com/q/developer/) 🪦
 - [Rork](https://rork.com/)
 - [Screenshot to Code](https://screenshottocode.com/)
 - [Stitch](https://stitch.google.com/)
@@ -1144,7 +1144,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Unicorn Platform](https://unicornplatform.com/)
 - [Wegic](https://wegic.ai/)
 - [v0](https://v0.app/)
-- [Gemini Code Assist](https://codeassist.google/)
+- [Gemini Code Assist (só para empresas)](https://codeassist.google/): EN: Gemini Code Assist (business only)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli)
 - [Google Antigravity](https://antigravity.google/)
 - [JetBrains AI](https://www.jetbrains.com/ai/)
@@ -1156,4 +1156,4 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Cursor](https://cursor.com/) ★
 - [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) ★
-- [WebMCP](https://webmcp.com/)
+- [WebMCP](https://webmachinelearning.github.io/webmcp/)

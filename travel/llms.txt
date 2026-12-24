@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável para quem quer viajar: conceitos, guias e wikis, passagens e milhas, hospedagem, passeios, comunidades e blogs, principais destinos, saúde, segurança, vistos e ferramentas do viajante.
 
-Biblioteca temática da BiblioVerse (The Travel Library), com curadoria humana. Página: https://biblioverse.org/travel/ · 396 itens · atualizada em 2026-11-24.
+Biblioteca temática da BiblioVerse (The Travel Library), com curadoria humana. Página: https://biblioverse.org/travel/ · 396 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -113,7 +113,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Wanderlog](https://wanderlog.com/) ★
 - [TripIt](https://www.tripit.com/) ★
 - [Rome2Rio](https://www.rome2rio.com/) ★
-- [Google Travel](https://www.google.com/travel/)
+- [Google Travel (Explorar)](https://www.google.com/travel/explore): EN: Google Travel (Explore)
 - [Tripadvisor](https://www.tripadvisor.com/) ★
 - [Roadtrippers](https://roadtrippers.com/)
 - [Visit A City](https://www.visitacity.com/)
@@ -539,16 +539,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros de viagem
 
-- [Jack Kerouac - On the Road](https://www.goodreads.com/search?q=Jack+Kerouac+On+the+Road) ★
-- [Rolf Potts - Vagabonding](https://www.goodreads.com/search?q=Rolf+Potts+Vagabonding) ★
-- [Alain de Botton - A Arte de Viajar](https://www.goodreads.com/search?q=Alain+de+Botton+The+Art+of+Travel)
-- [Paul Theroux - The Great Railway Bazaar](https://www.goodreads.com/search?q=Paul+Theroux+The+Great+Railway+Bazaar)
-- [Bill Bryson - Uma Caminhada na Floresta](https://www.goodreads.com/search?q=Bill+Bryson+A+Walk+in+the+Woods)
-- [Jon Krakauer - Na Natureza Selvagem](https://www.goodreads.com/search?q=Jon+Krakauer+Into+the+Wild)
-- [Elizabeth Gilbert - Comer, Rezar, Amar](https://www.goodreads.com/search?q=Elizabeth+Gilbert+Eat+Pray+Love)
-- [Che Guevara - Diários de Motocicleta](https://www.goodreads.com/search?q=Che+Guevara+The+Motorcycle+Diaries)
-- [Amyr Klink - Cem Dias entre Céu e Mar](https://www.goodreads.com/search?q=Amyr+Klink+Cem+Dias+entre+C%C3%A9u+e+Mar)
-- [Marco Polo - As Viagens](https://www.goodreads.com/search?q=Marco+Polo+The+Travels)
+- [Jack Kerouac - On the Road](https://www.goodreads.com/book/show/70401) ★
+- [Rolf Potts - Vagabonding](https://www.goodreads.com/book/show/100247) ★
+- [Alain de Botton - A Arte de Viajar](https://www.goodreads.com/book/show/23422)
+- [Paul Theroux - The Great Railway Bazaar](https://www.goodreads.com/book/show/63689)
+- [Bill Bryson - Uma Caminhada na Floresta](https://www.goodreads.com/book/show/9791)
+- [Jon Krakauer - Na Natureza Selvagem](https://www.goodreads.com/book/show/60869516)
+- [Elizabeth Gilbert - Comer, Rezar, Amar](https://www.goodreads.com/book/show/19501)
+- [Che Guevara - Diários de Motocicleta](https://www.goodreads.com/book/show/172732)
+- [Amyr Klink - Cem Dias entre Céu e Mar](https://www.goodreads.com/book/show/1575430)
+- [Marco Polo - As Viagens](https://www.goodreads.com/book/show/574929)
 
 ### Viajantes e exploradores
 

@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 915 itens · atualizada em 2026-11-08.
+Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 915 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -435,7 +435,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Editora MOL](https://www.weforum.org/organizations/editora-mol)
 - [Globo Livros](https://globolivros.globo.com/)
 - [Lote 42](https://lote42.com.br/)
-- [Plutão Livros](https://www.google.com/search?q=Plut%C3%A3o+Livros+editora)
+- [Plutão Livros](https://web.archive.org/web/20250828082854/https://www.plutaolivros.com.br/)
 - [Grupo Abril](https://grupoabril.com.br/) ★
 - [Editora Globo](https://pt.wikipedia.org/wiki/Editora_Globo)
 - [Phaidon](https://www.phaidon.com/) ★
@@ -1088,22 +1088,22 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros essenciais
 
-- [Robert Bringhurst - Elementos do Estilo Tipográfico](https://www.goodreads.com/search?q=Robert+Bringhurst+The+Elements+of+Typographic+Style) ★
-- [Josef Müller-Brockmann - Grid Systems](https://www.goodreads.com/search?q=Josef+M%C3%BCller-Brockmann+Grid+Systems) ★
-- [Ellen Lupton - Pensar com Tipos](https://www.goodreads.com/search?q=Ellen+Lupton+Thinking+with+Type) ★
-- [Jan Tschichold - A Forma do Livro](https://www.goodreads.com/search?q=Jan+Tschichold+The+Form+of+the+Book)
-- [Timothy Samara - Grid: Construção e Desconstrução](https://www.goodreads.com/search?q=Timothy+Samara+Making+and+Breaking+the+Grid)
-- [Andrew Haslam - O Livro e o Designer](https://www.goodreads.com/search?q=Andrew+Haslam+Book+Design)
-- [Yolanda Zappaterra - Editorial Design](https://www.goodreads.com/search?q=Yolanda+Zappaterra+Editorial+Design)
-- [Richard Hendel - O Design do Livro](https://www.goodreads.com/search?q=Richard+Hendel+On+Book+Design)
-- [Emanuel Araújo - A Construção do Livro](https://www.goodreads.com/search?q=Emanuel+Ara%C3%BAjo+A+Constru%C3%A7%C3%A3o+do+Livro)
-- [Jost Hochuli - O Detalhe na Tipografia](https://www.goodreads.com/search?q=Jost+Hochuli+Detail+in+Typography)
+- [Robert Bringhurst - Elementos do Estilo Tipográfico](https://www.goodreads.com/book/show/44735) ★
+- [Josef Müller-Brockmann - Grid Systems](https://www.goodreads.com/book/show/60664913) ★
+- [Ellen Lupton - Pensar com Tipos](https://www.goodreads.com/book/show/69736) ★
+- [Jan Tschichold - A Forma do Livro](https://www.goodreads.com/book/show/2051482)
+- [Timothy Samara - Grid: Construção e Desconstrução](https://www.goodreads.com/book/show/218062)
+- [Andrew Haslam - O Livro e o Designer](https://www.goodreads.com/book/show/246375)
+- [Yolanda Zappaterra - Editorial Design](https://www.goodreads.com/book/show/5686996)
+- [Richard Hendel - O Design do Livro](https://www.goodreads.com/book/show/246377)
+- [Emanuel Araújo - A Construção do Livro](https://www.goodreads.com/book/show/17843324)
+- [Jost Hochuli - O Detalhe na Tipografia](https://www.goodreads.com/book/show/2318174)
 - [The Chicago Manual of Style](https://en.wikipedia.org/wiki/The_Chicago_Manual_of_Style)
-- [Philip B. Meggs - História do Design Gráfico](https://www.goodreads.com/search?q=Philip+Meggs+History+of+Graphic+Design) ★
-- [Jan Tschichold - A Nova Tipografia](https://www.goodreads.com/search?q=Jan+Tschichold+The+New+Typography)
-- [Erik Spiekermann - Stop Stealing Sheep](https://www.goodreads.com/search?q=Erik+Spiekermann+Stop+Stealing+Sheep)
-- [Robin Williams - Design para Quem Não É Designer](https://www.goodreads.com/search?q=Robin+Williams+The+Non-Designer%27s+Design+Book)
-- [Jeremy Leslie - magCulture: New Magazine Design](https://www.goodreads.com/search?q=Jeremy+Leslie+magCulture)
+- [Philip B. Meggs - História do Design Gráfico](https://www.goodreads.com/book/show/641593) ★
+- [Jan Tschichold - A Nova Tipografia](https://www.goodreads.com/book/show/119149)
+- [Erik Spiekermann - Stop Stealing Sheep](https://www.goodreads.com/book/show/378165)
+- [Robin Williams - Design para Quem Não É Designer](https://www.goodreads.com/book/show/41597)
+- [Jeremy Leslie - magCulture: New Magazine Design](https://www.goodreads.com/book/show/136056676)
 
 ### Blogs e inspiração
 

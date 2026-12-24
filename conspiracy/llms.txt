@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de crenças falsas: teorias da conspiração, negacionismo, pseudociências, medicina alternativa, paranormal, fraudes, seitas e desinformação — com organizações céticas, checagem de fatos, livros e podcasts para desmenti-las.
 
-Biblioteca temática da BiblioVerse (The Conspiracy Library), com curadoria humana. Página: https://biblioverse.org/conspiracy/ · 447 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Conspiracy Library), com curadoria humana. Página: https://biblioverse.org/conspiracy/ · 446 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Teorias da conspiração
@@ -66,7 +66,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Origem artificial do HIV](https://pt.wikipedia.org/wiki/Hip%C3%B3teses_rejeitadas_sobre_a_origem_da_AIDS): EN: HIV/AIDS origins conspiracy
 - [Flúor na água](https://en.wikipedia.org/wiki/Opposition_to_water_fluoridation): EN: Water fluoridation controversy
 - [Big Pharma esconde a cura do câncer](https://pt.wikipedia.org/wiki/Teoria_da_conspira%C3%A7%C3%A3o_da_Big_Pharma): EN: Big Pharma hides the cure
-- [Chips em vacinas](https://pt.wikipedia.org/wiki/Desinforma%C3%A7%C3%A3o_na_pandemia_de_COVID-19): EN: Vaccine microchips
+- [Chips em vacinas](https://www.aosfatos.org/noticias/vacinas-testadas-contra-covid-19-nao-usam-nanochip-para-rastrear-pessoas-pelo-5g/): EN: Vaccine microchips
 - [Morgellons](https://pt.wikipedia.org/wiki/Morgellons)
 
 ### Cultura pop e celebridades
@@ -341,10 +341,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Uri Geller](https://pt.wikipedia.org/wiki/Uri_Geller) ★
 - [Peter Popoff](https://en.wikipedia.org/wiki/Peter_Popoff)
-- [Zé Arigó](https://pt.wikipedia.org/wiki/Z%C3%A9_Arig%C3%B3)
+- [Zé Arigó](https://pt.wikipedia.org/wiki/Z%C3%A9_Arig%C3%B3) 🪦
 - [João de Deus](https://pt.wikipedia.org/wiki/Jo%C3%A3o_de_Deus_(m%C3%A9dium))
 - [Thomaz Green Morton](https://pt.wikipedia.org/wiki/Thomaz_Green_Morton)
-- [Sylvia Browne](https://en.wikipedia.org/wiki/Sylvia_Browne)
+- [Sylvia Browne](https://en.wikipedia.org/wiki/Sylvia_Browne) 🪦
 - [John Edward](https://pt.wikipedia.org/wiki/John_Edward)
 - [Kevin Trudeau](https://pt.wikipedia.org/wiki/Kevin_Trudeau)
 
@@ -409,11 +409,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Alex Jones (Infowars)](https://pt.wikipedia.org/wiki/Alex_Jones) ★
 - [David Icke](https://pt.wikipedia.org/wiki/David_Icke) ★
-- [Erich von Däniken](https://pt.wikipedia.org/wiki/Erich_von_D%C3%A4niken)
+- [Erich von Däniken](https://pt.wikipedia.org/wiki/Erich_von_D%C3%A4niken) 🪦
 - [Deepak Chopra](https://pt.wikipedia.org/wiki/Deepak_Chopra)
-- [Olavo de Carvalho](https://pt.wikipedia.org/wiki/Olavo_de_Carvalho)
+- [Olavo de Carvalho](https://pt.wikipedia.org/wiki/Olavo_de_Carvalho) 🪦
 - [Children's Health Defense (Robert F. Kennedy Jr.)](https://en.wikipedia.org/wiki/Children's_Health_Defense)
-- [Milton William Cooper](https://en.wikipedia.org/wiki/Milton_William_Cooper)
+- [Milton William Cooper](https://en.wikipedia.org/wiki/Milton_William_Cooper) 🪦
 - [Graham Hancock](https://pt.wikipedia.org/wiki/Graham_Hancock)
 - [Brasil Paralelo](https://pt.wikipedia.org/wiki/Brasil_Paralelo)
 - [PragerU](https://pt.wikipedia.org/wiki/PragerU)
@@ -479,7 +479,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [PolitiFact](https://www.politifact.com/)
 - [FactCheck.org](https://www.factcheck.org/)
 - [Full Fact](https://fullfact.org/)
-- [Agência Lupa](https://www.agencialupa.org/) ★
+- [Lupa](https://www.agencialupa.org/) ★
 - [Aos Fatos](https://www.aosfatos.org/) ★
 - [Boatos.org](https://www.boatos.org/)
 - [E-farsas](https://www.e-farsas.com/)
@@ -526,7 +526,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Bad News Game](https://www.getbadnews.com/)
 - [Lista de teorias da conspiração (Wikipédia)](https://pt.wikipedia.org/wiki/Lista_de_teorias_de_conspira%C3%A7%C3%A3o): EN: List of conspiracy theories (Wikipedia)
 - [Lista de tópicos caracterizados como pseudociência](https://pt.wikipedia.org/wiki/Lista_de_t%C3%B3picos_considerados_pseudoci%C3%AAncias): EN: List of topics characterized as pseudoscience
-- [As Maiores Teorias da Conspiração (As Superlistas)](https://assuperlistas.com/2026/03/11/as-maiores-teorias-da-conspiracao/): EN: The Biggest Conspiracy Theories (As Superlistas)
 - [An Organized Collection of Irrational Nonsense](https://ozgurnevres.com/organized-collection-irrational-nonsense/)
 
 ## Livros
@@ -539,8 +538,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Truque ou Tratamento (Singh e Ernst)](https://en.wikipedia.org/wiki/Trick_or_Treatment%3F): EN: Trick or Treatment (Singh & Ernst)
 - [Fads and Fallacies in the Name of Science (Martin Gardner)](https://pt.wikipedia.org/wiki/Manias_e_Crendices_em_Nome_da_Ci%C3%AAncia)
 - [Flim-Flam! (James Randi)](https://en.wikipedia.org/wiki/Flim-Flam!)
-- [Contra a Realidade (Pasternak e Orsi)](https://www.goodreads.com/search?q=Contra+a+Realidade+Pasternak+Orsi): EN: Against Reality (Pasternak & Orsi)
-- [Ciência no Cotidiano (Pasternak e Orsi)](https://www.goodreads.com/search?q=Ci%C3%AAncia+no+Cotidiano+Pasternak+Orsi): EN: Science in Everyday Life (Pasternak & Orsi)
+- [Contra a Realidade (Pasternak e Orsi)](https://www.goodreads.com/book/show/58876169): EN: Against Reality (Pasternak & Orsi)
+- [Ciência no Cotidiano (Pasternak e Orsi)](https://www.goodreads.com/book/show/53262632): EN: Science in Everyday Life (Pasternak & Orsi)
 - [Mercadores da Dúvida (Oreskes e Conway)](https://en.wikipedia.org/wiki/Merchants_of_Doubt) ★: EN: Merchants of Doubt (Oreskes & Conway)
 - [O Andar do Bêbado (Leonard Mlodinow)](https://pt.wikipedia.org/wiki/O_Andar_do_B%C3%AAbado): EN: The Drunkard's Walk (Leonard Mlodinow)
 - [Paranormality (Richard Wiseman)](https://en.wikipedia.org/wiki/Paranormality_(book))
@@ -548,14 +547,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Conspirações e desinformação
 
-- [Suspicious Minds (Rob Brotherton)](https://www.goodreads.com/search?q=Suspicious+Minds+Rob+Brotherton)
-- [Escape the Rabbit Hole (Mick West)](https://www.goodreads.com/search?q=Escape+the+Rabbit+Hole+Mick+West)
-- [Foolproof (Sander van der Linden)](https://www.goodreads.com/search?q=Foolproof+Sander+van+der+Linden)
+- [Suspicious Minds (Rob Brotherton)](https://www.goodreads.com/book/show/23848322)
+- [Escaping the Rabbit Hole (Mick West)](https://www.goodreads.com/book/show/37510834)
+- [Foolproof (Sander van der Linden)](https://www.goodreads.com/book/show/61089459)
 - [The Paranoid Style in American Politics (Richard Hofstadter)](https://en.wikipedia.org/wiki/The_Paranoid_Style_in_American_Politics) ★
-- [Os Engenheiros do Caos (Giuliano da Empoli)](https://www.goodreads.com/search?q=Os+Engenheiros+do+Caos): EN: The Engineers of Chaos (Giuliano da Empoli)
-- [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/search?q=A+M%C3%A1quina+do+%C3%93dio+Patr%C3%ADcia+Campos+Mello): EN: The Hate Machine (Patrícia Campos Mello)
+- [Os Engenheiros do Caos (Giuliano da Empoli)](https://www.goodreads.com/book/show/49038494): EN: The Engineers of Chaos (Giuliano da Empoli)
+- [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/book/show/54554559): EN: The Hate Machine (Patrícia Campos Mello)
 - [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger:_A_Trip_into_the_Mirror_World)
-- [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/search?q=A+Culture+of+Conspiracy+Barkun)
+- [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/book/show/761553)
 - [Conspiracy Theories: A Very Short Introduction](https://www.goodreads.com/search?q=Conspiracy+Theories+A+Very+Short+Introduction)
 - [Extraordinary Popular Delusions and the Madness of Crowds (Charles Mackay)](https://pt.wikipedia.org/wiki/Memorando_de_Extraordin%C3%A1rios_Engodos_Populares_e_a_Loucura_das_Multid%C3%B5es)
 

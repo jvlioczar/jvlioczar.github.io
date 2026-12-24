@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de Web3: conceitos de blockchain, criptomoedas, DeFi, corretoras, carteiras, NFTs, ferramentas, regulação, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Web3 Library), com curadoria humana. Página: https://biblioverse.org/web3/ · 480 itens · atualizada em 2026-11-21.
+Biblioteca temática da BiblioVerse (The Web3 Library), com curadoria humana. Página: https://biblioverse.org/web3/ · 480 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -366,7 +366,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nansen](https://www.nansen.ai/)
 - [Glassnode](https://glassnode.com/)
 - [Token Terminal](https://tokenterminal.com/)
-- [Artemis](https://www.artemis.xyz/)
+- [Artemis](https://classic.artemis.ai/)
 - [Arkham](https://arkm.com/)
 - [ultrasound.money](https://ultrasound.money/)
 - [growthepie](https://www.growthepie.com/)
@@ -613,30 +613,30 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Bitcoin
 
-- [Andreas Antonopoulos - Mastering Bitcoin](https://www.goodreads.com/search?q=Andreas+Antonopoulos+Mastering+Bitcoin) ★
+- [Andreas Antonopoulos - Mastering Bitcoin](https://www.goodreads.com/book/show/21820378) ★
 - [Saifedean Ammous - The Bitcoin Standard](https://en.wikipedia.org/wiki/The_Bitcoin_Standard)
-- [Nathaniel Popper - Digital Gold](https://www.goodreads.com/search?q=Nathaniel+Popper+Digital+Gold)
-- [Jonathan Bier - The Blocksize War](https://www.goodreads.com/search?q=Jonathan+Bier+The+Blocksize+War)
-- [Fernando Ulrich - Bitcoin: A Moeda na Era Digital](https://www.goodreads.com/search?q=Fernando+Ulrich+Bitcoin+a+moeda+na+era+digital)
-- [Narayanan et al. - Bitcoin and Cryptocurrency Technologies](https://www.goodreads.com/search?q=Bitcoin+and+Cryptocurrency+Technologies+Narayanan)
+- [Nathaniel Popper - Digital Gold](https://www.goodreads.com/book/show/23546676)
+- [Jonathan Bier - The Blocksize War](https://www.goodreads.com/book/show/57429394)
+- [Fernando Ulrich - Bitcoin: A Moeda na Era Digital](https://www.goodreads.com/book/show/21915232)
+- [Narayanan et al. - Bitcoin and Cryptocurrency Technologies](https://www.goodreads.com/book/show/29452533)
 
 ### Ethereum e Web3
 
-- [Antonopoulos & Wood - Mastering Ethereum](https://www.goodreads.com/search?q=Mastering+Ethereum+Antonopoulos+Wood) ★
-- [Camila Russo - The Infinite Machine](https://www.goodreads.com/search?q=Camila+Russo+The+Infinite+Machine)
-- [Chris Dixon - Read Write Own](https://www.goodreads.com/search?q=Chris+Dixon+Read+Write+Own)
-- [Don & Alex Tapscott - Blockchain Revolution](https://www.goodreads.com/search?q=Tapscott+Blockchain+Revolution)
-- [Vigna & Casey - The Age of Cryptocurrency](https://www.goodreads.com/search?q=The+Age+of+Cryptocurrency+Vigna+Casey)
+- [Antonopoulos & Wood - Mastering Ethereum](https://www.goodreads.com/book/show/33584554) ★
+- [Camila Russo - The Infinite Machine](https://www.goodreads.com/book/show/50175330)
+- [Chris Dixon - Read Write Own](https://www.goodreads.com/book/show/178628338)
+- [Don & Alex Tapscott - Blockchain Revolution](https://www.goodreads.com/book/show/25894041)
+- [Vigna & Casey - The Age of Cryptocurrency](https://www.goodreads.com/book/show/22174460)
 
 ### História e escândalos
 
-- [Laura Shin - The Cryptopians](https://www.goodreads.com/search?q=Laura+Shin+The+Cryptopians) ★
+- [Laura Shin - The Cryptopians](https://www.goodreads.com/book/show/57356067) ★
 - [Zeke Faux - Number Go Up](https://en.wikipedia.org/wiki/Number_Go_Up)
 - [Michael Lewis - Going Infinite](https://en.wikipedia.org/wiki/Going_Infinite)
 - [Ben Mezrich - Bitcoin Billionaires](https://en.wikipedia.org/wiki/Bitcoin_Billionaires)
-- [Andy Greenberg - Tracers in the Dark](https://www.goodreads.com/search?q=Andy+Greenberg+Tracers+in+the+Dark)
-- [Finn Brunton - Digital Cash](https://www.goodreads.com/search?q=Finn+Brunton+Digital+Cash)
-- [David Gerard - Attack of the 50 Foot Blockchain](https://www.goodreads.com/search?q=David+Gerard+Attack+of+the+50+Foot+Blockchain)
+- [Andy Greenberg - Tracers in the Dark](https://www.goodreads.com/book/show/60462182)
+- [Finn Brunton - Digital Cash](https://www.goodreads.com/book/show/42585104)
+- [David Gerard - Attack of the 50 Foot Blockchain](https://www.goodreads.com/book/show/35525995)
 
 ## Pessoas
 

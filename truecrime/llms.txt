@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia.
 
-Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 706 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 705 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria.
 
 ## Crimes famosos
@@ -171,7 +171,7 @@ Legenda: ★ destaque da curadoria.
 - [Caso Antônia Ione Rodrigues da Silva (2025)](https://www.metropoles.com/distrito-federal/na-mira/faccionados-do-cv-matam-cozinheira-que-se-recusou-a-envenenar-pms): EN: Antônia Ione Rodrigues da Silva case (2025)
 - [Caso Juliana Garcia (61 socos em elevador, Natal, 2025)](https://sbtnews.sbt.com.br/noticia/brasil/acusado-de-espancar-namorada-vai-a-juri-popular-em-natal): EN: Juliana Garcia case (61 punches in an elevator, Natal, 2025)
 - [Caso Anna Gabriela Faria Lima e filho (Cotia, 2026)](https://sbtnews.sbt.com.br/noticia/brasil/policia-prende-suspeito-de-matar-ex-e-filho-na-grande-sp): EN: Anna Gabriela Faria Lima and son case (Cotia, 2026)
-- [Caso Lucas Portela (agressão a vizinhas em elevador, Tijuca, 2026)](https://sbtnews.sbt.com.br/noticia/brasil/quem-e-o-lutador-de-jiu-jitsu-preso-apos-espancar-vizinhas): EN: Lucas Portela case (elevator attack on two neighbours, Rio, 2026)
+- [Agressão a duas vizinhas em prédio no Maracanã, Rio (acusação em andamento, 2026)](https://sbtnews.sbt.com.br/noticia/brasil/quem-e-o-lutador-de-jiu-jitsu-preso-apos-espancar-vizinhas): EN: Attack on two neighbours in a Maracanã building, Rio (ongoing prosecution, 2026)
 
 ### Crimes políticos
 
@@ -189,11 +189,10 @@ Legenda: ★ destaque da curadoria.
 - [Operação Zelotes](https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Zelotes): EN: Operation Zealots
 - [Máfia da merenda (São Paulo)](https://pt.wikipedia.org/wiki/M%C3%A1fia_da_merenda): EN: School lunch mafia (São Paulo)
 - [Rachadinha](https://pt.wikipedia.org/wiki/Rachadinha): EN: Rachadinha (salary kickbacks)
-- [Caso Queiroz (rachadinha de Flávio Bolsonaro)](https://pt.wikipedia.org/wiki/Caso_Queiroz): EN: Queiroz case (Flávio Bolsonaro kickbacks)
+- [Caso Queiroz (investigação arquivada na esfera criminal em 2022)](https://pt.wikipedia.org/wiki/Caso_Queiroz): EN: Queiroz case (criminal investigation closed in 2022)
 - [Orçamento secreto](https://pt.wikipedia.org/wiki/Or%C3%A7amento_secreto): EN: Secret budget
 - [Fraudes no INSS (2025)](https://pt.wikipedia.org/wiki/Esquema_de_fraudes_no_INSS) ★: EN: INSS pension fraud scheme (2025)
 - [Escândalo do Banco Master (2025)](https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Master): EN: Banco Master scandal (2025)
-- [Autodeclaração de Flávio Bolsonaro como "presidente eleito" (2026)](https://www.correiobraziliense.com.br/politica/2026/10/7529703-flavio-bolsonaro-se-autodeclara-verdadeiro-presidente-eleito-do-brasil.html) ★: EN: Flávio Bolsonaro self-declares "president-elect" (2026)
 
 ### Assassinos em série brasileiros
 
@@ -243,7 +242,7 @@ Legenda: ★ destaque da curadoria.
 
 ### Ricos e impunidade
 
-- [Caso Thor Batista (atropelamento do ciclista Wanderson, 2012)](https://www.jornalopcao.com.br/ultimas-noticias/thor-batista-e-absolvido-por-morte-de-ciclista-28827/): EN: Thor Batista case (cyclist Wanderson run over, 2012)
+- [Caso Thor Batista (morte do ciclista Wanderson em 2012; absolvido em 2015)](https://www.jornalopcao.com.br/ultimas-noticias/thor-batista-e-absolvido-por-morte-de-ciclista-28827/): EN: Thor Batista case (death of cyclist Wanderson in 2012; acquitted in 2015)
 - [Caso Pimenta Neves (assassinato de Sandra Gomide, 2000)](https://pt.wikipedia.org/wiki/Pimenta_Neves): EN: Pimenta Neves case (murder of Sandra Gomide, 2000)
 - [Caso do Porsche (Fernando Sastre, 2024)](https://sbtnews.sbt.com.br/noticia/brasil/caso-porsche-motorista-e-condenado-a-17-anos-de-prisao): EN: Porsche case (Fernando Sastre, 2024)
 - [Edemar Cid Ferreira e o Banco Santos](https://pt.wikipedia.org/wiki/Edemar_Cid_Ferreira): EN: Edemar Cid Ferreira and Banco Santos
@@ -490,7 +489,7 @@ Legenda: ★ destaque da curadoria.
 - [Atrocidades no Estado Livre do Congo](https://pt.wikipedia.org/wiki/Atrocidades_no_Estado_Livre_do_Congo): EN: Atrocities in the Congo Free State
 - [Escolas residenciais indígenas (Canadá)](https://pt.wikipedia.org/wiki/Sistema_canadense_de_escolas_residenciais_ind%C3%ADgenas): EN: Canadian Indian residential school system
 - [Lavanderias de Madalena](https://en.wikipedia.org/wiki/Magdalene_laundries_in_Ireland): EN: Magdalene laundries
-- [Caso Argentina Casting (Gianfranco Gaspar Núñez, 2026)](https://www.lacapital.com.ar/la-ciudad/quien-es-gianfranco-gaspar-nunez-el-rosarino-detras-argentina-casting-detenido-explotacion-sexual-mujeres-n10255650.html): EN: Argentina Casting case (Gianfranco Gaspar Núñez, 2026)
+- [Caso Argentina Casting (acusação em andamento, 2026)](https://www.cadena3.com/noticia/sociedad/extienden-por-tres-meses-la-prision-preventiva-de-gianfranco-gaspar-nunez_559370): EN: Argentina Casting case (ongoing prosecution, 2026)
 
 ### Experimentos antiéticos
 
@@ -689,28 +688,28 @@ Legenda: ★ destaque da curadoria.
 - [Pela Bandeira do Paraíso (Jon Krakauer)](https://en.wikipedia.org/wiki/Under_the_Banner_of_Heaven): EN: Under the Banner of Heaven (Jon Krakauer)
 - [Eichmann em Jerusalém (Hannah Arendt)](https://pt.wikipedia.org/wiki/Eichmann_em_Jerusal%C3%A9m): EN: Eichmann in Jerusalem (Hannah Arendt)
 - [Divisão de Homicídios (David Simon) — DarkSide](https://en.wikipedia.org/wiki/Homicide:_A_Year_on_the_Killing_Streets): EN: Homicide: A Year on the Killing Streets (David Simon)
-- [Mindhunter Profile: Mundo Serial Killer (Robert K. Ressler) — DarkSide](https://www.goodreads.com/search?q=Whoever+Fights+Monsters+Ressler): EN: Whoever Fights Monsters (Robert K. Ressler)
-- [Serial Killers: Anatomia do Mal (Harold Schechter) — DarkSide](https://www.goodreads.com/search?q=The+Serial+Killer+Files+Harold+Schechter): EN: The Serial Killer Files (Harold Schechter)
-- [Enciclopédia Serial Killers (Harold Schechter e David Everitt) — DarkSide](https://www.goodreads.com/search?q=A+to+Z+Encyclopedia+of+Serial+Killers): EN: The A to Z Encyclopedia of Serial Killers (Harold Schechter & David Everitt)
-- [Ed Gein: O Psicopata (Harold Schechter) — DarkSide](https://www.goodreads.com/search?q=Deviant+Harold+Schechter+Ed+Gein): EN: Deviant: The Shocking True Story of Ed Gein (Harold Schechter)
-- [Lady Killers: Assassinas em Série (Tori Telfer) — DarkSide](https://www.goodreads.com/search?q=Lady+Killers+Tori+Telfer): EN: Lady Killers (Tori Telfer)
-- [Vítima: O Outro Lado do Assassinato (Gary Kinder) — DarkSide](https://www.goodreads.com/search?q=Victim+The+Other+Side+of+Murder+Gary+Kinder): EN: Victim: The Other Side of Murder (Gary Kinder)
-- [Ossos do Ofício (Sue Black) — DarkSide](https://www.goodreads.com/search?q=All+That+Remains+Sue+Black): EN: All That Remains (Sue Black)
+- [Mindhunter Profile: Mundo Serial Killer (Robert K. Ressler) — DarkSide](https://www.goodreads.com/book/show/79085): EN: Whoever Fights Monsters (Robert K. Ressler)
+- [Serial Killers: Anatomia do Mal (Harold Schechter) — DarkSide](https://www.goodreads.com/book/show/421357): EN: The Serial Killer Files (Harold Schechter)
+- [Enciclopédia Serial Killers (Harold Schechter e David Everitt) — DarkSide](https://www.goodreads.com/book/show/299091): EN: The A to Z Encyclopedia of Serial Killers (Harold Schechter & David Everitt)
+- [Ed Gein: O Psicopata (Harold Schechter) — DarkSide](https://www.goodreads.com/book/show/391281): EN: Deviant: The Shocking True Story of Ed Gein (Harold Schechter)
+- [Lady Killers: Assassinas em Série (Tori Telfer) — DarkSide](https://www.goodreads.com/book/show/34017047): EN: Lady Killers (Tori Telfer)
+- [Vítima: O Outro Lado do Assassinato (Gary Kinder) — DarkSide](https://www.goodreads.com/book/show/747599): EN: Victim: The Other Side of Murder (Gary Kinder)
+- [Ossos do Ofício (Sue Black) — DarkSide](https://www.goodreads.com/book/show/35212990): EN: All That Remains (Sue Black)
 
 ### Brasileiros
 
 - [Rota 66 (Caco Barcellos)](https://pt.wikipedia.org/wiki/Rota_66_(livro)) ★
 - [Abusado (Caco Barcellos)](https://pt.wikipedia.org/wiki/Abusado_-_O_Dono_do_Morro_Dona_Marta)
 - [Holocausto Brasileiro (Daniela Arbex)](https://pt.wikipedia.org/wiki/Holocausto_Brasileiro) ★: EN: Brazilian Holocaust (Daniela Arbex)
-- [Todo Dia a Mesma Noite (Daniela Arbex)](https://www.goodreads.com/search?q=Todo+Dia+a+Mesma+Noite+Daniela+Arbex): EN: Every Day the Same Night (Daniela Arbex)
-- [Arrastados (Daniela Arbex)](https://www.goodreads.com/search?q=Arrastados+Daniela+Arbex)
-- [Cova 312 (Daniela Arbex)](https://www.goodreads.com/search?q=Cova+312+Daniela+Arbex)
-- [Mentes Perigosas (Ana Beatriz Barbosa Silva)](https://www.goodreads.com/search?q=Mentes+Perigosas+Ana+Beatriz+Barbosa+Silva): EN: Dangerous Minds (Ana Beatriz Barbosa Silva)
-- [Suzane: Assassina e Manipuladora (Ullisses Campbell)](https://www.goodreads.com/search?q=Suzane+Assassina+e+Manipuladora)
-- [Elize Matsunaga: A Mulher que Esquartejou o Marido (Ullisses Campbell)](https://www.goodreads.com/search?q=Elize+Matsunaga+Ullisses+Campbell)
-- [O Caso Evandro (Ivan Mizanzuk)](https://www.goodreads.com/search?q=O+Caso+Evandro+Ivan+Mizanzuk): EN: The Evandro Case (Ivan Mizanzuk)
+- [Todo Dia a Mesma Noite (Daniela Arbex)](https://www.goodreads.com/book/show/36987591): EN: Every Day the Same Night (Daniela Arbex)
+- [Arrastados (Daniela Arbex)](https://www.goodreads.com/book/show/59830951)
+- [Cova 312 (Daniela Arbex)](https://www.goodreads.com/book/show/25504990)
+- [Mentes Perigosas (Ana Beatriz Barbosa Silva)](https://www.goodreads.com/book/show/6926864): EN: Dangerous Minds (Ana Beatriz Barbosa Silva)
+- [Suzane: Assassina e Manipuladora (Ullisses Campbell)](https://www.goodreads.com/book/show/50625217)
+- [Elize Matsunaga: A Mulher que Esquartejou o Marido (Ullisses Campbell)](https://www.goodreads.com/book/show/58820326)
+- [O Caso Evandro (Ivan Mizanzuk)](https://www.goodreads.com/book/show/58139635): EN: The Evandro Case (Ivan Mizanzuk)
 - [Estação Carandiru (Drauzio Varella)](https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Carandiru) ★: EN: Carandiru Station (Drauzio Varella)
-- [O Matador (Patrícia Melo)](https://www.goodreads.com/search?q=O+Matador+Patr%C3%ADcia+Melo): EN: The Killer (Patrícia Melo)
+- [O Matador (Patrícia Melo)](https://www.goodreads.com/book/show/2754239): EN: The Killer (Patrícia Melo)
 
 ## Filmes e séries
 
@@ -784,7 +783,7 @@ Legenda: ★ destaque da curadoria.
 - [Projeto Humanos: O Caso Evandro](https://www.projetohumanos.com.br/) ★: EN: Projeto Humanos: The Evandro Case
 - [Praia dos Ossos (Rádio Novelo)](https://radionovelo.com.br/originais/praiadosossos/) ★
 - [A Mulher da Casa Abandonada (Folha)](https://pt.wikipedia.org/wiki/A_Mulher_da_Casa_Abandonada)
-- [Modus Operandi](https://open.spotify.com/search/Modus%20Operandi%20podcast)
+- [Modus Operandi](https://open.spotify.com/show/1k2AsiW1iHQBnqOVcmmWDW)
 - [Rotten Mango](https://www.youtube.com/@RottenMango)
 
 ### Canais e influenciadores

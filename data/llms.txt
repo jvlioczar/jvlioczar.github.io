@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores fontes de dados e estatísticas do mundo: organizações internacionais, economia, países, índices globais, saúde, clima, animais e conceitos essenciais. Ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Data Library), com curadoria humana. Página: https://biblioverse.org/data/ · 797 itens · atualizada em 2026-11-28.
+Biblioteca temática da BiblioVerse (The Data Library), com curadoria humana. Página: https://biblioverse.org/data/ · 797 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Dados gerais
@@ -761,7 +761,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer)
 - [AllSides — Notícias equilibradas](https://www.allsides.com/unbiased-balanced-news): EN: AllSides — Balanced news
 - [Ground News](https://ground.news)
-- [Agência Lupa](https://www.agencialupa.org)
+- [Lupa](https://www.agencialupa.org)
 - [Nexo Jornal — Gráficos](https://www.nexojornal.com.br/grafico): EN: Nexo Jornal — Charts
 - [Spurious Correlations](https://www.tylervigen.com/spurious-correlations)
 - [FiveThirtyEight](https://fivethirtyeight.com) 🪦
@@ -785,20 +785,20 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Livros essenciais
 
-- [Factfulness — Hans Rosling](https://openlibrary.org/search?q=Factfulness+Rosling) ★
-- [Como mentir com estatística — Darrell Huff](https://openlibrary.org/search?q=How+to+Lie+with+Statistics) ★: EN: How to Lie with Statistics — Darrell Huff
-- [A arte da estatística — David Spiegelhalter](https://openlibrary.org/search?q=The+Art+of+Statistics+Spiegelhalter): EN: The Art of Statistics — David Spiegelhalter
-- [O sinal e o ruído — Nate Silver](https://openlibrary.org/search?q=The+Signal+and+the+Noise): EN: The Signal and the Noise — Nate Silver
-- [Como os gráficos mentem — Alberto Cairo](https://openlibrary.org/search?q=How+Charts+Lie+Cairo): EN: How Charts Lie — Alberto Cairo
-- [The Visual Display of Quantitative Information — Edward Tufte](https://openlibrary.org/search?q=The+Visual+Display+of+Quantitative+Information)
-- [Not the End of the World — Hannah Ritchie](https://openlibrary.org/search?q=Not+the+End+of+the+World+Ritchie)
-- [Calling Bullshit — Bergstrom & West](https://openlibrary.org/search?q=Calling+Bullshit+Bergstrom)
-- [O detetive de dados — Tim Harford](https://openlibrary.org/search?q=The+Data+Detective+Harford): EN: The Data Detective — Tim Harford
-- [Algoritmos de destruição em massa — Cathy O'Neil](https://openlibrary.org/search?q=Weapons+of+Math+Destruction): EN: Weapons of Math Destruction — Cathy O'Neil
-- [Mulheres invisíveis — Caroline Criado Perez](https://openlibrary.org/search?q=Invisible+Women+Criado+Perez): EN: Invisible Women — Caroline Criado Perez
-- [Storytelling com dados — Cole Nussbaumer Knaflic](https://openlibrary.org/search?q=Storytelling+with+Data+Knaflic): EN: Storytelling with Data — Cole Nussbaumer Knaflic
-- [Estatística nua e crua — Charles Wheelan](https://openlibrary.org/search?q=Naked+Statistics+Wheelan): EN: Naked Statistics — Charles Wheelan
-- [O capital no século XXI — Thomas Piketty](https://openlibrary.org/search?q=Capital+in+the+Twenty-First+Century): EN: Capital in the Twenty-First Century — Thomas Piketty
+- [Factfulness — Hans Rosling](https://www.goodreads.com/book/show/34890015) ★
+- [Como mentir com estatística — Darrell Huff](https://www.goodreads.com/book/show/51291) ★: EN: How to Lie with Statistics — Darrell Huff
+- [A arte da estatística — David Spiegelhalter](https://www.goodreads.com/book/show/43722897): EN: The Art of Statistics — David Spiegelhalter
+- [O sinal e o ruído — Nate Silver](https://www.goodreads.com/book/show/13588394): EN: The Signal and the Noise — Nate Silver
+- [Como os gráficos mentem — Alberto Cairo](https://www.goodreads.com/book/show/43726576): EN: How Charts Lie — Alberto Cairo
+- [The Visual Display of Quantitative Information — Edward Tufte](https://www.goodreads.com/book/show/17744)
+- [Not the End of the World — Hannah Ritchie](https://www.goodreads.com/book/show/145624737)
+- [Calling Bullshit — Bergstrom & West](https://www.goodreads.com/book/show/48889983)
+- [O detetive de dados — Tim Harford](https://www.goodreads.com/book/show/53605067): EN: The Data Detective — Tim Harford
+- [Algoritmos de destruição em massa — Cathy O'Neil](https://www.goodreads.com/book/show/28186015): EN: Weapons of Math Destruction — Cathy O'Neil
+- [Mulheres invisíveis — Caroline Criado Perez](https://www.goodreads.com/book/show/41104077): EN: Invisible Women — Caroline Criado Perez
+- [Storytelling com dados — Cole Nussbaumer Knaflic](https://www.goodreads.com/book/show/26535513): EN: Storytelling with Data — Cole Nussbaumer Knaflic
+- [Estatística nua e crua — Charles Wheelan](https://www.goodreads.com/book/show/17986418): EN: Naked Statistics — Charles Wheelan
+- [O capital no século XXI — Thomas Piketty](https://www.goodreads.com/book/show/18736925): EN: Capital in the Twenty-First Century — Thomas Piketty
 
 ## Podcasts e canais
 

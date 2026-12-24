@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável para evitar golpes, fraudes e scams: tipos de golpe, apostas e jogos de azar, ferramentas para verificar sites, perfis e investimentos, onde denunciar, guias oficiais, proteção digital, livros, documentários e quem desmascara golpes.
 
-Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 339 itens · atualizada em 2026-11-13.
+Biblioteca temática da BiblioVerse (The Anti-Scam Library), com curadoria humana. Página: https://biblioverse.org/antiscam/ · 341 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -103,7 +103,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Gregor MacGregor e o país inventado de Poyais](https://en.wikipedia.org/wiki/Gregor_MacGregor) 🪦
 - [Bolha dos Mares do Sul](https://en.wikipedia.org/wiki/South_Sea_Company)
 - [Sheik dos Bitcoins (Francisley Valdevino da Silva)](https://www1.folha.uol.com.br/mercado/2022/11/sheik-dos-bitcoins-e-preso-pela-pf-por-suspeita-de-continuar-operando.shtml)
-- [Golpe da WLJC (Willian Bigode, Scarpa e Mayke)](https://bpmoney.com.br/negocios/scarpa-e-mayke-acusam-willian-bigode-de-golpe/)
+- [Caso XLand (investimento em criptomoedas)](https://www.gazetaesportiva.com/times/palmeiras/justica-condena-willian-bigode-e-empresas-a-devolverem-r-63-milhoes-a-gustavo-scarpa/)
 
 ### Golpes comuns no Brasil
 
@@ -155,7 +155,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Jogo patológico (vício em apostas)](https://en.wikipedia.org/wiki/Problem_gambling) ★
 - [Polymarket (mercado de previsões)](https://en.wikipedia.org/wiki/Polymarket)
 
-### Regulação e sites autorizados
+### Regulação
 
 - [Lei das Bets](https://pt.wikipedia.org/wiki/Lei_das_Bets) ★
 - [Secretaria de Prêmios e Apostas (Ministério da Fazenda)](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas) ★
@@ -243,7 +243,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Full Fact](https://fullfact.org/)
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer)
 - [Aos Fatos](https://www.aosfatos.org/) ★
-- [Agência Lupa](https://www.agencialupa.org/)
+- [Lupa](https://www.agencialupa.org/)
 - [Boatos.org](https://www.boatos.org/)
 - [E-farsas](https://www.e-farsas.com/)
 - [Projeto Comprova](https://projetocomprova.com.br/)
@@ -256,7 +256,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [BOOM (Índia)](https://www.boomlive.in/)
 - [Roundcheck (Nigéria)](https://roundcheck.com.ng/)
 - [FactCheckHub (Nigéria)](https://factcheckhub.com/)
-- [ABC News Fact Check (Austrália)](https://www.abc.net.au/news/factcheck)
+- [ABC News Fact Check (Austrália)](https://www.abc.net.au/news/factcheck) 🪦
 - [AAP FactCheck (Austrália)](https://www.aap.com.au/factcheck/)
 - [Annie Lab (Hong Kong)](https://annielab.org/)
 - [China Fact Check / 有据 (China)](https://chinafactcheck.com/)
@@ -266,13 +266,15 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Brasil
 
-- [SaferNet — Denuncie](https://new.safernet.org.br/denuncie) ★
+- [SaferNet: denuncie crimes contra direitos humanos na internet](https://new.safernet.org.br/denuncie) ★
 - [Registrato (Banco Central)](https://www.bcb.gov.br/cidadaniafinanceira/registrato) ★
 - [Reclamação ao Banco Central](https://www.bcb.gov.br/meubc/registrar_reclamacao)
 - [CERT.br (incidentes de segurança)](https://cert.br/reportar/)
 - [Consumidor.gov.br](https://www.consumidor.gov.br/)
 - [Sofri um golpe, e agora? (Ministério da Justiça)](https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora)
 - [Registrar ocorrência policial online (Delegacia Virtual)](https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online)
+- [Como pedir a devolução de um Pix por golpe (MED)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/nova-regra-do-pix-amplia-prazo-para-contestar-golpe)
+- [Comunica PF (só crimes federais)](https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes)
 - [CVM — Denúncia (investimentos)](https://www.gov.br/cvm/pt-br/canais_atendimento/delacao-anonima)
 - [Celular Seguro (bloqueio após roubo ou perda)](https://celularseguro.mj.gov.br/)
 
@@ -388,20 +390,20 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros
 
-- [Robert Cialdini - As Armas da Persuasão](https://www.goodreads.com/search?q=Robert+Cialdini+Influence) ★
-- [Kevin Mitnick - A Arte de Enganar](https://www.goodreads.com/search?q=Kevin+Mitnick+The+Art+of+Deception) ★
-- [Maria Konnikova - The Confidence Game](https://www.goodreads.com/search?q=Maria+Konnikova+The+Confidence+Game) ★
-- [Frank Abagnale - Prenda-me Se For Capaz](https://www.goodreads.com/search?q=Frank+Abagnale+Catch+Me+If+You+Can)
-- [John Carreyrou - Bad Blood](https://www.goodreads.com/search?q=John+Carreyrou+Bad+Blood)
-- [Bethany McLean - The Smartest Guys in the Room](https://www.goodreads.com/search?q=Bethany+McLean+The+Smartest+Guys+in+the+Room)
-- [Zeke Faux - Number Go Up](https://www.goodreads.com/search?q=Zeke+Faux+Number+Go+Up)
-- [Dan Davies - Lying for Money](https://www.goodreads.com/search?q=Dan+Davies+Lying+for+Money)
-- [Brian Krebs - Spam Nation](https://www.goodreads.com/search?q=Brian+Krebs+Spam+Nation)
-- [Jordan Belfort - O Lobo de Wall Street](https://www.goodreads.com/search?q=Jordan+Belfort+The+Wolf+of+Wall+Street) ★
-- [Diana B. Henriques - The Wizard of Lies](https://www.goodreads.com/search?q=Diana+Henriques+The+Wizard+of+Lies)
-- [Harry Markopolos - No One Would Listen](https://www.goodreads.com/search?q=Harry+Markopolos+No+One+Would+Listen)
+- [Robert Cialdini - As Armas da Persuasão](https://www.goodreads.com/book/show/28815) ★
+- [Kevin Mitnick - A Arte de Enganar](https://www.goodreads.com/book/show/18160) ★
+- [Maria Konnikova - The Confidence Game](https://www.goodreads.com/book/show/25387895) ★
+- [Frank Abagnale - Prenda-me Se For Capaz](https://www.goodreads.com/book/show/138269)
+- [John Carreyrou - Bad Blood](https://www.goodreads.com/book/show/37976541)
+- [Bethany McLean - The Smartest Guys in the Room](https://www.goodreads.com/book/show/113576)
+- [Zeke Faux - Number Go Up](https://www.goodreads.com/book/show/123276708)
+- [Dan Davies - Lying for Money](https://www.goodreads.com/book/show/38605195)
+- [Brian Krebs - Spam Nation](https://www.goodreads.com/book/show/18509663)
+- [Jordan Belfort - O Lobo de Wall Street](https://www.goodreads.com/book/show/522776) ★
+- [Diana B. Henriques - The Wizard of Lies](https://www.goodreads.com/book/show/10517743)
+- [Harry Markopolos - No One Would Listen](https://www.goodreads.com/book/show/7740121)
 - [Michael Lewis - Going Infinite](https://en.wikipedia.org/wiki/Going_Infinite)
-- [David W. Maurer - The Big Con](https://www.goodreads.com/search?q=David+Maurer+The+Big+Con)
+- [David W. Maurer - The Big Con](https://www.goodreads.com/book/show/403452)
 
 ### Filmes e documentários
 

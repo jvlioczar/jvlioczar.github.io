@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação.
 
-Biblioteca temática da BiblioVerse (The List Library), com curadoria humana. Página: https://biblioverse.org/list/ · 343 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The List Library), com curadoria humana. Página: https://biblioverse.org/list/ · 343 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -522,13 +522,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Livros sobre listas e curadoria
 
-- [Umberto Eco - A Vertigem das Listas](https://www.goodreads.com/search?q=Umberto+Eco+The+Infinity+of+Lists) ★
-- [Atul Gawande - Checklist](https://www.goodreads.com/search?q=Atul+Gawande+The+Checklist+Manifesto) ★
-- [David Wallechinsky e Irving Wallace - The Book of Lists](https://www.goodreads.com/search?q=The+Book+of+Lists+Wallechinsky)
-- [Shaun Usher - Lists of Note](https://www.goodreads.com/search?q=Shaun+Usher+Lists+of+Note)
-- [Brian Christian e Tom Griffiths - Algoritmos para Viver](https://www.goodreads.com/search?q=Algorithms+to+Live+By)
+- [Umberto Eco - A Vertigem das Listas](https://www.goodreads.com/book/show/6695029) ★
+- [Atul Gawande - Checklist](https://www.goodreads.com/book/show/6667514) ★
+- [David Wallechinsky e Irving Wallace - The Book of Lists](https://www.goodreads.com/book/show/940251)
+- [Shaun Usher - Lists of Note](https://www.goodreads.com/book/show/23123095)
+- [Brian Christian e Tom Griffiths - Algoritmos para Viver](https://www.goodreads.com/book/show/25666050)
 
 ### Livros sobre votação e escolha
 
-- [Kenneth Arrow - Social Choice and Individual Values](https://www.goodreads.com/search?q=Kenneth+Arrow+Social+Choice+and+Individual+Values)
-- [William Poundstone - Gaming the Vote](https://www.goodreads.com/search?q=William+Poundstone+Gaming+the+Vote)
+- [Kenneth Arrow - Social Choice and Individual Values](https://www.goodreads.com/book/show/226774)
+- [William Poundstone - Gaming the Vote](https://www.goodreads.com/book/show/1382574)

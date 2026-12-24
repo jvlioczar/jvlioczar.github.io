@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de premiações: cinema e TV, música, teatro, literatura, artes, fotografia, design, publicidade, web, games, jornalismo, ciência, arquitetura, moda, gastronomia, esportes, paz e meio ambiente, humanidades, economia e direito, além de prêmios irônicos e bases de dados.
 
-Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 295 itens · atualizada em 2026-12-23.
+Biblioteca temática da BiblioVerse (The Awards Library), com curadoria humana. Página: https://biblioverse.org/awards/ · 295 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Cinema e TV
@@ -207,7 +207,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Design no Brasil
 
 - [BDA — Prêmio Brasileiro de Design](https://bdapremiobrasileirodesign.com.br/) ★: EN: BDA — Brazilian Design Award
-- [Prêmio Design Museu da Casa Brasileira](https://mcb.org.br/): EN: Museu da Casa Brasileira Design Award
+- [Prêmio Design Museu da Casa Brasileira](https://apacsp.org.br/especialmcb/): EN: Museu da Casa Brasileira Design Award
 - [Bienal Brasileira de Design Gráfico (ADG)](https://adg.org.br/): EN: Brazilian Graphic Design Biennial (ADG)
 
 ## Publicidade e marketing

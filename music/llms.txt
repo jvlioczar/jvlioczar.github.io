@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável do essencial da música por categoria: streaming, gêneros, gravadoras, instrumentos, conceitos, produção, festivais e artistas. O projeto é minimalista e ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.069 itens · atualizada em 2026-11-07.
+Biblioteca temática da BiblioVerse (The Music Library), com curadoria humana. Página: https://biblioverse.org/music/ · 1.068 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aparelhos e equipamentos
@@ -790,7 +790,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Rabeca](https://en.wikipedia.org/wiki/Rabeca)
 - [Reco-reco](https://en.wikipedia.org/wiki/Reco-reco)
 - [Repique](https://en.wikipedia.org/wiki/Repinique)
-- [Saltério](https://en.wikipedia.org/wiki/Hammered_dulcimer)
+- [Saltério](https://en.wikipedia.org/wiki/Psaltery)
 - [Sanfona de roda](https://en.wikipedia.org/wiki/Hurdy-gurdy)
 - [Saxofone](https://en.wikipedia.org/wiki/Saxophone)
 - [Shamisen](https://en.wikipedia.org/wiki/Shamisen)
@@ -854,7 +854,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Lyria](https://deepmind.google/models/lyria/)
 - [Moises](https://moises.ai/)
 - [Mubert](https://mubert.com/)
-- [MusicLM](https://en.wikipedia.org/wiki/MusicLM)
 - [Soundraw](https://soundraw.io/)
 - [Stable Audio](https://stableaudio.com/)
 - [Suno](https://suno.com) ★
@@ -936,7 +935,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mercury Prize](https://www.mercuryprize.com)
 - [MTV Video Music Awards](https://www.cbs.com/shows/vmas/)
 - [MTV Video Music Brasil](https://en.wikipedia.org/wiki/MTV_Video_Music_Brazil) 🪦
-- [Oscar de Melhor Canção Original](https://www.oscars.org/)
+- [Oscar de Melhor Canção Original](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Original_Song)
 - [Polar Music Prize](https://www.polarmusicprize.org/) ★
 - [Prêmio da Música Brasileira](https://www.premiodamusica.com.br/)
 - [Prêmio Multishow](https://gshow.globo.com/multishow/premio-multishow/)

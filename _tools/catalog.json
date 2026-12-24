@@ -925,8 +925,8 @@
         "it": "Guia de Argumentação Pelos Humanos"
       },
       "summary": {
-        "pt": "Toda objeção à emancipação humana merece ser levada a sério: +210 argumentos contra a igual consideração entre as pessoas, na versão mais forte, com o que acertam e onde falham.",
-        "en": "Every objection to human emancipation deserves to be taken seriously: 210+ arguments against equal consideration between people, in their strongest form, with what they get right and where they fail (in Portuguese)."
+        "pt": "Toda objeção à emancipação humana merece ser levada a sério: 225 argumentos contra a igual consideração entre as pessoas, na versão mais forte, com o que acertam e onde falham.",
+        "en": "Every objection to human emancipation deserves to be taken seriously: 225 arguments against equal consideration between people, in their strongest form, with what they get right and where they fail (in Portuguese)."
       },
       "logo": "images/projects/peloshumanos.svg",
       "llms": true
@@ -1054,8 +1054,8 @@
         "it": "Tipi di rock"
       },
       "summary": {
-        "pt": "97 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.",
-        "en": "97 rock genres in an interactive tree, with history, sound, genealogy and artists."
+        "pt": "103 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.",
+        "en": "103 rock genres in an interactive tree, with history, sound, genealogy and artists."
       },
       "logo": "images/projects/typesofrock.svg"
     },
@@ -1073,8 +1073,8 @@
         "it": "Musica brasiliana"
       },
       "summary": {
-        "pt": "O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +2.500 artistas, instrumentistas, músicas, discos, prêmios e realities.",
-        "en": "The bilingual catalogue of Brazilian music: 21 genre families, +2,500 artists, musicians, songs, albums, awards and TV talent shows."
+        "pt": "O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.880 artistas, instrumentistas, músicas, discos, prêmios e realities.",
+        "en": "The bilingual catalogue of Brazilian music: 21 genre families, +1,880 artists, musicians, songs, albums, awards and TV talent shows."
       },
       "logo": "images/projects/brazilianmusic.svg",
       "llms": true
@@ -1264,8 +1264,8 @@
         "it": "I club più grandi del calcio mondiale"
       },
       "summary": {
-        "pt": "Ranking de 394 clubes de 16 países pelos títulos mundiais, continentais e nacionais.",
-        "en": "A ranking of 394 clubs from 16 countries by their world, continental and national titles."
+        "pt": "Ranking de 451 clubes de 19 países pelos títulos mundiais, continentais e nacionais.",
+        "en": "A ranking of 451 clubs from 19 countries by their world, continental and national titles."
       },
       "logo": "images/projects/biggestclubs.svg"
     },
@@ -1283,8 +1283,8 @@
         "it": "Il Brasile in cima al mondo"
       },
       "summary": {
-        "pt": "Mais de 1.700 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.",
-        "en": "More than 1,700 world titles won by Brazil, from World Cups to major awards, each with a source."
+        "pt": "1.793 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.",
+        "en": "1,793 world titles won by Brazil, from World Cups to major awards, each with a source."
       },
       "logo": "images/projects/brasilnotopodomundo.svg",
       "llms": true
