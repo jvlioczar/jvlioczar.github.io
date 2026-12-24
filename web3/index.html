@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="web3" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,717 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Conceitos fundamentais</h2>
+<h3>Blockchain e consenso</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Blockchain">Blockchain</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Distributed_ledger">Livro-razão distribuído</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Consensus_(computer_science)">Consenso distribuído</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Proof_of_work">Prova de trabalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Proof_of_stake">Prova de participação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Byzantine_fault">Falha bizantina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Double-spending">Gasto duplo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptocurrency_mining">Mineração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fork_(blockchain)">Fork</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Smart_contract">Contrato inteligente</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decentralized_application">Aplicação descentralizada (dApp)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Blockchain_oracle">Oráculo</a></li>
+</ul>
+<h3>Criptografia e segurança</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Cryptographic_hash_function">Função hash criptográfica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Public-key_cryptography">Criptografia de chave pública</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_signature">Assinatura digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Criptografia de curvas elípticas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Merkle_tree">Árvore de Merkle</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zero-knowledge_proof">Prova de conhecimento zero</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptocurrency_wallet">Carteira de criptomoedas</a></li>
+</ul>
+<h3>Tokens e ativos digitais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Cryptocurrency">Criptomoeda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ERC-20">Token ERC-20</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ERC-721">Token ERC-721</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Non-fungible_token">Token não fungível (NFT)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stablecoin">Stablecoin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Security_token_offering">Oferta de security tokens (STO)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tokenomics">Tokenomics</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Airdrop_(cryptocurrency)">Airdrop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Initial_coin_offering">Oferta inicial de moedas (ICO)</a></li>
+</ul>
+<h3>Mercado e cultura cripto</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Web3">Web3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cypherpunk">Cypherpunk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Crypto-anarchism">Criptoanarquismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decentralized_autonomous_organization">Organização autônoma descentralizada (DAO)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Metaverse">Metaverso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptocurrency_bubble">Bolha das criptomoedas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Market_capitalization">Capitalização de mercado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bitcoin_halving">Halving do Bitcoin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fear_of_missing_out">FOMO</a></li>
+</ul>
+<h3>Golpes e ataques</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Rug_pull">Rug pull</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pump_and_dump">Pump and dump</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ponzi_scheme">Esquema Ponzi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phishing">Phishing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/51%25_attack">Ataque de 51%</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sybil_attack">Ataque Sybil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pig_butchering_scam">Golpe do abate de porcos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptojacking">Cryptojacking</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Front_running">Front running</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wash_trade">Wash trading</a></li>
+</ul>
+<h3>Ecossistemas abertos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Open_banking">Open Banking</a></li>
+<li><a href="https://www.bcb.gov.br/estabilidadefinanceira/openfinance">Open Finance Brasil</a></li>
+<li><a href="https://www.gov.br/susep/pt-br/assuntos/open-insurance">Open Insurance Brasil</a></li>
+<li><a href="https://www.mobiletime.com.br/noticias/20/10/2023/regulacao-brasileira-para-o-open-health-esta-parada/">Open Health (proposta brasileira)</a></li>
+<li><a href="https://gesel.ie.ufrj.br/wp-content/uploads/2025/08/Gesel-Broadcast-Open-Energy-e-Abertura-de-Mercado.pdf">Open Energy (Aneel)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fediverse">Open Social (Fediverso)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Open_data">Open Data (dados abertos)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Open_government">Open Government (governo aberto)</a></li>
+</ul>
+<h2>Criptomoedas</h2>
+<h3>Principais</h3>
+<ul>
+<li><a href="https://bitcoin.org/">Bitcoin</a></li>
+<li><a href="https://ethereum.org/">Ethereum</a></li>
+<li><a href="https://xrpl.org/">XRP</a></li>
+<li><a href="https://www.bnbchain.org/">BNB</a></li>
+<li><a href="https://solana.com/">Solana</a></li>
+<li><a href="https://cardano.org/">Cardano</a></li>
+<li><a href="https://tron.network/">TRON</a></li>
+<li><a href="https://litecoin.org/">Litecoin</a></li>
+<li><a href="https://bitcoincash.org/">Bitcoin Cash</a></li>
+<li><a href="https://stellar.org/">Stellar</a></li>
+<li><a href="https://ton.org/">Toncoin</a></li>
+</ul>
+<h3>Stablecoins</h3>
+<ul>
+<li><a href="https://tether.to/">Tether (USDT)</a></li>
+<li><a href="https://www.circle.com/usdc">USD Coin (USDC)</a></li>
+<li><a href="https://sky.money/">USDS (antiga DAI)</a></li>
+<li><a href="https://ethena.fi/">Ethena USDe</a></li>
+<li><a href="https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd">PayPal USD (PYUSD)</a></li>
+<li><a href="https://www.circle.com/eurc">Euro Coin (EURC)</a></li>
+<li><a href="https://frax.com/">Frax</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Terra_(blockchain)">TerraUSD (UST)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diem_(digital_currency)">Diem (Libra)</a></li>
+</ul>
+<h3>Privacidade</h3>
+<ul>
+<li><a href="https://www.getmonero.org/">Monero</a></li>
+<li><a href="https://z.cash/">Zcash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tornado_Cash">Tornado Cash</a></li>
+<li><a href="https://railgun.org/">Railgun</a></li>
+<li><a href="https://aztec.network/">Aztec</a></li>
+</ul>
+<h3>Memecoins</h3>
+<ul>
+<li><a href="https://dogecoin.com/">Dogecoin</a></li>
+<li><a href="https://shib.io/">Shiba Inu</a></li>
+<li><a href="https://www.pepe.vip/">Pepe</a></li>
+<li><a href="https://bonkcoin.com/">Bonk</a></li>
+<li><a href="https://pump.fun/">pump.fun</a></li>
+</ul>
+<h2>Blockchains</h2>
+<h3>Layer 1</h3>
+<ul>
+<li><a href="https://www.avalanche.com/">Avalanche</a></li>
+<li><a href="https://sui.io/">Sui</a></li>
+<li><a href="https://aptosfoundation.org/">Aptos</a></li>
+<li><a href="https://near.org/">NEAR</a></li>
+<li><a href="https://algorand.co/">Algorand</a></li>
+<li><a href="https://tezos.com/">Tezos</a></li>
+<li><a href="https://hedera.com/">Hedera</a></li>
+<li><a href="https://ethereumclassic.org/">Ethereum Classic</a></li>
+<li><a href="https://internetcomputer.org/">Internet Computer</a></li>
+<li><a href="https://kaspa.org/">Kaspa</a></li>
+</ul>
+<h3>Layer 2 e rollups</h3>
+<ul>
+<li><a href="https://arbitrum.io/">Arbitrum</a></li>
+<li><a href="https://www.optimism.io/">Optimism</a></li>
+<li><a href="https://www.base.org/">Base</a></li>
+<li><a href="https://www.zksync.io/">zkSync</a></li>
+<li><a href="https://www.starknet.io/">Starknet</a></li>
+<li><a href="https://polygon.technology/">Polygon</a></li>
+<li><a href="https://scroll.io/">Scroll</a></li>
+<li><a href="https://linea.build/">Linea</a></li>
+<li><a href="https://lightning.network/">Lightning Network</a></li>
+<li><a href="https://www.stacks.co/">Stacks</a></li>
+</ul>
+<h3>Interoperabilidade e oráculos</h3>
+<ul>
+<li><a href="https://polkadot.com/">Polkadot</a></li>
+<li><a href="https://cosmos.network/">Cosmos</a></li>
+<li><a href="https://chain.link/">Chainlink</a></li>
+<li><a href="https://www.pyth.network/">Pyth Network</a></li>
+<li><a href="https://wormhole.com/">Wormhole</a></li>
+<li><a href="https://layerzero.network/">LayerZero</a></li>
+<li><a href="https://www.axelar.network/">Axelar</a></li>
+<li><a href="https://celestia.org/">Celestia</a></li>
+</ul>
+<h2>DeFi</h2>
+<h3>Conceitos DeFi</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Decentralized_finance">Finanças descentralizadas (DeFi)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decentralized_exchange">Exchange descentralizada (DEX)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Constant_function_market_maker">Formador de mercado automatizado (AMM)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Perpetual_futures">Contratos perpétuos</a></li>
+</ul>
+<h3>Exchanges descentralizadas (DEX)</h3>
+<ul>
+<li><a href="https://uniswap.org/">Uniswap</a></li>
+<li><a href="https://www.curve.finance/">Curve</a></li>
+<li><a href="https://pancake.xyz/">Pancake (ex-PancakeSwap)</a></li>
+<li><a href="https://balancer.fi/">Balancer</a></li>
+<li><a href="https://www.sushi.com/">SushiSwap</a></li>
+<li><a href="https://jup.ag/">Jupiter</a></li>
+<li><a href="https://raydium.io/">Raydium</a></li>
+<li><a href="https://www.orca.so/">Orca</a></li>
+<li><a href="https://aerodrome.finance/">Aerodrome</a></li>
+<li><a href="https://thorchain.org/">THORChain</a></li>
+<li><a href="https://cow.fi/">CoW Swap</a></li>
+</ul>
+<h3>Empréstimos</h3>
+<ul>
+<li><a href="https://aave.com/">Aave</a></li>
+<li><a href="https://compound.finance/">Compound</a></li>
+<li><a href="https://morpho.org/">Morpho</a></li>
+<li><a href="https://spark.finance/">Spark</a></li>
+<li><a href="https://kamino.com/">Kamino</a></li>
+<li><a href="https://www.euler.finance/">Euler</a></li>
+<li><a href="https://www.liquity.org/">Liquity</a></li>
+<li><a href="https://sky.money/">Sky (antiga MakerDAO)</a></li>
+</ul>
+<h3>Staking e restaking</h3>
+<ul>
+<li><a href="https://lido.fi/">Lido</a></li>
+<li><a href="https://rocketpool.net/">Rocket Pool</a></li>
+<li><a href="https://www.eigencloud.xyz/">EigenLayer (EigenCloud)</a></li>
+<li><a href="https://www.ether.fi/">ether.fi</a></li>
+<li><a href="https://www.jito.network/">Jito</a></li>
+<li><a href="https://marinade.finance/">Marinade</a></li>
+</ul>
+<h3>Derivativos e mercados de previsão</h3>
+<ul>
+<li><a href="https://hyperliquid.xyz/">Hyperliquid</a></li>
+<li><a href="https://www.dydx.xyz/">dYdX</a></li>
+<li><a href="https://gmx.io/">GMX</a></li>
+<li><a href="https://synthetix.io/">Synthetix</a></li>
+<li><a href="https://www.bankless.com/read/news/velocity-winds-down-solana-perps-exchange-once-known-as-drift">Drift (Velocity)</a></li>
+<li><a href="https://polymarket.com/">Polymarket</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Augur_(software)">Augur</a></li>
+</ul>
+<h3>Agregadores e rendimento</h3>
+<ul>
+<li><a href="https://1inch.com/">1inch</a></li>
+<li><a href="https://matcha.xyz/">Matcha</a></li>
+<li><a href="https://li.fi/">LI.FI</a></li>
+<li><a href="https://jumper.xyz/">Jumper</a></li>
+<li><a href="https://yearn.fi/">Yearn</a></li>
+<li><a href="https://www.pendle.finance/">Pendle</a></li>
+<li><a href="https://www.convexfinance.com/">Convex</a></li>
+<li><a href="https://beefy.com/">Beefy</a></li>
+</ul>
+<h2>Corretoras</h2>
+<h3>Internacionais</h3>
+<ul>
+<li><a href="https://www.binance.com/">Binance</a></li>
+<li><a href="https://www.coinbase.com/">Coinbase</a></li>
+<li><a href="https://www.kraken.com/">Kraken</a></li>
+<li><a href="https://www.okx.com/">OKX</a></li>
+<li><a href="https://www.bybit.com/">Bybit</a></li>
+<li><a href="https://www.bitget.com/">Bitget</a></li>
+<li><a href="https://www.kucoin.com/">KuCoin</a></li>
+<li><a href="https://www.gemini.com/">Gemini</a></li>
+<li><a href="https://www.bitstamp.net/">Bitstamp</a></li>
+<li><a href="https://crypto.com/">Crypto.com</a></li>
+<li><a href="https://www.bitfinex.com/">Bitfinex</a></li>
+<li><a href="https://upbit.com/">Upbit</a></li>
+</ul>
+<h3>Brasil e América Latina</h3>
+<ul>
+<li><a href="https://www.mercadobitcoin.com.br/">Mercado Bitcoin</a></li>
+<li><a href="https://foxbit.com.br/">Foxbit</a></li>
+<li><a href="https://www.moneytimes.com.br/novadax-ira-encerrar-operacao-no-brasil-ate-quando-cliente-posso-sacar-minhas-criptomoedas-veja-rens/">NovaDAX</a></li>
+<li><a href="https://bitypreco.com/">Bitypreço</a></li>
+<li><a href="https://www.mynt.com.br/">Mynt (BTG Pactual)</a></li>
+<li><a href="https://nubank.com.br/sobre-cripto">Nubank Cripto</a></li>
+<li><a href="https://www.ripio.com/">Ripio</a></li>
+<li><a href="https://bitso.com/">Bitso</a></li>
+</ul>
+<h3>Encerradas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/FTX">FTX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mt._Gox">Mt. Gox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/QuadrigaCX">QuadrigaCX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BlockFi">BlockFi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Voyager_Digital">Voyager Digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BTC-e">BTC-e</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptopia">Cryptopia</a></li>
+</ul>
+<h2>Carteiras</h2>
+<h3>Autocustódia</h3>
+<ul>
+<li><a href="https://metamask.com/">MetaMask</a></li>
+<li><a href="https://phantom.com/">Phantom</a></li>
+<li><a href="https://rabby.io/">Rabby</a></li>
+<li><a href="https://trustwallet.com/">Trust Wallet</a></li>
+<li><a href="https://rainbow.me/">Rainbow</a></li>
+<li><a href="https://www.exodus.com/">Exodus</a></li>
+<li><a href="https://zerion.io/">Zerion</a></li>
+<li><a href="https://safe.global/">Safe (multisig)</a></li>
+<li><a href="https://www.keplr.app/">Keplr</a></li>
+<li><a href="https://backpack.app/">Backpack</a></li>
+</ul>
+<h3>Hardware</h3>
+<ul>
+<li><a href="https://www.ledger.com/">Ledger</a></li>
+<li><a href="https://trezor.io/">Trezor</a></li>
+<li><a href="https://keyst.one/">Keystone</a></li>
+<li><a href="https://bitbox.swiss/">BitBox</a></li>
+<li><a href="https://coldcard.com/">Coldcard</a></li>
+<li><a href="https://tangem.com/">Tangem</a></li>
+<li><a href="https://gridplus.io/">GridPlus Lattice1</a></li>
+<li><a href="https://foundation.xyz/">Foundation Passport</a></li>
+<li><a href="https://blockstream.com/jade/">Blockstream Jade</a></li>
+</ul>
+<h3>Bitcoin</h3>
+<ul>
+<li><a href="https://bitcoincore.org/">Bitcoin Core</a></li>
+<li><a href="https://sparrowwallet.com/">Sparrow</a></li>
+<li><a href="https://electrum.org/">Electrum</a></li>
+<li><a href="https://bluewallet.io/">BlueWallet</a></li>
+<li><a href="https://wasabiwallet.io/">Wasabi Wallet</a></li>
+<li><a href="https://nunchuk.io/">Nunchuk</a></li>
+<li><a href="https://phoenix.acinq.co/">Phoenix</a></li>
+<li><a href="https://muun.com/">Muun</a></li>
+<li><a href="https://breez.technology/">Breez</a></li>
+<li><a href="https://www.walletofsatoshi.com/">Wallet of Satoshi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Samourai_Wallet">Samourai Wallet</a></li>
+</ul>
+<h2>NFTs e metaverso</h2>
+<h3>Marketplaces</h3>
+<ul>
+<li><a href="https://opensea.io/">OpenSea</a></li>
+<li><a href="https://blur.io/">Blur</a></li>
+<li><a href="https://magiceden.io/">Magic Eden</a></li>
+<li><a href="https://rarible.com/">Rarible</a></li>
+<li><a href="https://superrare.com/">SuperRare</a></li>
+<li><a href="https://zora.co/">Zora</a></li>
+<li><a href="https://www.tensor.trade/">Tensor</a></li>
+<li><a href="https://objkt.com/">objkt</a></li>
+</ul>
+<h3>Coleções icônicas</h3>
+<ul>
+<li><a href="https://cryptopunks.app/">CryptoPunks</a></li>
+<li><a href="https://boredapeyachtclub.com/">Bored Ape Yacht Club</a></li>
+<li><a href="https://www.artblocks.io/">Art Blocks</a></li>
+<li><a href="https://www.azuki.com/">Azuki</a></li>
+<li><a href="https://pudgypenguins.com/">Pudgy Penguins</a></li>
+<li><a href="https://nouns.wtf/">Nouns</a></li>
+<li><a href="https://www.cryptokitties.co/">CryptoKitties</a></li>
+</ul>
+<h3>Games Web3 e metaverso</h3>
+<ul>
+<li><a href="https://axieinfinity.com/">Axie Infinity</a></li>
+<li><a href="https://www.sandbox.game/">The Sandbox</a></li>
+<li><a href="https://decentraland.org/">Decentraland</a></li>
+<li><a href="https://godsunchained.com/">Gods Unchained</a></li>
+<li><a href="https://sorare.com/">Sorare</a></li>
+<li><a href="https://www.immutable.com/">Immutable</a></li>
+</ul>
+<h2>Dados e análise</h2>
+<h3>Exploradores de blocos</h3>
+<ul>
+<li><a href="https://etherscan.io/">Etherscan</a></li>
+<li><a href="https://mempool.space/">mempool.space</a></li>
+<li><a href="https://solscan.io/">Solscan</a></li>
+<li><a href="https://blockchair.com/">Blockchair</a></li>
+<li><a href="https://www.blockchain.com/explorer">Blockchain.com Explorer</a></li>
+<li><a href="https://www.mintscan.io/">Mintscan</a></li>
+<li><a href="https://www.subscan.io/">Subscan</a></li>
+<li><a href="https://cardanoscan.io/">Cardanoscan</a></li>
+</ul>
+<h3>Preços e mercado</h3>
+<ul>
+<li><a href="https://www.coingecko.com/">CoinGecko</a></li>
+<li><a href="https://coinmarketcap.com/">CoinMarketCap</a></li>
+<li><a href="https://www.tradingview.com/">TradingView</a></li>
+<li><a href="https://messari.io/">Messari</a></li>
+</ul>
+<h3>Análise on-chain e DeFi</h3>
+<ul>
+<li><a href="https://defillama.com/">DefiLlama</a></li>
+<li><a href="https://dune.com/">Dune</a></li>
+<li><a href="https://ethbeat.org/">ETHBEAT (ex-L2BEAT)</a></li>
+<li><a href="https://www.nansen.ai/">Nansen</a></li>
+<li><a href="https://glassnode.com/">Glassnode</a></li>
+<li><a href="https://tokenterminal.com/">Token Terminal</a></li>
+<li><a href="https://classic.artemis.ai/">Artemis</a></li>
+<li><a href="https://arkm.com/">Arkham</a></li>
+<li><a href="https://ultrasound.money/">ultrasound.money</a></li>
+<li><a href="https://www.growthepie.com/">growthepie</a></li>
+</ul>
+<h2>Desenvolvimento</h2>
+<h3>Linguagens e frameworks</h3>
+<ul>
+<li><a href="https://soliditylang.org/">Solidity</a></li>
+<li><a href="https://vyperlang.org/">Vyper</a></li>
+<li><a href="https://hardhat.org/">Hardhat</a></li>
+<li><a href="https://getfoundry.sh/">Foundry</a></li>
+<li><a href="https://remix.ethereum.org/">Remix IDE</a></li>
+<li><a href="https://www.anchor-lang.com/">Anchor (Solana)</a></li>
+<li><a href="https://scaffoldeth.io/">Scaffold-ETH</a></li>
+</ul>
+<h3>Bibliotecas e SDKs</h3>
+<ul>
+<li><a href="https://www.openzeppelin.com/">OpenZeppelin</a></li>
+<li><a href="https://docs.ethers.org/">ethers.js</a></li>
+<li><a href="https://viem.sh/">viem</a></li>
+<li><a href="https://wagmi.sh/">wagmi</a></li>
+<li><a href="https://thirdweb.com/">thirdweb</a></li>
+</ul>
+<h3>Infraestrutura e nós</h3>
+<ul>
+<li><a href="https://www.alchemy.com/">Alchemy</a></li>
+<li><a href="https://www.infura.io/">Infura</a></li>
+<li><a href="https://www.quicknode.com/">QuickNode</a></li>
+<li><a href="https://thegraph.com/">The Graph</a></li>
+<li><a href="https://tenderly.co/">Tenderly</a></li>
+<li><a href="https://geth.ethereum.org/">Geth</a></li>
+</ul>
+<h3>Armazenamento descentralizado</h3>
+<ul>
+<li><a href="https://ipfs.tech/">IPFS</a></li>
+<li><a href="https://filecoin.io/">Filecoin</a></li>
+<li><a href="https://arweave.org/">Arweave</a></li>
+<li><a href="https://www.storj.io/">Storj</a></li>
+<li><a href="https://sia.tech/">Sia</a></li>
+<li><a href="https://www.ethswarm.org/">Swarm</a></li>
+</ul>
+<h2>Identidade e social</h2>
+<h3>Nomes e identidade</h3>
+<ul>
+<li><a href="https://ens.domains/">ENS (Ethereum Name Service)</a></li>
+<li><a href="https://unstoppabledomains.com/">Unstoppable Domains</a></li>
+<li><a href="https://login.xyz/">Sign-In with Ethereum</a></li>
+<li><a href="https://world.org/">World (Worldcoin)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Self-sovereign_identity">Identidade autossoberana</a></li>
+</ul>
+<h3>Redes sociais descentralizadas</h3>
+<ul>
+<li><a href="https://farcaster.xyz/">Farcaster</a></li>
+<li><a href="https://lens.xyz/">Lens</a></li>
+<li><a href="https://nostr.com/">Nostr</a></li>
+<li><a href="https://damus.io/">Damus</a></li>
+</ul>
+<h2>Segurança e auditoria</h2>
+<h3>Auditorias e pesquisa</h3>
+<ul>
+<li><a href="https://www.trailofbits.com/">Trail of Bits</a></li>
+<li><a href="https://www.certik.com/">CertiK</a></li>
+<li><a href="https://diligence.security/">Consensys Diligence</a></li>
+<li><a href="https://www.cantina.security/">Cantina (Spearbit)</a></li>
+<li><a href="https://code4rena.com/">Code4rena</a></li>
+<li><a href="https://www.sherlock.xyz/">Sherlock</a></li>
+<li><a href="https://immunefi.com/">Immunefi</a></li>
+<li><a href="https://www.slowmist.com/">SlowMist</a></li>
+</ul>
+<h3>Rastreamento e investigação</h3>
+<ul>
+<li><a href="https://www.chainalysis.com/">Chainalysis</a></li>
+<li><a href="https://www.elliptic.co/">Elliptic</a></li>
+<li><a href="https://www.trmlabs.com/">TRM Labs</a></li>
+<li><a href="https://rekt.news/">rekt.news</a></li>
+<li><a href="https://www.web3isgoinggreat.com/">Web3 Is Going Just Great</a></li>
+</ul>
+<h3>Ferramentas de proteção</h3>
+<ul>
+<li><a href="https://revoke.cash/">Revoke.cash</a></li>
+<li><a href="https://www.scamsniffer.io/">Scam Sniffer</a></li>
+<li><a href="https://www.chainabuse.com/">Chainabuse</a></li>
+</ul>
+<h2>Investimento institucional</h2>
+<h3>ETFs e gestoras</h3>
+<ul>
+<li><a href="https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf">iShares Bitcoin Trust (IBIT)</a></li>
+<li><a href="https://www.grayscale.com/">Grayscale</a></li>
+<li><a href="https://www.fidelitydigitalassets.com/">Fidelity Digital Assets</a></li>
+<li><a href="https://www.hashdex.com/">Hashdex</a></li>
+</ul>
+<h3>Fundos de venture</h3>
+<ul>
+<li><a href="https://a16zfrontier.com/">a16z Frontier (ex-a16z crypto)</a></li>
+<li><a href="https://www.paradigm.xyz/">Paradigm</a></li>
+<li><a href="https://panteracapital.com/">Pantera Capital</a></li>
+<li><a href="https://multicoin.capital/">Multicoin Capital</a></li>
+</ul>
+<h3>Empresas</h3>
+<ul>
+<li><a href="https://www.circle.com/">Circle</a></li>
+<li><a href="https://tether.io/">Tether</a></li>
+<li><a href="https://www.strategy.com/">Strategy (MicroStrategy)</a></li>
+<li><a href="https://www.galaxy.com/">Galaxy Digital</a></li>
+<li><a href="https://consensys.com/">Consensys</a></li>
+<li><a href="https://ripple.com/">Ripple</a></li>
+<li><a href="https://blockstream.com/">Blockstream</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Three_Arrows_Capital">Three Arrows Capital</a></li>
+</ul>
+<h2>Regulação e CBDCs</h2>
+<h3>Moedas digitais de bancos centrais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Central_bank_digital_currency">Moeda digital de banco central (CBDC)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Central_bank_digital_currencies_by_country">CBDCs por país</a></li>
+<li><a href="https://www.bcb.gov.br/estabilidadefinanceira/drex">Drex (Brasil)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_renminbi">Yuan digital (e-CNY)</a></li>
+<li><a href="https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html">Euro digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ENaira">eNaira</a></li>
+</ul>
+<h3>Leis e regulação</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Markets_in_Crypto-Assets">MiCA (União Europeia)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GENIUS_Act">GENIUS Act (EUA)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador">Bitcoin em El Salvador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Criptomoedas_no_Brasil">Criptomoedas no Brasil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SEC_v._W._J._Howey_Co.">Teste de Howey</a></li>
+</ul>
+<h3>Órgãos e associações</h3>
+<ul>
+<li><a href="https://www.sec.gov/">SEC</a></li>
+<li><a href="https://www.cftc.gov/">CFTC</a></li>
+<li><a href="https://www.gov.br/cvm/">CVM</a></li>
+<li><a href="https://www.bcb.gov.br/">Banco Central do Brasil</a></li>
+<li><a href="https://www.fatf-gafi.org/">GAFI/FATF</a></li>
+<li><a href="https://www.abcripto.com.br/">ABCripto</a></li>
+<li><a href="https://www.coincenter.org/">Coin Center</a></li>
+<li><a href="https://theblockchainassociation.org/">Blockchain Association</a></li>
+</ul>
+<h2>Organizações e fundações</h2>
+<h3>Fundações</h3>
+<ul>
+<li><a href="https://ethereum.foundation/">Ethereum Foundation</a></li>
+<li><a href="https://solana.org/">Solana Foundation</a></li>
+<li><a href="https://web3.foundation/">Web3 Foundation</a></li>
+<li><a href="https://cardanofoundation.org/">Cardano Foundation</a></li>
+<li><a href="https://zfnd.org/">Zcash Foundation</a></li>
+<li><a href="https://www.uniswapfoundation.org/">Uniswap Foundation</a></li>
+<li><a href="https://www.lfdecentralizedtrust.org/">Linux Foundation Decentralized Trust</a></li>
+<li><a href="https://entethalliance.org/">Enterprise Ethereum Alliance</a></li>
+</ul>
+<h3>Financiamento de código aberto</h3>
+<ul>
+<li><a href="https://www.gitcoin.co/">Gitcoin</a></li>
+<li><a href="https://opensats.org/">OpenSats</a></li>
+<li><a href="https://brink.dev/">Brink</a></li>
+<li><a href="https://pl.xyz/">Protocol Labs</a></li>
+</ul>
+<h2>Notícias e mídia</h2>
+<h3>Internacionais</h3>
+<ul>
+<li><a href="https://www.coindesk.com/">CoinDesk</a></li>
+<li><a href="https://www.theblock.co/">The Block</a></li>
+<li><a href="https://decrypt.co/">Decrypt</a></li>
+<li><a href="https://cointelegraph.com/">Cointelegraph</a></li>
+<li><a href="https://blockworks.com/">Blockworks</a></li>
+<li><a href="https://thedefiant.io/">The Defiant</a></li>
+<li><a href="https://bitcoinmagazine.com/">Bitcoin Magazine</a></li>
+<li><a href="https://protos.com/">Protos</a></li>
+<li><a href="https://www.dlnews.com/">DL News</a></li>
+<li><a href="https://www.citationneeded.news/">Citation Needed (Molly White)</a></li>
+</ul>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://livecoins.com.br/">Livecoins</a></li>
+<li><a href="https://portaldobitcoin.uol.com.br/">Portal do Bitcoin</a></li>
+<li><a href="https://cointelegraph.com.br/">Cointelegraph Brasil</a></li>
+<li><a href="https://www.criptofacil.com/">CriptoFácil</a></li>
+<li><a href="https://blocktrends.com.br/">BlockTrends</a></li>
+<li><a href="https://exame.com/future-of-money/">Exame Future of Money</a></li>
+</ul>
+<h2>Podcasts e canais</h2>
+<h3>Podcasts</h3>
+<ul>
+<li><a href="https://www.bankless.com/">Bankless</a></li>
+<li><a href="https://unchainedcrypto.com/">Unchained</a></li>
+<li><a href="https://www.whatbitcoindid.com/">What Bitcoin Did</a></li>
+<li><a href="https://blockworks.com/podcast/empire">Empire</a></li>
+<li><a href="https://epicenter.tv/">Epicenter</a></li>
+<li><a href="https://zeroknowledge.fm/">Zero Knowledge Podcast</a></li>
+<li><a href="https://stephanlivera.com/">Stephan Livera Podcast</a></li>
+</ul>
+<h3>Canais de vídeo</h3>
+<ul>
+<li><a href="https://www.youtube.com/@CoinBureau">Coin Bureau</a></li>
+<li><a href="https://www.youtube.com/@Finematics">Finematics</a></li>
+<li><a href="https://www.youtube.com/@WhiteboardCrypto">Whiteboard Crypto</a></li>
+<li><a href="https://www.youtube.com/@aantonop">aantonop</a></li>
+<li><a href="https://www.youtube.com/@PatrickAlphaC">Patrick Collins</a></li>
+<li><a href="https://www.youtube.com/@smartcontractprogrammer">Smart Contract Programmer</a></li>
+<li><a href="https://www.youtube.com/@DappUniversity">Dapp University</a></li>
+<li><a href="https://www.youtube.com/watch?v=bBC-nXj3Ng4">3Blue1Brown - Como o Bitcoin funciona?</a></li>
+<li><a href="https://www.youtube.com/@augustobackes">Augusto Backes</a></li>
+<li><a href="https://www.youtube.com/@investidor4.20">Investidor 4.20</a></li>
+</ul>
+<h2>Educação</h2>
+<h3>Cursos e guias</h3>
+<ul>
+<li><a href="https://ethereum.org/en/learn/">ethereum.org (Aprenda)</a></li>
+<li><a href="https://learnmeabitcoin.com/">Learn Me A Bitcoin</a></li>
+<li><a href="https://cryptozombies.io/">CryptoZombies</a></li>
+<li><a href="https://updraft.cyfrin.io/">Cyfrin Updraft</a></li>
+<li><a href="https://www.alchemy.com/university">Alchemy University</a></li>
+<li><a href="https://speedrunethereum.com/">Speedrun Ethereum</a></li>
+<li><a href="https://solidity-by-example.org/">Solidity by Example</a></li>
+<li><a href="https://ethernaut.openzeppelin.com/">Ethernaut</a></li>
+<li><a href="https://www.damnvulnerabledefi.xyz/">Damn Vulnerable DeFi</a></li>
+<li><a href="https://academy.binance.com/">Binance Academy</a></li>
+<li><a href="https://www.coinbase.com/learn">Coinbase Learn</a></li>
+<li><a href="https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/">MIT - Blockchain and Money</a></li>
+<li><a href="https://www.coursera.org/learn/cryptocurrency">Princeton - Bitcoin and Cryptocurrency Technologies</a></li>
+</ul>
+<h3>Whitepapers e documentos fundamentais</h3>
+<ul>
+<li><a href="https://bitcoin.org/bitcoin.pdf">Satoshi Nakamoto - Bitcoin: A Peer-to-Peer Electronic Cash System</a></li>
+<li><a href="https://ethereum.org/en/whitepaper/">Vitalik Buterin - Ethereum Whitepaper</a></li>
+<li><a href="https://ethereum.github.io/yellowpaper/paper.pdf">Gavin Wood - Ethereum Yellow Paper</a></li>
+<li><a href="https://www.weidai.com/bmoney.txt">Wei Dai - b-money</a></li>
+<li><a href="https://unenumerated.blogspot.com/2005/12/bit-gold.html">Nick Szabo - Bit Gold</a></li>
+<li><a href="https://lightning.network/lightning-network-paper.pdf">Poon &amp; Dryja - The Bitcoin Lightning Network</a></li>
+<li><a href="https://solana.com/solana-whitepaper.pdf">Anatoly Yakovenko - Solana Whitepaper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Crypto-anarchism">Timothy C. May - The Crypto Anarchist Manifesto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cypherpunk">Eric Hughes - A Cypherpunk&#x27;s Manifesto</a></li>
+</ul>
+<h2>Livros</h2>
+<h3>Bitcoin</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/21820378">Andreas Antonopoulos - Mastering Bitcoin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Bitcoin_Standard">Saifedean Ammous - The Bitcoin Standard</a></li>
+<li><a href="https://www.goodreads.com/book/show/23546676">Nathaniel Popper - Digital Gold</a></li>
+<li><a href="https://www.goodreads.com/book/show/57429394">Jonathan Bier - The Blocksize War</a></li>
+<li><a href="https://www.goodreads.com/book/show/21915232">Fernando Ulrich - Bitcoin: A Moeda na Era Digital</a></li>
+<li><a href="https://www.goodreads.com/book/show/29452533">Narayanan et al. - Bitcoin and Cryptocurrency Technologies</a></li>
+</ul>
+<h3>Ethereum e Web3</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/33584554">Antonopoulos &amp; Wood - Mastering Ethereum</a></li>
+<li><a href="https://www.goodreads.com/book/show/50175330">Camila Russo - The Infinite Machine</a></li>
+<li><a href="https://www.goodreads.com/book/show/178628338">Chris Dixon - Read Write Own</a></li>
+<li><a href="https://www.goodreads.com/book/show/25894041">Don &amp; Alex Tapscott - Blockchain Revolution</a></li>
+<li><a href="https://www.goodreads.com/book/show/22174460">Vigna &amp; Casey - The Age of Cryptocurrency</a></li>
+</ul>
+<h3>História e escândalos</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/57356067">Laura Shin - The Cryptopians</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Number_Go_Up">Zeke Faux - Number Go Up</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Going_Infinite">Michael Lewis - Going Infinite</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bitcoin_Billionaires">Ben Mezrich - Bitcoin Billionaires</a></li>
+<li><a href="https://www.goodreads.com/book/show/60462182">Andy Greenberg - Tracers in the Dark</a></li>
+<li><a href="https://www.goodreads.com/book/show/42585104">Finn Brunton - Digital Cash</a></li>
+<li><a href="https://www.goodreads.com/book/show/35525995">David Gerard - Attack of the 50 Foot Blockchain</a></li>
+</ul>
+<h2>Pessoas</h2>
+<h3>Pioneiros e cypherpunks</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Satoshi_Nakamoto">Satoshi Nakamoto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)">Hal Finney</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nick_Szabo">Nick Szabo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wei_Dai">Wei Dai</a></li>
+<li><a href="https://en.wikipedia.org/wiki/David_Chaum">David Chaum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adam_Back">Adam Back</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timothy_C._May">Timothy C. May</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eric_Hughes_(cypherpunk)">Eric Hughes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ralph_Merkle">Ralph Merkle</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gavin_Andresen">Gavin Andresen</a></li>
+</ul>
+<h3>Fundadores e criadores</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Vitalik_Buterin">Vitalik Buterin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gavin_Wood">Gavin Wood</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Joseph_Lubin_(entrepreneur)">Joseph Lubin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charles_Hoskinson">Charles Hoskinson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anatoly_Yakovenko">Anatoly Yakovenko</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Changpeng_Zhao">Changpeng Zhao</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)">Brian Armstrong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jed_McCaleb">Jed McCaleb</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Silvio_Micali">Silvio Micali</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emin_G%C3%BCn_Sirer">Emin Gün Sirer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Winklevoss_twins">Winklevoss twins</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jack_Dorsey">Jack Dorsey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michael_J._Saylor">Michael Saylor</a></li>
+</ul>
+<h3>Pesquisadores e educadores</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Andreas_Antonopoulos">Andreas Antonopoulos</a></li>
+<li><a href="https://laurashin.com/">Laura Shin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Balaji_Srinivasan">Balaji Srinivasan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chris_Dixon">Chris Dixon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arvind_Narayanan">Arvind Narayanan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Molly_White_(writer)">Molly White</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dan_Boneh">Dan Boneh</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shafi_Goldwasser">Shafi Goldwasser</a></li>
+<li><a href="https://www.lopp.net/">Jameson Lopp</a></li>
+</ul>
+<h3>Brasil e América Latina</h3>
+<ul>
+<li><a href="https://www.youtube.com/@FernandoUlrichCanal">Fernando Ulrich</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jorge_Stolfi">Jorge Stolfi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wences_Casares">Wences Casares</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gustavo_Chamati">Gustavo Chamati</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tasso_Lago">Tasso Lago</a></li>
+</ul>
+<h2>História e casos</h2>
+<h3>Marcos históricos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/History_of_bitcoin">História do Bitcoin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ethereum_Classic">Divisão Ethereum Classic</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bitcoin_scalability_problem">Guerra do tamanho de bloco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CryptoKitties">CryptoKitties</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days">Everydays: The First 5000 Days</a></li>
+</ul>
+<h3>Colapsos e escândalos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/The_DAO">The DAO</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Terra_(blockchain)">Terra/Luna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bankruptcy_of_FTX">Falência da FTX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Celsius_Network">Celsius Network</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BitConnect">BitConnect</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OneCoin">OneCoin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Silk_Road_(marketplace)">Silk Road</a></li>
+</ul>
+<h3>Ataques e hacks</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/2016_Bitfinex_hack">Hack da Bitfinex (2016)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Coincheck">Hack da Coincheck (2018)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ronin_Network">Hack da Ronin Network (2022)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Poly_Network_exploit">Poly Network (2021)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bybit">Hack da Bybit (2025)</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +782,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

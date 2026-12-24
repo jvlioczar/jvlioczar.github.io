@@ -21,11 +21,11 @@
   const PEOPLE = new Set(CONFIG.people || []);
   const ORDER = CONFIG.categoryOrder || [];
 
-  const FLAGS = { pt: '🇧🇷', en: '🇦🇺', es: '🇪🇸', zh: '🇨🇳', hi: '🇮🇳', ar: '🇸🇦', de: '🇩🇪' };
   const HTML_LANG = { pt: 'pt-BR', en: 'en', es: 'es', zh: 'zh-CN', hi: 'hi', ar: 'ar', de: 'de' };
 
   const UI = {
     pt: {
+      skip: 'Pular para o conteúdo', cats: 'Categorias', favorite: 'Favoritar', privacy: 'Privacidade',
       search: 'Buscar por nome', allCats: 'Todas as categorias', total: 'Total', items: 'itens', noResults: 'Nenhum resultado.',
       leadPost: 'reúne itens selecionados e revisados por curadores humanos.',
       bookmarkShare: 'Salve esse projeto nos seus favoritos e compartilhe!', thanks: 'Obrigado pela visita!',
@@ -41,6 +41,7 @@
       hint: '← Para navegar pelas subcategorias, abra o menu lateral esquerdo. Clique no título de uma subcategoria abaixo para explorá-la. ↓',
     },
     en: {
+      skip: 'Skip to content', cats: 'Categories', favorite: 'Bookmark', privacy: 'Privacy',
       search: 'Search by name', allCats: 'All categories', total: 'Total', items: 'items', noResults: 'No results.',
       leadPost: 'showcases items selected and reviewed by human curators.',
       bookmarkShare: 'Bookmark this project and share it!', thanks: 'Thanks for visiting!',
@@ -56,6 +57,7 @@
       hint: '← To navigate subcategories, open the left sidebar. Click the title of a subcategory below to explore it. ↓',
     },
     es: {
+      skip: 'Saltar al contenido', cats: 'Categorías', favorite: 'Guardar en favoritos', privacy: 'Privacidad',
       search: 'Buscar por nombre', allCats: 'Todas las categorías', total: 'Total', items: 'elementos', noResults: 'Sin resultados.',
       leadPost: 'reúne elementos seleccionados y revisados por curadores humanos.',
       bookmarkShare: '¡Guarda este proyecto en tus favoritos y compártelo!', thanks: '¡Gracias por tu visita!',
@@ -71,6 +73,7 @@
       hint: '← Para navegar por las subcategorías, abre el menú lateral izquierdo. Haz clic en el título de una subcategoría para explorarla. ↓',
     },
     zh: {
+      skip: '跳到内容', cats: '类别', favorite: '收藏', privacy: '隐私',
       search: '按名称搜索', allCats: '所有类别', total: '总计', items: '项目', noResults: '无结果。',
       leadPost: '收录了由人工编辑精选和审核的内容。',
       bookmarkShare: '将此项目加入收藏并分享！', thanks: '感谢您的访问！',
@@ -85,6 +88,7 @@
       hint: '← 要浏览子类别，请打开左侧菜单。点击下方子类别的标题即可展开。↓',
     },
     hi: {
+      skip: 'सामग्री पर जाएं', cats: 'श्रेणियां', favorite: 'बुकमार्क करें', privacy: 'गोपनीयता',
       search: 'नाम से खोजें', allCats: 'सभी श्रेणियां', total: 'कुल', items: 'आइटम', noResults: 'कोई परिणाम नहीं।',
       leadPost: 'मानव क्यूरेटर द्वारा चुने और समीक्षित आइटम प्रस्तुत करती है।',
       bookmarkShare: 'इस परियोजना को बुकमार्क करें और साझा करें!', thanks: 'आपकी यात्रा के लिए धन्यवाद!',
@@ -100,6 +104,7 @@
       hint: '← उप-श्रेणियां देखने के लिए बाईं ओर का मेनू खोलें। नीचे किसी उप-श्रेणी के शीर्षक पर क्लिक करें। ↓',
     },
     ar: {
+      skip: 'انتقل إلى المحتوى', cats: 'الفئات', favorite: 'إضافة إلى المفضلة', privacy: 'الخصوصية',
       search: 'البحث بالاسم', allCats: 'جميع الفئات', total: 'الإجمالي', items: 'عناصر', noResults: 'لا توجد نتائج.',
       leadPost: 'تجمع عناصر مختارة ومراجعة من قبل منسقين بشريين.',
       bookmarkShare: 'احفظ هذا المشروع في المفضلة وشاركه!', thanks: 'شكراً على زيارتك!',
@@ -115,6 +120,7 @@
       hint: '← لتصفح الفئات الفرعية، افتح القائمة الجانبية. انقر على عنوان فئة فرعية أدناه لاستكشافها. ↓',
     },
     de: {
+      skip: 'Zum Inhalt springen', cats: 'Kategorien', favorite: 'Als Lesezeichen speichern', privacy: 'Datenschutz',
       search: 'Nach Name suchen', allCats: 'Alle Kategorien', total: 'Gesamt', items: 'Einträge', noResults: 'Keine Ergebnisse.',
       leadPost: 'vereint von menschlichen Kuratoren ausgewählte und geprüfte Einträge.',
       bookmarkShare: 'Speichere dieses Projekt in deinen Lesezeichen und teile es!', thanks: 'Danke für deinen Besuch!',
@@ -134,7 +140,8 @@
   // ── Language ──────────────────────────────────────────────────────────────
   function initialLang() {
     let saved = null;
-    try { saved = localStorage.getItem('libia-lang'); } catch (e) { /* storage blocked: fall back to the browser */ }
+    // bv-lang: the hub's own key until 2026-12
+    try { saved = localStorage.getItem('libia-lang') || localStorage.getItem('bv-lang'); } catch (e) { /* storage blocked: fall back to the browser */ }
     if (saved && LANGS.includes(saved)) return saved;
     if (saved) return LANGS.includes('en') ? 'en' : LANGS[0];
     const browser = (navigator.language || 'pt').toLowerCase().slice(0, 2);
@@ -146,17 +153,18 @@
   const pick = obj => (obj ? obj[lang] || obj.en || obj.pt || '' : '');
 
   // English ids spell "&" as "and"; other languages drop it (the ids existing links point to)
-  const slug = s => (s || '').toLowerCase().replace(/&/g, lang === 'en' ? 'and' : '').normalize('NFD').replace(/[̀-ͯ]/g, '')
+  const slug = (s, l = lang) => (s || '').toLowerCase().replace(/&/g, l === 'en' ? 'and' : '').normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
   const fold = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-  const catLabel = c => (lang === 'pt' ? c : (CATS[c] && (CATS[c][lang] || CATS[c].en)) || c);
-  const subLabel = s => (lang === 'pt' ? s : (SUBS[s] && (SUBS[s][lang] || SUBS[s].en)) || s);
+  const catLabel = (c, l = lang) => (l === 'pt' ? c : (CATS[c] && (CATS[c][l] || CATS[c].en)) || c);
+  const subLabel = (s, l = lang) => (l === 'pt' ? s : (SUBS[s] && (SUBS[s][l] || SUBS[s].en)) || s);
   const catIcon = c => (CATS[c] && CATS[c].icon) || '📦';
   const subIcon = s => (SUBS[s] && SUBS[s].icon) || '•';
   // Labels in scripts without Latin letters slug to nothing, so those ids fall back to English.
-  const catId = c => slug(catLabel(c)) || slug((CATS[c] && CATS[c].en) || c);
-  const subId = (c, s) => catId(c) + '--' + (slug(subLabel(s)) || slug((SUBS[s] && SUBS[s].en) || s));
+  const catId = (c, l = lang) => slug(catLabel(c, l), l) || slug((CATS[c] && CATS[c].en) || c, l);
+  const subSlug = (s, l = lang) => slug(subLabel(s, l), l) || slug((SUBS[s] && SUBS[s].en) || s, l);
+  const subId = (c, s) => catId(c) + '--' + subSlug(s);
 
   const itemName = it => (lang === 'en' && it.name_en) || it.name || '';
   const itemUrl = it => (lang === 'en' && it.url_en) || it.url || '';
@@ -308,8 +316,8 @@
     sec.classList.toggle('is-collapsed', !open);
     const btn = sec.querySelector('.subcat-inline-toggle');
     if (btn) btn.textContent = open ? '−' : '+';
-    const h3 = sec.querySelector('h3');
-    if (h3) h3.setAttribute('aria-expanded', open ? 'true' : 'false');
+    const head = sec.querySelector('.subcat-btn');
+    if (head) head.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
 
   function buildCategory(cat, items) {
@@ -345,24 +353,24 @@
         box.id = subId(cat, sub);
         const h3 = document.createElement('h3');
         h3.className = 'subcat-h3';
-        h3.setAttribute('role', 'button');
-        h3.setAttribute('tabindex', '0');
+        const head = document.createElement('button');
+        head.type = 'button'; head.className = 'subcat-btn';
         const sIco = document.createElement('span');
         sIco.className = 'cat-ico'; sIco.textContent = subIcon(sub); sIco.setAttribute('aria-hidden', 'true');
         const label = document.createElement('span');
         label.className = 'subcat-lbl-text'; label.textContent = ' ' + subLabel(sub);
         const btn = document.createElement('span');
         btn.className = 'subcat-inline-toggle'; btn.setAttribute('aria-hidden', 'true');
-        h3.append(sIco, label, btn);
+        head.append(sIco, label, btn);
+        h3.appendChild(head);
         const toggle = () => {
           const open = box.classList.contains('is-collapsed');
           setSubOpen(box, open);
           if (open) setHash(box.id);
         };
-        h3.addEventListener('click', toggle);
-        h3.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+        head.addEventListener('click', toggle);
         box.append(h3, grid(subs.get(sub)));
-        setSubOpen(box, false);
+        setSubOpen(box, !!search.value.trim()); // a search opens the groups, or its results would stay hidden
         sec.appendChild(box);
       });
     const sep = document.createElement('div');
@@ -387,6 +395,16 @@
     });
   }
 
+  // Screen readers hear only the total, once typing pauses
+  let statusTimer = 0;
+  function announce(n) {
+    clearTimeout(statusTimer);
+    statusTimer = setTimeout(() => {
+      const el = byId('resultStatus');
+      if (el) el.textContent = n ? t('total') + ': ' + n + ' ' + t('items') : t('noResults');
+    }, 500);
+  }
+
   function render() {
     const q = fold(search.value.trim());
     const only = select.value;
@@ -402,11 +420,12 @@
       const p = document.createElement('p');
       p.className = 'no-results'; p.textContent = t('noResults');
       root.replaceChildren(p);
-      return;
+      return 0;
     }
     const frag = document.createDocumentFragment();
     [...groups.keys()].sort(compareCats).forEach(c => frag.appendChild(buildCategory(c, groups.get(c))));
     root.replaceChildren(frag);
+    return shown.length;
   }
 
   // ── Navigation ────────────────────────────────────────────────────────────
@@ -430,29 +449,38 @@
   }
 
   function showCategory(id) {
-    if (select.value !== id) { select.value = id; render(); }
+    if (select.value === id && !search.value) return;
+    search.value = ''; // an old search would hide the chosen category
+    select.value = id;
+    render();
   }
 
   // Links made before 2026-12 spelled "&" as nothing in English ids too ("#art-design", now "#art-and-design")
   const legacy = id => id.replace(/-and-/g, '-');
-  // #category or #category--subcategory
+  // #category or #category--subcategory, written in any language of the library
   function openHash(h) {
-    const head = h.split('--')[0];
-    const opt = [...select.options].find(o => o.value === head) ||
-                [...select.options].find(o => legacy(o.value) === legacy(head));
-    if (!opt || opt.value === 'all') return false;
-    const cat = opt.value;
-    showCategory(cat);
-    const subs = h.includes('--') ? [...document.querySelectorAll('.subcategory')] : [];
-    const sub = subs.find(el => el.id === h) || subs.find(el => legacy(el.id) === legacy(h)) || null;
-    const id = sub ? sub.id : cat;
+    const [head, ...rest] = h.split('--');
+    const tail = rest.join('--');
+    // The current language wins, then the old spelling, then the other languages
+    const find = (list, idOf, wanted) => list.find(x => idOf(x) === wanted) ||
+      list.find(x => legacy(idOf(x)) === legacy(wanted)) ||
+      list.find(x => LANGS.some(l => legacy(idOf(x, l)) === legacy(wanted)));
+    const cat = head && find(categories(), (c, l) => catId(c, l), head);
+    if (!cat) return false;
+    const cid = catId(cat);
+    showCategory(cid);
+    const subs = [...groupBy(ITEMS.filter(it => it.category === cat), 'subcategory').keys()].filter(Boolean);
+    const sub = tail && find(subs, (s, l) => subSlug(s, l), tail);
+    const id = sub ? subId(cat, sub) : cid;
     if (id !== h) setHash(id);
-    if (sub) { setSubOpen(sub, true); menu.open = cat; scrollToEl(sub, 24); } else scrollToEl(byId(cat));
+    const box = sub && byId(id);
+    if (box) { setSubOpen(box, true); menu.open = cid; scrollToEl(box, 24); } else scrollToEl(byId(cid));
     menu.build();
     return true;
   }
 
-  function showAll() {
+  function showAll(keepSearch) {
+    if (!keepSearch) search.value = '';
     select.value = 'all';
     render();
     setHash('');
@@ -582,8 +610,14 @@
     setText('.i18n-thanks', t('thanks'));
     setText('.i18n-share', t('share'));
     setText('.i18n-lastupdate', updatedText());
+    setText('.i18n-skip', t('skip'));
+    setText('.i18n-privacy', t('privacy'));
     search.placeholder = t('search');
+    search.setAttribute('aria-label', t('search'));
     select.title = t('filterByCat');
+    select.setAttribute('aria-label', t('filterByCat'));
+    byId('sideScroll').setAttribute('aria-label', t('cats'));
+    byId('favBtn').setAttribute('aria-label', t('favorite'));
     const tip = byId('infoTip');
     if (tip) tip.textContent = legend();
     const hint = byId('subcatNavHint');
@@ -594,8 +628,10 @@
     if (info) info.setAttribute('aria-label', t('info'));
     const langBtn = byId('langToggle');
     if (langBtn) {
-      langBtn.setAttribute('aria-label', t('toggleLang'));
-      langBtn.textContent = byId('langPicker') ? FLAGS[lang] : FLAGS[nextLang()];
+      // Text codes: Windows has no flag emoji. The picker shows the current language, the plain button the next one.
+      const code = (byId('langPicker') ? lang : nextLang()).toUpperCase();
+      langBtn.setAttribute('aria-label', t('toggleLang') + ' (' + code + ')');
+      langBtn.textContent = code;
     }
     const top = byId('toTopBtn');
     if (top) top.title = t('backToTop');
@@ -610,24 +646,20 @@
     applyLanguage();
     populateSelect();
     menu.open = null;
-    showAll();
+    showAll(true);
   }
 
+  // The first theme comes from the small script in <head>; only a choice made here is stored
   function setTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
-    try { localStorage.setItem('libia-theme', theme); } catch (e) { /* not remembered, still applied */ }
     const btn = byId('themeToggle');
     if (btn) btn.textContent = theme === 'light' ? '🌙' : '☀️';
   }
-  const toggleTheme = () => setTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
-  function initialTheme() {
-    try {
-      const saved = localStorage.getItem('libia-theme');
-      if (saved === 'light' || saved === 'dark') return saved;
-    } catch (e) { /* storage blocked: follow the system */ }
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  function toggleTheme() {
+    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    setTheme(next);
+    try { localStorage.setItem('libia-theme', next); } catch (e) { /* not remembered, still applied */ }
   }
-
   function showToast(msg) {
     let box = byId('toast');
     if (!box) { box = document.createElement('div'); box.id = 'toast'; document.body.appendChild(box); }
@@ -648,9 +680,9 @@
   }
 
   function bindControls() {
-    search.addEventListener('input', render);
+    search.addEventListener('input', () => announce(render()));
     select.addEventListener('change', () => {
-      render();
+      announce(render());
       if (select.value === 'all') { setHash(''); window.scrollTo({ top: 0, behavior: 'smooth' }); } else { setHash(select.value); scrollToEl(byId(select.value)); }
       menu.build();
     });
@@ -698,7 +730,7 @@
     }
 
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { setMenuOpen(false); return; }
+      if (e.key === 'Escape') { setMenuOpen(false); if (tip) tip.setAttribute('aria-hidden', 'true'); return; }
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.target.closest && e.target.closest('input,textarea,select,[contenteditable="true"]')) return;
       const key = (e.key || '').toLowerCase();
@@ -717,7 +749,7 @@
   }
 
   // ── Start ─────────────────────────────────────────────────────────────────
-  setTheme(initialTheme());
+  setTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
   topButton();
   applyLanguage();
   populateSelect();

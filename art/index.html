@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="art" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,591 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Conceitos fundamentais</h2>
+<h3>Arte e sociedade</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Art">Arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_history">História da arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fine_art">Belas-artes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Handicraft">Artesanato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decorative_arts">Artes decorativas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Folk_art">Arte popular</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Modern_art">Arte moderna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Contemporary_art">Arte contemporânea</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Conceptual_art">Arte conceitual</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Avant-garde">Vanguarda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aesthetics">Estética</a></li>
+<li><a href="https://plato.stanford.edu/entries/art-definition/">Filosofia da Arte (Stanford Encyclopedia of Philosophy)</a></li>
+<li><a href="https://iep.utm.edu/aesthetics/">Filosofia da Estética (Internet Encyclopedia of Philosophy)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_criticism">Crítica de arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Curator">Curadoria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Patronage">Mecenato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_market">Mercado de arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Public_art">Arte pública</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Iconography">Iconografia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Masterpiece">Obra-prima</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Provenance">Proveniência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_forgery">Falsificação de arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Conservation_and_restoration_of_cultural_property">Conservação e restauro</a></li>
+</ul>
+<h3>Elementos e linguagem visual</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Color_theory">Teoria das cores</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Color_wheel">Círculo cromático</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Complementary_colors">Cores complementares</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Composition_(visual_arts)">Composição</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Perspective_(graphical)">Perspectiva</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vanishing_point">Ponto de fuga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Foreshortening">Escorço</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Golden_ratio">Proporção áurea</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chiaroscuro">Claro-escuro (chiaroscuro)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sfumato">Sfumato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tenebrism">Tenebrismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Texture_(visual_arts)">Textura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elements_of_art">Elementos da arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shape">Forma</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Negative_space">Espaço negativo</a></li>
+</ul>
+<h2>Técnicas</h2>
+<h3>Pintura</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Painting">Pintura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oil_painting">Pintura a óleo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Watercolor_painting">Aquarela</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Acrylic_paint">Pintura acrílica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gouache">Guache</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tempera">Têmpera</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fresco">Afresco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Encaustic_painting">Encáustica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pastel">Pastel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Impasto">Impasto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Glaze_(painting_technique)">Velatura (glazing)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grisaille">Grisaille</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trompe-l%27%C5%93il">Trompe-l&#x27;œil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ink_wash_painting">Pintura em nanquim</a></li>
+</ul>
+<h3>Desenho, gravura e caligrafia</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Drawing">Desenho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sketch_(drawing)">Esboço</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Figure_drawing">Desenho de figura humana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charcoal_(art)">Carvão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Printmaking">Gravura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Woodcut">Xilogravura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Etching">Água-forte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lithography">Litografia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Screen_printing">Serigrafia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Linocut">Linoleogravura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Monotyping">Monotipia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Calligraphy">Caligrafia</a></li>
+</ul>
+<h3>Escultura e arte tridimensional</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Sculpture">Escultura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bronze_sculpture">Escultura em bronze</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wood_carving">Escultura em madeira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marble_sculpture">Escultura em mármore</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ceramic_art">Cerâmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Installation_art">Instalação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Assemblage_(art)">Assemblage</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mobile_(sculpture)">Móbile</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Land_art">Land art</a></li>
+</ul>
+<h3>Outras linguagens</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Collage">Colagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mosaic">Mosaico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stained_glass">Vitral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tapestry">Tapeçaria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Textile_arts">Arte têxtil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mural">Mural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Graffiti">Grafite</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Street_art">Arte de rua</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Performance_art">Performance</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Video_art">Videoarte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_art">Arte digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Generative_art">Arte generativa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pixel_art">Pixel art</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Readymades_of_Marcel_Duchamp">Ready-made</a></li>
+</ul>
+<h3>Artesanato</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Handicraft">Artesanato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arts_and_Crafts_movement">Movimento Arts and Crafts</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Woodworking">Marcenaria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Weaving">Tecelagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Embroidery">Bordado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Crochet">Crochê</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knitting">Tricô</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Macram%C3%A9">Macramê</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Basket_weaving">Cestaria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Origami">Origami</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Renda_de_bilros">Renda de bilros</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Arte_marajoara">Arte marajoara</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mestre_Vitalino">Mestre Vitalino</a></li>
+<li><a href="https://www.etsy.com/">Etsy</a></li>
+</ul>
+<h2>Materiais</h2>
+<h3>Pigmentos e tintas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Pigment">Pigmento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oil_paint">Tinta a óleo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ultramarine">Azul ultramar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prussian_blue">Azul da Prússia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vermilion">Vermelhão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cadmium_pigments">Pigmentos de cádmio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lead_white">Branco de chumbo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ochre">Ocre</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Varnish">Verniz</a></li>
+</ul>
+<h3>Suportes e ferramentas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Canvas">Tela</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gesso">Gesso (preparação)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Panel_painting">Pintura sobre painel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paper">Papel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paintbrush">Pincel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Palette_knife">Espátula</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Palette_(painting)">Paleta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Easel">Cavalete</a></li>
+</ul>
+<h3>Marcas de materiais artísticos</h3>
+<ul>
+<li><a href="https://www.winsornewton.com/">Winsor &amp; Newton</a></li>
+<li><a href="https://www.faber-castell.com/">Faber-Castell</a></li>
+<li><a href="https://www.schmincke.de/">Schmincke</a></li>
+<li><a href="https://danielsmith.com/">Daniel Smith</a></li>
+<li><a href="https://goldenartistcolors.com/">Golden Artist Colors</a></li>
+<li><a href="https://www.liquitex.com/">Liquitex</a></li>
+<li><a href="https://www.sennelier.fr/">Sennelier</a></li>
+<li><a href="https://www.carandache.com/">Caran d&#x27;Ache</a></li>
+<li><a href="https://www.canson.com/">Canson</a></li>
+<li><a href="https://copic.jp/en/">Copic</a></li>
+<li><a href="https://www.posca.com/">Posca</a></li>
+<li><a href="https://www.kremer-pigmente.com/">Kremer Pigmente</a></li>
+<li><a href="https://www.acrilex.com.br/">Acrilex</a></li>
+</ul>
+<h3>Lojas de materiais</h3>
+<ul>
+<li><a href="https://www.dickblick.com/">Blick Art Materials</a></li>
+<li><a href="https://www.jacksonsart.com/">Jackson&#x27;s Art Supplies</a></li>
+<li><a href="https://www.cassart.co.uk/">Cass Art</a></li>
+</ul>
+<h2>Movimentos artísticos</h2>
+<h3>Antiguidade e Idade Média</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Cave_painting">Arte rupestre</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_of_ancient_Egypt">Arte do Antigo Egito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ancient_Greek_art">Arte grega antiga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roman_art">Arte romana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Byzantine_art">Arte bizantina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Islamic_art">Arte islâmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Romanesque_art">Arte românica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gothic_art">Arte gótica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Illuminated_manuscript">Iluminura</a></li>
+</ul>
+<h3>Do Renascimento ao século XIX</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Renaissance_art">Renascimento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mannerism">Maneirismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baroque_painting">Barroco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rococo">Rococó</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neoclassicism">Neoclassicismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Romanticism">Romantismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Realism_(art_movement)">Realismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood">Irmandade Pré-Rafaelita</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ukiyo-e">Ukiyo-e</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Impressionism">Impressionismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Post-Impressionism">Pós-impressionismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pointillism">Pontilhismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Symbolism_(movement)">Simbolismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_Nouveau">Art Nouveau</a></li>
+</ul>
+<h3>Modernismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Fauvism">Fauvismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Expressionism">Expressionismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cubism">Cubismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Futurism">Futurismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dada">Dadaísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Surrealism">Surrealismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Constructivism_(art)">Construtivismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Suprematism">Suprematismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/De_Stijl">De Stijl</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bauhaus">Bauhaus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_Deco">Art Déco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mexican_muralism">Muralismo mexicano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Abstract_expressionism">Expressionismo abstrato</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Modernismo_no_Brasil">Modernismo brasileiro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Semana_de_Arte_Moderna">Semana de Arte Moderna (1922)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Arte_concreta">Concretismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Neoconcretismo">Neoconcretismo</a></li>
+</ul>
+<h3>Arte contemporânea</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Pop_art">Pop art</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Minimalism">Minimalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Op_art">Op art</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fluxus">Fluxus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arte_Povera">Arte povera</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neo-expressionism">Neoexpressionismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hyperrealism_(visual_arts)">Hiper-realismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Young_British_Artists">Young British Artists</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Superflat">Superflat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tropic%C3%A1lia">Tropicália</a></li>
+</ul>
+<h2>Artistas</h2>
+<h3>Renascimento e Maneirismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Leonardo_da_Vinci">Leonardo da Vinci</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michelangelo">Michelangelo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raphael">Rafael</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sandro_Botticelli">Sandro Botticelli</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jan_van_Eyck">Jan van Eyck</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hieronymus_Bosch">Hieronymus Bosch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer">Albrecht Dürer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Titian">Ticiano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/El_Greco">El Greco</a></li>
+</ul>
+<h3>Barroco</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Caravaggio">Caravaggio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Artemisia_Gentileschi">Artemisia Gentileschi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Paul_Rubens">Peter Paul Rubens</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rembrandt">Rembrandt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Johannes_Vermeer">Johannes Vermeer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez">Diego Velázquez</a></li>
+</ul>
+<h3>Ukiyo-e</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Hokusai">Katsushika Hokusai</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hiroshige">Utagawa Hiroshige</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Utamaro">Kitagawa Utamaro</a></li>
+</ul>
+<h3>Romantismo e Realismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Francisco_Goya">Francisco de Goya</a></li>
+<li><a href="https://en.wikipedia.org/wiki/J._M._W._Turner">J. M. W. Turner</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix">Eugène Delacroix</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gustave_Courbet">Gustave Courbet</a></li>
+</ul>
+<h3>Impressionismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/%C3%89douard_Manet">Édouard Manet</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Claude_Monet">Claude Monet</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edgar_Degas">Edgar Degas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir">Pierre-Auguste Renoir</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Berthe_Morisot">Berthe Morisot</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Auguste_Rodin">Auguste Rodin</a></li>
+</ul>
+<h3>Pós-impressionismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne">Paul Cézanne</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vincent_van_Gogh">Vincent van Gogh</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paul_Gauguin">Paul Gauguin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Georges_Seurat">Georges Seurat</a></li>
+</ul>
+<h3>Simbolismo e Expressionismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Gustav_Klimt">Gustav Klimt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edvard_Munch">Edvard Munch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Egon_Schiele">Egon Schiele</a></li>
+</ul>
+<h3>Fauvismo e Cubismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Henri_Matisse">Henri Matisse</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pablo_Picasso">Pablo Picasso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Georges_Braque">Georges Braque</a></li>
+</ul>
+<h3>Abstração e Construtivismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Wassily_Kandinsky">Wassily Kandinsky</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Piet_Mondrian">Piet Mondrian</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kazimir_Malevich">Kazimir Malevich</a></li>
+</ul>
+<h3>Dadaísmo e Surrealismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Marcel_Duchamp">Marcel Duchamp</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD">Salvador Dalí</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte">René Magritte</a></li>
+</ul>
+<h3>Muralismo mexicano</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Frida_Kahlo">Frida Kahlo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diego_Rivera">Diego Rivera</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Clemente_Orozco">José Clemente Orozco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/David_Alfaro_Siqueiros">David Alfaro Siqueiros</a></li>
+</ul>
+<h3>Modernismo americano</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Georgia_O%27Keeffe">Georgia O&#x27;Keeffe</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edward_Hopper">Edward Hopper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Norman_Rockwell">Norman Rockwell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bob_Ross">Bob Ross</a></li>
+</ul>
+<h3>Expressionismo abstrato</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Jackson_Pollock">Jackson Pollock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mark_Rothko">Mark Rothko</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Willem_de_Kooning">Willem de Kooning</a></li>
+</ul>
+<h3>Pop art e neo-pop</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Andy_Warhol">Andy Warhol</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roy_Lichtenstein">Roy Lichtenstein</a></li>
+<li><a href="https://en.wikipedia.org/wiki/David_Hockney">David Hockney</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jeff_Koons">Jeff Koons</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Takashi_Murakami">Takashi Murakami</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kaws">KAWS</a></li>
+</ul>
+<h3>Arte conceitual e performance</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Yves_Klein">Yves Klein</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Joseph_Beuys">Joseph Beuys</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Louise_Bourgeois">Louise Bourgeois</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87">Marina Abramović</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ai_Weiwei">Ai Weiwei</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Damien_Hirst">Damien Hirst</a></li>
+</ul>
+<h3>Arte de rua e grafite</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Jean-Michel_Basquiat">Jean-Michel Basquiat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Keith_Haring">Keith Haring</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shepard_Fairey">Shepard Fairey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JR_(artist)">JR</a></li>
+</ul>
+<h3>Arte crítica</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Banksy">Banksy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pawe%C5%82_Kuczy%C5%84ski">Paweł Kuczyński</a></li>
+<li><a href="https://www.facebook.com/LuisQuilesArt">Luis Quiles</a></li>
+</ul>
+<h3>Contemporâneos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Yayoi_Kusama">Yayoi Kusama</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gerhard_Richter">Gerhard Richter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kara_Walker">Kara Walker</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Olafur_Eliasson">Olafur Eliasson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anish_Kapoor">Anish Kapoor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Beeple">Beeple</a></li>
+</ul>
+<h2>Artistas brasileiros</h2>
+<h3>Barroco e Academicismo brasileiro</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Aleijadinho">Aleijadinho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedro_Am%C3%A9rico">Pedro Américo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Almeida_J%C3%BAnior">Almeida Júnior</a></li>
+</ul>
+<h3>Modernismo brasileiro</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Tarsila_do_Amaral">Tarsila do Amaral</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Candido_Portinari">Candido Portinari</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anita_Malfatti">Anita Malfatti</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Di_Cavalcanti">Di Cavalcanti</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lasar_Segall">Lasar Segall</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Alfredo_Volpi">Alfredo Volpi</a></li>
+</ul>
+<h3>Concretismo e Neoconcretismo</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/H%C3%A9lio_Oiticica">Hélio Oiticica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lygia_Clark">Lygia Clark</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lygia_Pape">Lygia Pape</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Abraham_Palatnik">Abraham Palatnik</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tomie_Ohtake">Tomie Ohtake</a></li>
+</ul>
+<h3>Arte de rua brasileira</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Os_G%C3%AAmeos">Os Gêmeos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Eduardo_Kobra">Eduardo Kobra</a></li>
+</ul>
+<h3>Contemporâneos brasileiros</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Arthur_Bispo_do_Ros%C3%A1rio">Arthur Bispo do Rosário</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cildo_Meireles">Cildo Meireles</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Beatriz_Milhazes">Beatriz Milhazes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Adriana_Varej%C3%A3o">Adriana Varejão</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ernesto_Neto">Ernesto Neto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vik_Muniz">Vik Muniz</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Romero_Britto">Romero Britto</a></li>
+</ul>
+<h2>Curadores, críticos e divulgadores</h2>
+<h3>Curadores</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Hans_Ulrich_Obrist">Hans Ulrich Obrist</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adriano_Pedrosa">Adriano Pedrosa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Carolyn_Christov-Bakargiev">Carolyn Christov-Bakargiev</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harald_Szeemann">Harald Szeemann</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Okwui_Enwezor">Okwui Enwezor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lucy_R._Lippard">Lucy Lippard</a></li>
+</ul>
+<h3>Críticos e historiadores</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Giorgio_Vasari">Giorgio Vasari</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ernst_Gombrich">Ernst Gombrich</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Berger">John Berger</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clement_Greenberg">Clement Greenberg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arthur_Danto">Arthur Danto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rosalind_E._Krauss">Rosalind Krauss</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jerry_Saltz">Jerry Saltz</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/M%C3%A1rio_Pedrosa">Mário Pedrosa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ferreira_Gullar">Ferreira Gullar</a></li>
+</ul>
+<h3>Influenciadores e canais</h3>
+<ul>
+<li><a href="https://www.youtube.com/@GreatArtExplained">Great Art Explained</a></li>
+<li><a href="https://www.youtube.com/@theartassignment">The Art Assignment</a></li>
+<li><a href="https://www.youtube.com/@ProkoTV">Proko</a></li>
+<li><a href="https://www.youtube.com/@marcobucci">Marco Bucci</a></li>
+<li><a href="https://www.youtube.com/@SinixDesign">Sinix Design</a></li>
+<li><a href="https://www.youtube.com/@Jazza">Jazza</a></li>
+<li><a href="https://www.youtube.com/@bobross_thejoyofpainting">Bob Ross</a></li>
+<li><a href="https://www.instagram.com/jerrysaltz/">Jerry Saltz no Instagram</a></li>
+</ul>
+<h2>Grupos e coletivos</h2>
+<h3>Grupos e coletivos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Guerrilla_Girls">Guerrilla Girls</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Die_Br%C3%BCcke">Die Brücke</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Der_Blaue_Reiter">Der Blaue Reiter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gutai_group">Grupo Gutai</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grupo_dos_Cinco_(Brasil)">Grupo dos Cinco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grupo_Santa_Helena">Grupo Santa Helena</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grupo_Ruptura">Grupo Ruptura</a></li>
+</ul>
+<h2>Museus, bienais e feiras</h2>
+<h3>Museus no mundo</h3>
+<ul>
+<li><a href="https://www.louvre.fr/">Museu do Louvre</a></li>
+<li><a href="https://www.museodelprado.es/">Museo del Prado</a></li>
+<li><a href="https://www.metmuseum.org/">The Metropolitan Museum of Art</a></li>
+<li><a href="https://www.moma.org/">MoMA</a></li>
+<li><a href="https://www.uffizi.it/">Galleria degli Uffizi</a></li>
+<li><a href="https://www.rijksmuseum.nl/">Rijksmuseum</a></li>
+<li><a href="https://www.vangoghmuseum.nl/">Van Gogh Museum</a></li>
+<li><a href="https://www.musee-orsay.fr/">Musée d&#x27;Orsay</a></li>
+<li><a href="https://www.tate.org.uk/visit/tate-modern">Tate Modern</a></li>
+<li><a href="https://www.nationalgallery.org.uk/">National Gallery (Londres)</a></li>
+<li><a href="https://www.hermitagemuseum.org/">Museu Hermitage</a></li>
+<li><a href="https://www.guggenheim.org/">Guggenheim</a></li>
+<li><a href="https://www.centrepompidou.fr/">Centre Pompidou</a></li>
+<li><a href="https://www.artic.edu/">Art Institute of Chicago</a></li>
+</ul>
+<h3>Museus no Brasil</h3>
+<ul>
+<li><a href="https://masp.com.br/">MASP</a></li>
+<li><a href="https://pinacoteca.org.br/">Pinacoteca de São Paulo</a></li>
+<li><a href="https://www.inhotim.org.br/">Inhotim</a></li>
+<li><a href="https://www.gov.br/museus/pt-br/museus-ibram/mnba">Museu Nacional de Belas Artes</a></li>
+<li><a href="https://mam.org.br/">MAM São Paulo</a></li>
+<li><a href="https://mam.rio/">MAM Rio</a></li>
+<li><a href="https://www.institutotomieohtake.org.br/">Instituto Tomie Ohtake</a></li>
+</ul>
+<h3>Bienais e feiras</h3>
+<ul>
+<li><a href="https://www.labiennale.org/">Bienal de Veneza</a></li>
+<li><a href="https://bienal.org.br/">Bienal de São Paulo</a></li>
+<li><a href="https://www.documenta.de/">documenta</a></li>
+<li><a href="https://www.artbasel.com/">Art Basel</a></li>
+<li><a href="https://www.frieze.com/">Frieze</a></li>
+<li><a href="https://www.tefaf.com/">TEFAF</a></li>
+<li><a href="https://www.sp-arte.com/">SP-Arte</a></li>
+<li><a href="https://www.artrio.com/">ArtRio</a></li>
+</ul>
+<h3>Prêmios</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Turner_Prize">Turner Prize</a></li>
+<li><a href="https://www.premiopipa.com/">Prêmio PIPA</a></li>
+</ul>
+<h2>Redes sociais e comunidades</h2>
+<h3>Portfólio e comunidade</h3>
+<ul>
+<li><a href="https://www.artstation.com/">ArtStation</a></li>
+<li><a href="https://www.deviantart.com/">DeviantArt</a></li>
+<li><a href="https://www.behance.net/">Behance</a></li>
+<li><a href="https://cara.app/">Cara</a></li>
+<li><a href="https://www.pixiv.net/">Pixiv</a></li>
+<li><a href="https://www.artconnect.com/">ArtConnect</a></li>
+<li><a href="https://www.reddit.com/r/Art/">r/Art</a></li>
+</ul>
+<h3>Comprar e vender arte</h3>
+<ul>
+<li><a href="https://www.artsy.net/">Artsy</a></li>
+<li><a href="https://www.saatchiart.com/">Saatchi Art</a></li>
+<li><a href="https://www.singulart.com/">Singulart</a></li>
+<li><a href="https://society6.com/">Society6</a></li>
+<li><a href="https://www.redbubble.com/">Redbubble</a></li>
+</ul>
+<h2>Aprender e explorar</h2>
+<h3>Acervos digitais</h3>
+<ul>
+<li><a href="https://artsandculture.google.com/">Google Arts &amp; Culture</a></li>
+<li><a href="https://www.wikiart.org/">WikiArt</a></li>
+<li><a href="https://smarthistory.org/">Smarthistory</a></li>
+<li><a href="https://www.metmuseum.org/art/collection">The Met Collection (Open Access)</a></li>
+<li><a href="https://artuk.org/">Art UK</a></li>
+<li><a href="https://www.wga.hu/">Web Gallery of Art</a></li>
+<li><a href="https://www.europeana.eu/">Europeana</a></li>
+</ul>
+<h3>Cursos e prática</h3>
+<ul>
+<li><a href="https://www.proko.com/">Proko</a></li>
+<li><a href="https://drawabox.com/">Drawabox</a></li>
+<li><a href="https://www.ctrlpaint.com/">Ctrl+Paint</a></li>
+<li><a href="https://www.schoolism.com/">Schoolism</a></li>
+<li><a href="https://www.nma.art/">New Masters Academy</a></li>
+<li><a href="https://www.domestika.org/">Domestika</a></li>
+<li><a href="https://line-of-action.com/">Line of Action</a></li>
+<li><a href="https://quickposes.com/">Quickposes</a></li>
+</ul>
+<h3>Revistas e sites</h3>
+<ul>
+<li><a href="https://www.artnews.com/">ARTnews</a></li>
+<li><a href="https://www.theartnewspaper.com/">The Art Newspaper</a></li>
+<li><a href="https://hyperallergic.com/">Hyperallergic</a></li>
+<li><a href="https://www.artforum.com/">Artforum</a></li>
+<li><a href="https://www.juxtapoz.com/">Juxtapoz</a></li>
+<li><a href="https://www.thisiscolossal.com/">Colossal</a></li>
+</ul>
+<h2>Livros</h2>
+<h3>História e teoria da arte</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/222078">Ernst Gombrich - A História da Arte</a></li>
+<li><a href="https://www.goodreads.com/book/show/2784">John Berger - Modos de Ver</a></li>
+<li><a href="https://www.goodreads.com/book/show/233389">Giorgio Vasari - Vidas dos Artistas</a></li>
+<li><a href="https://www.goodreads.com/book/show/857502">Wassily Kandinsky - Do Espiritual na Arte</a></li>
+<li><a href="https://www.goodreads.com/book/show/1294306">Rudolf Arnheim - Arte e Percepção Visual</a></li>
+<li><a href="https://www.goodreads.com/book/show/15929764">Will Gompertz - Isso é Arte?</a></li>
+<li><a href="https://www.goodreads.com/book/show/19596">Victoria Finlay - Color: A Natural History of the Palette</a></li>
+</ul>
+<h3>Técnica e criatividade</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/627206">Betty Edwards - Desenhando com o Lado Direito do Cérebro</a></li>
+<li><a href="https://www.goodreads.com/book/show/967310">Johannes Itten - A Arte da Cor</a></li>
+<li><a href="https://www.goodreads.com/book/show/111113">Josef Albers - A Interação da Cor</a></li>
+<li><a href="https://www.goodreads.com/book/show/8384010">James Gurney - Color and Light</a></li>
+<li><a href="https://www.goodreads.com/book/show/147941">Andrew Loomis - Figure Drawing for All It&#x27;s Worth</a></li>
+<li><a href="https://www.goodreads.com/book/show/615570">Julia Cameron - O Caminho do Artista</a></li>
+<li><a href="https://www.goodreads.com/book/show/13099738">Austin Kleon - Roube Como um Artista</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +656,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

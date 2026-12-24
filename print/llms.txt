@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 915 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 914 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -431,7 +431,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [DarkSide Books](https://www.darksidebooks.com.br/) ★
 - [Editora Aleph](https://aleph.com.br/)
 - [Autonomia Literária](https://autonomialiteraria.com.br/)
-- [Editora Guarda-Chuva](https://www.google.com/search?q=Editora+Guarda-Chuva+livros)
 - [Editora MOL](https://www.weforum.org/organizations/editora-mol)
 - [Globo Livros](https://globolivros.globo.com/)
 - [Lote 42](https://lote42.com.br/)

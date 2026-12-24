@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 262 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aplicativos de Idiomas
@@ -41,7 +41,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [edX Language Learning](https://www.edx.org/learn/language)
 - [EF English Live](https://englishlive.ef.com/)
 - [FutureLearn Languages](https://www.futurelearn.com/subjects/languages-courses)
-- [MIT OpenCourseWare](https://ocw.mit.edu/courses/find-by-topic/#cat=globalStudies&subcat=languages)
+- [MIT OpenCourseWare](https://ocw.mit.edu/search/?t=Language)
 - [Open Culture Language Courses](https://www.openculture.com/freelanguagelessons)
 - [Rosetta Stone Online](https://www.rosettastone.com/)
 - [Udemy](https://www.udemy.com/courses/teaching-and-academics/language/)
@@ -83,14 +83,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [italki](https://www.italki.com/)
 - [Preply Speaking Practice](https://preply.com/)
 - [Speaky](https://www.speaky.com/)
-- [SpeakyPlanet](https://www.speakyplanet.com/)
+- [SpeakyPlanet](https://www.speakyplanet.fr/fr/)
 - [Tandem](https://www.tandem.net/)
 - [Verbling](https://www.verbling.com/)
 
 ## Leitura (Reading)
 
 - [LingQ](https://www.lingq.com/)
-- [Literacy Works](https://literacyworks.org/)
 - [ManyBooks](https://manybooks.net/)
 - [News in Levels](https://www.newsinlevels.com/)
 - [Project Gutenberg](https://www.gutenberg.org/)

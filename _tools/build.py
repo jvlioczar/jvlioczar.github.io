@@ -6,6 +6,7 @@ Hand-edited sources:
   _tools/catalog.json              every library, special project and group (names, links, icons, texts)
   <library>/index.html             only its two JSON blocks: #library-config and #preloaded-data
   _tools/templates/library.html    the page shell shared by all libraries
+  privacidade/index.html           the privacy page, linked from every footer
   index.html, script.js, styles.css  the hub's own copy and behaviour (outside the generated markers)
 
 Generated (do not edit by hand):
@@ -31,11 +32,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 SITE = 'https://biblioverse.org'
 CATALOG = json.load(open('_tools/catalog.json', encoding='utf-8'))
+# "unlisted": true keeps a project whose site is not open yet out of the hub, the bar, JSON-LD and llms.txt
+CATALOG['projects'] = [p for p in CATALOG['projects'] if not p.get('unlisted')]
 RE_DATA = re.compile(r'<script id="preloaded-data" type="application/json">.*?</script>', re.S)
 RE_CONFIG = re.compile(r'<script id="library-config" type="application/json">.*?</script>', re.S)
 RE_SEO = re.compile(r'\n?<!-- seo:start -->.*?<!-- seo:end -->', re.S)
 LANG_NAMES = {'pt': 'Português', 'en': 'English', 'es': 'Español', 'zh': '中文', 'hi': 'हिंदी', 'ar': 'العربية', 'de': 'Deutsch'}
-FLAGS = {'pt': '🇧🇷', 'en': '🇦🇺', 'es': '🇪🇸', 'zh': '🇨🇳', 'hi': '🇮🇳', 'ar': '🇸🇦', 'de': '🇩🇪'}
 MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 MONTHS_PT = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
 
@@ -116,12 +118,29 @@ def load_library(entry):
 
 def language_control(langs):
     if len(langs) <= 2:
-        return f'<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">{FLAGS[langs[1]]}</button>'
-    options = '\n'.join(f'<button class="lang-option" data-lang="{l}" title="{LANG_NAMES[l]}">{FLAGS[l]}</button>' for l in langs)
+        return f'<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">{langs[1].upper()}</button>'
+    options = '\n'.join(f'<button class="lang-option" data-lang="{l}" lang="{l}" type="button">{LANG_NAMES[l]}</button>' for l in langs)
     return ('<div class="lang-picker" id="langPicker">\n'
-            f'<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">{FLAGS[langs[0]]}</button>\n'
-            '<div class="lang-dropdown" id="langDropdown" role="listbox" aria-label="Selecionar idioma">\n'
+            f'<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">{langs[0].upper()}</button>\n'
+            '<div class="lang-dropdown" id="langDropdown">\n'
             f'{options}\n</div>\n</div>')
+
+
+def noscript_list(lib):
+    """The whole catalogue as plain links, for readers and crawlers without JavaScript. Inside <noscript>,
+    so it costs a few compressed KB but no elements to everyone else."""
+    out = ['<noscript><div class="plain-list">',
+           '<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>']
+    tree = OrderedDict()
+    for it in lib['items']:
+        tree.setdefault(it.get('category') or 'Outros', OrderedDict()).setdefault(it.get('subcategory') or '', []).append(it)
+    for cat, subs in tree.items():
+        out.append(f'<h2>{esc(cat)}</h2>')
+        for sub, its in subs.items():
+            if sub:
+                out.append(f'<h3>{esc(sub)}</h3>')
+            out += ['<ul>'] + [f'<li><a href="{esc(it["url"])}">{esc(strip_tags(it["name"]))}</a></li>' for it in its] + ['</ul>']
+    return '\n'.join(out + ['</div></noscript>'])
 
 
 def render_library(lib):
@@ -138,7 +157,8 @@ def render_library(lib):
         'count': str(len(lib['items'])),
         'updated': f'Última atualização: {MONTHS_PT[month - 1]}/{year}',
         'language_control': language_control(langs),
-        'subcategory_hint': '<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>\n' if has_subs else '',
+        'subcategory_hint': '<div class="subcat-nav-hint" id="subcatNavHint"></div>\n' if has_subs else '',
+        'noscript_list': noscript_list(lib),
         'config': lib['config_block'],
         'page': json.dumps(page_info, ensure_ascii=False).replace('</', '<\\/'),
         'data': lib['data_block'],
@@ -213,6 +233,14 @@ def project_url(p, lang='pt'):
     return p['url'] if isinstance(p['url'], str) else p['url'].get(lang) or p['url']['pt']
 
 
+def project_link(p):
+    """The project's llms.txt when it has one. In the catalogue, llms is true (it sits next to the Portuguese
+    home page) or the full address when the site keeps it elsewhere."""
+    if not p.get('llms'):
+        return project_url(p)
+    return p['llms'] if isinstance(p['llms'], str) else project_url(p).rstrip('/') + '/llms.txt'
+
+
 def sort_key(name):
     return unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()
 
@@ -254,8 +282,7 @@ def site_files(libraries):
     for g, projects in project_groups():
         root += ['', f"## Projetos especiais: {g['name']['pt']}", '']
         for p in projects:
-            link = project_url(p).rstrip('/') + '/llms.txt' if p.get('llms') else project_url(p)
-            root.append(f"- [{p['name']['pt']}]({link}): {p['summary']['pt']}")
+            root.append(f"- [{p['name']['pt']}]({project_link(p)}): {p['summary']['pt']}")
     root += ['', '## Optional', '',
              f'- [Catálogo completo de todas as bibliotecas]({SITE}/llms-full.txt): os {len(libraries)} catálogos em um arquivo',
              f'- [Página inicial]({SITE}/): portal com todas as bibliotecas e projetos, e o painel Sobre',
@@ -266,6 +293,7 @@ def site_files(libraries):
           '# Resumo para modelos de linguagem: https://biblioverse.org/llms.txt\n\nUser-agent: *\nAllow: /\n\n'
           f'Sitemap: {SITE}/sitemap.xml\n')
     urls = [(f'{SITE}/', last_change('index.html'), '1.0')] + [(l['url'], l['updated'], '0.8') for l in libraries]
+    urls.append((f'{SITE}/privacidade/', last_change('privacidade/index.html'), '0.2'))
     write('sitemap.xml', '\n'.join(['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
                                    + [f'  <url><loc>{u}</loc><lastmod>{m}</lastmod><priority>{p}</priority></url>' for u, m, p in urls]
                                    + ['</urlset>']) + '\n')

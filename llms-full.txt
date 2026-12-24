@@ -6,11 +6,11 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.771 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.751 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (714 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (713 itens)
 - [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.012 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
@@ -18,15 +18,15 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 ## Bibliotecas: Criatividade
 
 - [Biblioteca de Arte](https://biblioverse.org/art/llms.txt): Conceitos, técnicas, movimentos, artistas e museus. (395 itens)
-- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.272 itens)
-- [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.065 itens)
-- [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (915 itens)
+- [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.270 itens)
+- [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.060 itens)
+- [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (914 itens)
 
 ## Bibliotecas: Cultura e lazer
 
 - [Biblioteca de eSports](https://biblioverse.org/esports/llms.txt): Jogos competitivos, campeonatos, equipes, lendas e transmissões. (340 itens)
 - [Biblioteca de Games](https://biblioverse.org/games/llms.txt): Plataformas, jogos e o universo dos games. (729 itens)
-- [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (343 itens)
+- [Biblioteca de Listas](https://biblioverse.org/list/llms.txt): As melhores listas e rankings da internet em um só lugar. (342 itens)
 - [Biblioteca de Música](https://biblioverse.org/music/llms.txt): Apps, gêneros, gravadoras e conceitos fundamentais da música. (1.068 itens)
 - [Biblioteca de Premiações](https://biblioverse.org/awards/llms.txt): Os maiores prêmios do mundo e do Brasil, de cinema e música a ciência e esportes. (295 itens)
 - [Biblioteca de True Crime](https://biblioverse.org/truecrime/llms.txt): Crimes reais, acidentes e desastres, e como preveni-los e denunciá-los. (705 itens)
@@ -35,13 +35,13 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 - [Biblioteca de Dados](https://biblioverse.org/data/llms.txt): Fontes de dados, visualização e análise. (797 itens)
 - [Biblioteca de História](https://biblioverse.org/history/llms.txt): Períodos, civilizações, fontes e referências para estudar história. (779 itens)
-- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (263 itens)
+- [Biblioteca de Aprendizado de Idiomas](https://biblioverse.org/language/llms.txt): Apps, canais e métodos para aprender idiomas. (262 itens)
 
 ## Bibliotecas: Pensamento Livre
 
-- [Biblioteca de Conspirações](https://biblioverse.org/conspiracy/llms.txt): Teorias da conspiração, pseudociências e crenças falsas, e como desmenti-las. (446 itens)
+- [Biblioteca de Conspirações](https://biblioverse.org/conspiracy/llms.txt): Teorias da conspiração, pseudociências e crenças falsas, e como desmenti-las. (445 itens)
 - [Biblioteca de Filosofia](https://biblioverse.org/philosophy/llms.txt): Correntes, autores e referências da filosofia. (616 itens)
-- [Biblioteca da Racionalidade](https://biblioverse.org/thinking/llms.txt): Livros e recursos sobre pensamento crítico e vieses cognitivos. (619 itens)
+- [Biblioteca da Racionalidade](https://biblioverse.org/thinking/llms.txt): Livros e recursos sobre pensamento crítico e vieses cognitivos. (611 itens)
 
 ## Bibliotecas: Vida prática
 
@@ -54,19 +54,18 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 - [Brasil vs Austrália](https://brasilvsaustralia.biblioverse.org/llms.txt): 66 indicadores oficiais do Brasil e da Austrália comparados como uma partida de futebol, de salário e segurança a meio ambiente.
 - [Brasileiros na Austrália](https://brasileirosnaaustralia.biblioverse.org/llms.txt): Criadores de conteúdo por cidade, comparador das capitais, agências, apps e guia de chegada.
-- [Brisbane Vegan Guide](https://brisbaneveganguide.com): Os melhores restaurantes, cafés, grupos e pessoas veganos de Brisbane, em um guia bilíngue.
-- [Brisbanised](https://brisbanised.com/pt/llms.txt): A enciclopédia e guia da Grande Brisbane: história, lugares, eventos, bairros e como viver na cidade.
-- [Brissy Op Shops](https://brissyopshops.com): Guia das lojas de segunda mão de Brisbane: avaliações, horários, mapa e dicas.
+- [Brisbane Vegan Guide](https://brisbaneveganguide.com/llms.txt): Os melhores restaurantes, cafés, grupos e pessoas veganos de Brisbane, em um guia bilíngue.
+- [Brisbanised](https://brisbanised.com/llms.txt): A enciclopédia e guia da Grande Brisbane: história, lugares, eventos, bairros e como viver na cidade.
 - [Cultura Australiana](https://australianculture.biblioverse.org/llms.txt): Geografia, 65 mil anos de história, quem é o povo e o jeito australiano de viver.
-- [Cultura Brasileira](https://brazilianculture.biblioverse.org): Geografia, 13 mil anos de história, quem é o povo e o jeito brasileiro de viver.
+- [Cultura Brasileira](https://brazilianculture.biblioverse.org/llms.txt): Geografia, 13 mil anos de história, quem é o povo e o jeito brasileiro de viver.
 
 ## Projetos especiais: Esportes
 
 - [Brasil no Topo do Mundo](https://brasilnotopodomundo.biblioverse.org/llms.txt): 1.793 títulos mundiais do Brasil, das Copas do Mundo aos grandes prêmios, com fonte para cada um.
 - [FPS Hall of Fame](https://fpshalloffame.biblioverse.org/pt/): Títulos mundiais, MVPs, melhores do ano e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, com fonte para cada número.
-- [GOATs](https://goat.biblioverse.org): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
-- [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
-- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org): Ranking de 451 clubes de 19 países pelos títulos mundiais, continentais e nacionais.
+- [GOATs](https://goat.biblioverse.org/llms.txt): Os maiores atletas de todos os tempos em mais de 300 modalidades, com fontes.
+- [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org/llms.txt): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
+- [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org/llms.txt): Ranking de 451 clubes de 19 países pelos títulos mundiais, continentais e nacionais.
 
 ## Projetos especiais: Para iniciantes
 
@@ -76,19 +75,19 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Ética animal
 
-- [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
+- [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org/llms.txt): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
 - [Guia de Argumentação Pelos Animais](https://pelosanimais.biblioverse.org/llms.txt): Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.
 - [Senciência e Ética](https://sentienceandethics.org/pt/llms.txt): Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.
 
 ## Projetos especiais: Inteligência Artificial
 
 - [Curated AI](https://curatedai.biblioverse.org/llms.txt): Catálogo dos melhores projetos feitos com inteligência artificial e curados por humanos.
-- [Linha do Tempo da História da IA](https://aihistory.biblioverse.org): Museu gratuito da IA, de Ada Lovelace em 1843 até hoje, com cada marco apoiado em duas reportagens.
+- [Linha do Tempo da História da IA](https://aihistory.biblioverse.org/llms.txt): Museu gratuito da IA, de Ada Lovelace em 1843 até hoje, com cada marco apoiado em duas reportagens.
 
 ## Projetos especiais: Música
 
 - [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.880 artistas, instrumentistas, músicas, discos, prêmios e realities.
-- [Tipos de Rock](https://typesofrock.biblioverse.org): 103 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
+- [Tipos de Rock](https://typesofrock.biblioverse.org/llms.txt): 103 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
 
 ## Projetos especiais: Direitos humanos
 
@@ -96,7 +95,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 ## Projetos especiais: Relacionamentos
 
-- [The Love Theory](https://lovetheory.biblioverse.org/pt/): Um mapa de como amamos: 18 propriedades do amor, uma escala para medir o que você sente por alguém hoje, um teste de casal e testes de amor-próprio e autoconhecimento.
+- [The Love Theory](https://lovetheory.biblioverse.org/pt/llms.txt): Um mapa de como amamos: 18 propriedades do amor, uma escala para medir o que você sente por alguém hoje, um teste de casal e testes de amor-próprio e autoconhecimento.
 
 ## Optional
 
@@ -108,7 +107,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 714 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 713 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -280,7 +279,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Future Tools](https://futuretools.io/)
 - [Futurepedia](https://www.futurepedia.io/) ★
 - [Nextool AI](https://nextool.ai/)
-- [Offeo](https://offeo.com/)
+- [Offeo (site original fora do ar)](https://web.archive.org/web/2023/https://offeo.com/): EN: Offeo (original site offline)
 - [OpenTools.ai](https://opentools.ai)
 - [Product Hunt AI Agents](https://www.producthunt.com/categories/ai-agents)
 - [There's An AI For That](https://theresanaiforthat.com/) ★
@@ -405,7 +404,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Pinpoint](https://journaliststudio.google.com/pinpoint/)
 - [ProWritingAid](https://prowritingaid.com/)
 - [Quillbot](https://quillbot.com/) ★
-- [Reword](https://reword.com/)
+- [Reword (site original fora do ar)](https://web.archive.org/web/2024/https://reword.com/): EN: Reword (original site offline)
 - [Sudowrite](https://sudowrite.com)
 - [Type](https://type.ai/)
 - [Wordtune](https://wordtune.com/)
@@ -892,7 +891,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Vídeo com IA
 
-- [AnyVideo](https://anyvideo.ai/)
 - [ArtificialStudio](https://artificialstudio.ai/)
 - [Artlist](https://artlist.io/)
 - [CapCut](https://capcut.com/)
@@ -2587,7 +2585,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Argentina — INDEC](https://www.indec.gob.ar)
 - [Bahamas — BNSI](https://stats.gov.bs)
 - [Barbados — Barbados Statistical Service](https://stats.gov.bb)
-- [Belize — SIB](https://sib.org.bz)
+- [Belize — SIB (cópia arquivada)](https://web.archive.org/web/20231231092414/https://sib.org.bz/): EN: Belize — SIB (archived copy)
 - [Bolívia — INE](https://www.ine.gob.bo): EN: Bolivia — INE
 - [Brasil — IBGE](https://www.ibge.gov.br) ★: EN: Brazil — IBGE
 - [Canadá — Statistics Canada](https://www.statcan.gc.ca) ★: EN: Canada — Statistics Canada
@@ -3765,7 +3763,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.272 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.270 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -4409,7 +4407,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Cursos de design
 
-- [8designers](https://8designers.com/)
 - [Aprender Design](https://www.aprender.design/)
 - [Brandster](https://brandster.com.br/)
 - [Designlab](https://designlab.com/) ★
@@ -4899,7 +4896,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Editora Aleph](https://aleph.com.br/)
 - [Editora Biruta](https://www.editorabiruta.com.br/)
 - [Editora Carambaia](https://carambaia.com.br/)
-- [Editora Nós](https://editoranos.com.br/)
+- [Editora Nós (cópia arquivada)](https://web.archive.org/web/20241229063909/https://editoranos.com.br/): EN: Editora Nós (archived copy)
 - [Editora Perspectiva](https://www.editoraperspectiva.com.br/)
 - [Emphase Sàrl](https://emphase.ch/)
 - [Extract Studio](https://www.extract.studio/projects/editorial)
@@ -4932,7 +4929,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [TwoPoints](https://new.twopoints.net/) ★
 - [Ubu Editora](https://www.ubueditora.com.br/) ★
 - [Victionary](https://victionary.com/) ★
-- [Wedge & Lever](https://wedgeandlever.com/) 🪦
+- [Wedge & Lever](https://www.commarts.com/fresh/wedge-lever) 🪦
 
 ### Branding
 
@@ -5160,7 +5157,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Fotógrafos
 
-- [Annie Leibovitz](https://www.annieleibovitz.com/) ★
+- [Annie Leibovitz](https://www.hauserwirth.com/artists/24984-annie-leibovitz/) ★
 - [Steve McCurry](https://www.stevemccurry.com/) ★
 - [Chase Jarvis](https://www.chasejarvis.com/)
 - [Platon](https://www.platonphoto.com/)
@@ -5240,7 +5237,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Aaron Draplin](https://www.draplin.com/) ★
 - [Cristiano Siqueira](https://www.behance.net/crisvector) ★
 - [Nate Williams](https://www.n8w.com/) ★
-- [Bill Thornton](https://www.billthornton.com/)
 - [Tom Anders Watkins](https://www.behance.net/tomanders)
 - [Bart Crosby](https://a-g-i.org/user/bartcrosby/)
 
@@ -5295,7 +5291,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de fotografia: conceitos, técnicas, estilos, aplicativos de fotos e de edição, softwares, redes sociais e sites de portfólio para fotógrafos, equipamentos, premiações, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Photography Library), com curadoria humana. Página: https://biblioverse.org/photography/ · 1.065 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Photography Library), com curadoria humana. Página: https://biblioverse.org/photography/ · 1.060 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -5666,7 +5662,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Utilitários e metadados
 
 - [ExifTool](https://exiftool.org/) ★
-- [Jeffrey's Image Metadata Viewer](https://exif.regex.info/)
+- [Jeffrey's Image Metadata Viewer (cópia arquivada)](https://web.archive.org/web/20240102090933/http://exif.regex.info/exif.cgi): EN: Jeffrey's Image Metadata Viewer (archived copy)
 - [Adobe DNG Converter](https://helpx.adobe.com/camera-raw/using/adobe-dng-converter.html)
 - [Squoosh](https://squoosh.app/)
 - [TinyPNG](https://tinypng.com/)
@@ -5947,7 +5943,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Strobist](https://strobist.blogspot.com/)
 - [B&H Explora](https://www.bhphotovideo.com/explora)
 - [The Lightroom Queen](https://www.lightroomqueen.com/)
-- [Fotografia DG](https://www.fotografia-dg.com/)
 
 ### Cursos
 
@@ -6316,10 +6311,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Retratos e abordagens de rua
 
-- [Brian Baldrati](https://www.google.com/search?q=Brian+Baldrati+photographer) ★
 - [Brandon Stanton (Humans of New York)](https://en.wikipedia.org/wiki/Brandon_Stanton) ★
-- [Andreas Kindblom](https://www.google.com/search?q=Andreas+Kindblom+photographer)
-- [Ty Cullen](https://www.google.com/search?q=Ty+Cullen+photographer)
 
 ### Street style
 
@@ -6460,7 +6452,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mauricio Nahas](https://www.instagram.com/mauricionahas2/)
 - [Paulo Vainer](https://www.instagram.com/paulovainer/)
 - [Everton Rosa](https://www.instagram.com/rosaeverton/)
-- [João Menna](https://www.google.com/search?q=Jo%C3%A3o+Menna+fot%C3%B3grafo)
 - [Jairo Goldflus](https://www.instagram.com/jairogoldflusestudio/)
 - [Romulo Vidal](https://www.instagram.com/romulovidalrj/)
 - [Rafael Moura](https://www.instagram.com/rafael_moura/)
@@ -6697,7 +6688,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 915 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 914 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -7126,7 +7117,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [DarkSide Books](https://www.darksidebooks.com.br/) ★
 - [Editora Aleph](https://aleph.com.br/)
 - [Autonomia Literária](https://autonomialiteraria.com.br/)
-- [Editora Guarda-Chuva](https://www.google.com/search?q=Editora+Guarda-Chuva+livros)
 - [Editora MOL](https://www.weforum.org/organizations/editora-mol)
 - [Globo Livros](https://globolivros.globo.com/)
 - [Lote 42](https://lote42.com.br/)
@@ -9747,7 +9737,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável para quem gosta de listas: sites de listas e rankings, tier lists, estatísticas, pesquisas de opinião, índices globais, curadoria e conceitos de votação e classificação.
 
-Biblioteca temática da BiblioVerse (The List Library), com curadoria humana. Página: https://biblioverse.org/list/ · 343 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The List Library), com curadoria humana. Página: https://biblioverse.org/list/ · 342 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -9856,7 +9846,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Maiores e Melhores](https://maioresemelhores.com/)
 - [Mundo Top 10](https://mundotop10.com/)
 - [Top 10 Mais](https://top10mais.org/)
-- [Lista 10](https://lista10.org/)
 - [Hipercultura](https://www.hipercultura.com/)
 - [Superlistas (Superinteressante)](https://super.abril.com.br/coluna/superlistas/)
 - [Top 10 de A a Z](https://top10az.com.br/)
@@ -12355,7 +12344,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 262 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aplicativos de Idiomas
@@ -12394,7 +12383,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [edX Language Learning](https://www.edx.org/learn/language)
 - [EF English Live](https://englishlive.ef.com/)
 - [FutureLearn Languages](https://www.futurelearn.com/subjects/languages-courses)
-- [MIT OpenCourseWare](https://ocw.mit.edu/courses/find-by-topic/#cat=globalStudies&subcat=languages)
+- [MIT OpenCourseWare](https://ocw.mit.edu/search/?t=Language)
 - [Open Culture Language Courses](https://www.openculture.com/freelanguagelessons)
 - [Rosetta Stone Online](https://www.rosettastone.com/)
 - [Udemy](https://www.udemy.com/courses/teaching-and-academics/language/)
@@ -12436,14 +12425,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [italki](https://www.italki.com/)
 - [Preply Speaking Practice](https://preply.com/)
 - [Speaky](https://www.speaky.com/)
-- [SpeakyPlanet](https://www.speakyplanet.com/)
+- [SpeakyPlanet](https://www.speakyplanet.fr/fr/)
 - [Tandem](https://www.tandem.net/)
 - [Verbling](https://www.verbling.com/)
 
 ## Leitura (Reading)
 
 - [LingQ](https://www.lingq.com/)
-- [Literacy Works](https://literacyworks.org/)
 - [ManyBooks](https://manybooks.net/)
 - [News in Levels](https://www.newsinlevels.com/)
 - [Project Gutenberg](https://www.gutenberg.org/)
@@ -12798,7 +12786,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Museu Nacional de Belas Artes](https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes_(Brasil)): EN: National Museum of Fine Arts
 - [Instituto Ricardo Brennand](https://www.institutoricardobrennand.org.br/)
 - [Museu do Índio](https://www.gov.br/museudoindio/)
-- [Museu da Inconfidência](https://museudainconfidencia.museus.gov.br/)
+- [Museu da Inconfidência](https://www.gov.br/museus/pt-br/museus-ibram/museu-da-inconfidencia)
 
 ## Periódicos e revistas
 
@@ -13690,7 +13678,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de pensamento crítico, racionalidade e práticas baseadas em evidências: livros, guias de falácias e vieses, organizações, pessoas, divulgação científica e filosófica.
 
-Biblioteca temática da BiblioVerse (The Rationality Library), com curadoria humana. Página: https://biblioverse.org/thinking/ · 619 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Rationality Library), com curadoria humana. Página: https://biblioverse.org/thinking/ · 611 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Referências e guias
@@ -13963,8 +13951,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ricardo Paes de Barros](https://pt.wikipedia.org/wiki/Ricardo_Paes_de_Barros)
 - [Naercio Menezes Filho](https://orcid.org/0000-0003-1241-6188)
 - [Thomas Conti](https://thomasvconti.com.br/)
-- [Victor Rangel](https://scholar.google.com/scholar?q=%22Victor+Rangel%22)
-- [Ana Luiza Pessanha](https://scholar.google.com/scholar?q=%22Ana+Luiza+Pessanha%22)
+- [Victor Rangel](https://orcid.org/0000-0002-4520-2795)
 - [Brian Head](https://about.uq.edu.au/experts/1860)
 - [Gary Banks](https://anzsog.edu.au/faculty-and-expert-contributors/gary-banks)
 - [Jason Brennan](https://en.wikipedia.org/wiki/Jason_Brennan)
@@ -13997,27 +13984,25 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Paul Meehl](https://en.wikipedia.org/wiki/Paul_E._Meehl) 🪦
 - [Jan Leonardi](https://doi.org/10.18761/PACCha0a1)
 - [Ramiro Figueiredo Catelan](https://orcid.org/0000-0002-8402-0812)
-- [Anelisa Vaz de Carvalho](https://scholar.google.com/scholar?q=%22Anelisa+Vaz+de+Carvalho%22)
+- [Anelisa Vaz de Carvalho](https://orcid.org/0000-0002-4163-6182)
 - [Bruno Figueiredo Damásio](https://orcid.org/0000-0002-1150-092X)
 - [Carmem Beatriz Neufeld](https://orcid.org/0000-0003-1097-2973)
-- [Tobias de Medeiros Chaves Ferreira](https://scholar.google.com/scholar?q=%22Tobias+de+Medeiros+Chaves+Ferreira%22)
+- [Tobias de Medeiros Chaves Ferreira](https://abpbe.org/quem-somos/)
 - [Fernanda Brunkow](https://orcid.org/0000-0002-3689-6625)
-- [Fernanda Landeiro](https://scholar.google.com/scholar?q=%22Fernanda+Landeiro%22)
 - [Filipe Luis Souza](https://zenodo.org/records/10693246)
 - [Igor Eckert](https://orcid.org/0000-0002-5228-9059)
 - [Loren Beiram](https://orcid.org/0009-0004-4624-7778)
 - [Roberta Ekuni](https://orcid.org/0000-0003-1490-0184)
-- [Tammy Marchiori](https://scholar.google.com/scholar?q=%22Tammy+Marchiori%22)
-- [Anna Keila Hecke Polak](https://scholar.google.com/scholar?q=%22Anna+Keila+Hecke+Polak%22)
+- [Anna Keila Hecke Polak](https://inpbe.com/formacao-inpbe1510)
 - [Bernardo Mattos](https://orcid.org/0000-0002-1068-1992)
-- [Júlia Amaral](https://scholar.google.com/scholar?q=%22J%C3%BAlia+Amaral%22)
-- [Iane Almeida](https://scholar.google.com/scholar?q=%22Iane+Almeida%22)
-- [Henrique Freire](https://scholar.google.com/scholar?q=%22Henrique+Freire%22)
+- [Júlia Amaral](https://abpbe.org/quem-somos/)
+- [Iane Almeida](https://abpbe.org/quem-somos/)
+- [Henrique Freire](https://abpbe.org/quem-somos/)
 - [Thiago Mácimo](https://doi.org/10.18761/PACCha0a1)
 - [Jennifer Craco](https://www.instagram.com/psi.jennifercraco/)
-- [Letícia Duarte](https://scholar.google.com/scholar?q=%22Let%C3%ADcia+Duarte%22)
-- [Tanise Chites da Costa](https://scholar.google.com/scholar?q=%22Tanise+Chites+da+Costa%22)
-- [Freya Bizarro](https://scholar.google.com/scholar?q=%22Freya+Bizarro%22)
+- [Letícia Duarte Portella](https://abpbe.org/colaboradores/)
+- [Tanise da Costa Chites](https://abpbe.org/colaboradores/)
+- [Freya Bizarro](https://abpbe.org/colaboradores/)
 - [Markus Knauff](https://www.uni-giessen.de/en/faculties/f06/psy/departments/cognitive-science/about-us/team/prof-dr-markus-knauff)
 - [Joelma Poiqui](https://www.instagram.com/joelmapoiqui/)
 
@@ -14048,8 +14033,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Álvaro Nagib Atallah](https://orcid.org/0000-0003-0890-594X)
 - [Luis Claudio Correia](http://medicinabaseadaemevidencias.blogspot.com/)
 - [Andrea Furlan](https://en.wikipedia.org/wiki/Andrea_Furlan)
-- [José Neto](https://scholar.google.com/scholar?q=%22Jos%C3%A9+Neto%22)
-- [Gregory Lewis](https://scholar.google.com/scholar?q=%22Gregory+Lewis%22)
 - [John Ioannidis](https://en.wikipedia.org/wiki/John_Ioannidis)
 
 ## Enfermagem Baseada em Evidências
@@ -14087,7 +14070,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Michael Glick](https://en.wikipedia.org/wiki/Michael_Glick)
 - [Jaime Aparecido Cury](https://orcid.org/0000-0003-1046-5605)
 - [Asbjørn Jokstad](https://jokstad.net/)
-- [Luiz Rodolfo](https://scholar.google.com/scholar?q=%22Luiz+Rodolfo%22)
 
 ## Fisioterapia Baseada em Evidências
 
@@ -14119,12 +14101,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mark Holmes](https://www.vet.cam.ac.uk/people/mark-holmes)
 - [Rachel Dean](https://orcid.org/0000-0002-0796-2785)
 - [Alexandre Daniel](https://orcid.org/0000-0003-0520-614X)
-- [Renato Silvano Pulz](https://scholar.google.com/scholar?q=%22Renato+Silvano+Pulz%22)
 - [Siobhan Mullan](https://people.ucd.ie/siobhan.mullan)
 - [Anne Quain](https://profiles.sydney.edu.au/anne.quain)
 - [Barry Kipperman](https://orcid.org/0000-0002-8647-7242)
 - [Maira Rezende Formenton](https://fisioanimal.com/home)
-- [Isabelle Tancioni](https://scholar.google.com/scholar?q=%22Isabelle+Tancioni%22)
 
 ## Nutrição Baseada em Evidências
 
@@ -14171,10 +14151,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Peter Singer](https://en.wikipedia.org/wiki/Peter_Singer) ★
 - [Derek Parfit](https://en.wikipedia.org/wiki/Derek_Parfit) ★ 🪦
 - [James Rachels](https://en.wikipedia.org/wiki/James_Rachels) 🪦
-- [Ronald Anthony Hope](https://scholar.google.com/scholar?q=%22Ronald+Anthony+Hope%22)
+- [Tony Hope](https://academic.oup.com/book/874)
 - [John McMillan](https://orcid.org/0000-0002-7507-1861)
 - [Alasdair Cochrane](https://en.wikipedia.org/wiki/Alasdair_Cochrane)
-- [Vitor Douglas de Andrade](https://scholar.google.com/scholar?q=%22Vitor+Douglas+de+Andrade%22)
+- [Vitor Douglas de Andrade](https://inpbe.com/formacao-inpbe1510)
 - [Peter Railton](https://en.wikipedia.org/wiki/Peter_Railton)
 - [Owen Flanagan](https://en.wikipedia.org/wiki/Owen_Flanagan)
 - [Patricia Churchland](https://en.wikipedia.org/wiki/Patricia_Churchland)
@@ -14261,7 +14241,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Maarten Boudry](https://en.wikipedia.org/wiki/Maarten_Boudry)
 - [Paul Thagard](https://en.wikipedia.org/wiki/Paul_Thagard)
 - [Ian Hacking](https://en.wikipedia.org/wiki/Ian_Hacking) 🪦
-- [Damian Fernandez-Beanato](https://scholar.google.com/scholar?q=%22Damian+Fernandez-Beanato%22)
+- [Damian Fernandez-Beanato](https://link.springer.com/book/9783031990045)
 - [Daniel Dennett](https://en.wikipedia.org/wiki/Daniel_Dennett) 🪦
 - [Susan Haack](https://en.wikipedia.org/wiki/Susan_Haack) 🪦
 - [Saul Kripke](https://en.wikipedia.org/wiki/Saul_Kripke) 🪦
@@ -17137,7 +17117,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de crenças falsas: teorias da conspiração, negacionismo, pseudociências, medicina alternativa, paranormal, fraudes, seitas e desinformação — com organizações céticas, checagem de fatos, livros e podcasts para desmenti-las.
 
-Biblioteca temática da BiblioVerse (The Conspiracy Library), com curadoria humana. Página: https://biblioverse.org/conspiracy/ · 446 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Conspiracy Library), com curadoria humana. Página: https://biblioverse.org/conspiracy/ · 445 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Teorias da conspiração
@@ -17690,7 +17670,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [A Máquina do Ódio (Patrícia Campos Mello)](https://www.goodreads.com/book/show/54554559): EN: The Hate Machine (Patrícia Campos Mello)
 - [Doppelganger (Naomi Klein)](https://en.wikipedia.org/wiki/Doppelganger:_A_Trip_into_the_Mirror_World)
 - [A Culture of Conspiracy (Michael Barkun)](https://www.goodreads.com/book/show/761553)
-- [Conspiracy Theories: A Very Short Introduction](https://www.goodreads.com/search?q=Conspiracy+Theories+A+Very+Short+Introduction)
 - [Extraordinary Popular Delusions and the Madness of Crowds (Charles Mackay)](https://pt.wikipedia.org/wiki/Memorando_de_Extraordin%C3%A1rios_Engodos_Populares_e_a_Loucura_das_Multid%C3%B5es)
 
 ## Documentários e podcasts

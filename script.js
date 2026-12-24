@@ -46,6 +46,8 @@
       'links.instagram': 'Instagram',
       'footer.thanks': 'Obrigado pela visita!',
       'actions.share': 'Compartilhar',
+      'actions.skip': 'Pular para o conteúdo',
+      'links.privacy': 'Privacidade',
     },
     en: {
       'meta.description': 'BiblioVerse — The Library of Everything. Central portal to access themed libraries and meet the project and its curators.',
@@ -89,6 +91,8 @@
       'links.instagram': 'Instagram',
       'footer.thanks': 'Thanks for visiting!',
       'actions.share': 'Share',
+      'actions.skip': 'Skip to content',
+      'links.privacy': 'Privacy',
     }
   };
 
@@ -106,8 +110,17 @@
     return 'pt';
   }
 
-  let curLang  = (function(){ try{ return localStorage.getItem('bv-lang') || detectBrowserLang(); }catch(e){ return 'pt'; } })();
-  let curTheme = (function(){ try{ return localStorage.getItem('bv-theme') || (root.getAttribute('data-theme')||'light'); }catch(e){ return 'light'; } })();
+  // Same keys as the libraries (assets/library.js); bv-lang was the hub's own key until 2026-12
+  function initialLang(){
+    let saved = null;
+    try { saved = localStorage.getItem('libia-lang') || localStorage.getItem('bv-lang'); } catch(e){}
+    if(!saved) return detectBrowserLang();
+    return saved === 'pt' ? 'pt' : 'en';
+  }
+  let curLang  = initialLang();
+  // Set by the small script in <head>: the saved choice, or the device preference
+  let curTheme = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  function remember(key, value){ try{ localStorage.setItem(key, value); }catch(e){} }
 
   function setLangToggleIcon(lang){
     if(!langToggle) return;
@@ -152,7 +165,6 @@
     root.lang = (lang === 'en') ? 'en' : 'pt-BR';
     setLangToggleIcon(lang);
     setThemeIcon(root.getAttribute('data-theme'));
-    try{ localStorage.setItem('bv-lang', lang); }catch(e){}
   }
 
   // Logos with their own dark-theme version (e.g. Senciência e Ética in white)
@@ -168,7 +180,6 @@
     root.setAttribute('data-theme', theme);
     swapThemeLogos(theme);
     setThemeIcon(theme);
-    try{ localStorage.setItem('bv-theme', theme); }catch(e){}
   }
 
   // Web Share API, with copying the link as the fallback
@@ -267,10 +278,12 @@
     if(langToggle) langToggle.addEventListener('click', () => {
       curLang = (curLang === 'pt') ? 'en' : 'pt';
       applyI18n(curLang);
+      remember('libia-lang', curLang);
     });
     if(themeToggle) themeToggle.addEventListener('click', () => {
       curTheme = (root.getAttribute('data-theme') === 'light') ? 'dark' : 'light';
       applyTheme(curTheme);
+      remember('libia-theme', curTheme);
     });
   });
 })();

@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="code" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,19 +51,1177 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Algoritmos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Algorithm">Algoritmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A*_search_algorithm">Algoritmo A*</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dijkstra&#x27;s_algorithm">Algoritmo de Dijkstra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Euclidean_algorithm">Algoritmo de Euclides</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Greedy_algorithm">Algoritmo guloso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Backtracking">Backtracking</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bubble_sort">Bubble sort</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary_search">Busca binária</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Breadth-first_search">Busca em largura (BFS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Depth-first_search">Busca em profundidade (DFS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Linear_search">Busca linear</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes">Crivo de Eratóstenes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm">Dividir e conquistar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hash_function">Função hash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Heapsort">Heapsort</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Insertion_sort">Insertion sort</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Merge_sort">Merge sort</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Big_O_notation">Notação Big O</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PageRank">PageRank</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dynamic_programming">Programação dinâmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quicksort">Quicksort</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Selection_sort">Selection sort</a></li>
+</ul>
+<h2>Aplicativos de ensino</h2>
+<ul>
+<li><a href="https://brilliant.org/">Brilliant</a></li>
+<li><a href="https://coddy.tech/">Coddy</a></li>
+<li><a href="https://codecombat.com/">CodeCombat</a></li>
+<li><a href="https://learnencode.com/">Encode</a></li>
+<li><a href="https://www.enki.com/">Enki</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grasshopper_(mobile_app)">Grasshopper</a></li>
+<li><a href="https://lightbot.com/">Lightbot</a></li>
+<li><a href="https://mimo.org/">Mimo</a></li>
+<li><a href="https://www.programming-hero.com/">Programming Hero</a></li>
+<li><a href="https://www.sololearn.com/">Sololearn</a></li>
+<li><a href="https://www.apple.com/swift/playgrounds/">Swift Playgrounds</a></li>
+</ul>
+<h2>Arquitetura e APIs</h2>
+<ul>
+<li><a href="https://kafka.apache.org/">Apache Kafka</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)">Arquitetura hexagonal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Event-driven_architecture">Arquitetura orientada a eventos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Service-oriented_architecture">Arquitetura orientada a serviços (SOA)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Common_Object_Request_Broker_Architecture">CORBA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Message_queue">Fila de mensagens</a></li>
+<li><a href="https://graphql.org/">GraphQL</a></li>
+<li><a href="https://grpc.io/">gRPC</a></li>
+<li><a href="https://www.jsonrpc.org/">JSON-RPC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microservices">Microsserviços</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Monolithic_application">Monólito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller">MVC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a></li>
+<li><a href="https://www.openapis.org/">OpenAPI</a></li>
+<li><a href="https://www.rabbitmq.com/">RabbitMQ</a></li>
+<li><a href="https://en.wikipedia.org/wiki/REST">REST</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Serverless_computing">Serverless</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SOAP">SOAP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Webhook">Webhook</a></li>
+</ul>
+<h2>Bancos de dados</h2>
+<ul>
+<li><a href="https://aws.amazon.com/dynamodb/">Amazon DynamoDB</a></li>
+<li><a href="https://cassandra.apache.org/">Apache Cassandra</a></li>
+<li><a href="https://couchdb.apache.org/">CouchDB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DBase">dBase</a></li>
+<li><a href="https://duckdb.org/">DuckDB</a></li>
+<li><a href="https://www.elastic.co/elasticsearch">Elasticsearch</a></li>
+<li><a href="https://firebase.google.com/">Firebase</a></li>
+<li><a href="https://firebirdsql.org/">Firebird</a></li>
+<li><a href="https://www.ibm.com/db2">IBM Db2</a></li>
+<li><a href="https://mariadb.org/">MariaDB</a></li>
+<li><a href="https://www.microsoft.com/microsoft-365/access">Microsoft Access</a></li>
+<li><a href="https://www.microsoft.com/sql-server">Microsoft SQL Server</a></li>
+<li><a href="https://www.mongodb.com/">MongoDB</a></li>
+<li><a href="https://www.mysql.com/">MySQL</a></li>
+<li><a href="https://neo4j.com/">Neo4j</a></li>
+<li><a href="https://www.oracle.com/database/">Oracle Database</a></li>
+<li><a href="https://www.postgresql.org/">PostgreSQL</a></li>
+<li><a href="https://redis.io/">Redis</a></li>
+<li><a href="https://sqlite.org/">SQLite</a></li>
+<li><a href="https://supabase.com/">Supabase</a></li>
+</ul>
+<h2>Ciência de dados e IA</h2>
+<ul>
+<li><a href="https://spark.apache.org/">Apache Spark</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caffe_(software)">Caffe</a></li>
+<li><a href="https://huggingface.co/">Hugging Face</a></li>
+<li><a href="https://jupyter.org/">Jupyter</a></li>
+<li><a href="https://keras.io/">Keras</a></li>
+<li><a href="https://www.langchain.com/">LangChain</a></li>
+<li><a href="https://matplotlib.org/">Matplotlib</a></li>
+<li><a href="https://numpy.org/">NumPy</a></li>
+<li><a href="https://opencv.org/">OpenCV</a></li>
+<li><a href="https://pandas.pydata.org/">pandas</a></li>
+<li><a href="https://plotly.com/">Plotly</a></li>
+<li><a href="https://polars.io/">Polars</a></li>
+<li><a href="https://pytorch.org/">PyTorch</a></li>
+<li><a href="https://scikit-learn.org/">scikit-learn</a></li>
+<li><a href="https://scipy.org/">SciPy</a></li>
+<li><a href="https://www.tensorflow.org/">TensorFlow</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Theano_(software)">Theano</a></li>
+</ul>
+<h2>Codificação de caracteres</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/ASCII">ASCII</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Base64">Base64</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Percent-encoding">Codificação por porcentagem (URL)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EBCDIC">EBCDIC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emoji">Emoji</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references">Entidades HTML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ISO/IEC_8859-1">ISO 8859-1 (Latin-1)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Punycode">Punycode</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shift_JIS">Shift JIS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unicode">Unicode</a></li>
+<li><a href="https://en.wikipedia.org/wiki/UTF-16">UTF-16</a></li>
+<li><a href="https://en.wikipedia.org/wiki/UTF-32">UTF-32</a></li>
+<li><a href="https://en.wikipedia.org/wiki/UTF-8">UTF-8</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows-1252">Windows-1252</a></li>
+</ul>
+<h2>Comunidades e fóruns</h2>
+<ul>
+<li><a href="https://dev.to/">DEV Community</a></li>
+<li><a href="https://www.experts-exchange.com/">Experts Exchange</a></li>
+<li><a href="https://news.ycombinator.com/">Hacker News</a></li>
+<li><a href="https://hashnode.com/">Hashnode</a></li>
+<li><a href="https://lobste.rs/">Lobsters</a></li>
+<li><a href="https://www.reddit.com/r/programming/">Reddit r/programming</a></li>
+<li><a href="https://slashdot.org/">Slashdot</a></li>
+<li><a href="https://stackexchange.com/">Stack Exchange</a></li>
+<li><a href="https://stackoverflow.com/">Stack Overflow</a></li>
+<li><a href="https://www.tabnews.com.br/">TabNews</a></li>
+</ul>
+<h2>Conceitos fundamentais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/API">API</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Database">Banco de dados</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Library_(computing)">Biblioteca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boolean_data_type">Booleano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_bug">Bug</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cache_(computing)">Cache</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Class_(computer_programming)">Classe</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Client%E2%80%93server_model">Cliente-servidor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)">Coleta de lixo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Compiler">Compilador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Concurrency_(computer_science)">Concorrência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Constant_(computer_programming)">Constante</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Version_control">Controle de versão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Open_source">Código aberto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Debugging">Depuração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)">Encapsulamento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Conditional_(computer_programming)">Estrutura condicional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Regular_expression">Expressão regular</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_framework">Framework</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Function_(computer_programming)">Função</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Memory_management">Gerenciamento de memória</a></li>
+<li><a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program">Hello, World!</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)">Herança</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Integrated_development_environment">IDE</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Interpreter_(computing)">Interpretador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Control_flow#Loops">Laço de repetição</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turing_machine">Máquina de Turing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Object_(computer_science)">Objeto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Parameter_(computer_programming)">Parâmetro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polymorphism_(computer_science)">Polimorfismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pointer_(computer_programming)">Ponteiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Recursion_(computer_science)">Recursão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Code_refactoring">Refatoração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_development_kit">SDK</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Syntax_(programming_languages)">Sintaxe</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_testing">Teste de software</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thread_(computing)">Thread</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Data_type">Tipo de dado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Exception_handling">Tratamento de exceções</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Variable_(computer_science)">Variável</a></li>
+</ul>
+<h2>Controle de versão e hospedagem de código</h2>
+<ul>
+<li><a href="https://azure.microsoft.com/products/devops">Azure DevOps</a></li>
+<li><a href="https://bitbucket.org/">Bitbucket</a></li>
+<li><a href="https://codeberg.org/">Codeberg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Concurrent_Versions_System">CVS</a></li>
+<li><a href="https://fossil-scm.org/">Fossil</a></li>
+<li><a href="https://git-scm.com/">Git</a></li>
+<li><a href="https://about.gitea.com/">Gitea</a></li>
+<li><a href="https://github.com/">GitHub</a></li>
+<li><a href="https://about.gitlab.com/">GitLab</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Google_Developers#Google_Code">Google Code</a></li>
+<li><a href="https://launchpad.net/">Launchpad</a></li>
+<li><a href="https://www.mercurial-scm.org/">Mercurial</a></li>
+<li><a href="https://www.perforce.com/">Perforce</a></li>
+<li><a href="https://sourceforge.net/">SourceForge</a></li>
+<li><a href="https://subversion.apache.org/">Subversion (SVN)</a></li>
+</ul>
+<h2>Cursos e plataformas de ensino</h2>
+<ul>
+<li><a href="https://www.alura.com.br/">Alura</a></li>
+<li><a href="https://www.boot.dev/">Boot.dev</a></li>
+<li><a href="https://code.org/">CodeAI (ex-Code.org)</a></li>
+<li><a href="https://www.codecademy.com/">Codecademy</a></li>
+<li><a href="https://www.coursera.org/">Coursera</a></li>
+<li><a href="https://cs50.harvard.edu/">CS50 (Harvard)</a></li>
+<li><a href="https://www.cursoemvideo.com/">Curso em Vídeo</a></li>
+<li><a href="https://www.datacamp.com/">DataCamp</a></li>
+<li><a href="https://www.dio.me/">DIO</a></li>
+<li><a href="https://www.edx.org/">edX</a></li>
+<li><a href="https://www.freecodecamp.org/">freeCodeCamp</a></li>
+<li><a href="https://master.dev/">Master.dev (ex-Frontend Masters)</a></li>
+<li><a href="https://www.khanacademy.org/computing">Khan Academy</a></li>
+<li><a href="https://ocw.mit.edu/">MIT OpenCourseWare</a></li>
+<li><a href="https://www.pluralsight.com/">Pluralsight</a></li>
+<li><a href="https://www.rocketseat.com.br/">Rocketseat</a></li>
+<li><a href="https://scrimba.com/">Scrimba</a></li>
+<li><a href="https://www.theodinproject.com/">The Odin Project</a></li>
+<li><a href="https://teamtreehouse.com/">Treehouse</a></li>
+<li><a href="https://www.udacity.com/">Udacity</a></li>
+<li><a href="https://www.udemy.com/">Udemy</a></li>
+<li><a href="https://www.w3schools.com/">W3Schools</a></li>
+</ul>
+<h2>DevOps e contêineres</h2>
+<ul>
+<li><a href="https://www.ansible.com/">Ansible</a></li>
+<li><a href="https://httpd.apache.org/">Apache HTTP Server</a></li>
+<li><a href="https://www.chef.io/">Chef</a></li>
+<li><a href="https://circleci.com/">CircleCI</a></li>
+<li><a href="https://www.docker.com/">Docker</a></li>
+<li><a href="https://docs.docker.com/engine/swarm/">Docker Swarm</a></li>
+<li><a href="https://github.com/features/actions">GitHub Actions</a></li>
+<li><a href="https://docs.gitlab.com/ci/">GitLab CI/CD</a></li>
+<li><a href="https://grafana.com/">Grafana</a></li>
+<li><a href="https://www.jenkins.io/">Jenkins</a></li>
+<li><a href="https://kubernetes.io/">Kubernetes</a></li>
+<li><a href="https://nginx.org/">Nginx</a></li>
+<li><a href="https://podman.io/">Podman</a></li>
+<li><a href="https://prometheus.io/">Prometheus</a></li>
+<li><a href="https://www.puppet.com/">Puppet</a></li>
+<li><a href="https://www.terraform.io/">Terraform</a></li>
+<li><a href="https://www.travis-ci.com/">Travis CI</a></li>
+<li><a href="https://www.vagrantup.com/">Vagrant</a></li>
+</ul>
+<h2>Documentação e referência</h2>
+<ul>
+<li><a href="https://github.com/sindresorhus/awesome">Awesome Lists</a></li>
+<li><a href="https://www.bigocheatsheet.com/">Big-O Cheat Sheet</a></li>
+<li><a href="https://caniuse.com/">Can I use</a></li>
+<li><a href="https://cheat.sh/">cheat.sh</a></li>
+<li><a href="https://devdocs.io/">DevDocs</a></li>
+<li><a href="https://explainshell.com/">Explain Shell</a></li>
+<li><a href="https://www.geeksforgeeks.org/">GeeksforGeeks</a></li>
+<li><a href="https://developer.mozilla.org/">MDN Web Docs</a></li>
+<li><a href="https://learn.microsoft.com/">Microsoft Learn</a></li>
+<li><a href="https://docs.python.org/">Python Docs</a></li>
+<li><a href="https://refactoring.guru/">Refactoring.Guru</a></li>
+<li><a href="https://roadmap.sh/">Roadmap.sh</a></li>
+<li><a href="https://rosettacode.org/">Rosetta Code</a></li>
+<li><a href="https://missing.csail.mit.edu/">The Missing Semester (MIT)</a></li>
+</ul>
+<h2>Editores e IDEs</h2>
+<ul>
+<li><a href="https://www.adobe.com/products/dreamweaver.html">Adobe Dreamweaver</a></li>
+<li><a href="https://developer.android.com/studio">Android Studio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atom_(text_editor)">Atom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turbo_Pascal">Borland Turbo Pascal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brackets_(text_editor)">Brackets</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Code::Blocks">Code::Blocks</a></li>
+<li><a href="https://cursor.com/">Cursor</a></li>
+<li><a href="https://eclipseide.org/">Eclipse</a></li>
+<li><a href="https://www.gnu.org/software/emacs/">Emacs</a></li>
+<li><a href="https://www.nano-editor.org/">GNU nano</a></li>
+<li><a href="https://www.jetbrains.com/idea/">IntelliJ IDEA</a></li>
+<li><a href="https://jupyter.org/">JupyterLab</a></li>
+<li><a href="https://neovim.io/">Neovim</a></li>
+<li><a href="https://netbeans.apache.org/">NetBeans</a></li>
+<li><a href="https://notepad-plus-plus.org/">Notepad++</a></li>
+<li><a href="https://www.jetbrains.com/pycharm/">PyCharm</a></li>
+<li><a href="https://posit.co/products/open-source/rstudio/">RStudio</a></li>
+<li><a href="https://www.sublimetext.com/">Sublime Text</a></li>
+<li><a href="https://www.vim.org/">Vim</a></li>
+<li><a href="https://visualstudio.microsoft.com/">Visual Studio</a></li>
+<li><a href="https://code.visualstudio.com/">Visual Studio Code</a></li>
+<li><a href="https://www.jetbrains.com/webstorm/">WebStorm</a></li>
+<li><a href="https://developer.apple.com/xcode/">Xcode</a></li>
+<li><a href="https://zed.dev/">Zed</a></li>
+<li><a href="https://devin.ai/desktop">Devin Desktop (ex-Windsurf)</a></li>
+</ul>
+<h2>Editores online e playgrounds</h2>
+<ul>
+<li><a href="https://codepen.io/">CodePen</a></li>
+<li><a href="https://codesandbox.io/">CodeSandbox</a></li>
+<li><a href="https://github.com/features/codespaces">GitHub Codespaces</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Glitch.com">Glitch</a></li>
+<li><a href="https://colab.research.google.com/">Google Colab</a></li>
+<li><a href="https://jsfiddle.net/">JSFiddle</a></li>
+<li><a href="https://www.kaggle.com/code">Kaggle Notebooks</a></li>
+<li><a href="https://onecompiler.com/">OneCompiler</a></li>
+<li><a href="https://pythontutor.com/">Python Tutor</a></li>
+<li><a href="https://regex101.com/">Regex101</a></li>
+<li><a href="https://replit.com/">Replit</a></li>
+<li><a href="https://stackblitz.com/">StackBlitz</a></li>
+</ul>
+<h2>Empresas fundamentais</h2>
+<ul>
+<li><a href="https://www.adobe.com/">Adobe</a></li>
+<li><a href="https://www.aboutamazon.com/">Amazon</a></li>
+<li><a href="https://www.amd.com/">AMD</a></li>
+<li><a href="https://www.anthropic.com/">Anthropic</a></li>
+<li><a href="https://www.apple.com/">Apple</a></li>
+<li><a href="https://www.bell-labs.com/">Bell Labs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Borland">Borland</a></li>
+<li><a href="https://canonical.com/">Canonical</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Commodore_International">Commodore</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a></li>
+<li><a href="https://github.com/">GitHub</a></li>
+<li><a href="https://about.google/">Google</a></li>
+<li><a href="https://www.ibm.com/">IBM</a></li>
+<li><a href="https://www.intel.com/">Intel</a></li>
+<li><a href="https://www.jetbrains.com/">JetBrains</a></li>
+<li><a href="https://www.meta.com/about/">Meta</a></li>
+<li><a href="https://www.microsoft.com/">Microsoft</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Netscape">Netscape</a></li>
+<li><a href="https://www.nvidia.com/">Nvidia</a></li>
+<li><a href="https://openai.com/">OpenAI</a></li>
+<li><a href="https://www.oracle.com/">Oracle</a></li>
+<li><a href="https://www.redhat.com/">Red Hat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sun_Microsystems">Sun Microsystems</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PARC_(company)">Xerox PARC</a></li>
+</ul>
+<h2>Estruturas de dados</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Array_(data_structure)">Array (vetor)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Set_(abstract_data_type)">Conjunto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Double-ended_queue">Deque</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Associative_array">Dicionário (array associativo)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Queue_(abstract_data_type)">Fila</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Priority_queue">Fila de prioridade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bloom_filter">Filtro de Bloom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Graph_(abstract_data_type)">Grafo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Heap_(data_structure)">Heap</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Linked_list">Lista ligada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Matrix_(mathematics)">Matriz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stack_(abstract_data_type)">Pilha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/String_(computer_science)">String</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hash_table">Tabela hash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trie">Trie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tuple">Tupla</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tree_(abstract_data_type)">Árvore</a></li>
+<li><a href="https://en.wikipedia.org/wiki/B-tree">Árvore B</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary_tree">Árvore binária</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary_search_tree">Árvore binária de busca</a></li>
+</ul>
+<h2>Figuras-chave</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Aaron_Swartz">Aaron Swartz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ada_Lovelace">Ada Lovelace</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adele_Goldberg_(computer_scientist)">Adele Goldberg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alan_Kay">Alan Kay</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alan_Turing">Alan Turing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anders_Hejlsberg">Anders Hejlsberg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Andrew_S._Tanenbaum">Andrew S. Tanenbaum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Barbara_Liskov">Barbara Liskov</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bill_Gates">Bill Gates</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bjarne_Stroustrup">Bjarne Stroustrup</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brendan_Eich">Brendan Eich</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brian_Kernighan">Brian Kernighan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charles_Babbage">Charles Babbage</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chris_Lattner">Chris Lattner</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Claude_Shannon">Claude Shannon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dennis_Ritchie">Dennis Ritchie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Donald_Knuth">Donald Knuth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Douglas_Engelbart">Douglas Engelbart</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edsger_W._Dijkstra">Edsger W. Dijkstra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frances_Allen">Frances Allen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Boole">George Boole</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grace_Hopper">Grace Hopper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Guido_van_Rossum">Guido van Rossum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_Gosling">James Gosling</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jean_E._Sammet">Jean Sammet</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Joe_Armstrong_(programmer)">Joe Armstrong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Backus">John Backus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)">John McCarthy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_von_Neumann">John von Neumann</a></li>
+<li><a href="https://github.com/josevalim">José Valim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kathleen_Booth">Kathleen Booth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ken_Thompson">Ken Thompson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kent_Beck">Kent Beck</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Konrad_Zuse">Konrad Zuse</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kristen_Nygaard">Kristen Nygaard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Larry_Tesler">Larry Tesler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Larry_Wall">Larry Wall</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Linus_Torvalds">Linus Torvalds</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)">Margaret Hamilton</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer)">Martin Fowler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Niklaus_Wirth">Niklaus Wirth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ole-Johan_Dahl">Ole-Johan Dahl</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paul_Allen">Paul Allen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rasmus_Lerdorf">Rasmus Lerdorf</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Richard_Stallman">Richard Stallman</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_C._Martin">Robert C. Martin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roberto_Ierusalimschy">Roberto Ierusalimschy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ryan_Dahl">Ryan Dahl</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Seymour_Papert">Seymour Papert</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Steve_Wozniak">Steve Wozniak</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">Tim Berners-Lee</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tony_Hoare">Tony Hoare</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vint_Cerf">Vint Cerf</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yukihiro_Matsumoto">Yukihiro Matsumoto</a></li>
+</ul>
+<h2>Formatos de compactação</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/7z">7z</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ARJ">ARJ</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brotli">Brotli</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bzip2">bzip2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deflate">DEFLATE</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gzip">gzip</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Optical_disc_image">ISO</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RAR_(file_format)">RAR</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tar_(computing)">tar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XZ_Utils">xz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ZIP_(file_format)">ZIP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zstd">Zstandard</a></li>
+</ul>
+<h2>Formatos de dados</h2>
+<ul>
+<li><a href="https://avro.apache.org/">Apache Avro</a></li>
+<li><a href="https://parquet.apache.org/">Apache Parquet</a></li>
+<li><a href="https://thrift.apache.org/">Apache Thrift</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atom_(web_standard)">Atom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BSON">BSON</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CBOR">CBOR</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Comma-separated_values">CSV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GeoJSON">GeoJSON</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hierarchical_Data_Format">HDF5</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ICalendar">iCalendar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/INI_file">INI</a></li>
+<li><a href="https://www.json.org/">JSON</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JSON-LD">JSON-LD</a></li>
+<li><a href="https://msgpack.org/">MessagePack</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JSON_streaming">NDJSON</a></li>
+<li><a href="https://protobuf.dev/">Protocol Buffers</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RSS">RSS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/S-expression">S-expression</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SQLite">SQLite (arquivo)</a></li>
+<li><a href="https://toml.io/">TOML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tab-separated_values">TSV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/VCard">vCard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XML">XML</a></li>
+<li><a href="https://yaml.org/">YAML</a></li>
+</ul>
+<h2>Formatos de documento</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/DjVu">DjVu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Doc_(computing)">DOC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Office_Open_XML">DOCX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EPUB">EPUB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microsoft_Reader">LIT (Microsoft Reader)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mobipocket">MOBI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OpenDocument">ODF (OpenDocument)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pages_(word_processor)">Pages</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PDF">PDF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PostScript">PostScript</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Office_Open_XML">PPTX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rich_Text_Format">RTF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Plain_text">TXT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WordPerfect">WordPerfect</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Office_Open_XML">XLSX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Open_XML_Paper_Specification">XPS</a></li>
+</ul>
+<h2>Formatos de fonte</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Embedded_OpenType">EOT</a></li>
+<li><a href="https://fontawesome.com/">Font Awesome</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Variable_font">Fontes variáveis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OpenType">OTF (OpenType)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PostScript_fonts#Type_1">PostScript Type 1</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TrueType">TTF (TrueType)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Web_Open_Font_Format">WOFF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Web_Open_Font_Format">WOFF2</a></li>
+</ul>
+<h2>Formatos de imagem</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/APNG">APNG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AVIF">AVIF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BMP_file_format">BMP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Encapsulated_PostScript">EPS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GIF">GIF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format">HEIF e HEIC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ICO_(file_format)">ICO</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JPEG">JPEG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JPEG_2000">JPEG 2000</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JPEG_XL">JPEG XL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OpenEXR">OpenEXR</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PCX">PCX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PNG">PNG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adobe_Photoshop#File_format">PSD</a></li>
+<li><a href="https://en.wikipedia.org/wiki/QOI_(image_format)">QOI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raw_image_format">RAW</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SVG">SVG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Truevision_TGA">TGA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TIFF">TIFF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wireless_Application_Protocol_Bitmap_Format">WBMP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebP">WebP</a></li>
+</ul>
+<h2>Formatos de áudio e vídeo</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Advanced_Audio_Coding">AAC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AV1">AV1</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_Video_Interleave">AVI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FLAC">FLAC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Flash_Video">FLV (Flash Video)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Advanced_Video_Coding">H.264</a></li>
+<li><a href="https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding">H.265 (HEVC)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MIDI">MIDI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Matroska">MKV (Matroska)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/QuickTime_File_Format">MOV (QuickTime)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MP3">MP3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MP4_file_format">MP4</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ogg">Ogg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Opus_(audio_format)">Opus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RealMedia">RealMedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SWF">SWF (Flash)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/VP9">VP9</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WAV">WAV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebM">WebM</a></li>
+</ul>
+<h2>Frameworks e bibliotecas</h2>
+<ul>
+<li><a href="https://dotnet.microsoft.com/">.NET</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apache_Flex">Adobe Flex</a></li>
+<li><a href="https://angular.dev/">Angular</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AngularJS">AngularJS</a></li>
+<li><a href="https://dotnet.microsoft.com/apps/aspnet">ASP.NET</a></li>
+<li><a href="https://astro.build/">Astro</a></li>
+<li><a href="https://backbonejs.org/">Backbone.js</a></li>
+<li><a href="https://getbootstrap.com/">Bootstrap</a></li>
+<li><a href="https://bun.sh/">Bun</a></li>
+<li><a href="https://d3js.org/">D3.js</a></li>
+<li><a href="https://deno.com/">Deno</a></li>
+<li><a href="https://www.djangoproject.com/">Django</a></li>
+<li><a href="https://www.electronjs.org/">Electron</a></li>
+<li><a href="https://expressjs.com/">Express.js</a></li>
+<li><a href="https://fastapi.tiangolo.com/">FastAPI</a></li>
+<li><a href="https://flask.palletsprojects.com/">Flask</a></li>
+<li><a href="https://flutter.dev/">Flutter</a></li>
+<li><a href="https://jquery.com/">jQuery</a></li>
+<li><a href="https://laravel.com/">Laravel</a></li>
+<li><a href="https://nextjs.org/">Next.js</a></li>
+<li><a href="https://nodejs.org/">Node.js</a></li>
+<li><a href="https://nuxt.com/">Nuxt</a></li>
+<li><a href="https://www.qt.io/">Qt</a></li>
+<li><a href="https://react.dev/">React</a></li>
+<li><a href="https://reactnative.dev/">React Native</a></li>
+<li><a href="https://rubyonrails.org/">Ruby on Rails</a></li>
+<li><a href="https://spring.io/">Spring</a></li>
+<li><a href="https://svelte.dev/">Svelte</a></li>
+<li><a href="https://symfony.com/">Symfony</a></li>
+<li><a href="https://tailwindcss.com/">Tailwind CSS</a></li>
+<li><a href="https://threejs.org/">Three.js</a></li>
+<li><a href="https://vuejs.org/">Vue.js</a></li>
+<li><a href="https://vite.dev/">Vite</a></li>
+</ul>
+<h2>Gerenciadores de pacotes</h2>
+<ul>
+<li><a href="https://wiki.debian.org/Apt">APT</a></li>
+<li><a href="https://bower.io/">Bower</a></li>
+<li><a href="https://doc.rust-lang.org/cargo/">Cargo</a></li>
+<li><a href="https://chocolatey.org/">Chocolatey</a></li>
+<li><a href="https://cocoapods.org/">CocoaPods</a></li>
+<li><a href="https://getcomposer.org/">Composer</a></li>
+<li><a href="https://docs.conda.io/">Conda</a></li>
+<li><a href="https://www.cpan.org/">CPAN</a></li>
+<li><a href="https://flatpak.org/">Flatpak</a></li>
+<li><a href="https://gradle.org/">Gradle</a></li>
+<li><a href="https://brew.sh/">Homebrew</a></li>
+<li><a href="https://maven.apache.org/">Maven</a></li>
+<li><a href="https://www.npmjs.com/">npm</a></li>
+<li><a href="https://www.nuget.org/">NuGet</a></li>
+<li><a href="https://pip.pypa.io/">pip</a></li>
+<li><a href="https://pnpm.io/">pnpm</a></li>
+<li><a href="https://pypi.org/">PyPI</a></li>
+<li><a href="https://rubygems.org/">RubyGems</a></li>
+<li><a href="https://snapcraft.io/">Snap</a></li>
+<li><a href="https://learn.microsoft.com/windows/package-manager/">winget</a></li>
+<li><a href="https://yarnpkg.com/">Yarn</a></li>
+<li><a href="https://docs.astral.sh/uv/">uv</a></li>
+</ul>
+<h2>Licenças de software</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License">AGPL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apache_License">Apache 2.0</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BSD_licenses">BSD</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CC0">CC0</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Creative_Commons_license">Creative Commons</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Open-source_software">Código aberto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Public-domain_software">Domínio público</a></li>
+<li><a href="https://en.wikipedia.org/wiki/End-user_license_agreement">EULA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GNU_General_Public_License">GPL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GNU_Lesser_General_Public_License">LGPL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MIT_License">MIT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mozilla_Public_License">MPL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Free_software">Software livre</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Proprietary_software">Software proprietário</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unlicense">Unlicense</a></li>
+</ul>
+<h2>Linguagens de consulta</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Cypher_(query_language)">Cypher</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Datalog">Datalog</a></li>
+<li><a href="https://graphql.org/">GraphQL</a></li>
+<li><a href="https://jqlang.org/">jq</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Language_Integrated_Query">LINQ</a></li>
+<li><a href="https://prometheus.io/docs/prometheus/latest/querying/basics/">PromQL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/QUEL_query_languages">QUEL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SPARQL">SPARQL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SQL">SQL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XPath">XPath</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XQuery">XQuery</a></li>
+</ul>
+<h2>Linguagens de estilo</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/CSS">CSS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Document_Style_Semantics_and_Specification_Language">DSSSL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JavaScript_Style_Sheets">JSSS</a></li>
+<li><a href="https://lesscss.org/">Less</a></li>
+<li><a href="https://postcss.org/">PostCSS</a></li>
+<li><a href="https://sass-lang.com/">Sass</a></li>
+<li><a href="https://stylus-lang.com/">Stylus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XSL_Formatting_Objects">XSL-FO</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XSLT">XSLT</a></li>
+</ul>
+<h2>Linguagens de marcação</h2>
+<ul>
+<li><a href="https://asciidoc.org/">AsciiDoc</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BBCode">BBCode</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DocBook">DocBook</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HTML">HTML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JSX_(JavaScript)">JSX</a></li>
+<li><a href="https://www.latex-project.org/">LaTeX</a></li>
+<li><a href="https://daringfireball.net/projects/markdown/">Markdown</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MathML">MathML</a></li>
+<li><a href="https://mdxjs.com/">MDX</a></li>
+<li><a href="https://orgmode.org/">Org-mode</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ReStructuredText">reStructuredText</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Standard_Generalized_Markup_Language">SGML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SVG">SVG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TeX">TeX</a></li>
+<li><a href="https://typst.app/">Typst</a></li>
+<li><a href="https://en.wikipedia.org/wiki/VRML">VRML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Help:Wikitext">Wikitexto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wireless_Markup_Language">WML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XHTML">XHTML</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XML">XML</a></li>
+<li><a href="https://yaml.org/">YAML</a></li>
+</ul>
+<h2>Linguagens de programação</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/ABAP">ABAP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ActionScript">ActionScript</a></li>
+<li><a href="https://ada-lang.io/">Ada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ALGOL">ALGOL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/APL_(programming_language)">APL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Assembly_language">Assembly</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AWK">AWK</a></li>
+<li><a href="https://en.wikipedia.org/wiki/B_(programming_language)">B</a></li>
+<li><a href="https://www.gnu.org/software/bash/">Bash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BASIC">BASIC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BCPL">BCPL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/C_(programming_language)">C</a></li>
+<li><a href="https://learn.microsoft.com/dotnet/csharp/">C#</a></li>
+<li><a href="https://isocpp.org/">C++</a></li>
+<li><a href="https://clojure.org/">Clojure</a></li>
+<li><a href="https://en.wikipedia.org/wiki/COBOL">COBOL</a></li>
+<li><a href="https://coffeescript.org/">CoffeeScript</a></li>
+<li><a href="https://lisp-lang.org/">Common Lisp</a></li>
+<li><a href="https://crystal-lang.org/">Crystal</a></li>
+<li><a href="https://dlang.org/">D</a></li>
+<li><a href="https://dart.dev/">Dart</a></li>
+<li><a href="https://www.embarcadero.com/products/delphi">Delphi</a></li>
+<li><a href="https://www.eiffel.org/">Eiffel</a></li>
+<li><a href="https://elixir-lang.org/">Elixir</a></li>
+<li><a href="https://elm-lang.org/">Elm</a></li>
+<li><a href="https://www.erlang.org/">Erlang</a></li>
+<li><a href="https://fsharp.org/">F#</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FLOW-MATIC">FLOW-MATIC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Forth_(programming_language)">Forth</a></li>
+<li><a href="https://fortran-lang.org/">Fortran</a></li>
+<li><a href="https://gleam.run/">Gleam</a></li>
+<li><a href="https://go.dev/">Go</a></li>
+<li><a href="https://groovy-lang.org/">Groovy</a></li>
+<li><a href="https://hacklang.org/">Hack</a></li>
+<li><a href="https://www.haskell.org/">Haskell</a></li>
+<li><a href="https://haxe.org/">Haxe</a></li>
+<li><a href="https://dev.java/">Java</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JavaScript">JavaScript</a></li>
+<li><a href="https://julialang.org/">Julia</a></li>
+<li><a href="https://kotlinlang.org/">Kotlin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lisp_(programming_language)">Lisp</a></li>
+<li><a href="https://www.lua.org/">Lua</a></li>
+<li><a href="https://www.mathworks.com/products/matlab.html">MATLAB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Modula-2">Modula-2</a></li>
+<li><a href="https://mojolang.org/">Mojo</a></li>
+<li><a href="https://nim-lang.org/">Nim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a></li>
+<li><a href="https://ocaml.org/">OCaml</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pascal_(programming_language)">Pascal</a></li>
+<li><a href="https://www.perl.org/">Perl</a></li>
+<li><a href="https://www.php.net/">PHP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PL/I">PL/I</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Plankalk%C3%BCl">Plankalkül</a></li>
+<li><a href="https://learn.microsoft.com/powershell/">PowerShell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prolog">Prolog</a></li>
+<li><a href="https://www.python.org/">Python</a></li>
+<li><a href="https://www.r-project.org/">R</a></li>
+<li><a href="https://racket-lang.org/">Racket</a></li>
+<li><a href="https://raku.org/">Raku</a></li>
+<li><a href="https://www.ruby-lang.org/">Ruby</a></li>
+<li><a href="https://www.rust-lang.org/">Rust</a></li>
+<li><a href="https://www.scala-lang.org/">Scala</a></li>
+<li><a href="https://www.scheme.org/">Scheme</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shell_script">Shell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simula">Simula</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Smalltalk">Smalltalk</a></li>
+<li><a href="https://soliditylang.org/">Solidity</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SQL">SQL</a></li>
+<li><a href="https://www.swift.org/">Swift</a></li>
+<li><a href="https://www.tcl-lang.org/">Tcl</a></li>
+<li><a href="https://www.typescriptlang.org/">TypeScript</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Visual_Basic_for_Applications">VBA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/VBScript">VBScript</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Visual_Basic_(classic)">Visual Basic (clássico)</a></li>
+<li><a href="https://learn.microsoft.com/dotnet/visual-basic/">Visual Basic .NET</a></li>
+<li><a href="https://webassembly.org/">WebAssembly</a></li>
+<li><a href="https://ziglang.org/">Zig</a></li>
+</ul>
+<h2>Livros essenciais</h2>
+<ul>
+<li><a href="https://automatetheboringstuff.com/">Automate the Boring Stuff with Python</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_C._Martin#Clean_Code">Clean Code</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software">Code</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Code_Complete">Code Complete</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools">Compilers (Dragon Book)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cracking_the_Coding_Interview">Cracking the Coding Interview</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Design_Patterns">Design Patterns</a></li>
+<li><a href="https://eloquentjavascript.net/">Eloquent JavaScript</a></li>
+<li><a href="https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach">Gödel, Escher, Bach</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hackers:_Heroes_of_the_Computer_Revolution">Hackers</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Introduction_to_Algorithms">Introduction to Algorithms</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer)#Publications">Refactoring</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs">Structure and Interpretation of Computer Programs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming">The Art of Computer Programming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_C_Programming_Language">The C Programming Language</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar">The Cathedral and the Bazaar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Mythical_Man-Month">The Mythical Man-Month</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Pragmatic_Programmer">The Pragmatic Programmer</a></li>
+</ul>
+<h2>Nuvem e hospedagem</h2>
+<ul>
+<li><a href="https://aws.amazon.com/">Amazon Web Services</a></li>
+<li><a href="https://www.cloudflare.com/">Cloudflare</a></li>
+<li><a href="https://www.digitalocean.com/">DigitalOcean</a></li>
+<li><a href="https://fly.io/">Fly.io</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GeoCities">GeoCities</a></li>
+<li><a href="https://pages.github.com/">GitHub Pages</a></li>
+<li><a href="https://cloud.google.com/">Google Cloud</a></li>
+<li><a href="https://www.heroku.com/">Heroku</a></li>
+<li><a href="https://www.hostinger.com/">Hostinger</a></li>
+<li><a href="https://www.ibm.com/cloud">IBM Cloud</a></li>
+<li><a href="https://www.linode.com/">Linode (Akamai)</a></li>
+<li><a href="https://azure.microsoft.com/">Microsoft Azure</a></li>
+<li><a href="https://www.netlify.com/">Netlify</a></li>
+<li><a href="https://www.oracle.com/cloud/">Oracle Cloud</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Parse,_Inc.">Parse</a></li>
+<li><a href="https://render.com/">Render</a></li>
+<li><a href="https://vercel.com/">Vercel</a></li>
+</ul>
+<h2>Organizações e padrões</h2>
+<ul>
+<li><a href="https://www.acm.org/">ACM</a></li>
+<li><a href="https://www.apache.org/">Apache Software Foundation</a></li>
+<li><a href="https://ecma-international.org/">ECMA International</a></li>
+<li><a href="https://www.fsf.org/">Free Software Foundation</a></li>
+<li><a href="https://www.icann.org/">ICANN</a></li>
+<li><a href="https://www.ieee.org/">IEEE</a></li>
+<li><a href="https://www.ietf.org/">IETF</a></li>
+<li><a href="https://archive.org/">Internet Archive</a></li>
+<li><a href="https://www.iso.org/">ISO</a></li>
+<li><a href="https://www.linuxfoundation.org/">Linux Foundation</a></li>
+<li><a href="https://www.mozillafoundation.org/">Mozilla Foundation</a></li>
+<li><a href="https://opensource.org/">Open Source Initiative</a></li>
+<li><a href="https://openjsf.org/">OpenJS Foundation</a></li>
+<li><a href="https://www.python.org/psf-landing/">Python Software Foundation</a></li>
+<li><a href="https://home.unicode.org/">Unicode Consortium</a></li>
+<li><a href="https://www.w3.org/">W3C</a></li>
+<li><a href="https://whatwg.org/">WHATWG</a></li>
+</ul>
+<h2>Paradigmas de programação</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Metaprogramming">Metaprogramação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)">Programação assíncrona</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prototype-based_programming">Programação baseada em protótipos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Concurrent_computing">Programação concorrente</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Declarative_programming">Programação declarativa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Structured_programming">Programação estruturada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Functional_programming">Programação funcional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Generic_programming">Programação genérica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Imperative_programming">Programação imperativa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Logic_programming">Programação lógica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aspect-oriented_programming">Programação orientada a aspectos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Data-oriented_design">Programação orientada a dados</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Event-driven_programming">Programação orientada a eventos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Object-oriented_programming">Programação orientada a objetos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Parallel_computing">Programação paralela</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Procedural_programming">Programação procedural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reactive_programming">Programação reativa</a></li>
+</ul>
+<h2>Princípios e boas práticas</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Code_smell">Code smell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_C._Martin#Clean_Code">Código limpo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Test-driven_development">Desenvolvimento guiado por testes (TDD)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Agile_software_development">Desenvolvimento ágil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_documentation">Documentação de software</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Don&#x27;t_repeat_yourself">DRY</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Technical_debt">Débito técnico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Continuous_delivery">Entrega contínua (CD)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Coding_conventions">Guia de estilo de código</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Continuous_integration">Integração contínua (CI)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kanban_(development)">Kanban</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KISS_principle">KISS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_design_pattern">Padrões de projeto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pair_programming">Programação em par</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Code_review">Revisão de código</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scrum_(software_development)">Scrum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Separation_of_concerns">Separação de responsabilidades</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Software_versioning#Semantic_versioning">Versionamento semântico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/You_aren&#x27;t_gonna_need_it">YAGNI</a></li>
+</ul>
+<h2>Programação visual e educativa</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Alice_(software)">Alice</a></li>
+<li><a href="https://docs.blockly.com/">Blockly</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kodu_Game_Lab">Kodu Game Lab</a></li>
+<li><a href="https://www.ni.com/labview">LabVIEW</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lego_Mindstorms">Lego Mindstorms</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Logo_(programming_language)">Logo</a></li>
+<li><a href="https://cycling74.com/products/max">Max/MSP</a></li>
+<li><a href="https://appinventor.mit.edu/">MIT App Inventor</a></li>
+<li><a href="https://nodered.org/">Node-RED</a></li>
+<li><a href="https://puredata.info/">Pure Data</a></li>
+<li><a href="https://scratch.mit.edu/">Scratch</a></li>
+<li><a href="https://snap.berkeley.edu/">Snap!</a></li>
+<li><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine">Unreal Blueprints</a></li>
+</ul>
+<h2>Protocolos de transmissão</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Address_Resolution_Protocol">ARP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BitTorrent">BitTorrent</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol">DHCP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Domain_Name_System">DNS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/File_Transfer_Protocol">FTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gopher_(protocol)">Gopher</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HTTP">HTTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HTTP/2">HTTP/2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HTTP/3">HTTP/3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HTTPS">HTTPS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol">ICMP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol">IMAP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internet_Protocol">IP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/IPv4">IPv4</a></li>
+<li><a href="https://en.wikipedia.org/wiki/IPv6">IPv6</a></li>
+<li><a href="https://en.wikipedia.org/wiki/IRC">IRC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol">LDAP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OSI_model">Modelo OSI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MQTT">MQTT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Network_News_Transfer_Protocol">NNTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Network_Time_Protocol">NTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Post_Office_Protocol">POP3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/QUIC">QUIC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Real-Time_Messaging_Protocol">RTMP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Real-time_Transport_Protocol">RTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol">SFTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol">SMTP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol">SNMP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Secure_Shell">SSH</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Transmission_Control_Protocol">TCP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Telnet">Telnet</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">TLS/SSL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/User_Datagram_Protocol">UDP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebRTC">WebRTC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XMPP">XMPP</a></li>
+</ul>
+<h2>Prática e desafios</h2>
+<ul>
+<li><a href="https://adventofcode.com/">Advent of Code</a></li>
+<li><a href="https://atcoder.jp/">AtCoder</a></li>
+<li><a href="https://judge.beecrowd.com/">Beecrowd</a></li>
+<li><a href="https://codeforces.com/">Codeforces</a></li>
+<li><a href="https://www.codewars.com/">Codewars</a></li>
+<li><a href="https://www.codingame.com/">CodinGame</a></li>
+<li><a href="https://cssbattle.dev/">CSSBattle</a></li>
+<li><a href="https://exercism.org/">Exercism</a></li>
+<li><a href="https://www.frontendmentor.io/">Frontend Mentor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Google_Code_Jam">Google Code Jam</a></li>
+<li><a href="https://www.hackerrank.com/">HackerRank</a></li>
+<li><a href="https://icpc.global/">ICPC</a></li>
+<li><a href="https://ioinformatics.org/">International Olympiad in Informatics</a></li>
+<li><a href="https://www.kaggle.com/">Kaggle</a></li>
+<li><a href="https://leetcode.com/">LeetCode</a></li>
+<li><a href="https://projecteuler.net/">Project Euler</a></li>
+<li><a href="https://rosalind.info/">Rosalind</a></li>
+<li><a href="https://www.topcoder.com/">TopCoder</a></li>
+</ul>
+<h2>Segurança</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">AES</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Multi-factor_authentication">Autenticação de dois fatores</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bcrypt">bcrypt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cross-origin_resource_sharing">CORS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptography">Criptografia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Public-key_cryptography">Criptografia de chave pública</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cross-site_scripting">Cross-site scripting (XSS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cross-site_request_forgery">CSRF</a></li>
+<li><a href="https://www.cve.org/">CVE</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Firewall_(computing)">Firewall</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SQL_injection">Injeção de SQL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JSON_Web_Token">JSON Web Token (JWT)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MD5">MD5</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OAuth">OAuth</a></li>
+<li><a href="https://owasp.org/">OWASP</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebAuthn">Passkeys</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RSA_(cryptosystem)">RSA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SHA-2">SHA-2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtual_private_network">VPN</a></li>
+<li><a href="https://letsencrypt.org/">Let&#x27;s Encrypt</a></li>
+</ul>
+<h2>Shells e terminais</h2>
+<ul>
+<li><a href="https://www.gnu.org/software/bash/">Bash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bourne_shell">Bourne shell (sh)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/C_shell">C shell</a></li>
+<li><a href="https://fishshell.com/">Fish</a></li>
+<li><a href="https://help.gnome.org/users/gnome-terminal/stable/">GNOME Terminal</a></li>
+<li><a href="https://iterm2.com/">iTerm2</a></li>
+<li><a href="https://apps.kde.org/konsole/">Konsole</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KornShell">KornShell</a></li>
+<li><a href="https://www.nushell.sh/">Nushell</a></li>
+<li><a href="https://learn.microsoft.com/powershell/">PowerShell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cmd.exe">Prompt de Comando (cmd)</a></li>
+<li><a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/">PuTTY</a></li>
+<li><a href="https://support.apple.com/guide/terminal/welcome/mac">Terminal (macOS)</a></li>
+<li><a href="https://github.com/tmux/tmux/wiki">tmux</a></li>
+<li><a href="https://www.warp.dev/">Warp</a></li>
+<li><a href="https://learn.microsoft.com/windows/terminal/">Windows Terminal</a></li>
+<li><a href="https://www.zsh.org/">Zsh</a></li>
+</ul>
+<h2>Sistemas de automação</h2>
+<ul>
+<li><a href="https://www.activepieces.com/">Activepieces</a></li>
+<li><a href="https://airflow.apache.org/">Apache Airflow</a></li>
+<li><a href="https://support.apple.com/guide/shortcuts/welcome/ios">Atalhos (Apple Shortcuts)</a></li>
+<li><a href="https://www.automationanywhere.com/">Automation Anywhere</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cron">Cron</a></li>
+<li><a href="https://www.gnu.org/software/make/">GNU Make</a></li>
+<li><a href="https://www.home-assistant.io/">Home Assistant</a></li>
+<li><a href="https://github.com/huginn/huginn">Huginn</a></li>
+<li><a href="https://ifttt.ai/">IFTTT</a></li>
+<li><a href="https://www.make.com/">Make</a></li>
+<li><a href="https://www.microsoft.com/power-platform/products/power-automate">Microsoft Power Automate</a></li>
+<li><a href="https://n8n.io/">n8n</a></li>
+<li><a href="https://nodered.org/">Node-RED</a></li>
+<li><a href="https://pipedream.com/">Pipedream</a></li>
+<li><a href="https://playwright.dev/">Playwright</a></li>
+<li><a href="https://www.selenium.dev/">Selenium</a></li>
+<li><a href="https://tasker.joaoapps.com/">Tasker</a></li>
+<li><a href="https://www.uipath.com/">UiPath</a></li>
+<li><a href="https://www.workato.com/">Workato</a></li>
+<li><a href="https://zapier.com/">Zapier</a></li>
+</ul>
+<h2>Sistemas de cores</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Adobe_RGB_color_space">Adobe RGB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alpha_compositing">Canal alfa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CIELAB_color_space">CIELAB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CMYK_color_model">CMYK</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DCI-P3">Display P3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grayscale">Escala de cinza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Web_colors">HEX (cores web)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HSL_and_HSV">HSL e HSV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oklab_color_space">Oklab e OKLCH</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pantone">Pantone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RGB_color_model">RGB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RGBA_color_model">RGBA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RYB_color_model">RYB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SRGB">sRGB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/YCbCr">YCbCr</a></li>
+</ul>
+<h2>Sistemas numéricos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Binary_number">Binário</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bit">Bit</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Byte">Byte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Two&#x27;s_complement">Complemento de dois</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gray_code">Código Gray</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decimal">Decimal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary-coded_decimal">Decimal codificado em binário (BCD)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hexadecimal">Hexadecimal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boolean_algebra">Lógica booleana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nibble">Nibble</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Octal">Octal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/IEEE_754">Ponto flutuante (IEEE 754)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary_prefix">Prefixos binários (KiB, MiB)</a></li>
+</ul>
+<h2>Sistemas operacionais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/AmigaOS">AmigaOS</a></li>
+<li><a href="https://www.android.com/">Android</a></li>
+<li><a href="https://archlinux.org/">Arch Linux</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BeOS">BeOS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BlackBerry_OS">BlackBerry OS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CentOS">CentOS</a></li>
+<li><a href="https://chromeos.google/">ChromeOS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CP/M">CP/M</a></li>
+<li><a href="https://www.debian.org/">Debian</a></li>
+<li><a href="https://fedoraproject.org/">Fedora</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Firefox_OS">Firefox OS</a></li>
+<li><a href="https://www.freebsd.org/">FreeBSD</a></li>
+<li><a href="https://www.freedos.org/">FreeDOS</a></li>
+<li><a href="https://www.haiku-os.org/">Haiku</a></li>
+<li><a href="https://www.harmonyos.com/">HarmonyOS</a></li>
+<li><a href="https://www.apple.com/ios/">iOS</a></li>
+<li><a href="https://www.apple.com/ipados/">iPadOS</a></li>
+<li><a href="https://www.kali.org/">Kali Linux</a></li>
+<li><a href="https://www.kernel.org/">Linux</a></li>
+<li><a href="https://linuxmint.com/">Linux Mint</a></li>
+<li><a href="https://www.apple.com/macos/">macOS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MS-DOS">MS-DOS</a></li>
+<li><a href="https://www.openbsd.org/">OpenBSD</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OS/2">OS/2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Palm_OS">Palm OS</a></li>
+<li><a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux">Red Hat Enterprise Linux</a></li>
+<li><a href="https://www.oracle.com/solaris/">Solaris</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Symbian">Symbian</a></li>
+<li><a href="https://www.tizen.org/">Tizen</a></li>
+<li><a href="https://ubuntu.com/">Ubuntu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unix">Unix</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebOS">webOS</a></li>
+<li><a href="https://www.microsoft.com/windows">Windows</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows_Phone">Windows Phone</a></li>
+</ul>
+<h2>Tecnologias web</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines">Acessibilidade web (WCAG)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ajax_(programming)">AJAX</a></li>
+<li><a href="https://www.chromium.org/blink/">Blink</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Canvas_element">Canvas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Content_delivery_network">CDN</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HTTP_cookie">Cookie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Responsive_web_design">Design responsivo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Document_Object_Model">DOM</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gecko_(software)">Gecko</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internet_Explorer">Internet Explorer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Java_applet">Java Applet</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microsoft_Silverlight">Microsoft Silverlight</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Browser_engine">Motor de navegador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Progressive_web_app">PWA (aplicativo web progressivo)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Search_engine_optimization">SEO</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API">Service Worker</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Single-page_application">SPA (aplicação de página única)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trident_(software)">Trident</a></li>
+<li><a href="https://en.wikipedia.org/wiki/URL">URL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Web_Components">Web Components</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebGL">WebGL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WebGPU">WebGPU</a></li>
+<li><a href="https://webkit.org/">WebKit</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Wide_Web">World Wide Web</a></li>
+</ul>
+<h2>Tipos de linguagem computacional</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Bytecode">Bytecode</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Source_code">Código-fonte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Object_code">Código-objeto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Compiled_language">Linguagem compilada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/High-level_programming_language">Linguagem de alto nível</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Low-level_programming_language">Linguagem de baixo nível</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Query_language">Linguagem de consulta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Domain-specific_language">Linguagem de domínio específico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Markup_language">Linguagem de marcação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Assembly_language">Linguagem de montagem (Assembly)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Machine_code">Linguagem de máquina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/First-generation_programming_language">Linguagem de primeira geração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Visual_programming_language">Linguagem de programação visual</a></li>
+<li><a href="https://en.wikipedia.org/wiki/General-purpose_programming_language">Linguagem de propósito geral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fourth-generation_programming_language">Linguagem de quarta geração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fifth-generation_programming_language">Linguagem de quinta geração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scripting_language">Linguagem de script</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Second-generation_programming_language">Linguagem de segunda geração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Third-generation_programming_language">Linguagem de terceira geração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Esoteric_programming_language">Linguagem esotérica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Interpreted_language">Linguagem interpretada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pseudocode">Pseudocódigo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intermediate_representation">Representação intermediária</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Type_system#Dynamic_type_checking_and_runtime_type_information">Tipagem dinâmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Type_system#Static_type_checking">Tipagem estática</a></li>
+</ul>
+<h2>IA para programação</h2>
+<ul>
+<li><a href="https://devin.ai/">Devin</a></li>
+<li><a href="https://claude.com/product/claude-code">Claude Code</a></li>
+<li><a href="https://github.com/features/copilot">GitHub Copilot</a></li>
+<li><a href="https://openai.com/codex/">OpenAI Codex</a></li>
+<li><a href="https://base44.com/">Base44</a></li>
+<li><a href="https://bolt.new/">Bolt</a></li>
+<li><a href="https://cerebras.ai/">Cerebras</a></li>
+<li><a href="https://cline.bot/">Cline</a></li>
+<li><a href="https://durable.com/">Durable</a></li>
+<li><a href="https://firebase.studio/">Firebase Studio</a></li>
+<li><a href="https://framer.com/">Framer</a></li>
+<li><a href="https://cloud.google.com/use-cases/ai-code-generation">Google AI Code Generation</a></li>
+<li><a href="https://heroui.chat/">HeroUI</a></li>
+<li><a href="https://graphite.com/">Graphite</a></li>
+<li><a href="https://jules.google.com/">Jules</a></li>
+<li><a href="https://kiro.dev/">Kiro</a></li>
+<li><a href="https://lovable.dev/">Lovable</a></li>
+<li><a href="https://magicpatterns.com/">Magic Patterns</a></li>
+<li><a href="https://mendable.ai/">Mendable</a></li>
+<li><a href="https://newrelic.com/">New Relic</a></li>
+<li><a href="https://aws.amazon.com/q/developer/">Q Developer</a></li>
+<li><a href="https://rork.com/">Rork</a></li>
+<li><a href="https://screenshottocode.com/">Screenshot to Code</a></li>
+<li><a href="https://stitch.google.com/">Stitch</a></li>
+<li><a href="https://tiptap.dev/">Tiptap</a></li>
+<li><a href="https://softlite.io/uibrainx/">UIBrainX</a></li>
+<li><a href="https://unicornplatform.com/">Unicorn Platform</a></li>
+<li><a href="https://wegic.ai/">Wegic</a></li>
+<li><a href="https://v0.app/">v0</a></li>
+<li><a href="https://codeassist.google/">Gemini Code Assist (só para empresas)</a></li>
+<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
+<li><a href="https://antigravity.google/">Google Antigravity</a></li>
+<li><a href="https://www.jetbrains.com/ai/">JetBrains AI</a></li>
+<li><a href="https://aider.chat/">Aider</a></li>
+<li><a href="https://ampcode.com/">Amp</a></li>
+<li><a href="https://www.openhands.dev/">OpenHands</a></li>
+<li><a href="https://www.continue.dev/">Continue</a></li>
+<li><a href="https://www.qodo.ai/">Qodo</a></li>
+<li><a href="https://www.coderabbit.ai/">CodeRabbit</a></li>
+<li><a href="https://cursor.com/">Cursor</a></li>
+<li><a href="https://devin.ai/desktop">Devin Desktop (ex-Windsurf)</a></li>
+<li><a href="https://webmachinelearning.github.io/webmcp/">WebMCP</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -81,6 +1242,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

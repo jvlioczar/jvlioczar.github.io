@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos de design por categoria. Ferramentas, conteúdo, agências, pessoas e muito mais.
 
-Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.272 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Design Library), com curadoria humana. Página: https://biblioverse.org/design/ · 1.270 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Ferramentas
@@ -646,7 +646,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Cursos de design
 
-- [8designers](https://8designers.com/)
 - [Aprender Design](https://www.aprender.design/)
 - [Brandster](https://brandster.com.br/)
 - [Designlab](https://designlab.com/) ★
@@ -1136,7 +1135,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Editora Aleph](https://aleph.com.br/)
 - [Editora Biruta](https://www.editorabiruta.com.br/)
 - [Editora Carambaia](https://carambaia.com.br/)
-- [Editora Nós](https://editoranos.com.br/)
+- [Editora Nós (cópia arquivada)](https://web.archive.org/web/20241229063909/https://editoranos.com.br/): EN: Editora Nós (archived copy)
 - [Editora Perspectiva](https://www.editoraperspectiva.com.br/)
 - [Emphase Sàrl](https://emphase.ch/)
 - [Extract Studio](https://www.extract.studio/projects/editorial)
@@ -1169,7 +1168,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [TwoPoints](https://new.twopoints.net/) ★
 - [Ubu Editora](https://www.ubueditora.com.br/) ★
 - [Victionary](https://victionary.com/) ★
-- [Wedge & Lever](https://wedgeandlever.com/) 🪦
+- [Wedge & Lever](https://www.commarts.com/fresh/wedge-lever) 🪦
 
 ### Branding
 
@@ -1397,7 +1396,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Fotógrafos
 
-- [Annie Leibovitz](https://www.annieleibovitz.com/) ★
+- [Annie Leibovitz](https://www.hauserwirth.com/artists/24984-annie-leibovitz/) ★
 - [Steve McCurry](https://www.stevemccurry.com/) ★
 - [Chase Jarvis](https://www.chasejarvis.com/)
 - [Platon](https://www.platonphoto.com/)
@@ -1477,7 +1476,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Aaron Draplin](https://www.draplin.com/) ★
 - [Cristiano Siqueira](https://www.behance.net/crisvector) ★
 - [Nate Williams](https://www.n8w.com/) ★
-- [Bill Thornton](https://www.billthornton.com/)
 - [Tom Anders Watkins](https://www.behance.net/tomanders)
 - [Bart Crosby](https://a-g-i.org/user/bartcrosby/)
 

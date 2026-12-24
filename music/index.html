@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="music" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,19 +51,1197 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Aparelhos e equipamentos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Instrument_amplifier">Amplificador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boombox">Boombox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loudspeaker">Caixa de som</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CDJ">CDJ</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MIDI_controller">Controlador MIDI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DJ_controller">Controladora de DJ</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Discman">Discman</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Drum_machine">Drum machine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Headphones">Fones de ouvido</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phonograph">Gramofone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_interface">Interface de áudio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/IPod">iPod</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jukebox">Jukebox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mixing_console">Mesa de som</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microphone">Microfone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DJ_mixer">Mixer de DJ</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Studio_monitor">Monitores de estúdio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moog_synthesizer">Moog</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Effects_unit">Pedal de efeito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loop_pedal">Pedal de loop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Technics_SL-1200">Pickup de DJ (Technics SL-1200)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roland_TR-808">Roland TR-808</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sampler_(musical_instrument)">Sampler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Talk_box">Talk box</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phonograph">Toca-discos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vocoder">Vocoder</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Walkman">Walkman</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zune">Zune</a></li>
+</ul>
+<h2>Aplicativos de ensino</h2>
+<ul>
+<li><a href="https://chordai.net/">Chord ai</a></li>
+<li><a href="https://www.duolingo.com/">Duolingo Music</a></li>
+<li><a href="https://www.fender.com/play">Fender Play</a></li>
+<li><a href="https://www.flowkey.com/">Flowkey</a></li>
+<li><a href="https://www.apple.com/ios/garageband/">GarageBand (iOS)</a></li>
+<li><a href="https://guitartuna.com/">GuitarTuna</a></li>
+<li><a href="https://www.justinguitar.com/">Justin Guitar</a></li>
+<li><a href="https://melodics.com/">Melodics</a></li>
+<li><a href="https://moises.ai/">Moises</a></li>
+<li><a href="https://www.perfectear.app/">Perfect Ear</a></li>
+<li><a href="https://www.eumlab.com/pro-metronome">Pro Metronome</a></li>
+<li><a href="https://www.hellosimply.com/">Simply Piano</a></li>
+<li><a href="https://www.skoove.com/">Skoove</a></li>
+<li><a href="https://smule.com">Smule</a></li>
+<li><a href="https://www.musictheory.net/products/tenuto">Tenuto</a></li>
+<li><a href="https://yousician.com/">Yousician</a></li>
+</ul>
+<h2>Aprendizado musical</h2>
+<ul>
+<li><a href="https://learningmusic.ableton.com/">Ableton Learning Music</a></li>
+<li><a href="https://learningsynths.ableton.com/">Ableton Learning Synths</a></li>
+<li><a href="https://online.berklee.edu/">Berklee Online</a></li>
+<li><a href="https://musiclab.chromeexperiments.com/">Chrome Music Lab</a></li>
+<li><a href="https://www.coursera.org/browse/arts-and-humanities/music-and-art">Coursera (música)</a></li>
+<li><a href="https://www.hooktheory.com/">Hooktheory</a></li>
+<li><a href="https://www.khanacademy.org/humanities/music">Khan Academy (música)</a></li>
+<li><a href="https://www.musictheory.net/">musictheory.net</a></li>
+<li><a href="https://viva.pressbooks.pub/openmusictheory/">Open Music Theory</a></li>
+<li><a href="https://www.teoria.com/">Teoria</a></li>
+</ul>
+<h2>Artistas brasileiros</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Adoniran_Barbosa">Adoniran Barbosa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adriana_Calcanhotto">Adriana Calcanhotto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alceu_Valen%C3%A7a">Alceu Valença</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alcione_Nazareth">Alcione</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Almir_Sater">Almir Sater</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Angra_(band)">Angra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anitta_(singer)">Anitta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arlindo_Cruz">Arlindo Cruz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arnaldo_Antunes">Arnaldo Antunes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ary_Barroso">Ary Barroso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baco_Exu_do_Blues">Baco Exu do Blues</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baden_Powell_(guitarist)">Baden Powell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bar%C3%A3o_Vermelho">Barão Vermelho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Belchior_(singer)">Belchior</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Beth_Carvalho">Beth Carvalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caetano_Veloso">Caetano Veloso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Capital_Inicial">Capital Inicial</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Carlinhos_Brown">Carlinhos Brown</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Carlos_Lyra">Carlos Lyra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Carmen_Miranda">Carmen Miranda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cartola">Cartola</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cassiano_(singer)">Cassiano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cazuza">Cazuza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charlie_Brown_Jr._(band)">Charlie Brown Jr.</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chico_Buarque">Chico Buarque</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chico_Science">Chico Science</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chico_Science_%26_Na%C3%A7%C3%A3o_Zumbi">Chico Science &amp; Nação Zumbi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chit%C3%A3ozinho_%26_Xoror%C3%B3">Chitãozinho &amp; Xororó</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chor%C3%A3o">Chorão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clara_Nunes">Clara Nunes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Claudinho_%26_Buchecha">Claudinho &amp; Buchecha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clementina_de_Jesus">Clementina de Jesus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Criolo">Criolo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/C%C3%A1ssia_Eller">Cássia Eller</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Daniela_Mercury">Daniela Mercury</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DJ_Marlboro">DJ Marlboro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Djavan">Djavan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Djonga">Djonga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dolores_Duran">Dolores Duran</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dominguinhos">Dominguinhos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dona_Ivone_Lara">Dona Ivone Lara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dorival_Caymmi">Dorival Caymmi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ed_Motta">Ed Motta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edu_Lobo">Edu Lobo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Egberto_Gismonti">Egberto Gismonti</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elba_Ramalho">Elba Ramalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elis_Regina">Elis Regina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elizeth_Cardoso">Elizeth Cardoso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elza_Soares">Elza Soares</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emicida">Emicida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Engenheiros_do_Hawaii">Engenheiros do Hawaii</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Erasmo_Carlos">Erasmo Carlos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eumir_Deodato">Eumir Deodato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raimundo_Fagner">Fagner</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Francisco_Alves_(singer)">Francisco Alves</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fundo_de_Quintal">Fundo de Quintal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gabriel_o_Pensador">Gabriel o Pensador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gaby_Amarantos">Gaby Amarantos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gal_Costa">Gal Costa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Geraldo_Vandr%C3%A9">Geraldo Vandré</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gilberto_Gil">Gilberto Gil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gloria_Groove">Gloria Groove</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gonzaguinha">Gonzaguinha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gusttavo_Lima">Gusttavo Lima</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hamilton_de_Holanda">Hamilton de Holanda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Henrique_%26_Juliano">Henrique &amp; Juliano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Herbert_Vianna">Herbert Vianna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hermeto_Pascoal">Hermeto Pascoal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hyldon">Hyldon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Inezita_Barroso">Inezita Barroso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ira!">Ira!</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ivan_Lins">Ivan Lins</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ivete_Sangalo">Ivete Sangalo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Iza_(singer)">IZA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jackson_do_Pandeiro">Jackson do Pandeiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jacob_do_Bandolim">Jacob do Bandolim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Johnny_Alf">Johnny Alf</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jorge_%26_Mateus">Jorge &amp; Mateus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jorge_Arag%C3%A3o">Jorge Aragão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jorge_Ben_Jor">Jorge Ben Jor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jo%C3%A3o_Bosco">João Bosco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jo%C3%A3o_Gilberto">João Gilberto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Karol_Conk%C3%A1">Karol Conká</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kid_Abelha">Kid Abelha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Leandro_e_Leonardo">Leandro &amp; Leonardo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Legi%C3%A3o_Urbana">Legião Urbana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lenine_(musician)">Lenine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lob%C3%A3o_(musician)">Lobão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Los_Hermanos">Los Hermanos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ludmilla_(singer)">Ludmilla</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Luiz_Caldas">Luiz Caldas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Luiz_Gonzaga">Luiz Gonzaga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Luiz_Melodia">Luiz Melodia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lulu_Santos">Lulu Santos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lupic%C3%ADnio_Rodrigues">Lupicínio Rodrigues</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lu%C3%ADsa_Sonza">Luísa Sonza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maiara_%26_Maraisa">Maiara &amp; Maraisa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mamonas_Assassinas">Mamonas Assassinas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mano_Brown">Mano Brown</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marcelo_D2">Marcelo D2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marcos_Valle">Marcos Valle</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maria_Beth%C3%A2nia">Maria Bethânia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marina_Lima">Marina Lima</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marisa_Monte">Marisa Monte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Martinho_da_Vila">Martinho da Vila</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mar%C3%ADlia_Mendon%C3%A7a">Marília Mendonça</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Max_Cavalera">Max Cavalera</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maysa_Matarazzo">Maysa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Milion%C3%A1rio_%26_Jos%C3%A9_Rico">Milionário &amp; José Rico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Milton_Nascimento">Milton Nascimento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moraes_Moreira">Moraes Moreira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nan%C3%A1_Vasconcelos">Naná Vasconcelos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nara_Le%C3%A3o">Nara Leão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nelson_Cavaquinho">Nelson Cavaquinho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nelson_Gon%C3%A7alves">Nelson Gonçalves</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ney_Matogrosso">Ney Matogrosso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Noel_Rosa">Noel Rosa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Novos_Baianos">Novos Baianos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/O_Rappa">O Rappa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Odair_Jos%C3%A9">Odair José</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Olodum">Olodum</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Orlando_Silva">Orlando Silva</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Os_Mutantes">Os Mutantes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pabllo_Vittar">Pabllo Vittar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Os_Paralamas_do_Sucesso">Paralamas do Sucesso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pato_Fu">Pato Fu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paula_Fernandes">Paula Fernandes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paulinho_da_Viola">Paulinho da Viola</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pepeu_Gomes">Pepeu Gomes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pitty">Pitty</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pixinguinha">Pixinguinha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Planet_Hemp">Planet Hemp</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Racionais_MC&#x27;s">Racionais MC&#x27;s</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raimundos">Raimundos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raul_Seixas">Raul Seixas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reginaldo_Rossi">Reginaldo Rossi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Renato_Russo">Renato Russo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Renato_Teixeira">Renato Teixeira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rita_Lee">Rita Lee</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roberta_Miranda">Roberta Miranda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roberto_Carlos_(singer)">Roberto Carlos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roberto_Menescal">Roberto Menescal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sabotage_(rapper)">Sabotage</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sandra_de_S%C3%A1">Sandra de Sá</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sandy_(Brazilian_singer)">Sandy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Secos_%26_Molhados">Secos &amp; Molhados</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sepultura">Sepultura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Seu_Jorge">Seu Jorge</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sidney_Magal">Sidney Magal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sivuca">Sivuca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Skank_(band)">Skank</a></li>
+<li><a href="https://en.wikipedia.org/wiki/S%C3%A9rgio_Mendes">Sérgio Mendes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tati_Quebra_Barraco">Tati Quebra Barraco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tim_Maia">Tim Maia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tit%C3%A3s">Titãs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ti%C3%A3o_Carreiro_%26_Pardinho">Tião Carreiro &amp; Pardinho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ant%C3%B4nio_Carlos_Jobim">Tom Jobim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tom_Z%C3%A9">Tom Zé</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tonico_%26_Tinoco">Tonico &amp; Tinoco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tribalistas">Tribalistas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ultraje_a_Rigor">Ultraje a Rigor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vin%C3%ADcius_de_Moraes">Vinícius de Moraes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Waldick_Soriano">Waldick Soriano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Valdir_Azevedo">Waldir Azevedo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wilson_Simonal">Wilson Simonal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yamandu_Costa">Yamandu Costa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zeca_Pagodinho">Zeca Pagodinho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zez%C3%A9_Di_Camargo_%26_Luciano">Zezé Di Camargo &amp; Luciano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Z%C3%A9_Ramalho">Zé Ramalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Angela_Maria">Ângela Maria</a></li>
+</ul>
+<h2>Artistas icônicos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/ABBA">ABBA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Amy_Winehouse">Amy Winehouse</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aretha_Franklin">Aretha Franklin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bad_Bunny">Bad Bunny</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Beyonc%C3%A9">Beyoncé</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Billie_Holiday">Billie Holiday</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bj%C3%B6rk">Björk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bob_Dylan">Bob Dylan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bob_Marley">Bob Marley</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BTS">BTS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Daft_Punk">Daft Punk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/David_Bowie">David Bowie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ella_Fitzgerald">Ella Fitzgerald</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elvis_Presley">Elvis Presley</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eminem">Eminem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frank_Sinatra">Frank Sinatra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Freddie_Mercury">Freddie Mercury</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_Brown">James Brown</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jimi_Hendrix">Jimi Hendrix</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Lennon">John Lennon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Johnny_Cash">Johnny Cash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kendrick_Lamar">Kendrick Lamar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kraftwerk">Kraftwerk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Led_Zeppelin">Led Zeppelin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Louis_Armstrong">Louis Armstrong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Madonna">Madonna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michael_Jackson">Michael Jackson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Miles_Davis">Miles Davis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nina_Simone">Nina Simone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nirvana_(band)">Nirvana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paul_McCartney">Paul McCartney</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pink_Floyd">Pink Floyd</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prince_(musician)">Prince</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Queen_(band)">Queen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Radiohead">Radiohead</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ramones">Ramones</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ray_Charles">Ray Charles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rihanna">Rihanna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stevie_Wonder">Stevie Wonder</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Taylor_Swift">Taylor Swift</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Beatles">The Beatles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Doors">The Doors</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Notorious_B.I.G.">The Notorious B.I.G.</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Rolling_Stones">The Rolling Stones</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tupac_Shakur">Tupac Shakur</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Whitney_Houston">Whitney Houston</a></li>
+</ul>
+<h2>Avaliação e bancos de dados</h2>
+<ul>
+<li><a href="https://www.acclaimedmusic.net/">Acclaimed Music</a></li>
+<li><a href="https://www.albumoftheyear.org/">Album of the Year</a></li>
+<li><a href="https://www.allmusic.com/">AllMusic</a></li>
+<li><a href="https://dicionariompb.com.br/">Dicionário Cravo Albin</a></li>
+<li><a href="https://www.discogs.com">Discogs</a></li>
+<li><a href="https://www.metacritic.com/music/">Metacritic Music</a></li>
+<li><a href="https://musicboard.app/">Musicboard</a></li>
+<li><a href="https://musicbrainz.org/">MusicBrainz</a></li>
+<li><a href="https://rateyourmusic.com">Rate Your Music</a></li>
+<li><a href="https://www.setlist.fm/">Setlist.fm</a></li>
+</ul>
+<h2>Cifras, letras e partituras</h2>
+<ul>
+<li><a href="https://www.8notes.com/">8notes</a></li>
+<li><a href="https://www.azlyrics.com/">AZLyrics</a></li>
+<li><a href="https://chordify.net/">Chordify</a></li>
+<li><a href="https://www.cifraclub.com.br/">Cifra Club</a></li>
+<li><a href="https://www.cifras.com.br/">Cifras</a></li>
+<li><a href="https://genius.com">Genius</a></li>
+<li><a href="https://imslp.org">IMSLP</a></li>
+<li><a href="https://www.letras.mus.br/">Letras</a></li>
+<li><a href="https://musescore.com/">MuseScore.com</a></li>
+<li><a href="https://www.musicnotes.com/">Musicnotes</a></li>
+<li><a href="https://www.musixmatch.com/">Musixmatch</a></li>
+<li><a href="https://www.mutopiaproject.org/">Mutopia Project</a></li>
+<li><a href="https://www.songsterr.com/">Songsterr</a></li>
+<li><a href="https://www.ultimate-guitar.com/">Ultimate Guitar</a></li>
+<li><a href="https://www.vagalume.com.br/">Vagalume</a></li>
+</ul>
+<h2>Compositores clássicos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Antonio_Vivaldi">Antonio Vivaldi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ant%C3%B4nio_Carlos_Gomes">Carlos Gomes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chiquinha_Gonzaga">Chiquinha Gonzaga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clara_Schumann">Clara Schumann</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Claude_Debussy">Claude Debussy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Erik_Satie">Erik Satie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Franz_Liszt">Franz Liszt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Franz_Schubert">Franz Schubert</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin">Frédéric Chopin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Frideric_Handel">George Frideric Handel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Giuseppe_Verdi">Giuseppe Verdi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gustav_Mahler">Gustav Mahler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Heitor_Villa-Lobos">Heitor Villa-Lobos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hildegard_of_Bingen">Hildegard von Bingen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Igor_Stravinsky">Igor Stravinsky</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Johann_Sebastian_Bach">Johann Sebastian Bach</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Johannes_Brahms">Johannes Brahms</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Joseph_Haydn">Joseph Haydn</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ludwig_van_Beethoven">Ludwig van Beethoven</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maurice_Ravel">Maurice Ravel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philip_Glass">Philip Glass</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky">Pyotr Ilyich Tchaikovsky</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Richard_Wagner">Richard Wagner</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sergei_Rachmaninoff">Sergei Rachmaninoff</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart">Wolfgang Amadeus Mozart</a></li>
+</ul>
+<h2>Conceitos fundamentais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Chord_(music)">Acorde</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Musical_tuning">Afinação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pitch_(music)">Altura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arrangement">Arranjo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cadence">Cadência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chord_chart">Cifra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clef">Clave</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Time_signature">Compasso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Counterpoint">Contraponto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Circle_of_fifths">Círculo das quintas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dynamics_(music)">Dinâmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scale_(music)">Escala</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Major_scale">Escala maior</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Minor_scale">Escala menor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pentatonic_scale">Escala pentatônica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Musical_form">Forma musical</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Groove_(music)">Groove</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harmony">Harmonia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Musical_improvisation">Improvisação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Interval_(music)">Intervalo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A440_(pitch_standard)">Lá 440 Hz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Melody">Melodia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mode_(music)">Modos gregos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Musical_note">Nota musical</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Octave">Oitava</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Absolute_pitch">Ouvido absoluto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sheet_music">Partitura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Staff_(music)">Pauta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polyphony">Polifonia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chord_progression">Progressão de acordes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Refrain">Refrão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rhythm">Ritmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Solf%C3%A8ge">Solfejo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harmonic_series_(music)">Série harmônica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Syncopation">Síncope</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Equal_temperament">Temperamento igual</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tempo">Tempo (BPM)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timbre">Timbre</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Key_(music)">Tonalidade</a></li>
+</ul>
+<h2>Descoberta e identificação</h2>
+<ul>
+<li><a href="https://www.chosic.com/">Chosic</a></li>
+<li><a href="https://everynoise.com/">Every Noise at Once</a></li>
+<li><a href="https://genius.com">Genius</a></li>
+<li><a href="https://www.last.fm">Last.fm</a></li>
+<li><a href="https://www.letras.mus.br/">Letras</a></li>
+<li><a href="https://www.music-map.com/">Music-Map</a></li>
+<li><a href="https://www.musixmatch.com/">Musixmatch</a></li>
+<li><a href="https://radio.garden/">Radio Garden</a></li>
+<li><a href="https://radiooooo.com/">Radiooooo</a></li>
+<li><a href="https://receiptify.herokuapp.com/">Receiptify</a></li>
+<li><a href="https://www.shazam.com/">Shazam</a></li>
+<li><a href="https://www.soundhound.com">SoundHound</a></li>
+<li><a href="https://stats.fm/">Stats.fm</a></li>
+<li><a href="https://www.whosampled.com">WhoSampled</a></li>
+</ul>
+<h2>Direitos autorais e associações</h2>
+<ul>
+<li><a href="https://www.apraamcos.com.au/">APRA AMCOS</a></li>
+<li><a href="https://www.ascap.com/">ASCAP</a></li>
+<li><a href="https://www.bmi.com">BMI</a></li>
+<li><a href="https://creativecommons.org/">Creative Commons</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Copyright">Direito autoral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Public_domain_music">Domínio público</a></li>
+<li><a href="https://www4.ecad.org.br/">ECAD</a></li>
+<li><a href="https://www.gema.de/">GEMA</a></li>
+<li><a href="https://www.jasrac.or.jp/">JASRAC</a></li>
+<li><a href="https://www.prsformusic.com/">PRS for Music</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Royalty_payment">Royalties</a></li>
+<li><a href="https://www.sacem.fr/">SACEM</a></li>
+<li><a href="https://www.sesac.com">SESAC</a></li>
+<li><a href="https://www.socan.com/">SOCAN</a></li>
+<li><a href="https://www.soundexchange.com/">SoundExchange</a></li>
+<li><a href="https://www.ubc.org.br/">UBC</a></li>
+</ul>
+<h2>Distribuição e ferramentas para artistas</h2>
+<ul>
+<li><a href="https://www.amuse.io/">Amuse</a></li>
+<li><a href="https://artists.apple.com/">Apple Music for Artists</a></li>
+<li><a href="https://www.awal.com/">AWAL</a></li>
+<li><a href="https://www.bandsintown.com">Bandsintown</a></li>
+<li><a href="https://cdbaby.com">CD Baby</a></li>
+<li><a href="https://distrokid.com">DistroKid</a></li>
+<li><a href="https://dittomusic.com">Ditto Music</a></li>
+<li><a href="https://www.feature.fm/">Feature.fm</a></li>
+<li><a href="https://groover.co/">Groover</a></li>
+<li><a href="https://linktr.ee">Linktree</a></li>
+<li><a href="https://onerpm.com">ONErpm</a></li>
+<li><a href="https://splice.com/">Splice</a></li>
+<li><a href="https://artists.spotify.com/">Spotify for Artists</a></li>
+<li><a href="https://www.submithub.com/">SubmitHub</a></li>
+<li><a href="https://www.tunecore.com">TuneCore</a></li>
+<li><a href="https://unitedmasters.com/">UnitedMasters</a></li>
+<li><a href="https://artists.youtube/">YouTube for Artists</a></li>
+</ul>
+<h2>Festivais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Big_Day_Out">Big Day Out</a></li>
+<li><a href="https://www.coachella.com/">Coachella</a></li>
+<li><a href="https://www.downloadfestival.co.uk">Download Festival</a></li>
+<li><a href="https://eurovision.com">Eurovision</a></li>
+<li><a href="https://www.instagram.com/festivalverao/">Festival de Verão Salvador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Free_Jazz_Festival">Free Jazz Festival</a></li>
+<li><a href="https://en.fujirockfestival.com/">Fuji Rock Festival</a></li>
+<li><a href="https://www.glastonburyfestivals.co.uk">Glastonbury</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hollywood_Rock">Hollywood Rock</a></li>
+<li><a href="https://isleofwightfestival.com/">Isle of Wight Festival</a></li>
+<li><a href="https://www.lollapalooza.com">Lollapalooza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Monterey_International_Pop_Festival">Monterey Pop Festival</a></li>
+<li><a href="https://www.montreuxjazzfestival.com">Montreux Jazz Festival</a></li>
+<li><a href="https://www.primaverasound.com/">Primavera Sound</a></li>
+<li><a href="https://www.readingfestival.com/">Reading e Leeds</a></li>
+<li><a href="https://rockinrio.com/">Rock in Rio</a></li>
+<li><a href="https://roskilde-festival.dk/">Roskilde</a></li>
+<li><a href="https://www.splendourinthegrass.com/">Splendour in the Grass</a></li>
+<li><a href="https://szigetfestival.com/">Sziget</a></li>
+<li><a href="https://sonar.es/">Sónar</a></li>
+<li><a href="https://thetown.com.br">The Town</a></li>
+<li><a href="https://www.tomorrowland.com">Tomorrowland</a></li>
+<li><a href="https://ultramusicfestival.com/">Ultra Music Festival</a></li>
+<li><a href="https://www.wacken.com/">Wacken Open Air</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Woodstock">Woodstock</a></li>
+</ul>
+<h2>Figuras-chave</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Ahmet_Ertegun">Ahmet Ertegun</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Andr%C3%A9_Midani">André Midani</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Berry_Gordy">Berry Gordy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brian_Eno">Brian Eno</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chacrinha">Chacrinha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clive_Davis">Clive Davis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Daniel_Ek">Daniel Ek</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dave_Smith_(engineer)">Dave Smith</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Delia_Derbyshire">Delia Derbyshire</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dr._Dre">Dr. Dre</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emile_Berliner">Emile Berliner</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Martin">George Martin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ikutaro_Kakehashi">Ikutaro Kakehashi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jimmy_Iovine">Jimmy Iovine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Karlheinz_Brandenburg">Karlheinz Brandenburg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KondZilla">Kondzilla</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Leo_Fender">Leo Fender</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Leon_Theremin">Leon Theremin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Les_Paul">Les Paul</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Max_Martin">Max Martin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nelson_Motta">Nelson Motta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nile_Rodgers">Nile Rodgers</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phil_Spector">Phil Spector</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pierre_Schaeffer">Pierre Schaeffer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quincy_Jones">Quincy Jones</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rick_Rubin">Rick Rubin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_Moog">Robert Moog</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sam_Phillips_(record_producer)">Sam Phillips</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shawn_Fanning">Shawn Fanning</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Steve_Jobs">Steve Jobs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomas_Edison">Thomas Edison</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wendy_Carlos">Wendy Carlos</a></li>
+</ul>
+<h2>Formatos de áudio</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Advanced_Audio_Coding">AAC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_Interchange_File_Format">AIFF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apple_Lossless_Audio_Codec">ALAC</a></li>
+<li><a href="https://www.dolby.com/technologies/dolby-atmos/">Dolby Atmos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Direct_Stream_Digital">DSD</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FLAC">FLAC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MP4_file_format">M4A</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MIDI#Standard_MIDI_files">MIDI (.mid)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MOD_(file_format)">MOD (tracker)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MP3">MP3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Master_Quality_Authenticated">MQA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vorbis">Ogg Vorbis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Opus_(audio_format)">Opus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RealAudio">RealAudio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WAV">WAV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows_Media_Audio">WMA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/3D_audio_effect">Áudio espacial</a></li>
+</ul>
+<h2>Gravadoras</h2>
+<ul>
+<li><a href="https://www.4ad.com/">4AD</a></li>
+<li><a href="https://www.atlanticrecords.com">Atlantic Records</a></li>
+<li><a href="https://www.bigmachinelabelgroup.com/">Big Machine Records</a></li>
+<li><a href="https://www.biscoitofino.com.br/">Biscoito Fino</a></li>
+<li><a href="https://www.bluenote.com/">Blue Note Records</a></li>
+<li><a href="https://www.capitolrecords.com/">Capitol Records</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chess_Records">Chess Records</a></li>
+<li><a href="https://www.columbiarecords.com">Columbia Records</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Creation_Records">Creation Records</a></li>
+<li><a href="https://www.deckdisc.com.br/">Deckdisc</a></li>
+<li><a href="https://www.defjam.com/">Def Jam Recordings</a></li>
+<li><a href="https://www.deutschegrammophon.com/en/">Deutsche Grammophon</a></li>
+<li><a href="https://www.dominomusic.com">Domino Recording Company</a></li>
+<li><a href="https://www.elektra.com">Elektra Records</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EMI">EMI</a></li>
+<li><a href="https://www.epicrecords.com">Epic Records</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Factory_Records">Factory Records</a></li>
+<li><a href="https://hybecorp.com/eng/main/">Hybe</a></li>
+<li><a href="https://interscope.com">Interscope Records</a></li>
+<li><a href="https://www.islandrecords.com/">Island Records</a></li>
+<li><a href="https://www.matadorrecords.com/">Matador Records</a></li>
+<li><a href="https://www.motownrecords.com">Motown</a></li>
+<li><a href="https://www.parlophonerecords.com/">Parlophone</a></li>
+<li><a href="https://www.rcarecords.com">RCA Records</a></li>
+<li><a href="https://www.republicrecords.com/">Republic Records</a></li>
+<li><a href="https://www.rocnation.com/">Roc Nation</a></li>
+<li><a href="https://www.roughtraderecords.com">Rough Trade Records</a></li>
+<li><a href="https://www.smentertainment.com/">SM Entertainment</a></li>
+<li><a href="https://www.somlivre.com">Som Livre</a></li>
+<li><a href="https://www.sonymusic.com/">Sony Music</a></li>
+<li><a href="https://www.staxrecords.com/">Stax Records</a></li>
+<li><a href="https://www.subpop.com/">Sub Pop</a></li>
+<li><a href="https://www.sunrecords.com">Sun Records</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trama_(gravadora)">Trama</a></li>
+<li><a href="https://www.universalmusic.com/">Universal Music Group</a></li>
+<li><a href="https://www.virginmusic.com">Virgin Records</a></li>
+<li><a href="https://www.wmg.com/">Warner Music Group</a></li>
+<li><a href="https://warp.net/">Warp Records</a></li>
+<li><a href="https://www.xlrecordings.com/">XL Recordings</a></li>
+</ul>
+<h2>Gêneros brasileiros</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Arrocha">Arrocha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ax%C3%A9_music">Axé</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bai%C3%A3o_(music)">Baião</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bossa_nova">Bossa nova</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brega_(music)">Brega</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Carimb%C3%B3">Carimbó</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Choro">Choro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clube_da_Esquina">Clube da Esquina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Forr%C3%B3">Forró</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frevo">Frevo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Funk_carioca">Funk carioca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jovem_Guarda">Jovem Guarda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lambada_(dance)">Lambada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mangue_bit">Manguebeat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maracatu">Maracatu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/M%C3%BAsica_popular_brasileira">MPB</a></li>
+<li><a href="https://en.wikipedia.org/wiki/M%C3%BAsica_caipira">Música caipira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/M%C3%BAsica_nativista">Música gaúcha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pagode">Pagode</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Piseiro">Piseiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brazilian_hip-hop">Rap nacional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brazilian_rock">Rock brasileiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Samba">Samba</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Samba-enredo">Samba-enredo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Samba-reggae">Samba-reggae</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Samba_rock">Samba-rock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sertanejo_music">Sertanejo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tecnobrega">Tecnobrega</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tropic%C3%A1lia">Tropicália</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Xote">Xote</a></li>
+</ul>
+<h2>Gêneros musicais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Afrobeat">Afrobeat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Afrobeats">Afrobeats</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ambient_music">Ambient</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bebop">Bebop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Blues">Blues</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Country_music">Country</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cumbia">Cumbia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Disco">Disco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Drum_and_bass">Drum and bass</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dub_music">Dub</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dubstep">Dubstep</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emo">Emo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Flamenco">Flamenco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Folk_music">Folk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Funk">Funk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gospel_music">Gospel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grunge">Grunge</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hard_rock">Hard rock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Heavy_metal_music">Heavy metal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hip-hop">Hip-hop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/House_music">House</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hyperpop">Hyperpop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Indie_rock">Indie rock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/J-pop">J-pop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jazz">Jazz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/K-pop">K-pop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lo-fi_music">Lo-fi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Classical_music">Música clássica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Electronic_music">Música eletrônica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Experimental_music">Música experimental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/New_wave_music">New wave</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pop_music">Pop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Punk_rock">Punk rock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reggae">Reggae</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reggaeton">Reggaeton</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rhythm_and_blues">Rhythm and blues (R&amp;B)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rock_music">Rock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alternative_rock">Rock alternativo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Progressive_rock">Rock progressivo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Psychedelic_rock">Rock psicodélico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Salsa_music">Salsa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shoegaze">Shoegaze</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ska">Ska</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Soul_music">Soul</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Swing_music">Swing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Synth-pop">Synth-pop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tango_music">Tango</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Techno">Techno</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trance_music">Trance</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trap_music">Trap</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Soundtrack">Trilha sonora</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Opera">Ópera</a></li>
+</ul>
+<h2>Influenciadores da música</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Adam_Neely">Adam Neely</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Andrew_Huang_(musician)">Andrew Huang</a></li>
+<li><a href="https://www.instagram.com/ocamaradagarcia/">André Garcia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anthony_Fantano">Anthony Fantano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anthony_Vincent_(musician)">Anthony Vincent</a></li>
+<li><a href="https://www.instagram.com/blustreblustre/">Blustre</a></li>
+<li><a href="https://www.instagram.com/brunaparrado/">Bruna Parrado</a></li>
+<li><a href="https://www.instagram.com/possotocar_dd/">Daiany Dezembro</a></li>
+<li><a href="https://www.instagram.com/danielbertamini/">Daniel Bertamini</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Davie504">Davie504</a></li>
+<li><a href="https://www.instagram.com/thatsperalta/">Eduardo Ascenço</a></li>
+<li><a href="https://www.instagram.com/elizefleury/">Elize Fleury</a></li>
+<li><a href="https://www.instagram.com/eric_assarsson/">Eric Assarsson</a></li>
+<li><a href="https://www.instagram.com/flowsreact/">Flows React</a></li>
+<li><a href="https://www.instagram.com/gabrielle.jpgg/">Gabrielle Neves</a></li>
+<li><a href="https://www.instagram.com/gabrilhoes/">Gabrilhoes</a></li>
+<li><a href="https://www.instagram.com/pokegiu/">Giulianna Iannaco</a></li>
+<li><a href="https://www.instagram.com/eugustavovaz/">Gustavo Vaz</a></li>
+<li><a href="https://www.instagram.com/omagodamusica/">Henrique Guedes</a></li>
+<li><a href="https://www.instagram.com/femalerocksquad/">Ingrid Natalie Leão</a></li>
+<li><a href="https://www.instagram.com/bellsbarros/">Isabela Barros</a></li>
+<li><a href="https://www.instagram.com/isiscorreia/">Isis Correa</a></li>
+<li><a href="https://www.instagram.com/ilkayalpgiray/">İlkay Alpgiray</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jacob_Collier">Jacob Collier</a></li>
+<li><a href="https://www.instagram.com/jessvlntm/">Jessica Valentim</a></li>
+<li><a href="https://www.instagram.com/jessvocalcoach/">Jessica Waltrick</a></li>
+<li><a href="https://www.instagram.com/valentinbeatz/">Joel Valentin</a></li>
+<li><a href="https://www.instagram.com/jnflesch/">José Norberto Flesch</a></li>
+<li><a href="https://www.instagram.com/juliewein/">Julie Wein</a></li>
+<li><a href="https://www.instagram.com/julia.rznd/">Júlia Rezende</a></li>
+<li><a href="https://www.instagram.com/euleodavid/">Leo David</a></li>
+<li><a href="https://www.instagram.com/leoronki/">Leo Ronki</a></li>
+<li><a href="https://www.instagram.com/macglocky/">Mac Glocky</a></li>
+<li><a href="https://www.instagram.com/amagricella/">Marcella Lasneaux</a></li>
+<li><a href="https://www.instagram.com/marcioguerracan/">Marcio Guerra</a></li>
+<li><a href="https://www.instagram.com/maristefani/">Mari Stefani</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mary_Spender">Mary Spender</a></li>
+<li><a href="https://www.instagram.com/matheus.emekate/">Matheus Emekatê</a></li>
+<li><a href="https://www.instagram.com/merrilyjames/">Merrily James</a></li>
+<li><a href="https://www.instagram.com/milesmusickid">Miles Bonham</a></li>
+<li><a href="https://www.instagram.com/miloandreo/">Milo Andreo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nardwuar">Nardwuar</a></li>
+<li><a href="https://www.instagram.com/paollaraven/">Paolla Raven</a></li>
+<li><a href="https://www.instagram.com/patriciapalumbo/">Patricia Palumbo</a></li>
+<li><a href="https://www.instagram.com/rbittencourton/">Rafael Bittencourt</a></li>
+<li><a href="https://www.instagram.com/raphaellasantucci/">Raphaella Santucci</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rick_Beato">Rick Beato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rick_Bonadio">Rick Bonadio</a></li>
+<li><a href="https://www.instagram.com/silviavtancredi/">Silvia Tancredi</a></li>
+<li><a href="https://www.instagram.com/so.wylie/">So Wylie</a></li>
+<li><a href="https://www.instagram.com/sussekind/">Sylvia Süssekind</a></li>
+<li><a href="https://www.instagram.com/tarsooliveira/">Tarso Oliveira</a></li>
+<li><a href="https://www.instagram.com/canaldothiagson/">Thiago de Souza</a></li>
+<li><a href="https://www.instagram.com/thivitorio/">Thiago Vitório</a></li>
+<li><a href="https://www.instagram.com/ticofahur/">Tico Fahur</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zane_Lowe">Zane Lowe</a></li>
+</ul>
+<h2>Instrumentos musicais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Accordion">Acordeão (sanfona)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Agog%C3%B4">Agogô</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lute">Alaúde</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atabaque">Atabaque</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Balalaika">Balalaica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mandolin">Bandolim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bandoneon">Bandoneón</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Banjo">Banjo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Drum_kit">Bateria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Berimbau">Berimbau</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bongo_drum">Bongô</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bouzouki">Bouzouki</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bass_drum">Bumbo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Snare_drum">Caixa clara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caj%C3%B3n">Cajón</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Castanets">Castanholas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cavaquinho">Cavaquinho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caxixi">Caxixi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Celesta">Celesta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charango">Charango</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clarinet">Clarinete</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Concertina">Concertina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Conga">Conga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Double_bass">Contrabaixo acústico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bass_guitar">Contrabaixo elétrico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cornet">Corneta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harpsichord">Cravo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cu%C3%ADca">Cuíca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zither">Cítara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Didgeridoo">Didgeridoo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Djembe">Djembê</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Erhu">Erhu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Euphonium">Eufônio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bassoon">Fagote</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pan_flute">Flauta de pã</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Recorder_(musical_instrument)">Flauta doce</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Western_concert_flute">Flauta transversal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Piccolo">Flautim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harmonica">Gaita</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bagpipes">Gaita de foles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ganz%C3%A1">Ganzá</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Glockenspiel">Glockenspiel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gong">Gongo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Electric_guitar">Guitarra elétrica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lap_steel_guitar">Guitarra havaiana (lap steel)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Resonator_guitar">Guitarra ressonadora</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Guzheng">Guzheng</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Handpan">Handpan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harp">Harpa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mbira">Kalimba (mbira)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kazoo">Kazoo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Keytar">Keytar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Koto_(instrument)">Koto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maracas">Maracas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marimba">Marimba</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mellotron">Mellotron</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Melodica">Melódica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oboe">Oboé</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ocarina">Ocarina</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ondes_Martenot">Ondas Martenot</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oud">Oud</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tambourine">Pandeireta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pandeiro">Pandeiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Piano">Piano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rhodes_piano">Piano elétrico (Rhodes)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cymbal">Pratos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rabeca">Rabeca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reco-reco">Reco-reco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Repinique">Repique</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Psaltery">Saltério</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hurdy-gurdy">Sanfona de roda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Saxophone">Saxofone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shamisen">Shamisen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Synthesizer">Sintetizador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sitar">Sitar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Steelpan">Steelpan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Surdo">Surdo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tabla">Tabla</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Talking_drum">Talking drum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tamborim">Tamborim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Electronic_keyboard">Teclado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Theremin">Theremin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timbau">Timbau</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phonograph">Toca-discos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Triangle_(musical_instrument)">Triângulo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trombone">Trombone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/French_horn">Trompa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trumpet">Trompete</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tuba">Tuba</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timpani">Tímpano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ukulele">Ukulele</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vibraphone">Vibrafone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Viola">Viola</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Viola_caipira">Viola caipira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Viola_de_cocho">Viola de cocho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Violin">Violino</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cello">Violoncelo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Acoustic_guitar">Violão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Twelve-string_guitar">Violão de 12 cordas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Human_voice">Voz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Xylophone">Xilofone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zabumba">Zabumba</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Organ_(music)">Órgão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hammond_organ">Órgão Hammond</a></li>
+</ul>
+<h2>Mídias físicas</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Blu-ray#Audio">Blu-ray Audio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Compact_disc">CD</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phonograph_cylinder">Cilindro fonográfico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Audio_Tape">DAT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Compact_Cassette">DCC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phonograph_record#78_rpm_disc_developments">Disco de 78 rotações</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phonograph_record">Disco de vinil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DVD-Audio">DVD-Audio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/8-track_cartridge">Fita 8-track</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cassette_tape">Fita cassete</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reel-to-reel_audio_tape_recording">Fita de rolo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MiniDisc">MiniDisc</a></li>
+<li><a href="https://en.wikipedia.org/wiki/USB_flash_drive">Pendrive (MP3)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Super_Audio_CD">SACD</a></li>
+</ul>
+<h2>Música e IA</h2>
+<ul>
+<li><a href="https://www.aiva.ai/">AIVA</a></li>
+<li><a href="https://boomy.com/">Boomy</a></li>
+<li><a href="https://elevenlabs.io/">ElevenLabs Music</a></li>
+<li><a href="https://magenta.tensorflow.org/">Google Magenta</a></li>
+<li><a href="https://openai.com/index/jukebox/">Jukebox (OpenAI)</a></li>
+<li><a href="https://www.lalal.ai/">LALAL.AI</a></li>
+<li><a href="https://deepmind.google/models/lyria/">Lyria</a></li>
+<li><a href="https://moises.ai/">Moises</a></li>
+<li><a href="https://mubert.com/">Mubert</a></li>
+<li><a href="https://soundraw.io/">Soundraw</a></li>
+<li><a href="https://stableaudio.com/">Stable Audio</a></li>
+<li><a href="https://suno.com">Suno</a></li>
+<li><a href="https://www.udio.com">Udio</a></li>
+</ul>
+<h2>Notação musical</h2>
+<ul>
+<li><a href="https://www.steinberg.net/dorico/">Dorico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Encore_(software)">Encore</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Finale_(scorewriter)">Finale</a></li>
+<li><a href="https://flat.io/">Flat.io</a></li>
+<li><a href="https://www.guitar-pro.com/">Guitar Pro</a></li>
+<li><a href="https://lilypond.org">LilyPond</a></li>
+<li><a href="https://musescore.org">MuseScore</a></li>
+<li><a href="https://www.noteflight.com/">Noteflight</a></li>
+<li><a href="https://www.avid.com/sibelius">Sibelius</a></li>
+<li><a href="https://www.tuxguitar.app/">TuxGuitar</a></li>
+</ul>
+<h2>Paradas e rankings</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/1001_Albums_You_Must_Hear_Before_You_Die">1001 Albums You Must Hear Before You Die</a></li>
+<li><a href="https://www.aria.com.au/charts">ARIA Charts</a></li>
+<li><a href="https://www.billboard.com/charts/billboard-200">Billboard 200</a></li>
+<li><a href="https://www.billboard.com/charts/billboard-global-200">Billboard Global 200</a></li>
+<li><a href="https://www.billboard.com/charts/hot-100">Billboard Hot 100</a></li>
+<li><a href="https://www.riaa.com/gold-platinum/">Certificação RIAA</a></li>
+<li><a href="https://circlechart.kr/">Circle Chart</a></li>
+<li><a href="https://www.ifpi.org">IFPI</a></li>
+<li><a href="https://kworb.net/">Kworb</a></li>
+<li><a href="https://www.musicmetricsvault.com/">Music Metrics Vault</a></li>
+<li><a href="https://www.oricon.co.jp">Oricon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rolling_Stone&#x27;s_500_Greatest_Albums_of_All_Time">Os 500 melhores álbuns (Rolling Stone)</a></li>
+<li><a href="https://pro-musicabr.org.br/">Pro-Música Brasil</a></li>
+<li><a href="https://charts.spotify.com/">Spotify Charts</a></li>
+<li><a href="https://www.officialcharts.com/charts/albums-chart/">UK Albums Chart</a></li>
+<li><a href="https://www.officialcharts.com/charts/singles-chart/">UK Singles Chart</a></li>
+</ul>
+<h2>Períodos da música clássica</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Impressionism_in_music">Impressionismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Minimal_music">Minimalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baroque_music">Música barroca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Contemporary_classical_music">Música contemporânea</a></li>
+<li><a href="https://en.wikipedia.org/wiki/20th-century_classical_music">Música do século XX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Medieval_music">Música medieval</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Renaissance_music">Música renascentista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Musical_nationalism">Nacionalismo musical</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Classical_period_(music)">Período clássico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Romantic_music">Romantismo</a></li>
+</ul>
+<h2>Plugins e instrumentos virtuais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Avid_Audio_eXtension">AAX</a></li>
+<li><a href="https://www.arturia.com">Arturia V Collection</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_Units">Audio Units</a></li>
+<li><a href="https://www.antarestech.com/">Auto-Tune</a></li>
+<li><a href="https://www.fabfilter.com/">FabFilter</a></li>
+<li><a href="https://izotope.com">iZotope Ozone</a></li>
+<li><a href="https://www.native-instruments.com/products/kontakt">Kontakt</a></li>
+<li><a href="https://www.celemony.com/">Melodyne</a></li>
+<li><a href="https://www.native-instruments.com">Native Instruments</a></li>
+<li><a href="https://www.spectrasonics.net/products/omnisphere/">Omnisphere</a></li>
+<li><a href="https://www.roland.com/cloud/">Roland Cloud</a></li>
+<li><a href="https://xferrecords.com/products/serum-2">Serum</a></li>
+<li><a href="https://splice.com/instrument/labs-instrument">Spitfire LABS</a></li>
+<li><a href="https://vital.audio/">Vital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtual_Studio_Technology">VST</a></li>
+<li><a href="https://www.waves.com/">Waves</a></li>
+</ul>
+<h2>Premiações</h2>
+<ul>
+<li><a href="https://www.theamas.com">American Music Awards</a></li>
+<li><a href="https://www.aria.com.au/awards/">ARIA Music Awards</a></li>
+<li><a href="https://www.billboardmusicawards.com/">Billboard Music Awards</a></li>
+<li><a href="https://www.brits.co.uk/">Brit Awards</a></li>
+<li><a href="https://www.grammy.com">Grammy</a></li>
+<li><a href="https://www.junoawards.ca/">Juno Awards</a></li>
+<li><a href="https://www.latingrammy.com/">Latin Grammy</a></li>
+<li><a href="https://www.mercuryprize.com">Mercury Prize</a></li>
+<li><a href="https://www.cbs.com/shows/vmas/">MTV Video Music Awards</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MTV_Video_Music_Brazil">MTV Video Music Brasil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Academy_Award_for_Best_Original_Song">Oscar de Melhor Canção Original</a></li>
+<li><a href="https://www.polarmusicprize.org/">Polar Music Prize</a></li>
+<li><a href="https://www.premiodamusica.com.br/">Prêmio da Música Brasileira</a></li>
+<li><a href="https://gshow.globo.com/multishow/premio-multishow/">Prêmio Multishow</a></li>
+<li><a href="https://www.pulitzer.org/">Pulitzer de Música</a></li>
+<li><a href="https://rockhall.com">Rock and Roll Hall of Fame</a></li>
+</ul>
+<h2>Produção e áudio</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Beat_(music)">Beat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dynamic_range_compression">Compressão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_audio_workstation">DAW</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Delay_(audio_effect)">Delay</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Disc_jockey">Discotecagem (DJing)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Distortion_(music)">Distorção</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_engineer">Engenheiro de áudio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Equalization_(audio)">Equalização (EQ)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Recording_studio">Estúdio de gravação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Multitrack_recording">Gravação multipista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loop_(music)">Loop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loudness_war">Loudness war</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mashup_(music)">Mashup</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mastering_(audio)">Masterização</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Metronome">Metrônomo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MIDI">MIDI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_mixing_(recorded_music)">Mixagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Record_producer">Produtor musical</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_bit_depth">Profundidade de bits</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quantization_(music)">Quantização</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Remix">Remix</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reverberation">Reverb</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sampling_(music)">Sampling</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scratching">Scratch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dynamic_range_compression#Side-chaining">Sidechain</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stem_(audio)">Stems</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Synthesizer#Sound_synthesis">Síntese sonora</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sampling_(signal_processing)#Audio_sampling">Taxa de amostragem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turntablism">Turntablism</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wall_of_Sound">Wall of Sound</a></li>
+</ul>
+<h2>Produção musical (DAWs)</h2>
+<ul>
+<li><a href="https://www.ableton.com/live">Ableton Live</a></li>
+<li><a href="https://www.vegascreativesoftware.com/acid-pro/">Acid Pro</a></li>
+<li><a href="https://www.adobe.com/products/audition.html">Adobe Audition</a></li>
+<li><a href="https://ardour.org/">Ardour</a></li>
+<li><a href="https://www.audacityteam.org/">Audacity</a></li>
+<li><a href="https://www.bandlab.com/">BandLab</a></li>
+<li><a href="https://www.bitwig.com">Bitwig Studio</a></li>
+<li><a href="https://cakewalk.com/">Cakewalk</a></li>
+<li><a href="https://www.steinberg.net/cubase/">Cubase</a></li>
+<li><a href="https://www.image-line.com/flstudio">FL Studio</a></li>
+<li><a href="https://www.apple.com/mac/garageband/">GarageBand</a></li>
+<li><a href="https://lmms.io/">LMMS</a></li>
+<li><a href="https://www.apple.com/logic-pro/">Logic Pro</a></li>
+<li><a href="https://www.avid.com/pro-tools">Pro Tools</a></li>
+<li><a href="https://www.reaper.fm/">Reaper</a></li>
+<li><a href="https://www.reasonstudios.com/en/reason">Reason</a></li>
+<li><a href="https://www.renoise.com/">Renoise</a></li>
+<li><a href="https://www.soundtrap.com/">Soundtrap</a></li>
+<li><a href="https://www.fender.com/pages/fender-studio-pro">Studio One (Fender Studio Pro)</a></li>
+</ul>
+<h2>Revistas e crítica</h2>
+<ul>
+<li><a href="https://daily.bandcamp.com/">Bandcamp Daily</a></li>
+<li><a href="https://www.bbc.com/culture/music">BBC Music</a></li>
+<li><a href="https://billboard.com">Billboard</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bizz">Bizz</a></li>
+<li><a href="https://brooklynvegan.com">BrooklynVegan</a></li>
+<li><a href="https://clashmusic.com">Clash</a></li>
+<li><a href="https://www.complex.com/">Complex</a></li>
+<li><a href="https://www.consequence.net">Consequence</a></li>
+<li><a href="https://www.kerrang.com">Kerrang!</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Melody_Maker">Melody Maker</a></li>
+<li><a href="https://www.metalinjection.net/">Metal Injection</a></li>
+<li><a href="https://www.mojo4music.com/">Mojo</a></li>
+<li><a href="https://www.nme.com">NME</a></li>
+<li><a href="https://www.vice.com/en/section/music/">Noisey (VICE)</a></li>
+<li><a href="https://pitchfork.com">Pitchfork</a></li>
+<li><a href="https://www.popmatters.com/">PopMatters</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Q_(magazine)">Q</a></li>
+<li><a href="https://www.rollingstone.com/">Rolling Stone</a></li>
+<li><a href="https://rollingstone.com.br/">Rolling Stone Brasil</a></li>
+<li><a href="https://www.spinmagazine.com/">Spin</a></li>
+<li><a href="https://www.stereogum.com/">Stereogum</a></li>
+<li><a href="https://www.thefader.com/">The Fader</a></li>
+<li><a href="https://thequietus.com/">The Quietus</a></li>
+<li><a href="https://www.thewire.co.uk/">The Wire</a></li>
+<li><a href="https://xxlmag.com">XXL</a></li>
+</ul>
+<h2>Rádios</h2>
+<ul>
+<li><a href="https://www.radiorock.com.br/">89 FM A Rádio Rock</a></li>
+<li><a href="https://www.bbc.co.uk/radio1">BBC Radio 1</a></li>
+<li><a href="https://www.dublab.com/">dublab</a></li>
+<li><a href="https://www.radiofrance.fr/fip">FIP</a></li>
+<li><a href="https://www.iheart.com/">iHeartRadio</a></li>
+<li><a href="https://www.kexp.org/">KEXP</a></li>
+<li><a href="https://www.nts.live">NTS Radio</a></li>
+<li><a href="https://www.radiocaroline.co.uk/">Radio Caroline</a></li>
+<li><a href="https://www.radioparadise.com/">Radio Paradise</a></li>
+<li><a href="https://cultura.uol.com.br/radio/">Rádio Cultura FM</a></li>
+<li><a href="https://radionacional.ebc.com.br/">Rádio Nacional</a></li>
+<li><a href="https://www.siriusxm.com/">SiriusXM</a></li>
+<li><a href="https://somafm.com/">SomaFM</a></li>
+<li><a href="https://www.abc.net.au/triplej/">Triple J</a></li>
+<li><a href="https://tunein.com">TuneIn</a></li>
+</ul>
+<h2>Sessions e música ao vivo</h2>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Ac%C3%BAstico_MTV">Acústico MTV</a></li>
+<li><a href="https://audiotree.tv/">Audiotree Live</a></li>
+<li><a href="https://acltv.com/">Austin City Limits</a></li>
+<li><a href="https://boilerroom.tv">Boiler Room</a></li>
+<li><a href="https://www.youtube.com/@BrasilGrimeShow">Brasil Grime Show</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cassino_do_Chacrinha">Cassino do Chacrinha</a></li>
+<li><a href="https://www.cercle.io/">Cercle</a></li>
+<li><a href="https://www.youtube.com/@cokestudio">Coke Studio Pakistan</a></li>
+<li><a href="https://colorsxstudios.com/">COLORS</a></li>
+<li><a href="https://www.youtube.com/@culturalivre">Cultura Livre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ensaio_(programa_de_televis%C3%A3o)">Ensaio (TV Cultura)</a></li>
+<li><a href="https://www.youtube.com/@showlivre">Estúdio Showlivre</a></li>
+<li><a href="https://www.youtube.com/@fazendinhasessions">Fazendinha Sessions</a></li>
+<li><a href="https://www.youtube.com/@FiltrMusicBR">Filtr Brasil</a></li>
+<li><a href="https://www.youtube.com/channel/UCsYgHu-1sZaUqIAhzWzygLA">Fire in the Booth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/From_the_Basement">From the Basement</a></li>
+<li><a href="https://www.youtube.com/@genius">Genius Verified</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Globo_de_Ouro_(programa_de_televis%C3%A3o)">Globo de Ouro</a></li>
+<li><a href="https://hoer.live/">HÖR Berlin</a></li>
+<li><a href="https://www.jaminthevan.com/">Jam in the Van</a></li>
+<li><a href="https://www.kexp.org/">KEXP</a></li>
+<li><a href="https://blogotheque.net/">La Blogothèque</a></li>
+<li><a href="https://www.bbc.co.uk/programmes/b006ml0l">Later... with Jools Holland</a></li>
+<li><a href="https://www.abc.net.au/triplej/programs/like-a-version">Like A Version</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Live_from_Abbey_Road">Live from Abbey Road</a></li>
+<li><a href="https://www.youtube.com/@realdarylhall">Live from Daryl&#x27;s House</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Live_Lounge">Live Lounge</a></li>
+<li><a href="https://www.youtube.com/channel/UCG36u-k09zdIPQh5EEdVgTA">Mahogany Sessions</a></li>
+<li><a href="https://mtv.com">MTV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MTV_Brasil">MTV Brasil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MTV_Unplugged">MTV Unplugged</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/M%C3%BAsica_Boa_Ao_Vivo">Música Boa Ao Vivo</a></li>
+<li><a href="https://www.youtube.com/@MusicaMultishow">Música Multishow</a></li>
+<li><a href="https://www.youtube.com/@nossatoca">Nossa Toca</a></li>
+<li><a href="https://www.youtube.com/@PineappleStormTV">Poesia Acústica</a></li>
+<li><a href="https://www.youtube.com/@RapBox">Rap Box</a></li>
+<li><a href="https://www1.wdr.de/fernsehen/rockpalast/">Rockpalast</a></li>
+<li><a href="https://tvbrasil.ebc.com.br/sambanagamboa">Samba na Gamboa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sessions_at_West_54th">Sessions at West 54th</a></li>
+<li><a href="https://www.sofarsounds.com">Sofar Sounds</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Som_Brasil">Som Brasil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Soundstage_(TV_series)">Soundstage</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sr._Brasil">Sr. Brasil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Old_Grey_Whistle_Test">The Old Grey Whistle Test</a></li>
+<li><a href="https://www.youtube.com/@TinyDeskBrasil">Tiny Desk Brasil</a></li>
+<li><a href="https://www.npr.org/series/tiny-desk-concerts/">Tiny Desk Concerts</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Top_of_the_Pops">Top of the Pops</a></li>
+<li><a href="https://www.vevo.com/">Vevo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Viola,_Minha_Viola">Viola, Minha Viola</a></li>
+</ul>
+<h2>Shows e ingressos</h2>
+<ul>
+<li><a href="https://www.axs.com">AXS</a></li>
+<li><a href="https://dice.fm">DICE</a></li>
+<li><a href="https://www.eventbrite.com">Eventbrite</a></li>
+<li><a href="https://www.eventim.de/">Eventim</a></li>
+<li><a href="https://www.ingressorapido.com.br/">Ingresso Rápido</a></li>
+<li><a href="https://www.livenationentertainment.com/">Live Nation</a></li>
+<li><a href="https://ra.co/">Resident Advisor</a></li>
+<li><a href="https://www.sofarsounds.com">Sofar Sounds</a></li>
+<li><a href="https://www.songkick.com/">Songkick</a></li>
+<li><a href="https://www.stubhub.com">StubHub</a></li>
+<li><a href="https://www.sympla.com.br/">Sympla</a></li>
+<li><a href="https://www.ticketmaster.com">Ticketmaster</a></li>
+</ul>
+<h2>Sites e blogs brasileiros</h2>
+<ul>
+<li><a href="https://apistajornal.com/">A Pista</a></li>
+<li><a href="https://artescetera.com.br/">Artescétera</a></li>
+<li><a href="https://atituderocknroll.com.br/">Atitude Rock&#x27;n&#x27;Roll</a></li>
+<li><a href="https://billboard.com.br/">Billboard Brasil</a></li>
+<li><a href="https://www.cifraclub.com.br/blog/">Cifra Club News</a></li>
+<li><a href="https://downstage.com.br/">Downstage</a></li>
+<li><a href="https://www.femalerocksquad.com/">Female Rock Squad</a></li>
+<li><a href="https://fitabruta.com.br/">Fita Bruta</a></li>
+<li><a href="https://gramofoneativo.com/">Gramofone Ativo</a></li>
+<li><a href="https://guitarload.com.br/">Guitarload</a></li>
+<li><a href="https://hitsperdidos.com/">Hits Perdidos</a></li>
+<li><a href="https://lacumbuca.com/">La Cumbuca</a></li>
+<li><a href="https://monkeybuzz.com.br/">Monkeybuzz</a></li>
+<li><a href="https://mundodemusicas.com/">Mundo de Músicas</a></li>
+<li><a href="https://mundometalbr.com/">Mundo Metal</a></li>
+<li><a href="https://musicult.com.br/">Music Cult</a></li>
+<li><a href="https://blogmusicaboa.com/">Música Boa</a></li>
+<li><a href="https://musicainstantanea.com.br/">Música Instantânea</a></li>
+<li><a href="https://musicapave.com/">Música Pavê</a></li>
+<li><a href="https://nacaodamusica.com/">Nação da Música</a></li>
+<li><a href="https://osubsolo.com/">O Subsolo</a></li>
+<li><a href="https://pequenosclassicosperdidos.com.br/">Pequenos Clássicos Perdidos</a></li>
+<li><a href="https://portalpopline.com.br/">POPline</a></li>
+<li><a href="https://popload.com.br/">Popload</a></li>
+<li><a href="https://rifferama.com/">Rifferama</a></li>
+<li><a href="https://roadtocydonia.com.br/">Road To Cydonia</a></li>
+<li><a href="https://roadie-metal.com/">Roadie Metal</a></li>
+<li><a href="https://rockbizz.com.br/">RockBizz</a></li>
+<li><a href="https://rollingstone.com.br/">Rolling Stone Brasil (site)</a></li>
+<li><a href="https://screamyell.com.br/">Scream &amp; Yell</a></li>
+<li><a href="https://tenhomaisdiscosqueamigos.com/">Tenho Mais Discos Que Amigos!</a></li>
+<li><a href="https://tracklist.com.br/">Tracklist</a></li>
+<li><a href="https://www.venenosdorock.com.br/">Venenos do Rock</a></li>
+<li><a href="https://whiplash.net/">Whiplash</a></li>
+<li><a href="https://wikimetal.com.br/">Wikimetal</a></li>
+</ul>
+<h2>Streaming de música</h2>
+<ul>
+<li><a href="https://music.amazon.com">Amazon Music</a></li>
+<li><a href="https://www.anghami.com/">Anghami</a></li>
+<li><a href="https://music.apple.com/">Apple Music</a></li>
+<li><a href="https://audiomack.com">Audiomack</a></li>
+<li><a href="https://audius.co/">Audius</a></li>
+<li><a href="https://bandcamp.com">Bandcamp</a></li>
+<li><a href="https://www.boomplay.com/">Boomplay</a></li>
+<li><a href="https://www.deezer.com">Deezer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Google_Play_Music">Google Play Music</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Groove_Music">Groove Music</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grooveshark">Grooveshark</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ping_(social_network)">iTunes Ping</a></li>
+<li><a href="https://www.jiosaavn.com">JioSaavn</a></li>
+<li><a href="https://www.mixcloud.com">Mixcloud</a></li>
+<li><a href="https://myspace.com">Myspace Music</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Napster">Napster</a></li>
+<li><a href="https://music.163.com">NetEase Cloud Music</a></li>
+<li><a href="https://www.palcomp3.com.br/">Palco MP3</a></li>
+<li><a href="https://pandora.com">Pandora</a></li>
+<li><a href="https://www.qobuz.com/">Qobuz</a></li>
+<li><a href="https://y.qq.com/">QQ Music</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rdio">Rdio</a></li>
+<li><a href="https://soundcloud.com">SoundCloud</a></li>
+<li><a href="https://www.spotify.com">Spotify</a></li>
+<li><a href="https://www.suamusica.com.br/">Sua Música</a></li>
+<li><a href="https://www.tidal.com">Tidal</a></li>
+<li><a href="https://music.youtube.com">YouTube Music</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -81,6 +1262,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

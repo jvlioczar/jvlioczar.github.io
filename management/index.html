@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="management" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,394 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Conceitos fundamentais</h2>
+<h3>Produtividade e gestão do tempo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Productivity">Produtividade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Time_management">Gestão do tempo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Procrastination">Procrastinação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eisenhower_matrix">Matriz de Eisenhower</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pomodoro_Technique">Técnica Pomodoro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Getting_Things_Done">Getting Things Done (GTD)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timeboxing">Timeboxing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pareto_principle">Princípio de Pareto (80/20)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Parkinson%27s_law">Lei de Parkinson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hofstadter%27s_law">Lei de Hofstadter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Planning_fallacy">Falácia do planejamento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Human_multitasking">Multitarefa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Flow_(psychology)">Estado de fluxo (flow)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Habit">Hábito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kaizen">Kaizen</a></li>
+</ul>
+<h3>Organização pessoal e do lar</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Professional_organizing">Organização profissional (personal organizer)</a></li>
+<li><a href="https://konmari.com/about-the-konmari-method/">Método KonMari</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simple_living">Vida simples e minimalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bullet_journal">Bullet Journal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Personal_organizer">Agenda e planner</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diary">Diário</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Personal_finance">Finanças pessoais</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Budget">Orçamento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mise_en_place">Mise en place</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Meal_preparation">Preparo de refeições (meal prep)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shopping_list">Lista de compras</a></li>
+</ul>
+<h3>Gestão do conhecimento</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Personal_knowledge_management">Gestão do conhecimento pessoal (PKM)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zettelkasten">Zettelkasten</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Note-taking">Tomada de notas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cornell_Notes">Método Cornell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mind_map">Mapa mental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Spaced_repetition">Repetição espaçada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Commonplace_book">Commonplace book</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Personal_wiki">Wiki pessoal</a></li>
+</ul>
+<h3>Gestão de projetos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Project_management">Gestão de projetos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kanban_(development)">Kanban</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scrum_(software_development)">Scrum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Agile_software_development">Desenvolvimento ágil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Waterfall_model">Modelo cascata</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gantt_chart">Gráfico de Gantt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Critical_path_method">Método do caminho crítico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique">PERT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Work_breakdown_structure">Estrutura analítica do projeto (EAP/WBS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Responsibility_assignment_matrix">Matriz RACI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Burndown_chart">Gráfico de burndown</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stand-up_meeting">Reunião diária (stand-up)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Retrospective">Retrospectiva</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OKR">OKR</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SMART_criteria">Metas SMART</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Performance_indicator">Indicador-chave de desempenho (KPI)</a></li>
+</ul>
+<h3>Gestão e melhoria de processos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Management">Administração</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Delegation">Delegação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decision-making">Tomada de decisão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SWOT_analysis">Análise SWOT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Business_process">Processo de negócio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Flowchart">Fluxograma</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Standard_operating_procedure">Procedimento operacional padrão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PDCA">Ciclo PDCA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/5S_(methodology)">5S</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lean_manufacturing">Lean</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Six_Sigma">Six Sigma</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quality_management">Gestão da qualidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Change_management">Gestão da mudança</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Root_cause_analysis">Análise de causa raiz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ishikawa_diagram">Diagrama de Ishikawa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Five_whys">5 porquês</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Email_management">Gestão de e-mail</a></li>
+</ul>
+<h2>Apps de produtividade</h2>
+<h3>Listas de tarefas</h3>
+<ul>
+<li><a href="https://todoist.com/">Todoist</a></li>
+<li><a href="https://ticktick.com/">TickTick</a></li>
+<li><a href="https://culturedcode.com/things/">Things 3</a></li>
+<li><a href="https://www.microsoft.com/microsoft-365/microsoft-to-do-list-app">Microsoft To Do</a></li>
+<li><a href="https://www.any.do/">Any.do</a></li>
+<li><a href="https://www.omnigroup.com/omnifocus/">OmniFocus</a></li>
+<li><a href="https://www.rememberthemilk.com/">Remember The Milk</a></li>
+<li><a href="https://www.superlist.com/">Superlist</a></li>
+<li><a href="https://amazingmarvin.com/">Amazing Marvin</a></li>
+</ul>
+<h3>Notas e segundo cérebro</h3>
+<ul>
+<li><a href="https://www.notion.com/">Notion</a></li>
+<li><a href="https://obsidian.md/">Obsidian</a></li>
+<li><a href="https://evernote.com/">Evernote</a></li>
+<li><a href="https://onenote.cloud.microsoft/">Microsoft OneNote</a></li>
+<li><a href="https://workspace.google.com/products/keep/">Google Keep</a></li>
+<li><a href="https://logseq.com/">Logseq</a></li>
+<li><a href="https://roamresearch.com/">Roam Research</a></li>
+<li><a href="https://anytype.io/">Anytype</a></li>
+<li><a href="https://capacities.io/">Capacities</a></li>
+<li><a href="https://outliner.tana.inc/">Tana Outliner</a></li>
+<li><a href="https://www.craft.do/">Craft</a></li>
+<li><a href="https://bear.app/">Bear</a></li>
+<li><a href="https://joplinapp.org/">Joplin</a></li>
+<li><a href="https://standardnotes.com/">Standard Notes</a></li>
+<li><a href="https://simplenote.com/">Simplenote</a></li>
+<li><a href="https://readwise.io/">Readwise</a></li>
+<li><a href="https://www.zotero.org/">Zotero</a></li>
+<li><a href="https://apps.ankiweb.net/">Anki</a></li>
+<li><a href="https://www.goodnotes.com/">Goodnotes</a></li>
+<li><a href="https://notability.com/">Notability</a></li>
+<li><a href="https://heptabase.com/">Heptabase</a></li>
+<li><a href="https://reflect.app/">Reflect</a></li>
+<li><a href="https://www.microsoft.com/microsoft-loop">Microsoft Loop</a></li>
+</ul>
+<h3>Calendário e agendamento</h3>
+<ul>
+<li><a href="https://workspace.google.com/products/calendar/">Google Agenda</a></li>
+<li><a href="https://www.notion.com/product/calendar">Notion Calendar</a></li>
+<li><a href="https://flexibits.com/fantastical">Fantastical</a></li>
+<li><a href="https://www.morgen.so/">Morgen</a></li>
+<li><a href="https://calendly.com/">Calendly</a></li>
+<li><a href="https://cal.com/">Cal.com</a></li>
+<li><a href="https://doodle.com/">Doodle</a></li>
+<li><a href="https://www.when2meet.com/">When2meet</a></li>
+</ul>
+<h3>Planejamento com IA</h3>
+<ul>
+<li><a href="https://amie.so/">Amie</a></li>
+<li><a href="https://www.usemotion.com/">Motion</a></li>
+<li><a href="https://reclaim.ai/">Reclaim.ai</a></li>
+<li><a href="https://www.sunsama.com/">Sunsama</a></li>
+<li><a href="https://akiflow.com/">Akiflow</a></li>
+<li><a href="https://structured.app/">Structured</a></li>
+<li><a href="https://www.tiimoapp.com/">Tiimo</a></li>
+</ul>
+<h3>Foco e bloqueio de distrações</h3>
+<ul>
+<li><a href="https://www.forestapp.cc/">Forest</a></li>
+<li><a href="https://freedom.to/">Freedom</a></li>
+<li><a href="https://getcoldturkey.com/">Cold Turkey</a></li>
+<li><a href="https://opalapp.com/">Opal</a></li>
+<li><a href="https://www.focusmate.com/">Focusmate</a></li>
+<li><a href="https://pomofocus.io/">Pomofocus</a></li>
+<li><a href="https://www.stayinsession.com/">Session</a></li>
+<li><a href="https://www.brain.fm/">Brain.fm</a></li>
+<li><a href="https://www.noisli.com/">Noisli</a></li>
+</ul>
+<h3>Hábitos, rotina e bem-estar</h3>
+<ul>
+<li><a href="https://habitica.com/">Habitica</a></li>
+<li><a href="https://streaks.app/">Streaks</a></li>
+<li><a href="https://loophabits.org/">Loop Habit Tracker</a></li>
+<li><a href="https://www.habitify.me/">Habitify</a></li>
+<li><a href="https://www.thefabulous.co/">Fabulous</a></li>
+<li><a href="https://daylio.net/">Daylio</a></li>
+<li><a href="https://www.headspace.com/">Headspace</a></li>
+<li><a href="https://www.calm.com/">Calm</a></li>
+<li><a href="https://www.sleepcycle.com/">Sleep Cycle</a></li>
+</ul>
+<h3>Controle de tempo</h3>
+<ul>
+<li><a href="https://toggl.com/track/">Toggl Track</a></li>
+<li><a href="https://clockify.me/">Clockify</a></li>
+<li><a href="https://www.rescuetime.com/">RescueTime</a></li>
+<li><a href="https://rize.io/">Rize</a></li>
+<li><a href="https://www.getharvest.com/">Harvest</a></li>
+<li><a href="https://timingapp.com/">Timing</a></li>
+<li><a href="https://everhour.com/">Everhour</a></li>
+</ul>
+<h2>Projetos e equipes</h2>
+<h3>Ferramentas de gestão de projetos</h3>
+<ul>
+<li><a href="https://trello.com/">Trello</a></li>
+<li><a href="https://asana.com/">Asana</a></li>
+<li><a href="https://monday.com/">monday.com</a></li>
+<li><a href="https://clickup.com/">ClickUp</a></li>
+<li><a href="https://www.atlassian.com/software/jira">Jira</a></li>
+<li><a href="https://linear.app/">Linear</a></li>
+<li><a href="https://basecamp.com/">Basecamp</a></li>
+<li><a href="https://www.wrike.com/">Wrike</a></li>
+<li><a href="https://www.smartsheet.com/">Smartsheet</a></li>
+<li><a href="https://www.airtable.com/">Airtable</a></li>
+<li><a href="https://www.microsoft.com/microsoft-365/planner/microsoft-planner">Microsoft Planner</a></li>
+<li><a href="https://www.teamwork.com/">Teamwork.com</a></li>
+<li><a href="https://www.zoho.com/projects/">Zoho Projects</a></li>
+<li><a href="https://plane.so/">Plane</a></li>
+<li><a href="https://www.openproject.org/">OpenProject</a></li>
+<li><a href="https://taiga.io/">Taiga</a></li>
+<li><a href="https://runrun.it/">Runrun.it</a></li>
+<li><a href="https://www.shortcut.com/">Shortcut</a></li>
+</ul>
+<h3>Comunicação e colaboração</h3>
+<ul>
+<li><a href="https://slack.com/">Slack</a></li>
+<li><a href="https://www.microsoft.com/microsoft-teams/">Microsoft Teams</a></li>
+<li><a href="https://workspace.google.com/">Google Workspace</a></li>
+<li><a href="https://www.zoom.com/">Zoom</a></li>
+<li><a href="https://www.loom.com/">Loom</a></li>
+<li><a href="https://twist.com/">Twist</a></li>
+<li><a href="https://otter.ai/">Otter.ai</a></li>
+<li><a href="https://fireflies.ai/">Fireflies.ai</a></li>
+<li><a href="https://superhuman.com/mail">Superhuman (e-mail)</a></li>
+<li><a href="https://sparkmailapp.com/">Spark Mail</a></li>
+</ul>
+<h3>Quadros brancos e diagramas</h3>
+<ul>
+<li><a href="https://miro.com/">Miro</a></li>
+<li><a href="https://www.figma.com/figjam/">FigJam</a></li>
+<li><a href="https://www.mural.co/">Mural</a></li>
+<li><a href="https://whimsical.com/">Whimsical</a></li>
+<li><a href="https://www.lucidchart.com/">Lucidchart</a></li>
+<li><a href="https://www.drawio.com/">draw.io</a></li>
+<li><a href="https://xmind.com/">XMind</a></li>
+</ul>
+<h3>Documentação e processos</h3>
+<ul>
+<li><a href="https://www.atlassian.com/software/confluence">Confluence</a></li>
+<li><a href="https://www.gitbook.com/">GitBook</a></li>
+<li><a href="https://slab.com/">Slab</a></li>
+<li><a href="https://scribe.com/">Scribe</a></li>
+<li><a href="https://www.tango.ai/">Tango</a></li>
+<li><a href="https://www.process.st/">Process Street</a></li>
+</ul>
+<h3>Automação e atalhos</h3>
+<ul>
+<li><a href="https://zapier.com/">Zapier</a></li>
+<li><a href="https://www.make.com/">Make</a></li>
+<li><a href="https://n8n.io/">n8n</a></li>
+<li><a href="https://ifttt.ai/">IFTTT</a></li>
+<li><a href="https://www.microsoft.com/power-platform/products/power-automate">Power Automate</a></li>
+<li><a href="https://www.raycast.com/">Raycast</a></li>
+<li><a href="https://www.alfredapp.com/">Alfred</a></li>
+<li><a href="https://textexpander.com/">TextExpander</a></li>
+<li><a href="https://espanso.org/">Espanso</a></li>
+<li><a href="https://learn.microsoft.com/windows/powertoys/">Microsoft PowerToys</a></li>
+</ul>
+<h2>Vida organizada</h2>
+<h3>Planners e papelaria</h3>
+<ul>
+<li><a href="https://bulletjournal.com/">Bullet Journal</a></li>
+<li><a href="https://www.moleskine.com/">Moleskine</a></li>
+<li><a href="https://www.leuchtturm1917.com/">Leuchtturm1917</a></li>
+<li><a href="https://www.1101.com/store/techo/">Hobonichi Techo</a></li>
+<li><a href="https://passionplanner.com/">Passion Planner</a></li>
+<li><a href="https://fullfocus.co/">Full Focus Planner</a></li>
+<li><a href="https://www.tilibra.com.br/">Tilibra</a></li>
+</ul>
+<h3>Casa, cozinha e família</h3>
+<ul>
+<li><a href="https://konmari.com/">KonMari</a></li>
+<li><a href="https://thehomeedit.com/">The Home Edit</a></li>
+<li><a href="https://todyapp.com/">Tody</a></li>
+<li><a href="https://sweepy.com/">Sweepy</a></li>
+<li><a href="https://www.cozi.com/">Cozi</a></li>
+<li><a href="https://www.anylist.com/">AnyList</a></li>
+<li><a href="https://www.getbring.com/">Bring!</a></li>
+<li><a href="https://www.paprikaapp.com/">Paprika</a></li>
+<li><a href="https://www.mealime.com/">Mealime</a></li>
+</ul>
+<h3>Finanças pessoais</h3>
+<ul>
+<li><a href="https://www.ynab.com/">YNAB</a></li>
+<li><a href="https://www.monarch.com/">Monarch</a></li>
+<li><a href="https://actualbudget.org/">Actual Budget</a></li>
+<li><a href="https://www.gnucash.org/">GnuCash</a></li>
+<li><a href="https://www.mobills.com.br/">Mobills</a></li>
+<li><a href="https://www.organizze.com.br/">Organizze</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intuit_Mint">Mint</a></li>
+<li><a href="https://www.youtube.com/@investidorsardinha">Raul Sena (Investidor Sardinha)</a></li>
+</ul>
+<h3>Arquivos, senhas e leitura</h3>
+<ul>
+<li><a href="https://1password.com/">1Password</a></li>
+<li><a href="https://bitwarden.com/">Bitwarden</a></li>
+<li><a href="https://workspace.google.com/products/drive/">Google Drive</a></li>
+<li><a href="https://www.dropbox.com/">Dropbox</a></li>
+<li><a href="https://docs.paperless-ngx.com/">Paperless-ngx</a></li>
+<li><a href="https://www.voidtools.com/">Everything (busca no Windows)</a></li>
+<li><a href="https://www.noodlesoft.com/">Hazel</a></li>
+<li><a href="https://raindrop.io/">Raindrop.io</a></li>
+<li><a href="https://www.instapaper.com/">Instapaper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pocket_(service)">Pocket</a></li>
+</ul>
+<h2>Metodologias e certificações</h2>
+<h3>Métodos de produtividade</h3>
+<ul>
+<li><a href="https://gettingthingsdone.com/">Getting Things Done (David Allen)</a></li>
+<li><a href="https://fortelabs.com/">Forte Labs (método PARA e segundo cérebro)</a></li>
+<li><a href="https://zettelkasten.de/">Zettelkasten.de</a></li>
+<li><a href="https://www.franklincovey.com/">FranklinCovey</a></li>
+<li><a href="https://www.triadps.com/">Triad Productivity (Christian Barbosa)</a></li>
+</ul>
+<h3>Gestão de projetos e ágil</h3>
+<ul>
+<li><a href="https://www.pmi.org/">PMI (Project Management Institute)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge">PMBOK</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PRINCE2">PRINCE2</a></li>
+<li><a href="https://ipma.world/">IPMA</a></li>
+<li><a href="https://agilemanifesto.org/">Manifesto Ágil</a></li>
+<li><a href="https://scrumguides.org/">Guia do Scrum</a></li>
+<li><a href="https://www.scrum.org/">Scrum.org</a></li>
+<li><a href="https://www.scrumalliance.org/">Scrum Alliance</a></li>
+<li><a href="https://kanban.university/">Kanban University</a></li>
+<li><a href="https://framework.scaledagile.com/">SAFe (Scaled Agile Framework)</a></li>
+</ul>
+<h3>Qualidade e processos</h3>
+<ul>
+<li><a href="https://www.lean.org/">Lean Enterprise Institute</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ISO_9001">ISO 9001</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ITIL">ITIL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Toyota_Production_System">Sistema Toyota de Produção</a></li>
+</ul>
+<h2>Conteúdo e inspiração</h2>
+<h3>Blogs e canais</h3>
+<ul>
+<li><a href="https://jamesclear.com/">James Clear</a></li>
+<li><a href="https://calnewport.com/">Cal Newport</a></li>
+<li><a href="https://aliabdaal.com/">Ali Abdaal</a></li>
+<li><a href="https://www.youtube.com/@Thomasfrank">Thomas Frank</a></li>
+<li><a href="https://nesslabs.com/">Ness Labs</a></li>
+<li><a href="https://zenhabits.net/">Zen Habits</a></li>
+<li><a href="https://www.theminimalists.com/">The Minimalists</a></li>
+<li><a href="https://lifehacker.com/">Lifehacker</a></li>
+<li><a href="https://vidaorganizada.com/">Vida Organizada (Thais Godinho)</a></li>
+</ul>
+<h3>Livros</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/1633">David Allen - A Arte de Fazer Acontecer (GTD)</a></li>
+<li><a href="https://www.goodreads.com/book/show/40121378">James Clear - Hábitos Atômicos</a></li>
+<li><a href="https://www.goodreads.com/book/show/25744928">Cal Newport - Trabalho Focado</a></li>
+<li><a href="https://www.goodreads.com/book/show/36072">Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes</a></li>
+<li><a href="https://www.goodreads.com/book/show/12609433">Charles Duhigg - O Poder do Hábito</a></li>
+<li><a href="https://www.goodreads.com/book/show/19776547">Greg McKeown - Essencialismo</a></li>
+<li><a href="https://www.goodreads.com/book/show/54785515">Oliver Burkeman - Quatro Mil Semanas</a></li>
+<li><a href="https://www.goodreads.com/book/show/59616977">Tiago Forte - Criando um Segundo Cérebro</a></li>
+<li><a href="https://www.goodreads.com/book/show/34507927">Sönke Ahrens - How to Take Smart Notes</a></li>
+<li><a href="https://www.goodreads.com/book/show/22318578">Marie Kondo - A Mágica da Arrumação</a></li>
+<li><a href="https://www.goodreads.com/book/show/18482790">Francesco Cirillo - The Pomodoro Technique</a></li>
+<li><a href="https://www.goodreads.com/book/show/95887">Brian Tracy - Engula Aquele Sapo</a></li>
+<li><a href="https://www.goodreads.com/book/show/16256798">Gary Keller - A Única Coisa</a></li>
+<li><a href="https://www.goodreads.com/book/show/39286958">John Doerr - Avalie o Que Importa</a></li>
+<li><a href="https://www.goodreads.com/book/show/19288230">Jeff Sutherland - Scrum</a></li>
+<li><a href="https://www.goodreads.com/book/show/48019">Peter Drucker - O Gestor Eficaz</a></li>
+<li><a href="https://www.goodreads.com/book/show/13618175">Christian Barbosa - A Tríade do Tempo</a></li>
+</ul>
+<h3>Pessoas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/David_Allen_(author)">David Allen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stephen_Covey">Stephen Covey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Drucker">Peter Drucker</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marie_Kondo">Marie Kondo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cal_Newport">Cal Newport</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_Clear">James Clear</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ryder_Carroll">Ryder Carroll</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Niklas_Luhmann">Niklas Luhmann</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frederick_Winslow_Taylor">Frederick Winslow Taylor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Henry_Gantt">Henry Gantt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Taiichi_Ohno">Taiichi Ohno</a></li>
+<li><a href="https://en.wikipedia.org/wiki/W._Edwards_Deming">W. Edwards Deming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eliyahu_M._Goldratt">Eliyahu Goldratt</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +459,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

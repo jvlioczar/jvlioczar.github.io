@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de pensamento crítico, racionalidade e práticas baseadas em evidências: livros, guias de falácias e vieses, organizações, pessoas, divulgação científica e filosófica.
 
-Biblioteca temática da BiblioVerse (The Rationality Library), com curadoria humana. Página: https://biblioverse.org/thinking/ · 619 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Rationality Library), com curadoria humana. Página: https://biblioverse.org/thinking/ · 611 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Referências e guias
@@ -275,8 +275,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Ricardo Paes de Barros](https://pt.wikipedia.org/wiki/Ricardo_Paes_de_Barros)
 - [Naercio Menezes Filho](https://orcid.org/0000-0003-1241-6188)
 - [Thomas Conti](https://thomasvconti.com.br/)
-- [Victor Rangel](https://scholar.google.com/scholar?q=%22Victor+Rangel%22)
-- [Ana Luiza Pessanha](https://scholar.google.com/scholar?q=%22Ana+Luiza+Pessanha%22)
+- [Victor Rangel](https://orcid.org/0000-0002-4520-2795)
 - [Brian Head](https://about.uq.edu.au/experts/1860)
 - [Gary Banks](https://anzsog.edu.au/faculty-and-expert-contributors/gary-banks)
 - [Jason Brennan](https://en.wikipedia.org/wiki/Jason_Brennan)
@@ -309,27 +308,25 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Paul Meehl](https://en.wikipedia.org/wiki/Paul_E._Meehl) 🪦
 - [Jan Leonardi](https://doi.org/10.18761/PACCha0a1)
 - [Ramiro Figueiredo Catelan](https://orcid.org/0000-0002-8402-0812)
-- [Anelisa Vaz de Carvalho](https://scholar.google.com/scholar?q=%22Anelisa+Vaz+de+Carvalho%22)
+- [Anelisa Vaz de Carvalho](https://orcid.org/0000-0002-4163-6182)
 - [Bruno Figueiredo Damásio](https://orcid.org/0000-0002-1150-092X)
 - [Carmem Beatriz Neufeld](https://orcid.org/0000-0003-1097-2973)
-- [Tobias de Medeiros Chaves Ferreira](https://scholar.google.com/scholar?q=%22Tobias+de+Medeiros+Chaves+Ferreira%22)
+- [Tobias de Medeiros Chaves Ferreira](https://abpbe.org/quem-somos/)
 - [Fernanda Brunkow](https://orcid.org/0000-0002-3689-6625)
-- [Fernanda Landeiro](https://scholar.google.com/scholar?q=%22Fernanda+Landeiro%22)
 - [Filipe Luis Souza](https://zenodo.org/records/10693246)
 - [Igor Eckert](https://orcid.org/0000-0002-5228-9059)
 - [Loren Beiram](https://orcid.org/0009-0004-4624-7778)
 - [Roberta Ekuni](https://orcid.org/0000-0003-1490-0184)
-- [Tammy Marchiori](https://scholar.google.com/scholar?q=%22Tammy+Marchiori%22)
-- [Anna Keila Hecke Polak](https://scholar.google.com/scholar?q=%22Anna+Keila+Hecke+Polak%22)
+- [Anna Keila Hecke Polak](https://inpbe.com/formacao-inpbe1510)
 - [Bernardo Mattos](https://orcid.org/0000-0002-1068-1992)
-- [Júlia Amaral](https://scholar.google.com/scholar?q=%22J%C3%BAlia+Amaral%22)
-- [Iane Almeida](https://scholar.google.com/scholar?q=%22Iane+Almeida%22)
-- [Henrique Freire](https://scholar.google.com/scholar?q=%22Henrique+Freire%22)
+- [Júlia Amaral](https://abpbe.org/quem-somos/)
+- [Iane Almeida](https://abpbe.org/quem-somos/)
+- [Henrique Freire](https://abpbe.org/quem-somos/)
 - [Thiago Mácimo](https://doi.org/10.18761/PACCha0a1)
 - [Jennifer Craco](https://www.instagram.com/psi.jennifercraco/)
-- [Letícia Duarte](https://scholar.google.com/scholar?q=%22Let%C3%ADcia+Duarte%22)
-- [Tanise Chites da Costa](https://scholar.google.com/scholar?q=%22Tanise+Chites+da+Costa%22)
-- [Freya Bizarro](https://scholar.google.com/scholar?q=%22Freya+Bizarro%22)
+- [Letícia Duarte Portella](https://abpbe.org/colaboradores/)
+- [Tanise da Costa Chites](https://abpbe.org/colaboradores/)
+- [Freya Bizarro](https://abpbe.org/colaboradores/)
 - [Markus Knauff](https://www.uni-giessen.de/en/faculties/f06/psy/departments/cognitive-science/about-us/team/prof-dr-markus-knauff)
 - [Joelma Poiqui](https://www.instagram.com/joelmapoiqui/)
 
@@ -360,8 +357,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Álvaro Nagib Atallah](https://orcid.org/0000-0003-0890-594X)
 - [Luis Claudio Correia](http://medicinabaseadaemevidencias.blogspot.com/)
 - [Andrea Furlan](https://en.wikipedia.org/wiki/Andrea_Furlan)
-- [José Neto](https://scholar.google.com/scholar?q=%22Jos%C3%A9+Neto%22)
-- [Gregory Lewis](https://scholar.google.com/scholar?q=%22Gregory+Lewis%22)
 - [John Ioannidis](https://en.wikipedia.org/wiki/John_Ioannidis)
 
 ## Enfermagem Baseada em Evidências
@@ -399,7 +394,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Michael Glick](https://en.wikipedia.org/wiki/Michael_Glick)
 - [Jaime Aparecido Cury](https://orcid.org/0000-0003-1046-5605)
 - [Asbjørn Jokstad](https://jokstad.net/)
-- [Luiz Rodolfo](https://scholar.google.com/scholar?q=%22Luiz+Rodolfo%22)
 
 ## Fisioterapia Baseada em Evidências
 
@@ -431,12 +425,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mark Holmes](https://www.vet.cam.ac.uk/people/mark-holmes)
 - [Rachel Dean](https://orcid.org/0000-0002-0796-2785)
 - [Alexandre Daniel](https://orcid.org/0000-0003-0520-614X)
-- [Renato Silvano Pulz](https://scholar.google.com/scholar?q=%22Renato+Silvano+Pulz%22)
 - [Siobhan Mullan](https://people.ucd.ie/siobhan.mullan)
 - [Anne Quain](https://profiles.sydney.edu.au/anne.quain)
 - [Barry Kipperman](https://orcid.org/0000-0002-8647-7242)
 - [Maira Rezende Formenton](https://fisioanimal.com/home)
-- [Isabelle Tancioni](https://scholar.google.com/scholar?q=%22Isabelle+Tancioni%22)
 
 ## Nutrição Baseada em Evidências
 
@@ -483,10 +475,10 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Peter Singer](https://en.wikipedia.org/wiki/Peter_Singer) ★
 - [Derek Parfit](https://en.wikipedia.org/wiki/Derek_Parfit) ★ 🪦
 - [James Rachels](https://en.wikipedia.org/wiki/James_Rachels) 🪦
-- [Ronald Anthony Hope](https://scholar.google.com/scholar?q=%22Ronald+Anthony+Hope%22)
+- [Tony Hope](https://academic.oup.com/book/874)
 - [John McMillan](https://orcid.org/0000-0002-7507-1861)
 - [Alasdair Cochrane](https://en.wikipedia.org/wiki/Alasdair_Cochrane)
-- [Vitor Douglas de Andrade](https://scholar.google.com/scholar?q=%22Vitor+Douglas+de+Andrade%22)
+- [Vitor Douglas de Andrade](https://inpbe.com/formacao-inpbe1510)
 - [Peter Railton](https://en.wikipedia.org/wiki/Peter_Railton)
 - [Owen Flanagan](https://en.wikipedia.org/wiki/Owen_Flanagan)
 - [Patricia Churchland](https://en.wikipedia.org/wiki/Patricia_Churchland)
@@ -573,7 +565,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Maarten Boudry](https://en.wikipedia.org/wiki/Maarten_Boudry)
 - [Paul Thagard](https://en.wikipedia.org/wiki/Paul_Thagard)
 - [Ian Hacking](https://en.wikipedia.org/wiki/Ian_Hacking) 🪦
-- [Damian Fernandez-Beanato](https://scholar.google.com/scholar?q=%22Damian+Fernandez-Beanato%22)
+- [Damian Fernandez-Beanato](https://link.springer.com/book/9783031990045)
 - [Daniel Dennett](https://en.wikipedia.org/wiki/Daniel_Dennett) 🪦
 - [Susan Haack](https://en.wikipedia.org/wiki/Susan_Haack) 🪦
 - [Saul Kripke](https://en.wikipedia.org/wiki/Saul_Kripke) 🪦

@@ -130,6 +130,17 @@ body{
 
 .container{ max-width: 1100px; margin: 0 auto; padding: 22px; }
 
+/* Link "Pular para o conteúdo" (só aparece com o foco do teclado) e texto só para leitores de tela */
+.skip-link{
+  position: fixed; left: 12px; top: -60px; z-index: 9500;
+  padding: 10px 14px; border-radius: var(--radius-md);
+  background: var(--bg-soft); color: var(--text); border: 2px solid var(--accent1); font-weight: 700;
+}
+.skip-link:focus{ top: 8px; }
+main{ outline: none; scroll-margin-top: calc(var(--bvbar-h, 36px) + var(--lib-header-h, 120px) + 8px); }
+.sr-only{ position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.no-results a, .plain-list a{ color: inherit; }
+
 kbd{ background:#101725; padding:2px 6px; border-radius:6px; border:1px solid #2e3a4f; font-size:11px; }
 :root[data-theme="light"] kbd{ background:#e8eefb; border-color:#d5dff2; color:#1a2a45; }
 
@@ -167,8 +178,9 @@ kbd{ background:#101725; padding:2px 6px; border-radius:6px; border:1px solid #2
   width: 20px; height: 20px; aspect-ratio: 1 / 1; flex: 0 0 20px; object-fit: contain;
 }
 
-.category{ content-visibility: auto; contain-intrinsic-size: 320px; }
-.grid .card{ content-visibility: auto; contain: layout paint style; contain-intrinsic-size: 120px 320px; }
+/* Só as categorias bem abaixo da dobra esperam para ser desenhadas: nas primeiras, a altura estimada fazia a página pular */
+.category:nth-of-type(n+7){ content-visibility: auto; contain-intrinsic-size: auto 320px; }
+.grid .card{ contain: layout paint style; }
 
 /* ============================================================================
    4. CABEÇALHO E MARCA
@@ -462,7 +474,7 @@ select{
   display: none; z-index: 50;
   font-size: 12px; line-height: 1.4;
 }
-.control-group:hover #infoTip[aria-hidden="false"]{ display: block; }
+#infoTip[aria-hidden="false"]{ display: block; } /* mouse ou teclado: library.js troca o aria-hidden */
 
 /* Seletor de idioma em lista (usado pela biblioteca language) */
 .lang-picker{ position: relative; display: inline-flex; }
@@ -475,8 +487,9 @@ select{
 }
 .lang-picker.open .lang-dropdown{ display: flex; }
 .lang-option{
-  background: none; border: none; cursor: pointer; font-size: 1.25rem;
-  border-radius: var(--radius-sm); padding: 4px 6px; line-height: 1;
+  background: none; border: none; cursor: pointer; color: var(--text);
+  font: 700 13px/1 var(--font-ui); text-align: start; white-space: nowrap;
+  border-radius: var(--radius-sm); padding: 8px 10px;
   transition: background var(--dur-fast);
 }
 .lang-option:hover{ background: var(--border); }
@@ -576,6 +589,12 @@ section.category{ scroll-margin-top: calc(var(--bvbar-h, 36px) + var(--lib-heade
   transition: background var(--dur-fast);
   user-select: none;
 }
+.subcat-btn{ /* o botão cobre o h3 inteiro */
+  all: unset; box-sizing: border-box;
+  flex: 1 1 auto; display: flex; align-items: center; gap: 6px;
+  margin: -5px -10px; padding: 5px 10px; border-radius: 10px; cursor: pointer;
+}
+.subcat-btn:focus-visible{ outline: 2px solid var(--accent1); outline-offset: 2px; }
 .subcat-h3 .cat-ico{ font-size: 13px; }
 .subcat-h3:hover{ background: color-mix(in oklab, var(--bg) 90%, var(--accent1) 4%); }
 .subcat-h3:active{ background: color-mix(in oklab, var(--bg) 84%, var(--accent1) 8%); }
@@ -590,7 +609,7 @@ section.category{ scroll-margin-top: calc(var(--bvbar-h, 36px) + var(--lib-heade
   border-radius: 6px;
   color: var(--muted);
   font-size: 13px; font-weight: 700; line-height: 1;
-  pointer-events: none; /* o h3 recebe o clique */
+  pointer-events: none; /* o botão recebe o clique */
   transition: background var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast);
 }
 .subcat-h3:hover .subcat-inline-toggle{ border-color: var(--accent1); color: var(--text); }
@@ -608,7 +627,6 @@ section.category{ scroll-margin-top: calc(var(--bvbar-h, 36px) + var(--lib-heade
   line-height: 1.5;
   pointer-events: none;
   user-select: none;
-  opacity: 0.8;
 }
 @media (max-width: 768px){
   .subcat-nav-hint{ display: none; }
@@ -735,7 +753,7 @@ section.category{ scroll-margin-top: calc(var(--bvbar-h, 36px) + var(--lib-heade
 
 .footer .btn.linkedin{ background: #0A66C2; color: #fff; }
 .btn.linkedin:hover{ background: linear-gradient(90deg, #0A66C2, #5b8bd6); }
-.footer .btn.share{ background: #b445ff; color: #fff; }
+.footer .btn.share{ background: #9333ea; color: #fff; }
 .btn.share:hover{ background: linear-gradient(90deg, #0A66C2, #5b8bd6); }
 .btn.bverse{ background: var(--grad-brand); color: #fff; }
 .btn.bverse:hover{ transform: translateY(-1px) scale(1.02); box-shadow: var(--shadow-neo-lg); }
@@ -763,6 +781,8 @@ section.category{ scroll-margin-top: calc(var(--bvbar-h, 36px) + var(--lib-heade
 .footer-note{ margin: 2px 0 0 0; }
 .footer .proj-name{ font-weight: 800; }
 .footer .bverse-strong{ font-weight: 800; }
+.footer-privacy{ margin: 0; font-size: 12px; }
+.footer-privacy a{ color: inherit; }
 
 /* ============================================================================
    10. ELEMENTOS FLUTUANTES

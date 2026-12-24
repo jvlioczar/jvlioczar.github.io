@@ -25,6 +25,9 @@ html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:14px/1.
 html{scroll-behavior:smooth}
 a{color:inherit}
 .container{max-width:1100px;margin:0 auto;padding:0 22px}
+.skip-link{position:fixed;left:12px;top:-60px;z-index:9500;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--text);border:2px solid var(--accent1);font-weight:700}
+.skip-link:focus{top:8px}
+main{outline:none}
 
 /* ===== Barra do topo: logo (celular) ou selo (desktop) à esquerda, caixa de controles à direita ===== */
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 0;position:relative;z-index:2}

@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="truecrime" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,903 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Crimes famosos</h2>
+<h3>Assassinos em série</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Ted_Bundy">Ted Bundy</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jeffrey_Dahmer">Jeffrey Dahmer</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jack,_o_Estripador">Jack, o Estripador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassino_do_Zod%C3%ADaco">Assassino do Zodíaco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/John_Wayne_Gacy">John Wayne Gacy</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Joseph_James_DeAngelo">Assassino de Golden State</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dennis_Rader">BTK (Dennis Rader)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Harold_Shipman">Harold Shipman</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Andrei_Tchikatilo">Andrei Chikatilo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Luis_Garavito">Luis Garavito</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedro_Alonso_L%C3%B3pez">Pedro López</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/H._H._Holmes">H. H. Holmes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Aileen_Wuornos">Aileen Wuornos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ed_Gein">Ed Gein</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Richard_Ramirez">Richard Ramirez</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gary_Ridgway">Gary Ridgway</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Charles_Sobhraj">Charles Sobhraj</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Isabel_Bathory">Isabel Báthory</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fred_West">Fred e Rose West</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Peter_Sutcliffe">Estripador de Yorkshire</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Samuel_Little">Samuel Little</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Israel_Keyes">Israel Keyes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ted_Kaczynski">Unabomber</a></li>
+</ul>
+<h3>Assassinatos famosos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_O._J._Simpson">Caso O. J. Simpson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_John_Lennon">Assassinato de John Lennon</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Abraham_Lincoln">Assassinato de Abraham Lincoln</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_John_F._Kennedy">Assassinato de John F. Kennedy</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Martin_Luther_King_Jr.">Assassinato de Martin Luther King Jr.</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Mahatma_Gandhi">Assassinato de Mahatma Gandhi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_Sarajevo">Assassinato de Francisco Ferdinando</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Assassination_of_Olof_Palme">Assassinato de Olof Palme</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Jamal_Khashoggi">Assassinato de Jamal Khashoggi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Assassination_of_Kim_Jong-nam">Assassinato de Kim Jong-nam</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Andrew_Cunanan">Assassinato de Gianni Versace</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Tate-LaBianca">Assassinatos da Família Manson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Kitty_Genovese">Assassinato de Kitty Genovese</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Meredith_Kercher">Assassinato de Meredith Kercher (Amanda Knox)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Emmett_Louis_Till">Assassinato de Emmett Till</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_George_Floyd">Assassinato de George Floyd</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Gabrielle_Petito">Assassinato de Gabby Petito</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lizzie_Borden">Caso Lizzie Borden</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lyle_e_Erik_Menendez">Assassinatos dos irmãos Menendez</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jeffrey_Epstein">Caso Jeffrey Epstein</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinatos_de_Abigail_Williams_e_Liberty_German">Assassinatos de Delphi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2022_Idaho_student_murders">Assassinatos de Idaho (2022)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Armin_Meiwes">Caso Armin Meiwes (Canibal de Rotemburgo)</a></li>
+</ul>
+<h3>Sequestros e cativeiros</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Rapto_Lindbergh">Sequestro do bebê Lindbergh</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Patty_Hearst">Sequestro de Patty Hearst</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Natascha_Kampusch">Natascha Kampusch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fritzl_case">Caso Fritzl</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kidnapping_of_Elizabeth_Smart">Sequestro de Elizabeth Smart</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kidnapping_of_Jaycee_Dugard">Sequestro de Jaycee Dugard</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sequestros_de_Cleveland">Sequestros de Ariel Castro (Cleveland)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/1976_Chowchilla_kidnapping">Sequestro de Chowchilla</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Frank_Sinatra_Jr.">Sequestro de Frank Sinatra Jr.</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Turpin">Caso Turpin</a></li>
+</ul>
+<h3>Massacres e tiroteios</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Columbine">Massacre de Columbine</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_na_escola_prim%C3%A1ria_de_Sandy_Hook">Massacre de Sandy Hook</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_de_Las_Vegas_Strip_em_2017">Tiroteio de Las Vegas (2017)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Virginia_Tech">Massacre de Virginia Tech</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Orlando">Massacre da boate Pulse</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_na_escola_prim%C3%A1ria_Robb">Massacre de Uvalde</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Port_Arthur_(Austr%C3%A1lia)">Massacre de Port Arthur</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Dunblane">Massacre de Dunblane</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_de_Christchurch">Massacre de Christchurch</a></li>
+</ul>
+<h3>Casos não resolvidos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Elizabeth_Short">Dália Negra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/D._B._Cooper">D. B. Cooper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey">Caso JonBenét Ramsey</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desaparecimento_de_Madeleine_McCann">Desaparecimento de Madeleine McCann</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jimmy_Hoffa">Desaparecimento de Jimmy Hoffa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Taman_Shud">Caso Tamam Shud (Homem de Somerton)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hinterkaifeck">Assassinatos de Hinterkaifeck</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinatos_de_Villisca">Assassinatos de Villisca</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mulher_de_Isdalen">Mulher de Isdal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Morte_de_Elisa_Lam">Morte de Elisa Lam</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinatos_de_Gilgo_Beach">Assassino de Long Island</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinatos_com_Tylenol_em_Chicago">Envenenamentos com Tylenol (1982)</a></li>
+</ul>
+<h3>Roubos e assaltos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Assalto_ao_trem_pagador_(Inglaterra)">Grande Roubo do Trem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mona_Lisa#Theft">Roubo da Mona Lisa (1911)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft">Roubo do Museu Isabella Stewart Gardner</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Roubo_de_diamantes_em_Antu%C3%A9rpia">Roubo de diamantes de Antuérpia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Roubo_da_Lufthansa">Roubo da Lufthansa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assalto_em_Dresden_em_2019">Roubo do Cofre Verde de Dresden</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hatton_Garden_safe_deposit_burglary">Roubo de Hatton Garden</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Roubo_no_Louvre_em_2025">Roubo das joias do Louvre (2025)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Binance_hack">Roubo da Binance (2026)</a></li>
+</ul>
+<h3>Crime organizado</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Cosa_nostra">Máfia siciliana (Cosa Nostra)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cosa_Nostra_Americana">Máfia americana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Al_Capone">Al Capone</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pablo_Escobar">Pablo Escobar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cartel_de_Medell%C3%ADn">Cartel de Medellín</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cartel_de_Sinaloa">Cartel de Sinaloa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/El_Chapo">El Chapo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Yakuza">Yakuza</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Camorra">Camorra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/&#x27;Ndrangheta">&#x27;Ndrangheta</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tr%C3%ADade_(organiza%C3%A7%C3%A3o_criminosa)">Tríades</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mara_Salvatrucha">MS-13</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Primeiro_Comando_da_Capital">Primeiro Comando da Capital (PCC)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Comando_Vermelho">Comando Vermelho</a></li>
+</ul>
+<h2>Crimes no Brasil</h2>
+<h3>Casos brasileiros</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinatos_de_Liana_Friedenbach_e_Felipe_Caff%C3%A9">Caso Champinha (Liana Friedenbach e Felipe Caffé)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Glauco_Villas_Boas">Assassinato do cartunista Glauco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Linchamento_de_Fabiane_Maria_de_Jesus">Linchamento de Fabiane Maria de Jesus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_do_ind%C3%ADgena_Galdino">Assassinato do indígena Galdino</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Ives_Ota">Caso Ives Ota</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Farah_Jorge_Farah">Caso Farah Jorge Farah</a></li>
+<li><a href="https://sbtnews.sbt.com.br/noticia/crime/160359-preso-policial-suspeito-de-ter-matado-menina-de-cinco-anos-no-rio-de-janeiro">Caso Ana Clara Gomes (2021)</a></li>
+<li><a href="https://www.mprs.mp.br/noticias/criminal/40499/">Caso Cláudia Pinho Hartleben (2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Isabella_Nardoni">Caso Isabella Nardoni</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Richthofen">Caso Richthofen e irmãos Cravinhos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sequestro_e_assassinato_de_Elo%C3%A1_Cristina">Caso Eloá Pimentel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Daniella_Perez">Assassinato de Daniella Perez</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Marcos_Matsunaga">Caso Matsunaga e Kitano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Evandro">Caso Evandro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Eliza_Samudio">Caso Eliza Samudio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_M%C3%A9rcia_Nakashima">Caso Mércia Nakashima</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Henry_Borel">Caso Henry Borel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Bernardo_Boldrini">Caso Bernardo Boldrini</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Jo%C3%A3o_H%C3%A9lio">Caso João Hélio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Araceli">Caso Araceli</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_A%C3%ADda_Curi">Caso Aída Curi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/%C3%82ngela_Diniz">Assassinato de Ângela Diniz</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Marielle_Franco">Assassinato de Marielle Franco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tim_Lopes">Assassinato de Tim Lopes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinatos_de_Bruno_Pereira_e_Dom_Phillips">Assassinatos de Dom Phillips e Bruno Pereira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chico_Mendes">Assassinato de Chico Mendes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dorothy_Stang">Assassinato de Dorothy Stang</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Celso_Daniel">Caso Celso Daniel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/PC_Farias">Assassinato de PC Farias</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vladimir_Herzog">Morte de Vladimir Herzog</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rubens_Paiva">Desaparecimento de Rubens Paiva</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_dos_irm%C3%A3os_Naves">Caso dos Irmãos Naves (erro judiciário)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_Rachel_Genofre">Caso Rachel Genofre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/L%C3%A1zaro_Barbosa_de_Sousa">Caso Lázaro Barbosa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Discord_(2023)">Caso Discord (2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Discord_(2026)">Caso Discord (2026)</a></li>
+<li><a href="https://www.metropoles.com/distrito-federal/na-mira/faccionados-do-cv-matam-cozinheira-que-se-recusou-a-envenenar-pms">Caso Antônia Ione Rodrigues da Silva (2025)</a></li>
+<li><a href="https://sbtnews.sbt.com.br/noticia/brasil/acusado-de-espancar-namorada-vai-a-juri-popular-em-natal">Caso Juliana Garcia (61 socos em elevador, Natal, 2025)</a></li>
+<li><a href="https://sbtnews.sbt.com.br/noticia/brasil/policia-prende-suspeito-de-matar-ex-e-filho-na-grande-sp">Caso Anna Gabriela Faria Lima e filho (Cotia, 2026)</a></li>
+<li><a href="https://sbtnews.sbt.com.br/noticia/brasil/quem-e-o-lutador-de-jiu-jitsu-preso-apos-espancar-vizinhas">Agressão a duas vizinhas em prédio no Maracanã, Rio (acusação em andamento, 2026)</a></li>
+</ul>
+<h3>Crimes políticos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira">Ditadura militar brasileira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_contra_Jair_Bolsonaro">Atentado contra Jair Bolsonaro (2018)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tentativa_de_golpe_de_Estado_no_Brasil_em_2022%E2%80%932023">Tentativa de golpe de Estado (2022–2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esquema_PC_Farias">Esquema PC Farias (Governo Collor)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/An%C3%B5es_do_Or%C3%A7amento">Anões do Orçamento (1993)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banestado">Escândalo do Banestado</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mensal%C3%A3o_tucano">Mensalão tucano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_mensal%C3%A3o">Mensalão (2005)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_dos_Sanguessugas">Escândalo dos Sanguessugas (2006)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_das_licita%C3%A7%C3%B5es_no_transporte_p%C3%BAblico_em_S%C3%A3o_Paulo">Trensalão (cartel dos trens de São Paulo)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Lava_Jato">Petrolão / Operação Lava Jato</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Zelotes">Operação Zelotes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/M%C3%A1fia_da_merenda">Máfia da merenda (São Paulo)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rachadinha">Rachadinha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Queiroz">Caso Queiroz (investigação arquivada na esfera criminal em 2022)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Or%C3%A7amento_secreto">Orçamento secreto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esquema_de_fraudes_no_INSS">Fraudes no INSS (2025)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Master">Escândalo do Banco Master (2025)</a></li>
+</ul>
+<h3>Assassinos em série brasileiros</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Man%C3%ADaco_do_Parque">Maníaco do Parque</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedrinho_Matador">Pedrinho Matador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chico_Picadinho">Chico Picadinho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bandido_da_Luz_Vermelha">Bandido da Luz Vermelha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Man%C3%ADaco_de_Goi%C3%A2nia">Tiago Henrique Gomes da Rocha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vampiro_de_Niter%C3%B3i">Marcelo Costa de Andrade (Vampiro de Niterói)</a></li>
+</ul>
+<h3>Chacinas e massacres</h3>
+<ul>
+<li><a href="https://www.metropoles.com/sao-paulo/massacre-da-se-20-anos-depois-o-que-aconteceu-com-autores-de-chacina">Massacre da Praça da Sé (2004)</a></li>
+<li><a href="https://apublica.org/2013/02/tempo-de-terror-rosana/">Chacina do Jardim Rosana (2013)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_Favela_Nova_Bras%C3%ADlia_versus_Brasil">Chacina da Favela Nova Brasília (1994)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_no_Morumbi_Shopping">Massacre no cinema do Morumbi Shopping (1999)</a></li>
+<li><a href="https://www.correio24horas.com.br/brasil/justica-condena-pm-pela-morte-de-4-jovens-em-saida-de-festa-no-rio-1022">Chacina da Via Show (2003)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_de_Una%C3%AD">Chacina de Unaí (2004)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_da_Baixada">Chacina da Baixada Fluminense (2005)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Barb%C3%A1rie_de_Queimadas">Barbárie de Queimadas (2012)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_na_Grande_S%C3%A3o_Paulo_em_2015">Chacina de Osasco e Barueri (2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_de_Campinas">Chacina de Campinas (2016)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_do_Goyases">Massacre do Colégio Goyases (2017)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Jana%C3%BAba">Massacre de Janaúba (2017)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_%C3%A0_creche_de_Saudades">Massacre de Saudades (2021)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Familic%C3%ADdio_no_Distrito_Federal_em_2023">Chacina no DF (2022–2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataques_escolares_de_Aracruz">Massacre de Aracruz (2022)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_%C3%A0_Escola_Estadual_Thomazia_Montoro">Ataque à escola da Vila Sônia (2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_do_Carandiru">Massacre do Carandiru</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_da_Candel%C3%A1ria">Chacina da Candelária</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_de_Vig%C3%A1rio_Geral">Chacina de Vigário Geral</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Eldorado_do_Caraj%C3%A1s">Massacre de Eldorado dos Carajás</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Realengo">Massacre de Realengo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Suzano">Massacre de Suzano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chacina_do_Jacarezinho">Chacina do Jacarezinho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Blumenau">Massacre de Blumenau (creche)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Haximu">Massacre de Haximu (yanomamis)</a></li>
+</ul>
+<h3>Sequestros, roubos e golpes</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Sequestro_do_%C3%B4nibus_174">Sequestro do ônibus 174</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sequestro_de_Abilio_Diniz">Sequestro de Abilio Diniz</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Washington_Olivetto">Sequestro de Washington Olivetto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assalto_ao_Banco_Central_do_Brasil_em_Fortaleza">Furto ao Banco Central em Fortaleza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy#Jules_Rimet_Trophy">Roubo da Taça Jules Rimet</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Museu_da_Ch%C3%A1cara_do_C%C3%A9u">Roubo do Museu da Chácara do Céu</a></li>
+</ul>
+<h3>Ricos e impunidade</h3>
+<ul>
+<li><a href="https://www.jornalopcao.com.br/ultimas-noticias/thor-batista-e-absolvido-por-morte-de-ciclista-28827/">Caso Thor Batista (morte do ciclista Wanderson em 2012; absolvido em 2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pimenta_Neves">Caso Pimenta Neves (assassinato de Sandra Gomide, 2000)</a></li>
+<li><a href="https://sbtnews.sbt.com.br/noticia/brasil/caso-porsche-motorista-e-condenado-a-17-anos-de-prisao">Caso do Porsche (Fernando Sastre, 2024)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Edemar_Cid_Ferreira">Edemar Cid Ferreira e o Banco Santos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Eike_Batista">Eike Batista (Operação Eficiência)</a></li>
+</ul>
+<h3>Facções e crime organizado</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Primeiro_Comando_da_Capital">Primeiro Comando da Capital (PCC)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Comando_Vermelho">Comando Vermelho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mil%C3%ADcia_(criminalidade_no_Brasil)">Milícias do Rio de Janeiro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jogo_do_bicho">Jogo do bicho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fernandinho_Beira-Mar">Fernandinho Beira-Mar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marcola_(criminoso)">Marcola</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atos_de_viol%C3%AAncia_organizada_no_Brasil_em_2006">Ataques do PCC em 2006</a></li>
+</ul>
+<h2>Atentados e terrorismo</h2>
+<h3>Atentados terroristas</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Estado_Isl%C3%A2mico_do_Iraque_e_do_Levante">Estado Islâmico (ISIS)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_do_Hamas_a_Israel_em_2023">Ataque do Hamas a Israel (7 de outubro de 2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataques_de_11_de_setembro_de_2001">Ataques de 11 de setembro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_Oklahoma_City">Atentado de Oklahoma City</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_de_11_de_mar%C3%A7o_de_2004_em_Madrid">Atentados de Madri (2004)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_de_7_de_julho_de_2005_em_Londres">Atentados de Londres (2005)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataques_de_novembro_de_2015_em_Paris">Atentados de Paris (2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_do_Charlie_Hebdo">Atentado ao Charlie Hebdo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Munique">Massacre de Munique (1972)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_Lockerbie">Atentado de Lockerbie</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_contra_a_AMIA">Atentado à AMIA (Buenos Aires)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_na_Noruega_em_2011">Atentados de 2011 na Noruega</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_%C3%A0_Maratona_de_Boston_de_2013">Atentado da Maratona de Boston</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_com_g%C3%A1s_sarin_ao_Metr%C3%B4_de_T%C3%B3quio">Ataque com gás sarin no metrô de Tóquio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_julho_de_2016_em_Nice">Atentado de Nice (2016)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Beslan">Massacre da escola de Beslan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_de_26_de_novembro_de_2008_em_Bombaim">Ataques de Mumbai (2008)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_em_Bali_em_outubro_de_2002">Atentado de Bali (2002)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_Manchester_em_2017">Atentado da Manchester Arena</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_ao_Crocus_City_Hall">Ataque ao Crocus City Hall</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_do_Riocentro">Atentado do Riocentro (Brasil)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_em_Ancara_em_2015">Atentados de Ancara (2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_do_Hotel_King_David">Atentado do Hotel King David (1946)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Bolonha">Massacre de Bolonha (1980)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_contra_os_quart%C3%A9is_de_Beirute_em_1983">Atentado contra os quartéis de Beirute (1983)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Air_India_182">Voo Air India 182 (1985)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_1993_ao_World_Trade_Center">Atentado ao World Trade Center (1993)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Omagh_bombing">Atentado de Omagh (1998)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_terroristas_%C3%A0s_embaixadas_dos_Estados_Unidos_na_%C3%81frica_de_1998">Atentados às embaixadas dos EUA na África (1998)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crise_dos_ref%C3%A9ns_do_teatro_de_Dubrovka">Crise dos reféns do teatro de Moscou (2002)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_e_sequestro_no_centro_comercial_Westgate">Ataque ao shopping Westgate (2013)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_%C3%A0_escola_do_ex%C3%A9rcito_em_Peshawar">Massacre da escola de Peshawar (2014)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_contra_a_Universidade_de_Garissa">Ataque à Universidade de Garissa (2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_em_Bruxelas_em_mar%C3%A7o_de_2016">Atentados de Bruxelas (2016)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_no_aeroporto_de_Istambul">Atentado no aeroporto de Istambul (2016)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_Berlim_em_2016">Atentado de Berlim (2016)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_na_Catalunha_em_2017">Atentados de Barcelona (2017)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_em_Mogad%C3%ADscio_em_outubro_de_2017">Atentado de Mogadíscio (2017)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_na_sinagoga_de_Pittsburgh">Tiroteio na sinagoga de Pittsburgh (2018)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentados_de_P%C3%A1scoa_no_Sri_Lanka">Atentados de Páscoa no Sri Lanka (2019)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_em_El_Paso_de_2019">Massacre de El Paso (2019)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataque_no_aeroporto_de_Cabul_em_2021">Ataque ao aeroporto de Cabul (2021)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_de_Fort_Hood_de_2009">Massacre de Fort Hood (2009)</a></li>
+</ul>
+<h2>Acidentes e desastres</h2>
+<h3>Trânsito e automobilismo</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Morte_de_Diana,_Princesa_de_Gales">Morte da princesa Diana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_Dean#Death">Morte de James Dean</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grace_Kelly#Death">Morte de Grace Kelly</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paul_Walker#Death">Morte de Paul Walker</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Albert_Camus#Death">Morte de Albert Camus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Morte_de_Ayrton_Senna">Morte de Ayrton Senna</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_de_Le_Mans_em_1955">Desastre de Le Mans (1955)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_de_Los_Alfaques">Desastre de Los Alfaques</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Isadora_Duncan#Death">Morte de Isadora Duncan</a></li>
+</ul>
+<h3>Aviação</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_a%C3%A9reo_de_Tenerife">Desastre de Tenerife</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Japan_Airlines_123">Voo Japan Air Lines 123</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Malaysia_Airlines_370">Voo Malaysia Airlines 370</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Malaysia_Airlines_17">Voo Malaysia Airlines 17</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Air_France_447">Voo Air France 447</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_For%C3%A7a_A%C3%A9rea_Uruguaia_571">Voo Uruguaio 571 (Sociedade da Neve)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Germanwings_9525">Voo Germanwings 9525</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_do_Hindenburg">Desastre do Hindenburg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Day_the_Music_Died">O Dia em que a Música Morreu</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_do_helic%C3%B3ptero_Sikorsky_S-76_prefixo_N72EX_em_2020">Queda do helicóptero de Kobe Bryant</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_LaMia_2933">Voo LaMia 2933 (Chapecoense)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_TAM_3054">Voo TAM 3054</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Gol_1907">Voo Gol 1907</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mamonas_Assassinas">Acidente aéreo dos Mamonas Assassinas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_do_Beechcraft_King_Air_prefixo_PT-ONJ_em_2021">Queda do avião de Marília Mendonça</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Voo_Voepass_2283">Voo Voepass 2283</a></li>
+</ul>
+<h3>Ferrovias</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Descarrilamento_de_Santiago_de_Compostela">Descarrilamento de Santiago de Compostela</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_ferrovi%C3%A1rio_de_Eschede">Desastre ferroviário de Eschede</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Expresso_Paris-Granville">Acidente da Gare Montparnasse (1895)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_ferrovi%C3%A1rio_de_Lac-M%C3%A9gantic_de_2013">Desastre de Lac-Mégantic</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_ferrovi%C3%A1rio_de_Odixa">Desastre ferroviário de Odisha (2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_ferrovi%C3%A1rio_de_Peraliya">Desastre ferroviário do tsunami no Sri Lanka (2004)</a></li>
+</ul>
+<h3>Naufrágios e afogamentos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Naufr%C3%A1gio_do_RMS_Titanic">Naufrágio do Titanic</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sinking_of_RMS_Lusitania">Naufrágio do Lusitania</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/MV_Wilhelm_Gustloff">Naufrágio do Wilhelm Gustloff</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/MV_Do%C3%B1a_Paz">Naufrágio do MV Doña Paz</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/MS_Estonia">Naufrágio do MS Estonia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Naufr%C3%A1gio_do_Costa_Concordia">Naufrágio do Costa Concordia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Naufr%C3%A1gio_do_Sewol">Naufrágio do Sewol</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Naufr%C3%A1gio_do_Bateau_Mouche_IV">Naufrágio do Bateau Mouche IV</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kursk_submarine_disaster">Desastre do submarino Kursk</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_do_submers%C3%ADvel_Titan_em_2023">Implosão do submersível Titan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Natalie_Wood#Death">Morte de Natalie Wood</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brian_Jones#Death">Morte de Brian Jones</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jeff_Buckley#Death">Morte de Jeff Buckley</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Resgate_da_caverna_de_Tham_Luang">Resgate na caverna Tham Luang</a></li>
+</ul>
+<h3>Incêndios</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Trag%C3%A9dia_do_Cine_Oberdan">Tragédia do Cine Oberdan (1938, falso incêndio)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Canec%C3%A3o_Mineiro">Incêndio na Boate Canecão Mineiro (2001)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Jana%C3%BAba">Incêndio na Creche Gente Inocente (Janaúba, 2017)</a></li>
+<li><a href="https://istoedinheiro.com.br/sobe-para-19-numero-de-mortos-no-incendio-de-hospital-no-rio">Incêndio no Hospital Badim (2019)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_na_boate_Kiss">Incêndio na boate Kiss</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Joelma">Incêndio do Edifício Joelma</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Edif%C3%ADcio_Andraus">Incêndio do Edifício Andraus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trag%C3%A9dia_do_Gran_Circus_Norte-Americano">Incêndio do Gran Circus Norte-Americano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_alojamento_do_Flamengo">Incêndio no Ninho do Urubu</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_Museu_Nacional_do_Rio_de_Janeiro">Incêndio do Museu Nacional</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Inc%C3%AAndio_de_Londres">Grande Incêndio de Londres</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_inc%C3%AAndio_de_Chicago">Grande Incêndio de Chicago</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_na_f%C3%A1brica_da_Triangle_Shirtwaist">Incêndio da Triangle Shirtwaist</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_na_torre_Grenfell">Incêndio da Torre Grenfell</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_da_Catedral_de_Notre-Dame_de_Paris">Incêndio da Catedral de Notre-Dame</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Croma%C3%B1%C3%B3n">Incêndio da boate Cromañón</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_no_The_Station_Nightclub">Incêndio da boate The Station</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cocoanut_Grove_fire">Incêndio do Cocoanut Grove</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndios_florestais_na_Calif%C3%B3rnia_em_janeiro_de_2025">Incêndios de Los Angeles (2025)</a></li>
+</ul>
+<h3>Desastres industriais e nucleares</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_nuclear_de_Chernobil">Desastre de Chernobyl</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_nuclear_de_Fukushima_I">Acidente nuclear de Fukushima</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_de_Bopal">Desastre de Bhopal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_radiol%C3%B3gico_de_Goi%C3%A2nia">Acidente radiológico de Goiânia (césio-137)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Explos%C3%B5es_no_porto_de_Beirute_em_2020">Explosão no porto de Beirute</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_de_Three_Mile_Island">Acidente de Three Mile Island</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Explos%C3%A3o_da_plataforma_Deepwater_Horizon">Explosão da Deepwater Horizon</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Derramamento_de_petr%C3%B3leo_do_Exxon_Valdez">Derramamento do Exxon Valdez</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Piper_Alpha">Desastre de Piper Alpha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Explos%C3%A3o_de_Halifax">Explosão de Halifax</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Acidente_do_%C3%B4nibus_espacial_Challenger">Desastre do ônibus espacial Challenger</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inc%C3%AAndio_na_Vila_Soc%C3%B3">Desastre de Vila Socó (Cubatão)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Afundamento_do_solo_de_Macei%C3%B3">Afundamento do solo em Maceió (Braskem)</a></li>
+</ul>
+<h3>Barragens, desabamentos e enchentes</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Rompimento_de_barragem_em_Mariana">Rompimento da barragem de Mariana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rompimento_de_barragem_em_Brumadinho">Rompimento da barragem de Brumadinho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desabamento_de_pr%C3%A9dio_em_Savar">Desabamento do Rana Plaza</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desmoronamento_do_Palace_II">Desabamento do Edifício Palace II</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ponte_Morandi_collapse">Queda da Ponte Morandi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Colapso_de_edif%C3%ADcio_em_Surfside">Desabamento em Surfside</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desabamento_da_loja_de_departamentos_de_Sampoong">Desabamento da loja Sampoong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/1975_Banqiao_Dam_failure">Desastre da barragem de Banqiao</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Enchentes_no_Rio_Grande_do_Sul_em_2024">Enchentes no Rio Grande do Sul (2024)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Enchentes_e_deslizamentos_em_Petr%C3%B3polis_em_2022">Tragédia de Petrópolis (2022)</a></li>
+</ul>
+<h3>Multidões e estádios</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_de_Hillsborough">Desastre de Hillsborough</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trag%C3%A9dia_de_Heysel">Tragédia de Heysel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trag%C3%A9dia_de_Halloween_na_Coreia_do_Sul">Tragédia de Itaewon</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pisoteamento_em_Meca_em_2015">Tumulto de Mina (Hajj 2015)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Love_Parade_disaster">Love Parade (2010)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pisoteamento_no_Astroworld_Festival">Astroworld (2021)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desastre_do_est%C3%A1dio_Kanjuruhan">Tragédia do estádio Kanjuruhan</a></li>
+</ul>
+<h2>Crimes contra a humanidade</h2>
+<h3>Genocídios</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_na_Faixa_de_Gaza">Genocídio na Faixa de Gaza</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Holocausto">Holocausto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_em_Ruanda">Genocídio em Ruanda</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_arm%C3%AAnio">Genocídio armênio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_cambojano">Genocídio cambojano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Srebrenica">Massacre de Srebrenica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Holodomor">Holodomor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_dos_herer%C3%B3s_e_namaquas">Genocídio dos hererós e namaquas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_de_Darfur">Genocídio de Darfur</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_ruainga">Genocídio rohingya</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_iazidi">Genocídio yazidi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_em_Bangladesh_em_1971">Genocídio de Bangladesh (1971)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Porajmos">Porajmos (genocídio cigano)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_ind%C3%ADgena">Genocídio dos povos indígenas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crise_humanit%C3%A1ria_ianom%C3%A2mi_em_2022%E2%80%932023">Crise humanitária yanomami</a></li>
+</ul>
+<h3>Crimes de guerra</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Invas%C3%A3o_da_Ucr%C3%A2nia_pela_R%C3%BAssia_(2022%E2%80%93presente)">Invasão russa da Ucrânia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crimes_de_guerra_durante_a_invas%C3%A3o_da_Ucr%C3%A2nia_pela_R%C3%BAssia_em_2022">Crimes de guerra na invasão da Ucrânia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Nanquim">Massacre de Nanquim</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_M%E1%BB%B9_Lai">Massacre de My Lai</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Katyn">Massacre de Katyn</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mulheres_de_conforto">Mulheres de conforto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bombardeio_de_Guernica">Bombardeio de Guernica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_L%C3%ADdice">Massacre de Lidice</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Halabja">Ataque químico de Halabja</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Oradour-sur-Glane">Massacre de Oradour-sur-Glane</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Bucha">Massacre de Bucha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crian%C3%A7a-soldado">Uso de crianças-soldado</a></li>
+</ul>
+<h3>Ditaduras e repressão</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Gulag">Gulag</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fome_de_1958%E2%80%931961_na_China">Grande Fome Chinesa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Cultural_Chinesa">Revolução Cultural</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_da_Pra%C3%A7a_da_Paz_Celestial_em_1989">Massacre da Praça da Paz Celestial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Campos_de_internamento_de_Sinqui%C3%A3o">Campos de detenção de Xinjiang</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Condor">Operação Condor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desaparecimento_for%C3%A7ado">Desaparecidos políticos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tortura_no_Brasil">Tortura na ditadura militar brasileira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Apartheid">Apartheid</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tuol_Sleng">Tuol Sleng (S-21)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Linchamentos_nos_Estados_Unidos">Linchamentos nos Estados Unidos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Massacre_de_Tulsa">Massacre de Tulsa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ku_Klux_Klan">Ku Klux Klan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Expurgo">Grande Expurgo</a></li>
+</ul>
+<h3>Escravidão e tráfico humano</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Com%C3%A9rcio_de_escravos_no_Atl%C3%A2ntico">Tráfico atlântico de escravos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Escravid%C3%A3o_no_Brasil">Escravidão no Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tr%C3%A1fico_de_pessoas">Tráfico de pessoas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Escravid%C3%A3o_contempor%C3%A2nea">Escravidão moderna</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trabalho_escravo_contempor%C3%A2neo">Trabalho análogo à escravidão no Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trabalho_infantil">Trabalho infantil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atrocidades_no_Estado_Livre_do_Congo">Atrocidades no Estado Livre do Congo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sistema_canadense_de_escolas_residenciais_ind%C3%ADgenas">Escolas residenciais indígenas (Canadá)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Magdalene_laundries_in_Ireland">Lavanderias de Madalena</a></li>
+<li><a href="https://www.cadena3.com/noticia/sociedad/extienden-por-tres-meses-la-prision-preventiva-de-gianfranco-gaspar-nunez_559370">Caso Argentina Casting (acusação em andamento, 2026)</a></li>
+</ul>
+<h3>Experimentos antiéticos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Estudo_da_s%C3%ADfilis_n%C3%A3o_tratada_de_Tuskegee">Estudo da sífilis de Tuskegee</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Unidade_731">Unidade 731</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Experimentos_humanos_nazistas">Experimentos nazistas em humanos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Josef_Mengele">Josef Mengele</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hospital_Col%C3%B4nia_de_Barbacena">Holocausto Brasileiro (Hospital Colônia de Barbacena)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Experimentos_com_s%C3%ADfilis_na_Guatemala">Experimentos de sífilis na Guatemala</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Projeto_MKULTRA">Projeto MKUltra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_da_talidomida">Escândalo da talidomida</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lobotomia">Lobotomia</a></li>
+</ul>
+<h3>Exploração animal</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pecu%C3%A1ria_intensiva">Pecuária industrial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Testes_com_animais">Testes em animais</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Balea%C3%A7%C3%A3o">Caça às baleias</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tr%C3%A1fico_de_animais">Tráfico de animais silvestres</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ca%C3%A7a_furtiva">Caça furtiva</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fur_farming">Indústria de peles</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tauromaquia">Tourada</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Luta_de_galos">Rinha de galos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Farra_do_Boi">Farra do boi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vaquejada">Vaquejada</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Foie_gras">Foie gras</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Taiji_dolphin_drive_hunt">Matança de golfinhos em Taiji</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Captive_orcas">Orcas em cativeiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bottom_trawling">Pesca de arrasto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ecoc%C3%ADdio">Ecocídio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desmatamento_da_Floresta_Amaz%C3%B4nica">Desmatamento da Amazônia</a></li>
+</ul>
+<h2>Líderes políticos autoritários</h2>
+<h3>Europa</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Adolf_Hitler">Adolf Hitler</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Josef_Stalin">Josef Stalin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Benito_Mussolini">Benito Mussolini</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Heinrich_Himmler">Heinrich Himmler</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Francisco_Franco">Francisco Franco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu">Nicolae Ceaușescu</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87">Slobodan Milošević</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Radovan_Karad%C5%BEi%C4%87">Radovan Karadžić</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ratko_Mladi%C4%87">Ratko Mladić</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Leopoldo_II_da_B%C3%A9lgica">Leopoldo II da Bélgica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Enver_Hoxha">Enver Hoxha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lavrenti_Beria">Lavrentiy Beria</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vladimir_Putin">Vladimir Putin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Aleksandr_Lukashenko">Aleksandr Lukashenko</a></li>
+</ul>
+<h3>Ásia e Oriente Médio</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Mao_Ts%C3%A9-Tung">Mao Tsé-Tung</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pol_Pot">Pol Pot</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Kim_Il-sung">Kim Il-sung</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Kim_Jong-il">Kim Jong-il</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Kim_Jong-un">Kim Jong-un</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Saddam_Hussein">Saddam Hussein</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hideki_T%C5%8Dj%C5%8D">Hideki Tojo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bashar_al-Assad">Bashar al-Assad</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Yahya_Khan">Yahya Khan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Suharto">Suharto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Abu_Bakr_al-Baghdadi">Abu Bakr al-Baghdadi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Osama_bin_Laden">Osama bin Laden</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ali_Khamenei">Ali Khamenei</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rodrigo_Duterte">Rodrigo Duterte</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Min_Aung_Hlaing">Min Aung Hlaing</a></li>
+</ul>
+<h3>África</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Idi_Amin">Idi Amin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jean-B%C3%A9del_Bokassa">Jean-Bédel Bokassa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mobutu_Sese_Seko">Mobutu Sese Seko</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mengistu_Haile_Mariam">Mengistu Haile Mariam</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Charles_Taylor_(pol%C3%ADtico_liberiano)">Charles Taylor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Omar_al-Bashir">Omar al-Bashir</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Robert_Mugabe">Robert Mugabe</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Muammar_Gaddafi">Muammar Gaddafi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Theoneste_Bagosora">Théoneste Bagosora</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hiss%C3%A8ne_Habr%C3%A9">Hissène Habré</a></li>
+</ul>
+<h3>Américas</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Augusto_Pinochet">Augusto Pinochet</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jorge_Rafael_Videla">Jorge Rafael Videla</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rafael_Trujillo">Rafael Trujillo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fran%C3%A7ois_Duvalier">François Duvalier (Papa Doc)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anastasio_Somoza_Garc%C3%ADa">Anastasio Somoza</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Alfredo_Stroessner">Alfredo Stroessner</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Efra%C3%ADn_R%C3%ADos_Montt">Efraín Ríos Montt</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Manuel_Noriega">Manuel Noriega</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fulgencio_Batista">Fulgencio Batista</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Alberto_Fujimori">Alberto Fujimori</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Donald_Trump">Donald Trump</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jair_Bolsonaro">Jair Bolsonaro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fidel_Castro">Fidel Castro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hugo_Ch%C3%A1vez">Hugo Chávez</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nicol%C3%A1s_Maduro">Nicolás Maduro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Daniel_Ortega">Daniel Ortega</a></li>
+</ul>
+<h2>Seitas e gurus</h2>
+<h3>Seitas destrutivas</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Templo_do_Povo">Templo dos Povos (Jonestown)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fam%C3%ADlia_Manson">Família Manson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cerco_de_Waco">Ramo Davidiano (cerco de Waco)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Heaven&#x27;s_Gate_(seita)">Heaven&#x27;s Gate</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Aum_Shinrikyo">Aum Shinrikyo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/NXIVM">NXIVM</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rajneeshpuram">Rajneeshpuram</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ordem_do_Templo_Solar">Ordem do Templo Solar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Meninos_de_Deus">Meninos de Deus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Igreja_Fundamentalista_de_Jesus_Cristo_dos_Santos_dos_%C3%9Altimos_Dias">Igreja FLDS</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Movimento_para_a_Restaura%C3%A7%C3%A3o_dos_Dez_Mandamentos_de_Deus">Movimento para a Restauração dos Dez Mandamentos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Igreja_Internacional_das_Boas_Novas">Massacre de Shakahola</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Col%C3%B4nia_Dignidade">Colônia Dignidade</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_dos_meninos_emasculados_em_Altamira">Meninos emasculados de Altamira</a></li>
+</ul>
+<h3>Gurus e líderes</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Jim_Jones">Jim Jones</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Charles_Manson">Charles Manson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/David_Koresh">David Koresh</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Shoko_Asahara">Shoko Asahara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Keith_Raniere">Keith Raniere</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rajneesh">Bhagwan Shree Rajneesh (Osho)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Warren_Jeffs">Warren Jeffs</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/David_Berg">David Berg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marshall_Applewhite">Marshall Applewhite</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Paul_Sch%C3%A4fer">Paul Schäfer</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jo%C3%A3o_de_Deus_(m%C3%A9dium)">João de Deus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Igreja_Internacional_das_Boas_Novas">Paul Mackenzie</a></li>
+</ul>
+<h2>Conceitos</h2>
+<h3>Criminologia e psicologia</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Criminologia">Criminologia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Psicopatia">Psicopatia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassino_em_s%C3%A9rie">Assassino em série</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assass%C3%ADnio_em_massa">Assassinato em massa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Psicologia_criminal">Psicologia criminal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tr%C3%ADade_obscura">Tríade sombria</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tr%C3%ADade_MacDonald">Tríade de Macdonald</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Estocolmo">Síndrome de Estocolmo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Efeito_do_espectador">Efeito espectador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Teoria_das_janelas_quebradas">Teoria das janelas quebradas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hibristofilia">Hibristofilia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Feminic%C3%ADdio">Feminicídio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crime_de_%C3%B3dio">Crime de ódio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crime_contra_a_humanidade">Crime contra a humanidade</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio">Genocídio</a></li>
+</ul>
+<h3>Investigação e justiça</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Offender_profiling">Perfil criminal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ci%C3%AAncia_forense">Ciência forense</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Impress%C3%A3o_gen%C3%A9tica">Perfil de DNA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Investigative_genetic_genealogy">Genealogia genética forense</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Modus_operandi">Modus operandi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Aut%C3%B3psia">Autópsia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caso_arquivado">Caso arquivado (cold case)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Erro_judicial">Erro judiciário</a></li>
+<li><a href="https://en.wikipedia.org/wiki/False_confession">Confissão falsa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Behavioral_Analysis_Unit">Unidade de Análise Comportamental do FBI</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tribunal_Penal_Internacional">Tribunal Penal Internacional</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Julgamentos_de_Nuremberga">Julgamentos de Nuremberg</a></li>
+</ul>
+<h3>Fenômenos e cultura</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/True_crime_(g%C3%AAnero)">True crime</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CSI_effect">Efeito CSI</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/S%C3%ADndrome_da_Mulher_Branca_Desaparecida">Síndrome da mulher branca desaparecida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dark_tourism">Turismo sombrio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vigilantismo_na_Internet">Detetives da internet</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Efeito_copycat">Imitação de crimes (efeito copycat)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Florida_Man">Florida Man</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Murderabilia">Murderabilia</a></li>
+</ul>
+<h2>Livros</h2>
+<h3>Clássicos internacionais</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/A_Sangue_Frio">A Sangue Frio (Truman Capote)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Helter_Skelter_(livro)">Helter Skelter (Vincent Bugliosi)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/I&#x27;ll_Be_Gone_in_the_Dark">Eu Terei Sumido na Escuridão (Michelle McNamara)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zodiac_(true_crime_book)">Zodíaco (Robert Graysmith)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Stranger_Beside_Me">Ted Bundy: Um Estranho ao Meu Lado (Ann Rule)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mindhunter:_Inside_the_FBI&#x27;s_Elite_Serial_Crime_Unit">Mindhunter (John Douglas)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Killers_of_the_Flower_Moon_(book)">Assassinos da Lua das Flores (David Grann)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Say_Nothing_(book)">Say Nothing (Patrick Radden Keefe)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Columbine_(livro)">Columbine (Dave Cullen)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Devil_in_the_White_City">O Diabo na Cidade Branca (Erik Larson)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Under_the_Banner_of_Heaven">Pela Bandeira do Paraíso (Jon Krakauer)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Eichmann_em_Jerusal%C3%A9m">Eichmann em Jerusalém (Hannah Arendt)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Homicide:_A_Year_on_the_Killing_Streets">Divisão de Homicídios (David Simon) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/79085">Mindhunter Profile: Mundo Serial Killer (Robert K. Ressler) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/421357">Serial Killers: Anatomia do Mal (Harold Schechter) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/299091">Enciclopédia Serial Killers (Harold Schechter e David Everitt) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/391281">Ed Gein: O Psicopata (Harold Schechter) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/34017047">Lady Killers: Assassinas em Série (Tori Telfer) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/747599">Vítima: O Outro Lado do Assassinato (Gary Kinder) — DarkSide</a></li>
+<li><a href="https://www.goodreads.com/book/show/35212990">Ossos do Ofício (Sue Black) — DarkSide</a></li>
+</ul>
+<h3>Brasileiros</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Rota_66_(livro)">Rota 66 (Caco Barcellos)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Abusado_-_O_Dono_do_Morro_Dona_Marta">Abusado (Caco Barcellos)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Holocausto_Brasileiro">Holocausto Brasileiro (Daniela Arbex)</a></li>
+<li><a href="https://www.goodreads.com/book/show/36987591">Todo Dia a Mesma Noite (Daniela Arbex)</a></li>
+<li><a href="https://www.goodreads.com/book/show/59830951">Arrastados (Daniela Arbex)</a></li>
+<li><a href="https://www.goodreads.com/book/show/25504990">Cova 312 (Daniela Arbex)</a></li>
+<li><a href="https://www.goodreads.com/book/show/6926864">Mentes Perigosas (Ana Beatriz Barbosa Silva)</a></li>
+<li><a href="https://www.goodreads.com/book/show/50625217">Suzane: Assassina e Manipuladora (Ullisses Campbell)</a></li>
+<li><a href="https://www.goodreads.com/book/show/58820326">Elize Matsunaga: A Mulher que Esquartejou o Marido (Ullisses Campbell)</a></li>
+<li><a href="https://www.goodreads.com/book/show/58139635">O Caso Evandro (Ivan Mizanzuk)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Carandiru">Estação Carandiru (Drauzio Varella)</a></li>
+<li><a href="https://www.goodreads.com/book/show/2754239">O Matador (Patrícia Melo)</a></li>
+</ul>
+<h2>Filmes e séries</h2>
+<h3>Filmes</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Zodiac">Zodíaco (2007)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mem%C3%B3rias_de_um_Assassino">Memórias de um Assassino (2003)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinos_da_Lua_das_Flores">Assassinos da Lua das Flores (2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Monster_(2003)">Monster: Desejo Assassino (2003)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Um_Dia_de_C%C3%A3o">Um Dia de Cão (1975)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Goodfellas">Os Bons Companheiros (1990)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Catch_Me_If_You_Can_(2002)">Prenda-me Se For Capaz (2002)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Spotlight_(filme)">Spotlight (2015)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Sociedade_da_Neve">A Sociedade da Neve (2023)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cidade_de_Deus_(filme)">Cidade de Deus (2002)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Carandiru_(filme)">Carandiru (2003)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ainda_Estou_Aqui_(filme_de_2024)">Ainda Estou Aqui (2024)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Menina_Que_Matou_os_Pais_e_O_Menino_Que_Matou_Meus_Pais">A Menina que Matou os Pais (2021)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Bandido_da_Luz_Vermelha">O Bandido da Luz Vermelha (1968)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/L%C3%BAcio_Fl%C3%A1vio,_o_Passageiro_da_Agonia">Lúcio Flávio, o Passageiro da Agonia (1977)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Elephant_(2003)">Elefante (2003)</a></li>
+</ul>
+<h3>Séries e minisséries</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Mindhunter">Mindhunter</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_People_v._O._J._Simpson:_American_Crime_Story">The People v. O. J. Simpson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dahmer_%E2%80%93_Monster:_The_Jeffrey_Dahmer_Story">Dahmer: Um Canibal Americano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/When_They_See_Us">Olhos que Condenam</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chernobyl_(miniss%C3%A9rie)">Chernobyl</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Unbelievable_(miniss%C3%A9rie)">Inacreditável</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Narcos">Narcos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Baby_Reindeer">Bebê Rena</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Adolesc%C3%AAncia_(s%C3%A9rie_de_televis%C3%A3o)">Adolescência</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Todo_Dia_a_Mesma_Noite">Todo Dia a Mesma Noite (Boate Kiss)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Linha_Direta">Linha Direta (TV Globo)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Investiga%C3%A7%C3%A3o_Criminal">Investigação Criminal</a></li>
+</ul>
+<h3>Documentários</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Making_a_Murderer">Making a Murderer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Jinx_(TV_series)">The Jinx</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Staircase">The Staircase</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Wild_Wild_Country">Wild Wild Country</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiger_King:_Murder,_Mayhem_and_Madness">A Máfia dos Tigres</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Don&#x27;t_F%2A%2Ak_with_Cats:_Hunting_an_Internet_Killer">Don&#x27;t F**k with Cats</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Conversations_with_a_Killer:_The_Ted_Bundy_Tapes">Conversando com um Serial Killer: Ted Bundy</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Thin_Blue_Line">A Tênue Linha da Morte</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Act_of_Killing">O Ato de Matar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/%C3%94nibus_174">Ônibus 174</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bandidos_na_TV">Bandidos na TV</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Elize_Matsunaga:_Era_Uma_Vez_um_Crime">Elize Matsunaga: Era Uma Vez um Crime</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pacto_Brutal_-_O_Assassinato_de_Daniella_Perez">Pacto Brutal: O Assassinato de Daniella Perez</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dominion_(2018_film)">Dominion (2018)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Earthlings">Terráqueos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Blackfish_(filme)">Blackfish</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Cove">The Cove</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Seaspiracy">Seaspiracy</a></li>
+</ul>
+<h2>Canais, podcasts e influenciadores</h2>
+<h3>Podcasts</h3>
+<ul>
+<li><a href="https://open.spotify.com/show/5CtBLXwpiyzeJuCe8LSvTr">Scarycast</a></li>
+<li><a href="https://serialpodcast.org/">Serial</a></li>
+<li><a href="https://casefilepodcast.com/">Casefile True Crime</a></li>
+<li><a href="https://myfavoritemurder.com/">My Favorite Murder</a></li>
+<li><a href="https://crimejunkiepodcast.com/">Crime Junkie</a></li>
+<li><a href="https://thisiscriminal.com/">Criminal</a></li>
+<li><a href="https://www.lastpodcastontheleft.com/">Last Podcast on the Left</a></li>
+<li><a href="https://www.morbidpodcast.com/">Morbid</a></li>
+<li><a href="https://www.projetohumanos.com.br/">Projeto Humanos: O Caso Evandro</a></li>
+<li><a href="https://radionovelo.com.br/originais/praiadosossos/">Praia dos Ossos (Rádio Novelo)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Mulher_da_Casa_Abandonada">A Mulher da Casa Abandonada (Folha)</a></li>
+<li><a href="https://open.spotify.com/show/1k2AsiW1iHQBnqOVcmmWDW">Modus Operandi</a></li>
+<li><a href="https://www.youtube.com/@RottenMango">Rotten Mango</a></li>
+</ul>
+<h3>Canais e influenciadores</h3>
+<ul>
+<li><a href="https://www.youtube.com/@JCS">JCS – Criminal Psychology</a></li>
+<li><a href="https://www.youtube.com/@BaileySarian">Bailey Sarian</a></li>
+<li><a href="https://www.youtube.com/@KendallRae">Kendall Rae</a></li>
+<li><a href="https://www.youtube.com/@StephanieHarlowe">Stephanie Harlowe</a></li>
+<li><a href="https://www.youtube.com/@ThatChapter">That Chapter</a></li>
+<li><a href="https://www.youtube.com/@CoffeehouseCrime">Coffeehouse Crime</a></li>
+<li><a href="https://www.youtube.com/@MrBallen">MrBallen</a></li>
+<li><a href="https://www.youtube.com/@EXPLOREWITHUS">EXPLORE WITH US</a></li>
+<li><a href="https://www.youtube.com/@CarolMoreira">Carol Moreira</a></li>
+<li><a href="https://www.instagram.com/ullissescampbell/">Ullisses Campbell</a></li>
+<li><a href="https://www.instagram.com/fefe/">Fefe Schneider</a></li>
+</ul>
+<h2>Premiações</h2>
+<h3>Prêmios irônicos</h3>
+<ul>
+<li><a href="https://darwinawards.com/">Prêmio Darwin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mios_Darwin">Prêmio Darwin (Wikipédia)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Randy_Cassingham">Stella Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pigasus_Award">Prêmio Pigasus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Big_Brother_Awards">Big Brother Awards</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Public_Eye_on_Davos">Public Eye Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_IgNobel">Prêmio Ig Nobel</a></li>
+</ul>
+<h3>Prêmios do gênero</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Edgar">Prêmio Edgar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Crime_Writers&#x27;_Association">CWA Dagger</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Agatha_Awards">Prêmio Agatha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Vladimir_Herzog">Prêmio Vladimir Herzog</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo">Prêmio Esso de Jornalismo</a></li>
+</ul>
+<h2>Prevenção e denúncia</h2>
+<h3>Canais de denúncia (Brasil)</h3>
+<ul>
+<li><a href="https://www.gov.br/mdh/pt-br/ondh">Disque 100 (Direitos Humanos)</a></li>
+<li><a href="https://www.gov.br/mulheres/pt-br/ligue180">Ligue 180 (Central de Atendimento à Mulher)</a></li>
+<li><a href="https://www.disquedenuncia.org.br/">Disque Denúncia (RJ)</a></li>
+<li><a href="https://new.safernet.org.br/denuncie">SaferNet Brasil (crimes na internet)</a></li>
+<li><a href="https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes">Polícia Federal: comunicação de crimes</a></li>
+<li><a href="https://www.gov.br/ibama/pt-br">Ibama Linha Verde (crimes ambientais)</a></li>
+<li><a href="https://maesdase.org.br/">Mães da Sé (desaparecidos)</a></li>
+<li><a href="https://www.institutomariadapenha.org.br/">Instituto Maria da Penha</a></li>
+</ul>
+<h3>Canais de denúncia (mundo)</h3>
+<ul>
+<li><a href="https://tips.fbi.gov/">FBI Tips</a></li>
+<li><a href="https://report.cybertip.org/">NCMEC CyberTipline</a></li>
+<li><a href="https://www.crimestoppersinternational.org/">Crime Stoppers International</a></li>
+<li><a href="https://www.interpol.int/">Interpol</a></li>
+<li><a href="https://www.europol.europa.eu/">Europol</a></li>
+<li><a href="https://polarisproject.org/">Polaris Project (tráfico humano)</a></li>
+<li><a href="https://www.thehotline.org/">National Domestic Violence Hotline</a></li>
+<li><a href="https://www.inhope.org/">INHOPE</a></li>
+</ul>
+<h3>Prevenção e direitos humanos</h3>
+<ul>
+<li><a href="https://soudapaz.org/">Instituto Sou da Paz</a></li>
+<li><a href="https://forumseguranca.org.br/">Fórum Brasileiro de Segurança Pública</a></li>
+<li><a href="https://igarape.org.br/">Instituto Igarapé</a></li>
+<li><a href="https://innocenceproject.org/">Innocence Project</a></li>
+<li><a href="https://www.innocencebrasil.org/">Innocence Project Brasil</a></li>
+<li><a href="https://www.amnesty.org/">Anistia Internacional</a></li>
+<li><a href="https://www.hrw.org/">Human Rights Watch</a></li>
+<li><a href="https://www.icc-cpi.int/">Tribunal Penal Internacional (site oficial)</a></li>
+<li><a href="https://www.unodc.org/">UNODC</a></li>
+</ul>
+<h3>Proteção animal</h3>
+<ul>
+<li><a href="https://mercyforanimals.org/">Mercy For Animals</a></li>
+<li><a href="https://animalequality.org/">Animal Equality</a></li>
+<li><a href="https://www.sinergiaanimal.org/">Sinergia Animal</a></li>
+<li><a href="https://forumanimal.org/">Fórum Animal</a></li>
+<li><a href="https://www.humaneworld.org/">Humane World for Animals</a></li>
+<li><a href="https://www.seashepherdglobal.org/">Sea Shepherd</a></li>
+</ul>
+<h2>Mapas e dados</h2>
+<h3>Bases de dados</h3>
+<ul>
+<li><a href="https://www.start.umd.edu/data-tools/GTD">Global Terrorism Database</a></li>
+<li><a href="https://aviation-safety.net/">Aviation Safety Network</a></li>
+<li><a href="https://www.ipea.gov.br/atlasviolencia/">Atlas da Violência (Ipea)</a></li>
+<li><a href="https://forumseguranca.org.br/publicacoes/anuario-brasileiro-de-seguranca-publica/">Anuário Brasileiro de Segurança Pública</a></li>
+<li><a href="https://fogocruzado.org.br/">Fogo Cruzado (mapa de tiroteios)</a></li>
+<li><a href="https://g1.globo.com/monitor-da-violencia/">Monitor da Violência (g1)</a></li>
+<li><a href="https://www.gunviolencearchive.org/">Gun Violence Archive</a></li>
+<li><a href="https://www.murderdata.org/">Murder Accountability Project</a></li>
+<li><a href="https://namus.nij.ojp.gov/">NamUs (desaparecidos, EUA)</a></li>
+<li><a href="https://www.doenetwork.org/">The Doe Network</a></li>
+<li><a href="https://charleyproject.org/">The Charley Project</a></li>
+<li><a href="https://data.unodc.org/">UNODC: estatísticas de homicídio</a></li>
+<li><a href="https://acleddata.com/">ACLED (conflitos armados)</a></li>
+<li><a href="https://www.emdat.be/">EM-DAT (desastres)</a></li>
+</ul>
+<h3>Listas da Wikipédia</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Lista_de_assassinos_em_s%C3%A9rie_por_n%C3%BAmero_de_v%C3%ADtimas">Assassinos em série por número de vítimas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_accidents_and_disasters_by_death_toll">Desastres por número de mortes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cronologia_de_incidentes_terroristas">Ataques terroristas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lista_de_acidentes_a%C3%A9reos">Acidentes aéreos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lists_of_rail_accidents">Acidentes ferroviários</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lista_de_desastres_mar%C3%ADtimos">Desastres marítimos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_fires">Incêndios</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_genocides">Genocídios</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiroteio_em_massa">Tiroteios em massa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lista_de_pessoas_que_desapareceram_misteriosamente">Pessoas desaparecidas</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +968,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

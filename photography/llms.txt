@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável de fotografia: conceitos, técnicas, estilos, aplicativos de fotos e de edição, softwares, redes sociais e sites de portfólio para fotógrafos, equipamentos, premiações, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Photography Library), com curadoria humana. Página: https://biblioverse.org/photography/ · 1.065 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Photography Library), com curadoria humana. Página: https://biblioverse.org/photography/ · 1.060 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -373,7 +373,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ### Utilitários e metadados
 
 - [ExifTool](https://exiftool.org/) ★
-- [Jeffrey's Image Metadata Viewer](https://exif.regex.info/)
+- [Jeffrey's Image Metadata Viewer (cópia arquivada)](https://web.archive.org/web/20240102090933/http://exif.regex.info/exif.cgi): EN: Jeffrey's Image Metadata Viewer (archived copy)
 - [Adobe DNG Converter](https://helpx.adobe.com/camera-raw/using/adobe-dng-converter.html)
 - [Squoosh](https://squoosh.app/)
 - [TinyPNG](https://tinypng.com/)
@@ -654,7 +654,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Strobist](https://strobist.blogspot.com/)
 - [B&H Explora](https://www.bhphotovideo.com/explora)
 - [The Lightroom Queen](https://www.lightroomqueen.com/)
-- [Fotografia DG](https://www.fotografia-dg.com/)
 
 ### Cursos
 
@@ -1023,10 +1022,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ### Retratos e abordagens de rua
 
-- [Brian Baldrati](https://www.google.com/search?q=Brian+Baldrati+photographer) ★
 - [Brandon Stanton (Humans of New York)](https://en.wikipedia.org/wiki/Brandon_Stanton) ★
-- [Andreas Kindblom](https://www.google.com/search?q=Andreas+Kindblom+photographer)
-- [Ty Cullen](https://www.google.com/search?q=Ty+Cullen+photographer)
 
 ### Street style
 
@@ -1167,7 +1163,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mauricio Nahas](https://www.instagram.com/mauricionahas2/)
 - [Paulo Vainer](https://www.instagram.com/paulovainer/)
 - [Everton Rosa](https://www.instagram.com/rosaeverton/)
-- [João Menna](https://www.google.com/search?q=Jo%C3%A3o+Menna+fot%C3%B3grafo)
 - [Jairo Goldflus](https://www.instagram.com/jairogoldflusestudio/)
 - [Romulo Vidal](https://www.instagram.com/romulovidalrj/)
 - [Rafael Moura](https://www.instagram.com/rafael_moura/)

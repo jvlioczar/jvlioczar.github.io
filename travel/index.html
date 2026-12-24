@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="travel" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,573 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Conceitos fundamentais</h2>
+<h3>Tipos de viagem</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Tourism">Turismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Backpacking_(travel)">Mochilão (backpacking)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Road_trip">Road trip</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ecotourism">Ecoturismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adventure_travel">Turismo de aventura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cultural_tourism">Turismo cultural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Culinary_tourism">Turismo gastronômico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Religious_tourism">Turismo religioso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Medical_tourism">Turismo de saúde</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Business_travel">Viagem de negócios</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sustainable_tourism">Turismo sustentável</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Slow_travel">Slow travel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_nomad">Nômade digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gap_year">Gap year</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Voluntourism">Volunturismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Honeymoon">Lua de mel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cruise_ship">Cruzeiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Overtourism">Overtourism</a></li>
+</ul>
+<h3>Documentos e fronteiras</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Passport">Passaporte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Travel_visa">Visto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Visa_requirements_for_Brazilian_citizens">Exigências de visto para brasileiros</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Schengen_Area">Espaço Schengen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Electronic_System_for_Travel_Authorization">ESTA (Estados Unidos)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/European_Travel_Information_and_Authorisation_System">ETIAS (União Europeia)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Travel_insurance">Seguro viagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Border_control">Controle de fronteira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Customs">Alfândega</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Duty-free_shop">Free shop (duty-free)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/International_Certificate_of_Vaccination_or_Prophylaxis">Certificado Internacional de Vacinação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/International_Driving_Permit">Permissão Internacional para Dirigir</a></li>
+</ul>
+<h3>Transporte</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Airline">Companhia aérea</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Low-cost_carrier">Companhia aérea de baixo custo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Airline_alliance">Aliança aérea</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frequent-flyer_program">Programa de milhas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Overbooking">Overbooking</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jet_lag">Jet lag</a></li>
+<li><a href="https://en.wikipedia.org/wiki/High-speed_rail">Trem de alta velocidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Interrail">Interrail</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Car_rental">Aluguel de carro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hitchhiking">Carona</a></li>
+</ul>
+<h3>Hospedagem</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Hotel">Hotel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hostel">Albergue (hostel)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bed_and_breakfast">Pousada (bed and breakfast)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vacation_rental">Aluguel por temporada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Resort">Resort</a></li>
+<li><a href="https://en.wikipedia.org/wiki/All-inclusive_resort">All inclusive</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Camping">Camping</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Glamping">Glamping</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hospitality_exchange">Hospitalidade gratuita (hospitality exchange)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/House_sitting">House sitting</a></li>
+</ul>
+<h3>Dinheiro, saúde e dia a dia</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Bureau_de_change">Casa de câmbio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imposto_sobre_Opera%C3%A7%C3%B5es_Financeiras">IOF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gratuity">Gorjeta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Purchasing_power_parity">Paridade do poder de compra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Travel_itinerary">Roteiro de viagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Time_zone">Fuso horário</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets">Tomadas e voltagens pelo mundo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ESIM">eSIM</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roaming">Roaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baggage">Bagagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Culture_shock">Choque cultural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Altitude_sickness">Mal de altitude</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Travelers%27_diarrhea">Diarreia do viajante</a></li>
+</ul>
+<h2>Planejamento e inspiração</h2>
+<h3>Guias e wikis</h3>
+<ul>
+<li><a href="https://www.wikivoyage.org/">Wikivoyage</a></li>
+<li><a href="https://www.lonelyplanet.com/">Lonely Planet</a></li>
+<li><a href="https://www.atlasobscura.com/">Atlas Obscura</a></li>
+<li><a href="https://www.ricksteves.com/">Rick Steves</a></li>
+<li><a href="https://www.roughguides.com/">Rough Guides</a></li>
+<li><a href="https://www.fodors.com/">Fodor&#x27;s</a></li>
+<li><a href="https://www.frommers.com/">Frommer&#x27;s</a></li>
+<li><a href="https://www.timeout.com/">Time Out</a></li>
+<li><a href="https://theculturetrip.com/">Culture Trip</a></li>
+<li><a href="https://wikitravel.org/">Wikitravel</a></li>
+</ul>
+<h3>Revistas e portais</h3>
+<ul>
+<li><a href="https://www.nationalgeographic.com/travel">National Geographic Travel</a></li>
+<li><a href="https://www.cntraveler.com/">Condé Nast Traveler</a></li>
+<li><a href="https://www.travelandleisure.com/">Travel + Leisure</a></li>
+<li><a href="https://www.melhoresdestinos.com.br/">Melhores Destinos</a></li>
+<li><a href="https://viagemeturismo.abril.com.br/">Viagem e Turismo</a></li>
+</ul>
+<h3>Roteiros e organização</h3>
+<ul>
+<li><a href="https://wanderlog.com/">Wanderlog</a></li>
+<li><a href="https://www.tripit.com/">TripIt</a></li>
+<li><a href="https://www.rome2rio.com/">Rome2Rio</a></li>
+<li><a href="https://www.google.com/travel/explore">Google Travel (Explorar)</a></li>
+<li><a href="https://www.tripadvisor.com/">Tripadvisor</a></li>
+<li><a href="https://roadtrippers.com/">Roadtrippers</a></li>
+<li><a href="https://www.visitacity.com/">Visit A City</a></li>
+</ul>
+<h3>Clima e época certa</h3>
+<ul>
+<li><a href="https://weatherspark.com/">Weather Spark</a></li>
+<li><a href="https://en.climate-data.org/">Climate-Data.org</a></li>
+<li><a href="https://www.timeanddate.com/holidays/">Feriados pelo mundo (Time and Date)</a></li>
+</ul>
+<h3>Custo e orçamento</h3>
+<ul>
+<li><a href="https://www.numbeo.com/cost-of-living/">Numbeo</a></li>
+<li><a href="https://www.budgetyourtrip.com/">Budget Your Trip</a></li>
+<li><a href="https://www.expatistan.com/cost-of-living">Expatistan</a></li>
+<li><a href="https://www.xe.com/">XE (câmbio)</a></li>
+</ul>
+<h2>Passagens e transporte</h2>
+<h3>Busca de voos</h3>
+<ul>
+<li><a href="https://www.google.com/travel/flights">Google Flights</a></li>
+<li><a href="https://www.skyscanner.com/">Skyscanner</a></li>
+<li><a href="https://www.kayak.com/">Kayak</a></li>
+<li><a href="https://www.momondo.com/">Momondo</a></li>
+<li><a href="https://www.kiwi.com/">Kiwi.com</a></li>
+<li><a href="https://www.expedia.com/">Expedia</a></li>
+<li><a href="https://www.hopper.com/">Hopper</a></li>
+<li><a href="https://www.going.com/">Going</a></li>
+<li><a href="https://www.secretflying.com/">Secret Flying</a></li>
+<li><a href="https://www.decolar.com/">Decolar</a></li>
+<li><a href="https://www.maxmilhas.com.br/">MaxMilhas</a></li>
+<li><a href="https://www.passagensimperdiveis.com.br/">Passagens Imperdíveis</a></li>
+</ul>
+<h3>Companhias aéreas do Brasil e América Latina</h3>
+<ul>
+<li><a href="https://www.latamairlines.com/">LATAM</a></li>
+<li><a href="https://www.voegol.com.br/">GOL</a></li>
+<li><a href="https://www.voeazul.com.br/">Azul</a></li>
+<li><a href="https://www.avianca.com/">Avianca</a></li>
+<li><a href="https://www.copaair.com/">Copa Airlines</a></li>
+<li><a href="https://www.aerolineas.com.ar/">Aerolíneas Argentinas</a></li>
+<li><a href="https://aeromexico.com/">Aeroméxico</a></li>
+</ul>
+<h3>Companhias aéreas internacionais</h3>
+<ul>
+<li><a href="https://www.emirates.com/">Emirates</a></li>
+<li><a href="https://www.qatarairways.com/">Qatar Airways</a></li>
+<li><a href="https://www.singaporeair.com/">Singapore Airlines</a></li>
+<li><a href="https://www.turkishairlines.com/">Turkish Airlines</a></li>
+<li><a href="https://www.etihad.com/">Etihad Airways</a></li>
+<li><a href="https://www.aa.com/">American Airlines</a></li>
+<li><a href="https://www.delta.com/">Delta Air Lines</a></li>
+<li><a href="https://www.united.com/">United Airlines</a></li>
+<li><a href="https://www.aircanada.com/">Air Canada</a></li>
+<li><a href="https://www.lufthansa.com/">Lufthansa</a></li>
+<li><a href="https://www.airfrance.com/">Air France</a></li>
+<li><a href="https://www.klm.com/">KLM</a></li>
+<li><a href="https://www.britishairways.com/">British Airways</a></li>
+<li><a href="https://www.iberia.com/">Iberia</a></li>
+<li><a href="https://www.flytap.com/">TAP Air Portugal</a></li>
+<li><a href="https://www.ita-airways.com/">ITA Airways</a></li>
+<li><a href="https://www.swiss.com/">Swiss</a></li>
+<li><a href="https://www.cathaypacific.com/">Cathay Pacific</a></li>
+<li><a href="https://www.jal.com/">Japan Airlines</a></li>
+<li><a href="https://www.ana.co.jp/">ANA</a></li>
+<li><a href="https://www.koreanair.com/">Korean Air</a></li>
+<li><a href="https://www.airindia.com/">Air India</a></li>
+<li><a href="https://www.qantas.com/">Qantas</a></li>
+<li><a href="https://www.airnewzealand.com/">Air New Zealand</a></li>
+<li><a href="https://www.ethiopianairlines.com/">Ethiopian Airlines</a></li>
+<li><a href="https://www.royalairmaroc.com/">Royal Air Maroc</a></li>
+</ul>
+<h3>Companhias aéreas de baixo custo</h3>
+<ul>
+<li><a href="https://www.ryanair.com/">Ryanair</a></li>
+<li><a href="https://www.easyjet.com/">easyJet</a></li>
+<li><a href="https://wizzair.com/">Wizz Air</a></li>
+<li><a href="https://www.vueling.com/">Vueling</a></li>
+<li><a href="https://www.southwest.com/">Southwest Airlines</a></li>
+<li><a href="https://www.jetblue.com/">JetBlue</a></li>
+<li><a href="https://www.airasia.com/">AirAsia</a></li>
+<li><a href="https://www.flyscoot.com/">Scoot</a></li>
+<li><a href="https://www.jetstar.com/">Jetstar</a></li>
+<li><a href="https://www.goindigo.in/">IndiGo</a></li>
+<li><a href="https://www.volaris.com/">Volaris</a></li>
+<li><a href="https://jetsmart.com/">JetSMART</a></li>
+<li><a href="https://flybondi.com/">Flybondi</a></li>
+<li><a href="https://www.skyairline.com/">Sky Airline</a></li>
+<li><a href="https://flynorse.com/">Norse Atlantic Airways</a></li>
+</ul>
+<h3>Alianças e rankings de companhias aéreas</h3>
+<ul>
+<li><a href="https://www.staralliance.com/">Star Alliance</a></li>
+<li><a href="https://www.oneworld.com/">oneworld</a></li>
+<li><a href="https://www.skyteam.com/">SkyTeam</a></li>
+<li><a href="https://www.worldairlineawards.com/">Skytrax World Airline Awards</a></li>
+<li><a href="https://www.airlineratings.com/">AirlineRatings</a></li>
+</ul>
+<h3>Milhas e pontos</h3>
+<ul>
+<li><a href="https://thepointsguy.com/">The Points Guy</a></li>
+<li><a href="https://passageirodeprimeira.com/">Passageiro de Primeira</a></li>
+<li><a href="https://seats.aero/">Seats.aero</a></li>
+<li><a href="https://www.smiles.com.br/">Smiles</a></li>
+<li><a href="https://latampass.latam.com/">LATAM Pass</a></li>
+<li><a href="https://www.voeazul.com.br/">Azul Fidelidade</a></li>
+<li><a href="https://www.livelo.com.br/">Livelo</a></li>
+<li><a href="https://www.esfera.com.vc/">Esfera</a></li>
+</ul>
+<h3>Voos, aeroportos e direitos</h3>
+<ul>
+<li><a href="https://www.flightradar24.com/">Flightradar24</a></li>
+<li><a href="https://www.flightaware.com/">FlightAware</a></li>
+<li><a href="https://www.flighty.com/">Flighty</a></li>
+<li><a href="https://www.aerolopa.com/">aeroLOPA (mapas de assentos)</a></li>
+<li><a href="https://www.sleepinginairports.net/">Sleeping in Airports</a></li>
+<li><a href="https://www.prioritypass.com/">Priority Pass</a></li>
+<li><a href="https://www.airhelp.com/">AirHelp</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Air_Passengers_Rights_Regulation">Regulamento europeu de direitos dos passageiros (EU261)</a></li>
+<li><a href="https://www.gov.br/anac/pt-br">ANAC</a></li>
+</ul>
+<h3>Trens, ônibus e balsas</h3>
+<ul>
+<li><a href="https://www.seat61.com/">The Man in Seat 61</a></li>
+<li><a href="https://www.omio.com/">Omio</a></li>
+<li><a href="https://www.thetrainline.com/">Trainline</a></li>
+<li><a href="https://www.interrail.com/en">Interrail e Eurail</a></li>
+<li><a href="https://www.amtrak.com/">Amtrak</a></li>
+<li><a href="https://japanrailpass.net/">Japan Rail Pass</a></li>
+<li><a href="https://www.flixbus.com/">FlixBus</a></li>
+<li><a href="https://12go.asia/">12Go</a></li>
+<li><a href="https://www.directferries.com/">Direct Ferries</a></li>
+<li><a href="https://www.blablacar.com/">BlaBlaCar</a></li>
+<li><a href="https://www.clickbus.com.br/">ClickBus</a></li>
+<li><a href="https://www.buser.com.br/">Buser</a></li>
+</ul>
+<h3>Carros e mobilidade urbana</h3>
+<ul>
+<li><a href="https://citymapper.com/">Citymapper</a></li>
+<li><a href="https://moovitapp.com/">Moovit</a></li>
+<li><a href="https://www.waze.com/">Waze</a></li>
+<li><a href="https://www.uber.com/">Uber</a></li>
+<li><a href="https://bolt.eu/">Bolt</a></li>
+<li><a href="https://www.grab.com/">Grab</a></li>
+<li><a href="https://www.rentalcars.com/">Rentalcars.com</a></li>
+<li><a href="https://www.discovercars.com/">DiscoverCars</a></li>
+<li><a href="https://turo.com/">Turo</a></li>
+<li><a href="https://www.localiza.com/">Localiza</a></li>
+<li><a href="https://www.movida.com.br/">Movida</a></li>
+</ul>
+<h2>Hospedagem</h2>
+<h3>Hotéis e reservas</h3>
+<ul>
+<li><a href="https://www.booking.com/">Booking.com</a></li>
+<li><a href="https://www.airbnb.com/">Airbnb</a></li>
+<li><a href="https://www.hostelworld.com/">Hostelworld</a></li>
+<li><a href="https://www.hotels.com/">Hotels.com</a></li>
+<li><a href="https://www.agoda.com/">Agoda</a></li>
+<li><a href="https://www.trivago.com/">Trivago</a></li>
+<li><a href="https://www.vrbo.com/">Vrbo</a></li>
+<li><a href="https://www.trip.com/">Trip.com</a></li>
+</ul>
+<h3>Redes hoteleiras</h3>
+<ul>
+<li><a href="https://www.marriott.com/">Marriott Bonvoy</a></li>
+<li><a href="https://www.hilton.com/">Hilton</a></li>
+<li><a href="https://all.accor.com/">Accor (ALL)</a></li>
+<li><a href="https://www.ihg.com/">IHG</a></li>
+<li><a href="https://www.hyatt.com/">Hyatt</a></li>
+</ul>
+<h3>Trocas, voluntariado e camping</h3>
+<ul>
+<li><a href="https://www.couchsurfing.com/">Couchsurfing</a></li>
+<li><a href="https://www.worldpackers.com/">Worldpackers</a></li>
+<li><a href="https://www.workaway.info/">Workaway</a></li>
+<li><a href="https://www.helpx.net/">HelpX</a></li>
+<li><a href="https://wwoof.net/">WWOOF</a></li>
+<li><a href="https://www.servas.org/">Servas International</a></li>
+<li><a href="https://www.trustedhousesitters.com/">TrustedHousesitters</a></li>
+<li><a href="https://www.homeexchange.com/">HomeExchange</a></li>
+<li><a href="https://www.hipcamp.com/">Hipcamp</a></li>
+</ul>
+<h2>Experiências e atrações</h2>
+<h3>Passeios e ingressos</h3>
+<ul>
+<li><a href="https://www.getyourguide.com/">GetYourGuide</a></li>
+<li><a href="https://www.viator.com/">Viator</a></li>
+<li><a href="https://www.klook.com/">Klook</a></li>
+<li><a href="https://www.civitatis.com/">Civitatis</a></li>
+<li><a href="https://www.tiqets.com/">Tiqets</a></li>
+<li><a href="https://www.headout.com/">Headout</a></li>
+<li><a href="https://gocity.com/">Go City</a></li>
+<li><a href="https://www.guruwalk.com/">GuruWalk (free tours)</a></li>
+<li><a href="https://www.freetour.com/">Freetour.com</a></li>
+<li><a href="https://www.vacayit.com/">Vacayit (audioguias)</a></li>
+</ul>
+<h3>Gastronomia</h3>
+<ul>
+<li><a href="https://www.tasteatlas.com/">TasteAtlas</a></li>
+<li><a href="https://guide.michelin.com/">Guia Michelin</a></li>
+<li><a href="https://www.happycow.net/">HappyCow (vegano e vegetariano)</a></li>
+<li><a href="https://www.thefork.com/">TheFork</a></li>
+<li><a href="https://www.opentable.com/">OpenTable</a></li>
+<li><a href="https://www.yelp.com/">Yelp</a></li>
+<li><a href="https://www.eater.com/">Eater</a></li>
+</ul>
+<h3>Natureza e trilhas</h3>
+<ul>
+<li><a href="https://www.alltrails.com/">AllTrails</a></li>
+<li><a href="https://www.wikiloc.com/">Wikiloc</a></li>
+<li><a href="https://www.komoot.com/">Komoot</a></li>
+<li><a href="https://www.nps.gov/">National Park Service (EUA)</a></li>
+<li><a href="https://www.recreation.gov/">Recreation.gov</a></li>
+<li><a href="https://www.gov.br/icmbio/">ICMBio (parques nacionais do Brasil)</a></li>
+<li><a href="https://www.surfline.com/">Surfline</a></li>
+</ul>
+<h3>Patrimônios e cultura</h3>
+<ul>
+<li><a href="https://whc.unesco.org/en/list/">Patrimônio Mundial da UNESCO</a></li>
+<li><a href="https://artsandculture.google.com/">Google Arts &amp; Culture</a></li>
+<li><a href="https://world.new7wonders.com/">New 7 Wonders</a></li>
+</ul>
+<h2>Comunidades e redes sociais</h2>
+<h3>Fóruns e comunidades</h3>
+<ul>
+<li><a href="https://www.tripadvisor.com/ForumHome">Fóruns do Tripadvisor</a></li>
+<li><a href="https://www.flyertalk.com/">FlyerTalk</a></li>
+<li><a href="https://www.reddit.com/r/travel/">r/travel</a></li>
+<li><a href="https://www.reddit.com/r/solotravel/">r/solotravel</a></li>
+<li><a href="https://www.reddit.com/r/onebag/">r/onebag</a></li>
+<li><a href="https://www.mochileiros.com/">Mochileiros.com</a></li>
+<li><a href="https://nomads.com/">Nomads.com</a></li>
+<li><a href="https://www.travelmassive.com/">Travel Massive</a></li>
+</ul>
+<h3>Diários e mapas de viagem</h3>
+<ul>
+<li><a href="https://www.polarsteps.com/">Polarsteps</a></li>
+<li><a href="https://findpenguins.com/">FindPenguins</a></li>
+<li><a href="https://visitedapp.com/">Visited</a></li>
+</ul>
+<h2>Blogs e criadores</h2>
+<h3>Blogs internacionais</h3>
+<ul>
+<li><a href="https://www.nomadicmatt.com/">Nomadic Matt</a></li>
+<li><a href="https://expertvagabond.com/">Expert Vagabond</a></li>
+<li><a href="https://www.adventurouskate.com/">Adventurous Kate</a></li>
+<li><a href="https://www.theblondeabroad.com/">The Blonde Abroad</a></li>
+<li><a href="https://www.migrationology.com/">Migrationology</a></li>
+</ul>
+<h3>Blogs brasileiros</h3>
+<ul>
+<li><a href="https://www.viajenaviagem.com/">Viaje na Viagem</a></li>
+<li><a href="https://www.360meridianos.com/">360meridianos</a></li>
+<li><a href="https://www.matraqueando.com.br/">Matraqueando</a></li>
+<li><a href="https://www.maladeaventuras.com/">Mala de Aventuras</a></li>
+</ul>
+<h3>Criadores no Instagram</h3>
+<ul>
+<li><a href="https://www.instagram.com/tamaraklink/">Tamara Klink</a></li>
+<li><a href="https://www.instagram.com/lexielimitless/">Lexie Alford (Lexie Limitless)</a></li>
+<li><a href="https://www.instagram.com/thebucketlistfamily/">The Bucket List Family</a></li>
+<li><a href="https://www.instagram.com/muradosmann/">Murad Osmann (#FollowMeTo)</a></li>
+<li><a href="https://www.instagram.com/chrisburkard/">Chris Burkard</a></li>
+<li><a href="https://www.instagram.com/196sonhos/">196 Sonhos (Anderson Dias)</a></li>
+<li><a href="https://www.instagram.com/louiscole/">Louis Cole</a></li>
+<li><a href="https://www.instagram.com/alexstrohl/">Alex Strohl</a></li>
+<li><a href="https://www.instagram.com/gypsea_lust/">Lauren Bullen (Gypsea Lust)</a></li>
+<li><a href="https://www.instagram.com/danielkordan/">Daniel Kordan</a></li>
+<li><a href="https://www.instagram.com/jackmorris/">Jack Morris</a></li>
+<li><a href="https://www.instagram.com/itchybootstravel/">Itchy Boots (Noraly)</a></li>
+<li><a href="https://www.instagram.com/petersantenello/">Peter Santenello</a></li>
+<li><a href="https://www.instagram.com/karaandnate/">Kara and Nate</a></li>
+<li><a href="https://www.instagram.com/luisitocomunica/">Luisito Comunica</a></li>
+<li><a href="https://www.instagram.com/aselmustafaeva/">Asel Mustafaeva</a></li>
+<li><a href="https://www.instagram.com/pierretlambert/">Pierre T. Lambert</a></li>
+<li><a href="https://www.instagram.com/travelingwithkristin/">Kristin Wilson (Traveling with Kristin)</a></li>
+<li><a href="https://www.instagram.com/marinaguaragna/">Marina Guaragna</a></li>
+<li><a href="https://www.instagram.com/drewbinsky/">Drew Binsky</a></li>
+<li><a href="https://www.instagram.com/lostleblanc/">Lost LeBlanc</a></li>
+<li><a href="https://www.instagram.com/expertvagabond/">Expert Vagabond (Matt Karsten)</a></li>
+<li><a href="https://www.instagram.com/nomadicmatt/">Nomadic Matt</a></li>
+<li><a href="https://www.instagram.com/migrationology/">Mark Wiens</a></li>
+<li><a href="https://www.instagram.com/eamonandbec/">Eamon &amp; Bec</a></li>
+<li><a href="https://www.instagram.com/samkolder/">Sam Kolder</a></li>
+<li><a href="https://www.instagram.com/beautifuldestinations/">Beautiful Destinations</a></li>
+<li><a href="https://www.instagram.com/natgeotravel/">National Geographic Travel</a></li>
+<li><a href="https://www.instagram.com/partiuintercambio/">Partiu Intercâmbio</a></li>
+<li><a href="https://www.instagram.com/travelandshare/">Travel and Share (Romulo e Mirella)</a></li>
+<li><a href="https://www.instagram.com/poraidekombi/">Por Aí de Kombi (Vanessa e Lorenzo)</a></li>
+<li><a href="https://www.instagram.com/numpulo/">Num Pulo (Daniel Negreiros e Paula Albino)</a></li>
+<li><a href="https://www.instagram.com/viajesemlimites/">Viaje Sem Limites (Nataly Castro)</a></li>
+<li><a href="https://www.instagram.com/prefiroviajar/">Prefiro Viajar (Amanda Antunes)</a></li>
+<li><a href="https://www.instagram.com/estevampelomundo/">Estevam Pelo Mundo (Lucas Estevam)</a></li>
+<li><a href="https://www.instagram.com/viajenaviagem/">Viaje na Viagem (Ricardo Freire)</a></li>
+<li><a href="https://www.instagram.com/jessekoz/">Jesse Koz e Shurastey</a></li>
+</ul>
+<h3>Canais no YouTube</h3>
+<ul>
+<li><a href="https://www.youtube.com/@KaraandNate">Kara and Nate</a></li>
+<li><a href="https://www.youtube.com/@drewbinsky">Drew Binsky</a></li>
+<li><a href="https://www.youtube.com/@MarkWiens">Mark Wiens</a></li>
+<li><a href="https://www.youtube.com/@LostLeBlanc">Lost LeBlanc</a></li>
+<li><a href="https://www.youtube.com/@Estevam">Estevam Pelo Mundo</a></li>
+</ul>
+<h2>Destinos</h2>
+<h3>Rankings e turismo mundial</h3>
+<ul>
+<li><a href="https://www.untourism.int/">ONU Turismo (OMT)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Tourism_rankings">Rankings do turismo mundial</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_cities_by_international_visitors">Cidades mais visitadas por turistas estrangeiros</a></li>
+</ul>
+<h3>Américas</h3>
+<ul>
+<li><a href="https://visitbrasil.com/">Visit Brasil</a></li>
+<li><a href="https://www.visittheusa.com/">Visit the USA</a></li>
+<li><a href="https://travel.destinationcanada.com/">Destination Canada</a></li>
+<li><a href="https://www.argentina.travel/">Argentina Travel</a></li>
+<li><a href="https://chile.travel/">Chile Travel</a></li>
+<li><a href="https://www.peru.travel/">Peru Travel</a></li>
+</ul>
+<h3>Europa</h3>
+<ul>
+<li><a href="https://www.france.fr/">France.fr</a></li>
+<li><a href="https://www.italia.it/">Italia.it</a></li>
+<li><a href="https://www.spain.info/">Spain.info</a></li>
+<li><a href="https://www.visitportugal.com/">Visit Portugal</a></li>
+<li><a href="https://www.visitbritain.com/">VisitBritain</a></li>
+<li><a href="https://www.visitgreece.gr/">Visit Greece</a></li>
+<li><a href="https://goturkiye.com/">Go Türkiye</a></li>
+</ul>
+<h3>Ásia e Oceania</h3>
+<ul>
+<li><a href="https://www.japan.travel/">Japan Travel (JNTO)</a></li>
+<li><a href="https://www.tourismthailand.org/">Amazing Thailand</a></li>
+<li><a href="https://www.indonesia.travel/">Wonderful Indonesia</a></li>
+<li><a href="https://vietnam.travel/">Vietnam Travel</a></li>
+<li><a href="https://www.visitdubai.com/">Visit Dubai</a></li>
+<li><a href="https://www.australia.com/">Australia.com</a></li>
+<li><a href="https://www.newzealand.com/">New Zealand</a></li>
+</ul>
+<h3>África e Oriente Médio</h3>
+<ul>
+<li><a href="https://www.experienceegypt.eg/">Experience Egypt</a></li>
+<li><a href="https://www.visitmorocco.com/">Visit Morocco</a></li>
+<li><a href="https://www.southafrica.net/">South Africa Tourism</a></li>
+</ul>
+<h2>Saúde, segurança e documentos</h2>
+<h3>Saúde do viajante</h3>
+<ul>
+<li><a href="https://wwwnc.cdc.gov/travel">CDC Travelers&#x27; Health</a></li>
+<li><a href="https://travelhealthpro.org.uk/">TravelHealthPro (NaTHNaC)</a></li>
+</ul>
+<h3>Alertas e segurança</h3>
+<ul>
+<li><a href="https://www.smartraveller.gov.au/">Smartraveller (Austrália)</a></li>
+<li><a href="https://travel.state.gov/">Travel.State.Gov (EUA)</a></li>
+<li><a href="https://www.gov.uk/foreign-travel-advice">Foreign travel advice (Reino Unido)</a></li>
+<li><a href="https://www.gov.br/mre/pt-br/assuntos/portal-consular">Portal Consular (Itamaraty)</a></li>
+</ul>
+<h3>Vistos e passaporte</h3>
+<ul>
+<li><a href="https://www.passportindex.org/">Passport Index</a></li>
+<li><a href="https://www.henleyglobal.com/passport-index">Henley Passport Index</a></li>
+<li><a href="https://visaguide.world/">VisaGuide.World</a></li>
+<li><a href="https://www.joinsherpa.com/">Sherpa</a></li>
+<li><a href="https://www.ivisa.com/">iVisa</a></li>
+<li><a href="https://esta.cbp.dhs.gov/">ESTA (site oficial)</a></li>
+<li><a href="https://travel-europe.europa.eu/en/etias">ETIAS (site oficial)</a></li>
+<li><a href="https://www.gov.br/pf/pt-br/assuntos/passaporte">Passaporte (Polícia Federal)</a></li>
+</ul>
+<h3>Seguro viagem</h3>
+<ul>
+<li><a href="https://www.worldnomads.com/">World Nomads</a></li>
+<li><a href="https://safetywing.com/">SafetyWing</a></li>
+<li><a href="https://www.allianztravelinsurance.com/">Allianz Travel</a></li>
+<li><a href="https://www.assistcard.com/">Assist Card</a></li>
+<li><a href="https://www.segurospromo.com.br/">Seguros Promo</a></li>
+</ul>
+<h2>Ferramentas do viajante</h2>
+<h3>Mapas e tradução</h3>
+<ul>
+<li><a href="https://www.google.com/maps">Google Maps</a></li>
+<li><a href="https://organicmaps.app/">Organic Maps</a></li>
+<li><a href="https://maps.me/">Maps.me</a></li>
+<li><a href="https://www.openstreetmap.org/">OpenStreetMap</a></li>
+<li><a href="https://translate.google.com/">Google Tradutor</a></li>
+<li><a href="https://www.deepl.com/">DeepL</a></li>
+<li><a href="https://papago.naver.com/">Papago</a></li>
+<li><a href="https://www.duolingo.com/">Duolingo</a></li>
+</ul>
+<h3>Internet e dinheiro</h3>
+<ul>
+<li><a href="https://www.airalo.com/">Airalo</a></li>
+<li><a href="https://esim.holafly.com/">Holafly</a></li>
+<li><a href="https://www.nomadesim.com/">Nomad eSIM</a></li>
+<li><a href="https://wise.com/">Wise</a></li>
+<li><a href="https://www.revolut.com/">Revolut</a></li>
+<li><a href="https://www.nomadglobal.com/">Nomad (conta global)</a></li>
+</ul>
+<h3>Tomadas, fusos e conversões</h3>
+<ul>
+<li><a href="https://www.worldstandards.eu/electricity/plug-voltage-by-country/">World Standards (tomadas e voltagem por país)</a></li>
+<li><a href="https://www.timeanddate.com/">Time and Date</a></li>
+<li><a href="https://everytimezone.com/">Every Time Zone</a></li>
+</ul>
+<h3>Malas e equipamentos</h3>
+<ul>
+<li><a href="https://www.osprey.com/">Osprey</a></li>
+<li><a href="https://www.peakdesign.com/">Peak Design</a></li>
+<li><a href="https://www.tortugabackpacks.com/">Tortuga</a></li>
+<li><a href="https://www.awaytravel.com/">Away</a></li>
+<li><a href="https://www.samsonite.com/">Samsonite</a></li>
+</ul>
+<h2>Livros e pessoas</h2>
+<h3>Livros de viagem</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/70401">Jack Kerouac - On the Road</a></li>
+<li><a href="https://www.goodreads.com/book/show/100247">Rolf Potts - Vagabonding</a></li>
+<li><a href="https://www.goodreads.com/book/show/23422">Alain de Botton - A Arte de Viajar</a></li>
+<li><a href="https://www.goodreads.com/book/show/63689">Paul Theroux - The Great Railway Bazaar</a></li>
+<li><a href="https://www.goodreads.com/book/show/9791">Bill Bryson - Uma Caminhada na Floresta</a></li>
+<li><a href="https://www.goodreads.com/book/show/60869516">Jon Krakauer - Na Natureza Selvagem</a></li>
+<li><a href="https://www.goodreads.com/book/show/19501">Elizabeth Gilbert - Comer, Rezar, Amar</a></li>
+<li><a href="https://www.goodreads.com/book/show/172732">Che Guevara - Diários de Motocicleta</a></li>
+<li><a href="https://www.goodreads.com/book/show/1575430">Amyr Klink - Cem Dias entre Céu e Mar</a></li>
+<li><a href="https://www.goodreads.com/book/show/574929">Marco Polo - As Viagens</a></li>
+</ul>
+<h3>Viajantes e exploradores</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Marco_Polo">Marco Polo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ibn_Battuta">Ibn Battuta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ferdinand_Magellan">Fernão de Magalhães</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomas_Cook">Thomas Cook</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nellie_Bly">Nellie Bly</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anthony_Bourdain">Anthony Bourdain</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tony_Wheeler">Tony Wheeler (Lonely Planet)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rick_Steves">Rick Steves</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michael_Palin">Michael Palin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paul_Theroux">Paul Theroux</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Amyr_Klink">Amyr Klink</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +638,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

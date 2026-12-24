@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="social" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,19 +51,745 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Altruísmo e petições</h2>
+<ul>
+<li><a href="https://change.org/">change.org</a></li>
+<li><a href="https://dosomething.org/">DoSomething</a></li>
+<li><a href="https://forum.effectivealtruism.org/">Effective Altruism</a></li>
+<li><a href="https://givewell.org/">GiveWell</a></li>
+<li><a href="https://globalgiving.org/">GlobalGiving</a></li>
+<li><a href="https://idealist.org/">Idealist</a></li>
+<li><a href="https://kiva.org/">Kiva</a></li>
+</ul>
+<h2>Analytics de redes sociais</h2>
+<ul>
+<li><a href="https://socialblade.com/">Social Blade</a></li>
+<li><a href="https://hypeauditor.com/">HypeAuditor</a></li>
+<li><a href="https://www.modash.io/">Modash</a></li>
+<li><a href="https://metricool.com/">Metricool</a></li>
+<li><a href="https://www.mlabs.com.br/">mLabs</a></li>
+<li><a href="https://www.reportei.com/">Reportei</a></li>
+<li><a href="https://sproutsocial.com/">Sprout Social</a></li>
+<li><a href="https://www.hootsuite.com/">Hootsuite</a></li>
+<li><a href="https://www.brandwatch.com/">Brandwatch</a></li>
+<li><a href="https://www.talkwalker.com/">Talkwalker</a></li>
+<li><a href="https://brand24.com/">Brand24</a></li>
+<li><a href="https://business.facebook.com/">Meta Business Suite</a></li>
+<li><a href="https://studio.youtube.com/">YouTube Studio</a></li>
+<li><a href="https://web.archive.org/web/2023/https://www.crowdtangle.com/">CrowdTangle</a></li>
+</ul>
+<h2>Analytics de sites</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Alexa_Internet">Alexa</a></li>
+<li><a href="https://comscore.com/">Comscore</a></li>
+<li><a href="https://semrush.com/">Semrush</a></li>
+<li><a href="https://similarweb.com/">Similarweb</a></li>
+<li><a href="https://trends.google.com/">Google Trends</a></li>
+<li><a href="https://marketingplatform.google.com/about/analytics/">Google Analytics</a></li>
+<li><a href="https://search.google.com/search-console/about">Google Search Console</a></li>
+<li><a href="https://tagmanager.google.com/">Google Tag Manager</a></li>
+<li><a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a></li>
+<li><a href="https://clarity.microsoft.com/">Microsoft Clarity</a></li>
+<li><a href="https://www.hotjar.com/">Hotjar</a></li>
+<li><a href="https://matomo.org/">Matomo</a></li>
+<li><a href="https://plausible.io/">Plausible</a></li>
+<li><a href="https://usefathom.com/">Fathom</a></li>
+<li><a href="https://umami.is/">Umami</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adobe_Analytics">Adobe Analytics</a></li>
+<li><a href="https://mixpanel.com/">Mixpanel</a></li>
+<li><a href="https://amplitude.com/">Amplitude</a></li>
+<li><a href="https://statcounter.com/">Statcounter</a></li>
+<li><a href="https://ahrefs.com/">Ahrefs</a></li>
+</ul>
+<h2>Arte e design</h2>
+<ul>
+<li><a href="https://artconnect.com/">ArtConnect</a></li>
+<li><a href="https://artstation.com/">ArtStation</a></li>
+<li><a href="https://behance.net/">Behance</a></li>
+<li><a href="https://carbonmade.com/">Carbonmade</a></li>
+<li><a href="https://deviantart.com/">DeviantArt</a></li>
+<li><a href="https://dribbble.com/">Dribbble</a></li>
+<li><a href="https://peerlist.io/">Peerlist</a></li>
+<li><a href="https://pixiv.net/">Pixiv</a></li>
+<li><a href="https://society6.com/">Society6</a></li>
+<li><a href="https://cara.app/">Cara</a></li>
+</ul>
+<h2>Bate-papo</h2>
+<ul>
+<li><a href="https://batepapo.uol.com.br/">Bate-papo da UOL</a></li>
+<li><a href="https://bazoocam.org/">Bazoocam</a></li>
+<li><a href="https://camsurf.com/">CamSurf</a></li>
+<li><a href="https://chatrandom.com/">Chatrandom</a></li>
+<li><a href="https://chatroulette.com/">Chatroulette</a></li>
+<li><a href="https://chitchat.gg/">Chitchat</a></li>
+<li><a href="https://coomeet.com/">CooMeet</a></li>
+<li><a href="https://flingster.com/">Flingster</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Omegle">Omegle</a></li>
+<li><a href="https://paltalk.com/">Paltalk</a></li>
+<li><a href="https://shagle.com/">Shagle</a></li>
+<li><a href="https://tinychat.com/">TinyChat</a></li>
+</ul>
+<h2>Blogs e escrita</h2>
+<ul>
+<li><a href="https://blogger.com/">Blogger</a></li>
+<li><a href="https://ghost.org/">Ghost</a></li>
+<li><a href="https://jekyllrb.com/">Jekyll</a></li>
+<li><a href="https://livejournal.com/">LiveJournal</a></li>
+<li><a href="https://longreads.com/">Longreads</a></li>
+<li><a href="https://medium.com/">Medium</a></li>
+<li><a href="https://squarespace.com/">Squarespace</a></li>
+<li><a href="https://substack.com/">Substack</a></li>
+<li><a href="https://tumblr.com/">Tumblr</a></li>
+<li><a href="https://vocal.media/">Vocal Media</a></li>
+<li><a href="https://wix.com/">Wix</a></li>
+<li><a href="https://wordpress.com/">WordPress</a></li>
+<li><a href="https://write.as/">Write.as</a></li>
+</ul>
+<h2>Bookmarking</h2>
+<ul>
+<li><a href="https://bibsonomy.org/">BibSonomy</a></li>
+<li><a href="https://booky.io/">Booky</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Delicious_(website)">Delicious</a></li>
+<li><a href="https://diigo.com/">Diigo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Google_Bookmarks">Google Bookmarks</a></li>
+<li><a href="https://pinboard.in/">Pinboard</a></li>
+<li><a href="https://pinterest.com/">Pinterest</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pocket_(service)">Pocket (Read It Later)</a></li>
+<li><a href="https://raindrop.io/">Raindrop.io</a></li>
+<li><a href="https://savee.com/">Savee</a></li>
+<li><a href="https://weheartit.com/">We Heart It</a></li>
+</ul>
+<h2>Buscadores</h2>
+<ul>
+<li><a href="https://ask.com/">Ask</a></li>
+<li><a href="https://baidu.com/">Baidu</a></li>
+<li><a href="https://bing.com/">Bing</a></li>
+<li><a href="https://search.brave.com/">Brave Search</a></li>
+<li><a href="https://duckduckgo.com/">DuckDuckGo</a></li>
+<li><a href="https://ecosia.org/">Ecosia</a></li>
+<li><a href="https://exa.ai/">Exa</a></li>
+<li><a href="https://google.com/">Google</a></li>
+<li><a href="https://tineye.com/">TinEye</a></li>
+<li><a href="https://mojeek.com/">Mojeek</a></li>
+<li><a href="https://qwant.com/">Qwant</a></li>
+<li><a href="https://startpage.com/">Startpage</a></li>
+<li><a href="https://swisscows.com/">Swisscows</a></li>
+<li><a href="https://search.yahoo.com/">Yahoo Search</a></li>
+<li><a href="https://yandex.com/">Yandex</a></li>
+<li><a href="https://www.perplexity.ai/">Perplexity</a></li>
+<li><a href="https://kagi.com/">Kagi</a></li>
+</ul>
+<h2>Ciência e pesquisa</h2>
+<ul>
+<li><a href="https://academia.edu/">Academia.edu</a></li>
+<li><a href="https://escavador.com/">Escavador</a></li>
+<li><a href="https://lattes.cnpq.br/">Lattes</a></li>
+<li><a href="https://mendeley.com/">Mendeley</a></li>
+<li><a href="https://researchgate.net/">ResearchGate</a></li>
+<li><a href="https://scholar.google.com/">Google Scholar</a></li>
+<li><a href="https://orcid.org/">ORCID</a></li>
+</ul>
+<h2>Clubes de assinatura e Crowdfunding</h2>
+<ul>
+<li><a href="https://apoia.se/">Apoia.se</a></li>
+<li><a href="https://buymeacoffee.com/">Buy Me a Coffee</a></li>
+<li><a href="https://catarse.me/">Catarse</a></li>
+<li><a href="https://crowdsupply.com/">Crowd Supply</a></li>
+<li><a href="https://fancentro.com/">FanCentro</a></li>
+<li><a href="https://fansly.com/">Fansly</a></li>
+<li><a href="https://fundrazr.com/">FundRazr</a></li>
+<li><a href="https://gofundme.com/">GoFundMe</a></li>
+<li><a href="https://gumroad.com/">Gumroad</a></li>
+<li><a href="https://indiegogo.com/">Indiegogo</a></li>
+<li><a href="https://kickbooster.me/">Kickbooster</a></li>
+<li><a href="https://kickstarter.com/">Kickstarter</a></li>
+<li><a href="https://ko-fi.com/">Ko-fi</a></li>
+<li><a href="https://liberapay.com/">Liberapay</a></li>
+<li><a href="https://locals.com/">Locals</a></li>
+<li><a href="https://memberful.com/">Memberful</a></li>
+<li><a href="https://onlyfans.com/">OnlyFans</a></li>
+<li><a href="https://orelo.cc/">Orelo</a></li>
+<li><a href="https://patreon.com/">Patreon</a></li>
+<li><a href="https://pozible.com/">Pozible</a></li>
+<li><a href="https://privacy.com.br/">Privacy</a></li>
+<li><a href="https://skool.com/">Skool</a></li>
+<li><a href="https://steady.page/">Steady</a></li>
+<li><a href="https://subscribestar.com/">Subscribestar</a></li>
+<li><a href="https://tipeee.com/">Tipeee</a></li>
+<li><a href="https://ulule.com/">Ulule</a></li>
+<li><a href="https://www.vakinha.com.br/">Vakinha</a></li>
+<li><a href="https://www.mycause.com.au/">MyCause</a></li>
+<li><a href="https://benfeitoria.com/">Benfeitoria</a></li>
+<li><a href="https://www.justgiving.com/">JustGiving</a></li>
+</ul>
+<h2>Comida (avaliação)</h2>
+<ul>
+<li><a href="https://foodnetwork.com/">Food Network Reviews</a></li>
+<li><a href="https://food52.com/">Food52 Community</a></li>
+<li><a href="https://happycow.net/">HappyCow</a></li>
+<li><a href="https://guide.michelin.com/">Michelin Guide</a></li>
+<li><a href="https://opentable.com/">OpenTable</a></li>
+<li><a href="https://tasteatlas.com/">TasteAtlas</a></li>
+<li><a href="https://thefork.com/">TheFork</a></li>
+<li><a href="https://tripadvisor.com/Restaurants">Tripadvisor Restaurants</a></li>
+<li><a href="https://ubereats.com/">Uber Eats</a></li>
+<li><a href="https://zomato.com/">Zomato</a></li>
+</ul>
+<h2>Debate</h2>
+<ul>
+<li><a href="https://arguman.org/">Argüman</a></li>
+<li><a href="https://web.archive.org/web/2022/https://debate.org/">Debate.org</a></li>
+<li><a href="https://kialo.com/">Kialo</a></li>
+</ul>
+<h2>Emprego</h2>
+<ul>
+<li><a href="https://99freelas.com.br/">99Freelas</a></li>
+<li><a href="https://behance.net/">Behance</a></li>
+<li><a href="https://catho.com.br/">Catho</a></li>
+<li><a href="https://coroflot.com/">Coroflot</a></li>
+<li><a href="https://fiverr.com/">Fiverr</a></li>
+<li><a href="https://glassdoor.com/">Glassdoor</a></li>
+<li><a href="https://indeed.com/">Indeed</a></li>
+<li><a href="https://infojobs.com.br/">InfoJobs</a></li>
+<li><a href="https://jobcase.com/">Jobcase</a></li>
+<li><a href="https://linkedin.com/">LinkedIn</a></li>
+<li><a href="https://marfin.co/">Marfin</a></li>
+<li><a href="https://peerlist.io/">Peerlist</a></li>
+<li><a href="https://seek.com/">Seek</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shapr">Shapr</a></li>
+<li><a href="https://trampos.co/">Trampos</a></li>
+<li><a href="https://upwork.com/">Upwork</a></li>
+<li><a href="https://vagas.com.br/">Vagas</a></li>
+<li><a href="https://wellfound.com/">Wellfound (AngelList)</a></li>
+<li><a href="https://workana.com/">Workana</a></li>
+<li><a href="https://xing.com/">Xing</a></li>
+</ul>
+<h2>Encontros e eventos</h2>
+<ul>
+<li><a href="https://eventbrite.com/">Eventbrite</a></li>
+<li><a href="https://facebook.com/events/">Facebook Events</a></li>
+<li><a href="https://feverup.com/">Fever</a></li>
+<li><a href="https://meetup.com/">Meetup</a></li>
+<li><a href="https://www.sympla.com.br/">Sympla</a></li>
+<li><a href="https://luma.com/">Luma</a></li>
+<li><a href="https://partiful.com/">Partiful</a></li>
+</ul>
+<h2>Esportes e atividades físicas</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Endomondo">Endomondo</a></li>
+<li><a href="https://web.archive.org/web/2016/https://fancred.com/">Fancred</a></li>
+<li><a href="https://web.archive.org/web/20250423082443/https://www.futeboxd.com/">Futeboxd</a></li>
+<li><a href="https://futez.com.br/">Futez</a></li>
+<li><a href="https://connect.garmin.com/">Garmin Connect</a></li>
+<li><a href="https://nike.com/nrc-app">Nike Run Club</a></li>
+<li><a href="https://runkeeper.com/">Runkeeper</a></li>
+<li><a href="https://apps.apple.com/us/app/adidas-running-run-tracker/id336599882">adidas Running (ex-Runtastic)</a></li>
+<li><a href="https://sportidia.com/">Sportidia</a></li>
+<li><a href="https://sportsyapper.com/">SportsYapper</a></li>
+<li><a href="https://strava.com/">Strava</a></li>
+<li><a href="https://zwift.com/">Zwift</a></li>
+<li><a href="https://www.alltrails.com/">AllTrails</a></li>
+<li><a href="https://www.komoot.com/">Komoot</a></li>
+</ul>
+<h2>Estadias e viagens (avaliação)</h2>
+<ul>
+<li><a href="https://agoda.com/">Agoda</a></li>
+<li><a href="https://airbnb.com/">Airbnb</a></li>
+<li><a href="https://booking.com/">Booking.com</a></li>
+<li><a href="https://couchsurfing.com/">Couchsurfing</a></li>
+<li><a href="https://expedia.com/">Expedia Reviews</a></li>
+<li><a href="https://google.com/maps/contrib//reviews/">Google Maps Reviews</a></li>
+<li><a href="https://hotels.com/">Hotels.com</a></li>
+<li><a href="https://kayak.com/">Kayak</a></li>
+<li><a href="https://lonelyplanet.com/">Lonely Planet</a></li>
+<li><a href="https://tripadvisor.com/">Tripadvisor</a></li>
+<li><a href="https://trivago.com/">Trivago</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtualtourist">VirtualTourist</a></li>
+</ul>
+<h2>Feed</h2>
+<ul>
+<li><a href="https://feedly.com/">Feedly</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Google_Reader">Google Reader</a></li>
+<li><a href="https://inoreader.com/">Inoreader</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Netvibes">Netvibes</a></li>
+<li><a href="https://app.usepanda.com/">Panda</a></li>
+<li><a href="https://theoldreader.com/">The Old Reader</a></li>
+</ul>
+<h2>Figuras-chave</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Bill_Gates">Bill Gates</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elon_Musk">Elon Musk</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Evan_Spiegel">Evan Spiegel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jack_Dorsey">Jack Dorsey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jan_Koum">Jan Koum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jeff_Bezos">Jeff Bezos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kevin_Systrom">Kevin Systrom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mark_Zuckerberg">Mark Zuckerberg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reid_Hoffman">Reid Hoffman</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Susan_Wojcicki">Susan Wojcicki</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">Tim Berners-Lee</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zhang_Yiming">Zhang Yiming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jimmy_Wales">Jimmy Wales</a></li>
+</ul>
+<h2>Filmes e séries (avaliação)</h2>
+<ul>
+<li><a href="https://cinemascore.com/">CinemaScore</a></li>
+<li><a href="https://filmaffinity.com/">FilmAffinity</a></li>
+<li><a href="https://imdb.com/">IMDb</a></li>
+<li><a href="https://letterboxd.com/">Letterboxd</a></li>
+<li><a href="https://metacritic.com/">Metacritic</a></li>
+<li><a href="https://rottentomatoes.com/">Rotten Tomatoes</a></li>
+<li><a href="https://screenrant.com/">Screen Rant Reviews</a></li>
+<li><a href="https://themoviedb.org/">TMDb</a></li>
+<li><a href="https://app.trakt.tv/">Trakt</a></li>
+<li><a href="https://www.serializd.com/">Serializd</a></li>
+<li><a href="https://filmow.com/">Filmow</a></li>
+<li><a href="https://www.justwatch.com/">JustWatch</a></li>
+<li><a href="https://flickmetrix.com/">Flickmetrix</a></li>
+</ul>
+<h2>Fóruns</h2>
+<ul>
+<li><a href="https://4chan.org/">4chan</a></li>
+<li><a href="https://discourse.org/">Discourse</a></li>
+<li><a href="https://join-lemmy.org/">Lemmy</a></li>
+<li><a href="https://neogaf.com/">NeoGAF</a></li>
+<li><a href="https://reddit.com/">Reddit</a></li>
+<li><a href="https://somethingawful.com/">Something Awful</a></li>
+<li><a href="https://stackexchange.com/">Stack Exchange</a></li>
+<li><a href="https://steemit.com/">Steemit</a></li>
+<li><a href="https://news.ycombinator.com/">Hacker News</a></li>
+<li><a href="https://www.resetera.com/">ResetEra</a></li>
+</ul>
+<h2>Fotografia</h2>
+<ul>
+<li><a href="https://1x.com/">1x</a></li>
+<li><a href="https://500px.com/">500px</a></li>
+<li><a href="https://behance.net/">Behance</a></li>
+<li><a href="https://bereal.com/">BeReal.</a></li>
+<li><a href="https://flickr.com/">Flickr</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fotolog">Fotolog</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Flog%C3%A3o">Flogão</a></li>
+<li><a href="https://gurushots.com/">GuruShots</a></li>
+<li><a href="https://instagram.com/">Instagram</a></li>
+<li><a href="https://photobucket.com/">Photobucket</a></li>
+<li><a href="https://pixelfed.org/">Pixelfed</a></li>
+<li><a href="https://smugmug.com/">SmugMug</a></li>
+<li><a href="https://vsco.co/">VSCO</a></li>
+<li><a href="https://glass.photo/">Glass</a></li>
+</ul>
+<h2>Games (avaliação)</h2>
+<ul>
+<li><a href="https://metacritic.com/game/">Metacritic Games</a></li>
+<li><a href="https://opencritic.com/">OpenCritic</a></li>
+<li><a href="https://gamefaqs.gamespot.com/">GameFAQs</a></li>
+<li><a href="https://www.backloggd.com/">Backloggd</a></li>
+<li><a href="https://www.igdb.com/">IGDB</a></li>
+<li><a href="https://howlongtobeat.com/">HowLongToBeat</a></li>
+</ul>
+<h2>Gaming</h2>
+<ul>
+<li><a href="https://allstar.gg/">Allstar</a></li>
+<li><a href="https://alvanista.com/">Alvanista</a></li>
+<li><a href="https://gamejolt.com/">Game Jolt</a></li>
+<li><a href="https://gameram.com/">Gameram</a></li>
+<li><a href="https://gametree.me/">GameTree</a></li>
+<li><a href="https://konect.gg/">Konect</a></li>
+<li><a href="https://liquipedia.net/">Liquipedia</a></li>
+<li><a href="https://rankone.global/">RankOne</a></li>
+<li><a href="https://store.steampowered.com/">Steam</a></li>
+<li><a href="https://xbox.com/en-GB/live">Xbox Live</a></li>
+<li><a href="https://www.habbo.com/">Habbo</a></li>
+</ul>
+<h2>Gerais</h2>
+<ul>
+<li><a href="https://diasporafoundation.org/">diaspora*</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ello_(social_network)">Ello</a></li>
+<li><a href="https://facebook.com/">Facebook</a></li>
+<li><a href="https://gojek.com/">Gojek</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hi5">Hi5</a></li>
+<li><a href="https://mewe.com/">MeWe</a></li>
+<li><a href="https://mixi.jp/">Mixi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Orkut">Orkut</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Path_(social_network)">Path</a></li>
+<li><a href="https://trustcafe.io/">Trust Café (WT Social)</a></li>
+<li><a href="https://vero.co/site/social">Vero</a></li>
+<li><a href="https://vk.com/">VK</a></li>
+<li><a href="https://wechat.com/">WeChat (Weixin)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Whisper_(app)">Whisper</a></li>
+<li><a href="https://nextdoor.com/">Nextdoor</a></li>
+<li><a href="https://www.lemon8-app.com/">Lemon8</a></li>
+<li><a href="https://www.clubhouse.com/">Clubhouse</a></li>
+</ul>
+<h2>Línguas</h2>
+<ul>
+<li><a href="https://busuu.com/">Busuu</a></li>
+<li><a href="https://duolingo.com/">Duolingo</a></li>
+<li><a href="https://hellotalk.com/">HelloTalk</a></li>
+<li><a href="https://italki.com/">italki</a></li>
+<li><a href="https://preply.com/">Preply</a></li>
+<li><a href="https://speaky.com/">Speaky</a></li>
+<li><a href="https://tandem.net/">Tandem</a></li>
+</ul>
+<h2>Literatura</h2>
+<ul>
+<li><a href="https://archiveofourown.org/">Archive of Our Own</a></li>
+<li><a href="https://bookbub.com/">BookBub</a></li>
+<li><a href="https://bookcrossing.com/">BookCrossing</a></li>
+<li><a href="https://fanfiction.net/">FanFiction</a></li>
+<li><a href="https://goodreads.com/">Goodreads</a></li>
+<li><a href="https://inkitt.com/">Inkitt</a></li>
+<li><a href="https://librarything.com/">LibraryThing</a></li>
+<li><a href="https://litsy.com/">Litsy</a></li>
+<li><a href="https://openlibrary.org/">Open Library</a></li>
+<li><a href="https://penana.com/">Penana</a></li>
+<li><a href="https://royalroad.com/">Royal Road</a></li>
+<li><a href="https://scribd.com/">Scribd</a></li>
+<li><a href="https://skoob.com.br/">Skoob</a></li>
+<li><a href="https://wattpad.com/">Wattpad</a></li>
+<li><a href="https://www.thestorygraph.com/">The StoryGraph</a></li>
+<li><a href="https://fable.co/">Fable</a></li>
+</ul>
+<h2>Marketplaces</h2>
+<ul>
+<li><a href="https://alibaba.com/">Alibaba</a></li>
+<li><a href="https://aliexpress.com/">AliExpress</a></li>
+<li><a href="https://amazon.com/">Amazon</a></li>
+<li><a href="https://ebay.com/">eBay</a></li>
+<li><a href="https://depop.com/">Depop</a></li>
+<li><a href="https://enjoei.com.br/">Enjoei</a></li>
+<li><a href="https://etsy.com/">Etsy</a></li>
+<li><a href="https://facebook.com/marketplace/">Facebook Marketplace</a></li>
+<li><a href="https://google.com/shopping">Google Shopping</a></li>
+<li><a href="https://gumroad.com/">Gumroad</a></li>
+<li><a href="https://mercadolivre.com/">Mercado Livre</a></li>
+<li><a href="https://rakuten.com/">Rakuten</a></li>
+<li><a href="https://au.shein.com/">Shein</a></li>
+<li><a href="https://shopee.com/">Shopee</a></li>
+<li><a href="https://temu.com/">Temu</a></li>
+</ul>
+<h2>Mensagens</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/AIM_(software)">AIM</a></li>
+<li><a href="https://discord.com/">Discord</a></li>
+<li><a href="https://messenger.com/">Facebook Messenger</a></li>
+<li><a href="https://messages.google.com/">Google Messages</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ICQ">ICQ</a></li>
+<li><a href="https://support.apple.com/messages">iMessage</a></li>
+<li><a href="https://kik.com/">Kik</a></li>
+<li><a href="https://line.me/">Line</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MSN_Messenger">MSN Messenger</a></li>
+<li><a href="https://paltalk.com/">Paltalk</a></li>
+<li><a href="https://qq.com/">QQ</a></li>
+<li><a href="https://signal.org/">Signal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Skype">Skype</a></li>
+<li><a href="https://slack.com/">Slack</a></li>
+<li><a href="https://snapchat.com/">Snapchat</a></li>
+<li><a href="https://telegram.org/">Telegram</a></li>
+<li><a href="https://viber.com/">Viber</a></li>
+<li><a href="https://wechat.com/">WeChat (Weixin)</a></li>
+<li><a href="https://whatsapp.com/">WhatsApp</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yahoo_Messenger">Yahoo! Messenger</a></li>
+</ul>
+<h2>Microblogging</h2>
+<ul>
+<li><a href="https://bsky.app/">Bluesky</a></li>
+<li><a href="https://gab.com/">Gab</a></li>
+<li><a href="https://gettr.com/">Gettr</a></li>
+<li><a href="https://mastodon.social/">Mastodon</a></li>
+<li><a href="https://plurk.com/">Plurk</a></li>
+<li><a href="https://spoutible.com/">Spoutible</a></li>
+<li><a href="https://www.threads.com/">Threads</a></li>
+<li><a href="https://truthsocial.com/">Truth Social</a></li>
+<li><a href="https://m.weibo.cn/">Weibo</a></li>
+<li><a href="https://x.com/">X (Twitter)</a></li>
+</ul>
+<h2>Música</h2>
+<ul>
+<li><a href="https://anghami.com/">Anghami</a></li>
+<li><a href="https://music.apple.com/">Apple Music</a></li>
+<li><a href="https://audiomack.com/">Audiomack</a></li>
+<li><a href="https://audius.co/">Audius</a></li>
+<li><a href="https://bandcamp.com/">Bandcamp</a></li>
+<li><a href="https://bandlab.com/">BandLab</a></li>
+<li><a href="https://deezer.com/">Deezer</a></li>
+<li><a href="https://jamendo.com/">Jamendo</a></li>
+<li><a href="https://jiosaavn.com/">JioSaavn</a></li>
+<li><a href="https://last.fm/">Last.fm</a></li>
+<li><a href="https://mixcloud.com/">Mixcloud</a></li>
+<li><a href="https://myspace.com/">MySpace</a></li>
+<li><a href="https://pandora.com/">Pandora</a></li>
+<li><a href="https://qobuz.com/">Qobuz</a></li>
+<li><a href="https://soundcloud.com/">SoundCloud</a></li>
+<li><a href="https://spotify.com/">Spotify</a></li>
+<li><a href="https://tidal.com/">Tidal</a></li>
+<li><a href="https://vero-music.com/">Vero Music</a></li>
+<li><a href="https://music.youtube.com/">YouTube Music</a></li>
+<li><a href="https://gaana.com/">Gaana</a></li>
+</ul>
+<h2>Música (avaliação)</h2>
+<ul>
+<li><a href="https://allmusic.com/">AllMusic</a></li>
+<li><a href="https://discogs.com/">Discogs</a></li>
+<li><a href="https://metacritic.com/music">Metacritic Music</a></li>
+<li><a href="https://musicbrainz.org/">MusicBrainz</a></li>
+<li><a href="https://rateyourmusic.com/">RateYourMusic</a></li>
+<li><a href="https://www.albumoftheyear.org/">Album of the Year</a></li>
+</ul>
+<h2>Navegadores web</h2>
+<ul>
+<li><a href="https://google.com/chrome/">Google Chrome</a></li>
+<li><a href="https://www.firefox.com/">Mozilla Firefox</a></li>
+<li><a href="https://microsoft.com/edge">Microsoft Edge</a></li>
+<li><a href="https://apple.com/safari/">Apple Safari</a></li>
+<li><a href="https://opera.com/">Opera</a></li>
+<li><a href="https://brave.com/">Brave</a></li>
+<li><a href="https://vivaldi.com/">Vivaldi</a></li>
+<li><a href="https://torproject.org/">Tor Browser</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internet_Explorer">Internet Explorer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Netscape_Navigator">Netscape Navigator</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Safari_(web_browser)#Windows_version">Safari (Windows version)</a></li>
+<li><a href="https://apps.kde.org/konqueror/">Konqueror</a></li>
+<li><a href="https://www.seamonkey-project.org/">SeaMonkey</a></li>
+<li><a href="https://astian.org/midori-browser/">Midori</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Camino_(web_browser)">Camino</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Flock_(web_browser)">Flock</a></li>
+<li><a href="https://www.maxthon.com/">Maxthon</a></li>
+<li><a href="https://www.ucweb.com/">UC Browser</a></li>
+<li><a href="https://browser.yandex.com/">Yandex Browser</a></li>
+<li><a href="https://www.palemoon.org/">Pale Moon</a></li>
+<li><a href="https://www.samsung.com/us/support/owners/app/samsung-internet">Samsung Internet</a></li>
+</ul>
+<h2>Negócios (avaliação)</h2>
+<ul>
+<li><a href="https://bbb.org/">Better Business Bureau</a></li>
+<li><a href="https://capterra.com/">Capterra</a></li>
+<li><a href="https://clutch.co/">Clutch</a></li>
+<li><a href="https://consumeraffairs.com/">Consumer Affairs</a></li>
+<li><a href="https://g2.com/">G2</a></li>
+<li><a href="https://glassdoor.com/">Glassdoor</a></li>
+<li><a href="https://business.google.com/">Google Business</a></li>
+<li><a href="https://indeed.com/companies">Indeed Company Reviews</a></li>
+<li><a href="https://reclameaqui.com.br/">Reclame Aqui</a></li>
+<li><a href="https://resellerratings.com/">ResellerRatings</a></li>
+<li><a href="https://www.smartcustomer.com/">SmartCustomer (ex-Sitejabber)</a></li>
+<li><a href="https://trustpilot.com/">Trustpilot</a></li>
+<li><a href="https://trustradius.com/">TrustRadius</a></li>
+<li><a href="https://yelp.com/">Yelp</a></li>
+</ul>
+<h2>Perguntas</h2>
+<ul>
+<li><a href="https://answers.com/">Answers</a></li>
+<li><a href="https://ask.metafilter.com/">Ask Metafilter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Blurtit">Blurtit</a></li>
+<li><a href="https://fluther.com/">Fluther</a></li>
+<li><a href="https://quora.com/">Quora</a></li>
+<li><a href="https://stackexchange.com/">Stack Exchange</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yahoo_Answers">Yahoo! Answers</a></li>
+</ul>
+<h2>Perguntas pessoais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/ASKfm">ASKfm</a></li>
+<li><a href="https://fanlore.org/wiki/CuriousCat">CuriousCat</a></li>
+<li><a href="https://ngl.link/">NGL</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sarahah">Sarahah</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Formspring">Spring.me (Formspring)</a></li>
+<li><a href="https://tellonym.me/">Tellonym</a></li>
+<li><a href="https://yikyak.com/">Yik Yak</a></li>
+</ul>
+<h2>Profissional</h2>
+<ul>
+<li><a href="https://goodwall.io/">Goodwall</a></li>
+<li><a href="https://linkedin.com/">LinkedIn</a></li>
+<li><a href="https://lunchclub.com/">Lunchclub</a></li>
+<li><a href="https://pozi.io/">Pozi</a></li>
+<li><a href="https://www.teamblind.com/">Blind</a></li>
+</ul>
+<h2>Rankings e listas</h2>
+<ul>
+<li><a href="https://listchallenges.com/">List Challenges</a></li>
+<li><a href="https://listography.com/">Listography</a></li>
+<li><a href="https://ranker.com/">Ranker</a></li>
+<li><a href="https://ranx.com/">Ranx</a></li>
+<li><a href="https://tiermaker.com/">TierMaker</a></li>
+</ul>
+<h2>Relacionamento</h2>
+<ul>
+<li><a href="https://badoo.com/">Badoo</a></li>
+<li><a href="https://boo.world/">Boo</a></li>
+<li><a href="https://bumble.com/">Bumble</a></li>
+<li><a href="https://coffeemeetsbagel.com/">Coffee Meets Bagel</a></li>
+<li><a href="https://eharmony.com/">eHarmony</a></li>
+<li><a href="https://facebook.com/dating">Facebook Dating</a></li>
+<li><a href="https://feeld.co/">Feeld</a></li>
+<li><a href="https://grindr.com/">Grindr</a></li>
+<li><a href="https://happn.com/">Happn</a></li>
+<li><a href="https://weareher.com/">Her</a></li>
+<li><a href="https://hinge.co/">Hinge</a></li>
+<li><a href="https://theinnercircle.co/">Inner Circle</a></li>
+<li><a href="https://kinconnect.com/">Kin</a></li>
+<li><a href="https://okcupid.com/">OkCupid</a></li>
+<li><a href="https://tinder.com/">Tinder</a></li>
+<li><a href="https://veggly.net/">Veggly</a></li>
+</ul>
+<h2>Streaming</h2>
+<ul>
+<li><a href="https://bigo.tv/">Bigo Live</a></li>
+<li><a href="https://chingari.io/">Chingari</a></li>
+<li><a href="https://dlive.tv/">DLive</a></li>
+<li><a href="https://facebook.com/gaming/">Facebook Gaming</a></li>
+<li><a href="https://instagram.com/">Instagram Live</a></li>
+<li><a href="https://kick.com/">Kick</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mixer_(service)">Mixer</a></li>
+<li><a href="https://nimo.tv/">Nimo TV</a></li>
+<li><a href="https://joinpeertube.org/">Peertube Live</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Periscope_(service)">Periscope</a></li>
+<li><a href="https://tiktok.com/live">TikTok Live</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trovo_Live">Trovo</a></li>
+<li><a href="https://twitch.tv/">Twitch</a></li>
+<li><a href="https://livestream.com/">Vimeo Livestream</a></li>
+<li><a href="https://younow.com/">YouNow</a></li>
+<li><a href="https://youtube.com/live">YouTube Live</a></li>
+</ul>
+<h2>Termos essenciais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Algorithmic_curation">Algorithmic curation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Algorithmic_radicalization">Algorithmic radicalization</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Media_bias#Social_media_bias">Social media bias</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hashtag">Hashtag</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Influencer">Influencer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Viral_marketing">Viral marketing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internet_meme">Meme</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clickbait">Clickbait</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Social_media">Social media</a></li>
+</ul>
+<h2>Viagem</h2>
+<ul>
+<li><a href="https://booking.com/">Booking.com</a></li>
+<li><a href="https://couchsurfing.com/">Couchsurfing</a></li>
+<li><a href="https://rome2rio.com/">Rome2Rio</a></li>
+<li><a href="https://tripit.com/">TripIt</a></li>
+<li><a href="https://trustedhousesitters.com/">Trusted Housesitters</a></li>
+<li><a href="https://warmshowers.org/">Warmshowers</a></li>
+<li><a href="https://wikivoyage.org/">Wikivoyage</a></li>
+<li><a href="https://wanderlog.com/">Wanderlog</a></li>
+<li><a href="https://www.polarsteps.com/">Polarsteps</a></li>
+</ul>
+<h2>Vídeochamada</h2>
+<ul>
+<li><a href="https://discord.com/">Discord</a></li>
+<li><a href="https://apps.apple.com/us/app/facetime/id1110145091">FaceTime</a></li>
+<li><a href="https://meet.google.com/">Google Meet</a></li>
+<li><a href="https://meet.jit.si/">Jitsi Meet</a></li>
+<li><a href="https://signal.org/">Signal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Skype">Skype</a></li>
+<li><a href="https://teams.live.com/">Teams</a></li>
+<li><a href="https://whatsapp.com/">WhatsApp</a></li>
+<li><a href="https://zoom.com/">Zoom</a></li>
+</ul>
+<h2>Vídeo curto</h2>
+<ul>
+<li><a href="https://douyin.com/?recommend=1">Douyin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dubsmash">Dubsmash</a></li>
+<li><a href="https://instagram.com/reels/">Instagram (Reels)</a></li>
+<li><a href="https://kwai.com/">Kwai</a></li>
+<li><a href="https://mojapp.in/">Moj</a></li>
+<li><a href="https://sharechat.com/">Sharechat</a></li>
+<li><a href="https://tiktok.com/">TikTok</a></li>
+<li><a href="https://upscrolled.com/">UpScrolled</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vine_(service)">Vine</a></li>
+<li><a href="https://xiaohongshu.com/">Xiaohongshu (Little Red Book)</a></li>
+<li><a href="https://youtube.com/shorts/">YouTube (Shorts)</a></li>
+</ul>
+<h2>Vídeo longo</h2>
+<ul>
+<li><a href="https://bilibili.com/">Bilibili</a></li>
+<li><a href="https://dailymotion.com/">Dailymotion</a></li>
+<li><a href="https://facebook.com/watch">Facebook Watch</a></li>
+<li><a href="https://odysee.com/">Odysee</a></li>
+<li><a href="https://joinpeertube.org/">PeerTube</a></li>
+<li><a href="https://rumble.com/">Rumble</a></li>
+<li><a href="https://veoh.com/">Veoh</a></li>
+<li><a href="https://vimeo.com/">Vimeo</a></li>
+<li><a href="https://youtube.com/">YouTube</a></li>
+</ul>
+<h2>Wikis</h2>
+<ul>
+<li><a href="https://baike.baidu.com/">Baidu Baike</a></li>
+<li><a href="https://citizendium.org/">Citizendium</a></li>
+<li><a href="https://fandom.com/">Fandom (Wikia)</a></li>
+<li><a href="https://fanlore.org/">Fanlore</a></li>
+<li><a href="https://liquipedia.net/">Liquipedia</a></li>
+<li><a href="https://rationalwiki.org/">RationalWiki</a></li>
+<li><a href="https://scholarpedia.org/">Scholarpedia</a></li>
+<li><a href="https://wikihow.com/">WikiHow</a></li>
+<li><a href="https://www.wikipedia.org/">Wikipedia</a></li>
+</ul>
+<h2>Agregador de Links</h2>
+<ul>
+<li><a href="https://about.me">About Me</a></li>
+<li><a href="https://biosites.com">Biosites</a></li>
+<li><a href="https://bitly.com/pages/landing/link-in-bio">Bitly Link in Bio</a></li>
+<li><a href="https://campsite.bio">Campsite</a></li>
+<li><a href="https://canva.com/features/link-in-bio">Canva Link in Bio</a></li>
+<li><a href="https://feed.link">Feed Link</a></li>
+<li><a href="https://hoo.be">Hoo.Be</a></li>
+<li><a href="https://www.instabio.cc">Instabio</a></li>
+<li><a href="https://later.com/link-in-bio">Later Link in Bio</a></li>
+<li><a href="https://linktr.ee">Linktree</a></li>
+<li><a href="https://link.me">Linkme</a></li>
+<li><a href="https://lnk.bio">Lnk.Bio</a></li>
+<li><a href="https://milkshake.app">Milkshake</a></li>
+<li><a href="https://taplink.at">Taplink</a></li>
+<li><a href="https://tiles.bio">Tiles</a></li>
+</ul>
+<h2>Acesso à informação</h2>
+<ul>
+<li><a href="https://web.archive.org/">Wayback Machine</a></li>
+<li><a href="https://archive.org/">Internet Archive</a></li>
+<li><a href="https://archive.is/">archive.today</a></li>
+<li><a href="https://www.wikimedia.org/">Wikimedia</a></li>
+<li><a href="https://wikisource.org/">Wikisource</a></li>
+<li><a href="https://creativecommons.org/">Creative Commons</a></li>
+<li><a href="https://opensource.org/">Open Source Initiative</a></li>
+<li><a href="https://www.opensubtitles.org/">OpenSubtitles</a></li>
+<li><a href="https://www.gutenberg.org/">Project Gutenberg</a></li>
+<li><a href="https://openlibrary.org/">Open Library</a></li>
+<li><a href="https://librivox.org/">LibriVox</a></li>
+<li><a href="http://www.dominiopublico.gov.br/">Domínio Público</a></li>
+<li><a href="https://unpaywall.org/">Unpaywall</a></li>
+<li><a href="https://doaj.org/">DOAJ</a></li>
+<li><a href="https://core.ac.uk/">CORE</a></li>
+<li><a href="https://arxiv.org/">arXiv</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/">PubMed Central</a></li>
+<li><a href="https://www.base-search.net/">BASE</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shadow_library">Biblioteca-sombra (conceito)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Library_Genesis">Library Genesis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sci-Hub">Sci-Hub</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Z-Library">Z-Library</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anna%27s_Archive">Anna&#x27;s Archive</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Pirate_Bay">The Pirate Bay</a></li>
+<li><a href="https://en.wikipedia.org/wiki/YIFY">YTS (YIFY)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FitGirl_Repacks">FitGirl Repacks</a></li>
+<li><a href="https://byebyepaywall.com/">Antipaywall (Bye Bye Paywall)</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -81,6 +810,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

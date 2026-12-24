@@ -99,7 +99,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Museu Nacional de Belas Artes](https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes_(Brasil)): EN: National Museum of Fine Arts
 - [Instituto Ricardo Brennand](https://www.institutoricardobrennand.org.br/)
 - [Museu do Índio](https://www.gov.br/museudoindio/)
-- [Museu da Inconfidência](https://museudainconfidencia.museus.gov.br/)
+- [Museu da Inconfidência](https://www.gov.br/museus/pt-br/museus-ibram/museu-da-inconfidencia)
 
 ## Periódicos e revistas
 

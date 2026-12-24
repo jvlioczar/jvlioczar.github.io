@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 714 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 713 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -174,7 +174,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Future Tools](https://futuretools.io/)
 - [Futurepedia](https://www.futurepedia.io/) ★
 - [Nextool AI](https://nextool.ai/)
-- [Offeo](https://offeo.com/)
+- [Offeo (site original fora do ar)](https://web.archive.org/web/2023/https://offeo.com/): EN: Offeo (original site offline)
 - [OpenTools.ai](https://opentools.ai)
 - [Product Hunt AI Agents](https://www.producthunt.com/categories/ai-agents)
 - [There's An AI For That](https://theresanaiforthat.com/) ★
@@ -299,7 +299,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Pinpoint](https://journaliststudio.google.com/pinpoint/)
 - [ProWritingAid](https://prowritingaid.com/)
 - [Quillbot](https://quillbot.com/) ★
-- [Reword](https://reword.com/)
+- [Reword (site original fora do ar)](https://web.archive.org/web/2024/https://reword.com/): EN: Reword (original site offline)
 - [Sudowrite](https://sudowrite.com)
 - [Type](https://type.ai/)
 - [Wordtune](https://wordtune.com/)
@@ -786,7 +786,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Vídeo com IA
 
-- [AnyVideo](https://anyvideo.ai/)
 - [ArtificialStudio](https://artificialstudio.ai/)
 - [Artlist](https://artlist.io/)
 - [CapCut](https://capcut.com/)

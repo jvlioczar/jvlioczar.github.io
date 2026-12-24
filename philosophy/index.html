@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="philosophy" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,887 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Enciclopédias e referências</h2>
+<h3>Enciclopédias</h3>
+<ul>
+<li><a href="https://plato.stanford.edu/">Stanford Encyclopedia of Philosophy</a></li>
+<li><a href="https://iep.utm.edu/">Internet Encyclopedia of Philosophy</a></li>
+<li><a href="https://www.rep.routledge.com/">Routledge Encyclopedia of Philosophy</a></li>
+<li><a href="https://www.britannica.com/topic/philosophy">Britannica (Filosofia)</a></li>
+<li><a href="https://1000wordphilosophy.com/">1000-Word Philosophy</a></li>
+<li><a href="https://criticanarede.com/">Crítica na Rede</a></li>
+<li><a href="https://cful.letras.ulisboa.pt/cfulprojects/encyclopedia-of-logico-philosophical-terms-new-edition/">Enciclopédia de Termos Lógico-Filosóficos</a></li>
+</ul>
+<h3>Bases, repositórios e diretórios</h3>
+<ul>
+<li><a href="https://philpapers.org/">PhilPapers</a></li>
+<li><a href="https://philarchive.org/">PhilArchive</a></li>
+<li><a href="https://philpeople.org/">PhilPeople</a></li>
+<li><a href="https://www.jstor.org/">JSTOR</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/bookshelf/57">Project Gutenberg (Filosofia)</a></li>
+<li><a href="https://www.earlymoderntexts.com/">Early Modern Texts</a></li>
+<li><a href="https://www.perseus.tufts.edu/">Perseus Digital Library</a></li>
+<li><a href="https://www.dominiopublico.gov.br/">Domínio Público (Brasil)</a></li>
+</ul>
+<h3>Guias e mapas</h3>
+<ul>
+<li><a href="https://www.philosophypages.com/">Philosophy Pages</a></li>
+<li><a href="https://www.philosophyideas.com/">Philosophy Ideas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Outline_of_philosophy">Outline of Philosophy (Wikipedia)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Glossary_of_philosophy">Glossary of philosophy (Wikipedia)</a></li>
+<li><a href="https://survey2020.philpeople.org/">PhilPapers Surveys</a></li>
+</ul>
+<h2>Periódicos e revistas</h2>
+<h3>Periódicos acadêmicos</h3>
+<ul>
+<li><a href="https://academic.oup.com/mind">Mind</a></li>
+<li><a href="https://read.dukeupress.edu/the-philosophical-review">The Philosophical Review</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/14680068">Noûs</a></li>
+<li><a href="https://www.journalofphilosophy.org/">The Journal of Philosophy</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/10884963">Philosophy &amp; Public Affairs</a></li>
+<li><a href="https://www.journals.uchicago.edu/toc/et/current">Ethics</a></li>
+<li><a href="https://academic.oup.com/analysis">Analysis</a></li>
+<li><a href="https://www.tandfonline.com/journals/rajp20">Australasian Journal of Philosophy</a></li>
+<li><a href="https://link.springer.com/journal/11098">Philosophical Studies</a></li>
+<li><a href="https://link.springer.com/journal/11229">Synthese</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/19331592">Philosophy and Phenomenological Research</a></li>
+<li><a href="https://www.scielo.br/j/kr/">Kriterion</a></li>
+<li><a href="https://www.scielo.br/j/man/">Manuscrito</a></li>
+<li><a href="https://www.scielo.br/j/trans/">Trans/Form/Ação</a></li>
+<li><a href="https://periodicos.ufsc.br/index.php/principia">Principia</a></li>
+</ul>
+<h3>Revistas e sites de divulgação</h3>
+<ul>
+<li><a href="https://philosophynow.org/">Philosophy Now</a></li>
+<li><a href="https://www.philosophersmag.com/">The Philosophers&#x27; Magazine</a></li>
+<li><a href="https://aeon.co/philosophy">Aeon</a></li>
+<li><a href="https://psyche.co/">Psyche</a></li>
+<li><a href="https://dailynous.com/">Daily Nous</a></li>
+<li><a href="https://newworkinphilosophy.substack.com/">New Work in Philosophy</a></li>
+<li><a href="https://revistacult.uol.com.br/">Revista Cult</a></li>
+<li><a href="https://iai.tv/">IAI TV (Institute of Art and Ideas)</a></li>
+<li><a href="https://thepointmag.com/">The Point</a></li>
+</ul>
+<h2>Podcasts e vídeos</h2>
+<h3>Podcasts</h3>
+<ul>
+<li><a href="https://historyofphilosophy.net/">History of Philosophy without any gaps</a></li>
+<li><a href="https://philosophybites.com/">Philosophy Bites</a></li>
+<li><a href="https://www.philosophizethis.org/">Philosophize This!</a></li>
+<li><a href="https://www.verybadwizards.com/">Very Bad Wizards</a></li>
+<li><a href="https://partiallyexaminedlife.com/">The Partially Examined Life</a></li>
+<li><a href="https://hiphination.org/">Hi-Phi Nation</a></li>
+<li><a href="https://elucidations.vercel.app/">Elucidations</a></li>
+<li><a href="https://www.bbc.co.uk/programmes/p01f0vzr">In Our Time (Filosofia)</a></li>
+<li><a href="https://rationallyspeakingpodcast.org/">Rationally Speaking</a></li>
+<li><a href="https://filosofiapop.com.br/">Filosofia Pop</a></li>
+<li><a href="https://www.abc.net.au/listen/programs/philosopherszone">The Philosopher&#x27;s Zone (ABC)</a></li>
+</ul>
+<h3>Canais de vídeo</h3>
+<ul>
+<li><a href="https://www.wi-phi.com/">Wireless Philosophy</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR">Crash Course Philosophy</a></li>
+<li><a href="https://closertotruth.com/">Closer To Truth</a></li>
+<li><a href="https://www.theschooloflife.com/">The School of Life</a></li>
+<li><a href="https://www.youtube.com/@PhilosophyTube">Philosophy Tube</a></li>
+<li><a href="https://www.youtube.com/@KaneB">Kane B</a></li>
+<li><a href="https://www.istonaoefilosofia.com.br/">Isto Não É Filosofia</a></li>
+<li><a href="https://www.youtube.com/@filosofiadoinicio">Filosofia do Início</a></li>
+<li><a href="https://www.youtube.com/@academyofideas">Academy of Ideas</a></li>
+<li><a href="https://www.youtube.com/@Einzelganger">Einzelgänger</a></li>
+<li><a href="https://www.youtube.com/@profjeffreykaplan">Jeffrey Kaplan</a></li>
+</ul>
+<h2>Cursos e aulas</h2>
+<h3>Cursos online</h3>
+<ul>
+<li><a href="https://www.edx.org/learn/justice/harvard-university-justice">Justice (Michael Sandel, Harvard)</a></li>
+<li><a href="https://oyc.yale.edu/death/phil-176">Death (Shelly Kagan, Open Yale)</a></li>
+<li><a href="https://www.coursera.org/learn/philosophy">Introduction to Philosophy (Edinburgh)</a></li>
+<li><a href="https://ocw.mit.edu/search/?d=Linguistics%20and%20Philosophy">MIT OpenCourseWare (Filosofia)</a></li>
+<li><a href="https://oyc.yale.edu/philosophy">Open Yale Courses (Filosofia)</a></li>
+<li><a href="https://plus.thegreatcourses.com/">The Great Courses (Filosofia)</a></li>
+<li><a href="https://www.khanacademy.org/humanities/philosophy">Filosofia (Khan Academy)</a></li>
+</ul>
+<h3>Recursos para ensino</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_for_Children">Philosophy for Children (P4C)</a></li>
+<li><a href="https://www.plato-philosophy.org/">PLATO (Philosophy Learning and Teaching Organization)</a></li>
+<li><a href="https://www.pdcnet.org/teachphil">Teaching Philosophy (periódico)</a></li>
+<li><a href="https://onfilbr.org/">Olimpíada Nacional de Filosofia (Onfil)</a></li>
+</ul>
+<h2>Organizações e sociedades</h2>
+<h3>Internacionais</h3>
+<ul>
+<li><a href="https://www.apaonline.org/">American Philosophical Association</a></li>
+<li><a href="https://www.aristoteliansociety.org.uk/">Aristotelian Society</a></li>
+<li><a href="https://royalinstitutephilosophy.org/">Royal Institute of Philosophy</a></li>
+<li><a href="https://www.mindassociation.org/">Mind Association</a></li>
+<li><a href="https://aap.org.au/">Australasian Association of Philosophy</a></li>
+<li><a href="https://bpa.ac.uk/">British Philosophical Association</a></li>
+<li><a href="https://www.fisp.org/">FISP (Federação Internacional de Sociedades de Filosofia)</a></li>
+<li><a href="https://institutinternationaldephilosophie.org/">Institut International de Philosophie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Society_for_Women_in_Philosophy">Society for Women in Philosophy</a></li>
+</ul>
+<h3>Brasileiras</h3>
+<ul>
+<li><a href="https://anpof.org.br/">ANPOF</a></li>
+<li><a href="https://sites.google.com/view/sbfa-sbpha">Sociedade Brasileira de Filosofia Analítica</a></li>
+<li><a href="https://www.sbl.org.br/">Sociedade Brasileira de Lógica</a></li>
+<li><a href="https://www.cle.unicamp.br/">CLE Unicamp (Centro de Lógica e Epistemologia)</a></li>
+<li><a href="https://nulfa.weebly.com/">NULFA</a></li>
+</ul>
+<h2>Metafísica</h2>
+<h3>Ontologia</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Metaphysics">Metafísica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ontology">Ontologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Existence">Existência</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ser">Ser</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Substance_theory">Substância</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Universal_(metaphysics)">Universais</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nominalism">Nominalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophical_realism">Realismo (metafísica)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Idealism">Idealismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Materialism">Materialismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mereology">Mereologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emergence">Emergência</a></li>
+</ul>
+<h3>Livre-arbítrio e determinismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Free_will">Livre-arbítrio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Determinism">Determinismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Compatibilism">Compatibilismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Incompatibilism">Incompatibilismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Libertarianism_(metaphysics)">Libertarismo (metafísica)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fatalism">Fatalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_responsibility">Responsabilidade moral</a></li>
+</ul>
+<h3>Tempo, espaço e causalidade</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_space_and_time">Filosofia do espaço e do tempo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eternalism_(philosophy_of_time)">Eternalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Presentism_(philosophy_of_time)">Presentismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Causality">Causalidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Counterfactual_conditional">Contrafactuais</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Principle_of_sufficient_reason">Princípio da razão suficiente</a></li>
+</ul>
+<h3>Modalidade e identidade</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Possible_world">Mundos possíveis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Modal_realism">Realismo modal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Contingency_(philosophy)">Necessidade e contingência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Identity_(philosophy)">Identidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Personal_identity">Identidade pessoal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Navio de Teseu</a></li>
+</ul>
+<h2>Epistemologia</h2>
+<h3>Teorias do conhecimento</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Epistemology">Epistemologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Definitions_of_knowledge">Crença verdadeira justificada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gettier_problem">Problema de Gettier</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Foundationalism">Fundacionalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Coherentism">Coerentismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reliabilism">Confiabilismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtue_epistemology">Epistemologia das virtudes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internalism_and_externalism">Internalismo e externalismo</a></li>
+</ul>
+<h3>Fontes do conhecimento</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Empiricism">Empirismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rationalism">Racionalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_priori_and_a_posteriori">A priori e a posteriori</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Analytic%E2%80%93synthetic_distinction">Analítico e sintético</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Testimony">Testemunho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Perception">Percepção</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intuition">Intuição</a></li>
+</ul>
+<h3>Ceticismo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophical_skepticism">Ceticismo filosófico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brain_in_a_vat">Cérebro numa cuba</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Problem_of_induction">Problema da indução</a></li>
+<li><a href="https://en.wikipedia.org/wiki/M%C3%BCnchhausen_trilemma">Trilema de Münchhausen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Evil_demon">Gênio maligno</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Solipsism">Solipsismo</a></li>
+</ul>
+<h3>Epistemologia social e formal</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Social_epistemology">Epistemologia social</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bayesian_epistemology">Epistemologia bayesiana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Peer_disagreement">Desacordo epistêmico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epistemic_injustice">Injustiça epistêmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Feminist_epistemology">Epistemologia feminista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Truth">Teoria da verdade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Correspondence_theory_of_truth">Teoria da correspondência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pragmatic_theory_of_truth">Pragmatismo (verdade)</a></li>
+</ul>
+<h2>Lógica</h2>
+<h3>Lógica clássica</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Logic">Lógica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Propositional_calculus">Lógica proposicional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/First-order_logic">Lógica de primeira ordem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Syllogism">Silogismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Modus_ponens">Modus ponens</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Validity_(logic)">Validade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Soundness">Solidez</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deductive_reasoning">Dedução</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Inductive_reasoning">Indução</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Abductive_reasoning">Abdução</a></li>
+</ul>
+<h3>Lógicas não clássicas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Modal_logic">Lógica modal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paraconsistent_logic">Lógica paraconsistente</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intuitionistic_logic">Lógica intuicionista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fuzzy_logic">Lógica fuzzy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deontic_logic">Lógica deôntica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Temporal_logic">Lógica temporal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Many-valued_logic">Lógica multivalorada</a></li>
+</ul>
+<h3>Metalógica</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Metalogic">Metalógica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/G%C3%B6del&#x27;s_incompleteness_theorems">Teoremas da incompletude de Gödel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/G%C3%B6del&#x27;s_completeness_theorem">Teorema da completude</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decidability_(logic)">Decidibilidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Set_theory">Teoria dos conjuntos</a></li>
+</ul>
+<h3>Argumentação e falácias</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Argument">Argumento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Informal_logic">Lógica informal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fallacy">Falácia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_fallacies">Lista de falácias</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Critical_thinking">Pensamento crítico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Occam&#x27;s_razor">Navalha de Occam</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Principle_of_charity">Princípio da caridade</a></li>
+</ul>
+<h2>Ética</h2>
+<h3>Metaética</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Meta-ethics">Metaética</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_realism">Realismo moral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_anti-realism">Antirrealismo moral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_error_theory">Teoria do erro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Expressivism">Expressivismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_constructivism">Construtivismo moral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_relativism">Relativismo moral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem">Guilhotina de Hume</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Naturalistic_fallacy">Falácia naturalista</a></li>
+</ul>
+<h3>Ética normativa</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Normative_ethics">Ética normativa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Consequentialism">Consequencialismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Utilitarianism">Utilitarismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deontology">Deontologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtue_ethics">Ética das virtudes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Contractualism">Contratualismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ethics_of_care">Ética do cuidado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ethical_egoism">Egoísmo ético</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Divine_command_theory">Teoria do mandamento divino</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_particularism">Particularismo moral</a></li>
+</ul>
+<h3>Ética aplicada</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Applied_ethics">Ética aplicada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Animal_ethics">Ética animal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Speciesism">Especismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sentientism">Senciocentrismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Animal_rights">Direitos animais</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bioethics">Bioética</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Environmental_ethics">Ética ambiental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence">Ética da inteligência artificial</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Business_ethics">Ética empresarial</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neuroethics">Neuroética</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Medical_ethics">Ética médica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Effective_altruism">Altruísmo eficaz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Longtermism">Longotermismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Population_ethics">Ética populacional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wild_animal_suffering">Sofrimento dos animais selvagens</a></li>
+</ul>
+<h2>Estética</h2>
+<h3>Conceitos fundamentais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Aesthetics">Estética</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Beauty">Beleza</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sublime_(philosophy)">Sublime</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Taste_(sociology)">Gosto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mimesis">Mimese</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aesthetic_experience">Experiência estética</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aesthetic_distance">Distância estética</a></li>
+</ul>
+<h3>Filosofia da arte</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Theory_of_art">Definição de arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Art_for_art&#x27;s_sake">Arte pela arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Institutional_theory_of_art">Teoria institucional da arte</a></li>
+<li><a href="https://plato.stanford.edu/entries/art-ontology-history/">Ontologia da arte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intentional_fallacy">Intencionalismo</a></li>
+</ul>
+<h3>Filosofias das artes</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_music">Filosofia da música</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_film">Filosofia do cinema</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_literature">Filosofia da literatura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_design">Filosofia do design</a></li>
+</ul>
+<h2>Filosofia política</h2>
+<h3>Teorias da justiça</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Justice">Justiça</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Justice_as_Fairness">Justiça como equidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Veil_of_ignorance">Véu da ignorância</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Egalitarianism">Igualitarismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Luck_egalitarianism">Igualitarismo da sorte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Capability_approach">Abordagem das capacidades</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Libertarianism">Libertarianismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prioritarianism">Prioritarismo</a></li>
+</ul>
+<h3>Correntes</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Liberalism">Liberalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Conservatism">Conservadorismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Socialism">Socialismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anarchism">Anarquismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Republicanism">Republicanismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Communitarianism">Comunitarismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marxism">Marxismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Feminism">Feminismo</a></li>
+</ul>
+<h3>Conceitos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Social_contract">Contrato social</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sovereignty">Soberania</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rights">Direitos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Democracy">Democracia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Legitimacy_(political)">Legitimidade política</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Civil_disobedience">Desobediência civil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tyranny_of_the_majority">Tirania da maioria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Two_Concepts_of_Liberty">Liberdade positiva e negativa</a></li>
+</ul>
+<h2>Filosofia da mente</h2>
+<h3>Problema mente-corpo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem">Problema mente-corpo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism">Dualismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Physicalism">Fisicalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Functionalism_(philosophy_of_mind)">Funcionalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Type_physicalism">Teoria da identidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eliminative_materialism">Materialismo eliminativo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Panpsychism">Pampsiquismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Property_dualism">Dualismo de propriedades</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epiphenomenalism">Epifenomenalismo</a></li>
+</ul>
+<h3>Consciência</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Consciousness">Consciência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hard_problem_of_consciousness">Problema difícil da consciência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Qualia">Qualia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophical_zombie">Zumbi filosófico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knowledge_argument">Quarto de Mary</a></li>
+<li><a href="https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F">Como é ser um morcego?</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chinese_room">Quarto chinês</a></li>
+</ul>
+<h3>Mente e cognição</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Intentionality">Intencionalidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Extended_mind_thesis">Mente estendida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Computational_theory_of_mind">Teoria computacional da mente</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Problem_of_other_minds">Problema das outras mentes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sentience">Senciência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_artificial_intelligence">Mentes digitais</a></li>
+</ul>
+<h2>Filosofia da ciência</h2>
+<h3>Método científico</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_science">Filosofia da ciência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scientific_method">Método científico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Falsifiability">Falseabilidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Demarcation_problem">Problema da demarcação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hypothetico-deductive_model">Método hipotético-dedutivo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scientific_explanation">Explicação científica</a></li>
+</ul>
+<h3>Teorias e debates</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Paradigm_shift">Mudança de paradigma</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Imre_Lakatos">Programas de pesquisa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scientific_realism">Realismo científico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Instrumentalism">Instrumentalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Underdetermination">Subdeterminação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Structural_realism_(philosophy_of_science)">Realismo estrutural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epistemological_anarchism">Anarquismo epistemológico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pseudoscience">Pseudociência</a></li>
+</ul>
+<h3>Filosofias das ciências</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_physics">Filosofia da física</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_biology">Filosofia da biologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_psychology">Filosofia da psicologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_social_science">Filosofia das ciências sociais</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_chemistry">Filosofia da química</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_and_economics">Filosofia da economia</a></li>
+</ul>
+<h2>Filosofia da linguagem</h2>
+<h3>Significado e referência</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_language">Filosofia da linguagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sense_and_reference">Sentido e referência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Descriptivist_theory_of_names">Teoria descritivista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Causal_theory_of_reference">Teoria causal da referência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Verificationism">Princípio de verificação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Semantic_holism">Holismo semântico</a></li>
+</ul>
+<h3>Pragmática</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Speech_act">Atos de fala</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Implicature">Implicatura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Language_game_(philosophy)">Jogos de linguagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ordinary_language_philosophy">Filosofia da linguagem comum</a></li>
+</ul>
+<h3>Linguagem e mente</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Private_language_argument">Argumento da linguagem privada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Indeterminacy_of_translation">Indeterminação da tradução</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Linguistic_relativity">Relatividade linguística</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Twin_Earth_thought_experiment">Terra Gêmea</a></li>
+</ul>
+<h2>Filosofia da religião</h2>
+<h3>Argumentos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_religion">Filosofia da religião</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ontological_argument">Argumento ontológico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cosmological_argument">Argumento cosmológico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Teleological_argument">Argumento teleológico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Problem_of_evil">Problema do mal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pascal&#x27;s_wager">Aposta de Pascal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Euthyphro_dilemma">Dilema de Eutífron</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Russell&#x27;s_teapot">Bule de Russell</a></li>
+</ul>
+<h3>Posições</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Theism">Teísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deism">Deísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atheism">Ateísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Agnosticism">Agnosticismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pantheism">Panteísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fideism">Fideísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Secular_humanism">Humanismo secular</a></li>
+</ul>
+<h2>Outras subáreas</h2>
+<h3>Filosofia do direito</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_law">Filosofia do direito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Legal_positivism">Positivismo jurídico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Natural_law">Direito natural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Legal_realism">Realismo jurídico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rule_of_law">Estado de direito</a></li>
+</ul>
+<h3>Filosofia da educação</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_education">Filosofia da educação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Critical_pedagogy">Pedagogia crítica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paideia">Paideia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_for_Children">Filosofia para crianças</a></li>
+</ul>
+<h3>Filosofia da história</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_history">Filosofia da história</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Historicism">Historicismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Historical_materialism">Materialismo histórico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_End_of_History_and_the_Last_Man">Fim da história</a></li>
+</ul>
+<h3>Filosofia da matemática</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_mathematics">Filosofia da matemática</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mathematical_Platonism">Platonismo matemático</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Formalism_(philosophy_of_mathematics)">Formalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Logicism">Logicismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intuitionism">Intuicionismo</a></li>
+</ul>
+<h3>Filosofia da tecnologia e da IA</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_technology">Filosofia da tecnologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_artificial_intelligence">Filosofia da inteligência artificial</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turing_test">Teste de Turing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Technological_singularity">Singularidade tecnológica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AI_alignment">Alinhamento de IA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Transhumanism">Transumanismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Global_catastrophic_risk">Risco existencial</a></li>
+</ul>
+<h3>Filosofia ambiental</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Environmental_philosophy">Filosofia ambiental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deep_ecology">Ecologia profunda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anthropocentrism">Antropocentrismo</a></li>
+</ul>
+<h3>Filosofia da ação</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Action_theory_(philosophy)">Teoria da ação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Practical_reason">Razão prática</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Akrasia">Acrasia</a></li>
+</ul>
+<h3>Filosofia feminista</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Feminist_philosophy">Filosofia feminista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Standpoint_theory">Teoria do ponto de vista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intersectionality">Interseccionalidade</a></li>
+</ul>
+<h3>Filosofia experimental</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Experimental_philosophy">Filosofia experimental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_psychology">Psicologia moral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moral_intuitionism">Intuições morais</a></li>
+</ul>
+<h3>Filosofia comparada e intercultural</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Comparative_philosophy">Filosofia comparada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/African_philosophy">Filosofia africana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Latin_American_philosophy">Filosofia latino-americana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Indigenous_American_philosophy">Filosofia indígena americana</a></li>
+</ul>
+<h3>Filosofia da morte e do sentido da vida</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Meaning_of_life">Sentido da vida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Absurdism">Absurdismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nihilism">Niilismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophy_of_death">Filosofia da morte</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Antinatalism">Antinatalismo</a></li>
+</ul>
+<h2>Escolas e correntes</h2>
+<h3>Antigas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Pre-Socratic_philosophy">Pré-socráticos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sophist">Sofistas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Platonism">Platonismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aristotelianism">Aristotelismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stoicism">Estoicismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epicureanism">Epicurismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pyrrhonism">Ceticismo pirrônico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cynicism_(philosophy)">Cinismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neoplatonism">Neoplatonismo</a></li>
+</ul>
+<h3>Medievais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Scholasticism">Escolástica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomism">Tomismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Augustinianism">Agostinianismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Early_Islamic_philosophy">Filosofia islâmica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jewish_philosophy">Filosofia judaica</a></li>
+</ul>
+<h3>Modernas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Continental_rationalism">Racionalismo continental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/British_empiricism">Empirismo britânico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Age_of_Enlightenment">Iluminismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/German_idealism">Idealismo alemão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Utilitarianism">Utilitarismo clássico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Romanticism">Romantismo</a></li>
+</ul>
+<h3>Contemporâneas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Analytic_philosophy">Filosofia analítica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Continental_philosophy">Filosofia continental</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Logical_positivism">Positivismo lógico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pragmatism">Pragmatismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phenomenology_(philosophy)">Fenomenologia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Existentialism">Existencialismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frankfurt_School">Escola de Frankfurt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Structuralism">Estruturalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Post-structuralism">Pós-estruturalismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Postmodern_philosophy">Pós-modernismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hermeneutics">Hermenêutica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Critical_theory">Teoria crítica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Naturalism_(philosophy)">Naturalismo filosófico</a></li>
+</ul>
+<h3>Orientais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Confucianism">Confucionismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Taoism">Taoismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Buddhist_philosophy">Filosofia budista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vedanta">Vedanta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Legalism_(Chinese_philosophy)">Legalismo chinês</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mohism">Moísmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zen">Zen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jainism">Jainismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nyaya">Nyaya</a></li>
+</ul>
+<h2>Experimentos mentais e paradoxos</h2>
+<h3>Experimentos mentais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Trolley_problem">Problema do bonde</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Allegory_of_the_cave">Alegoria da caverna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Experience_machine">Máquina de experiências</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality">Criança se afogando</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_Defense_of_Abortion">O violinista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ring_of_Gyges">Anel de Giges</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Buridan&#x27;s_ass">Asno de Buridan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prisoner&#x27;s_dilemma">Dilema do prisioneiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Newcomb&#x27;s_paradox">Paradoxo de Newcomb</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sleeping_Beauty_problem">Problema da Bela Adormecida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Teletransportation_paradox">Teletransporte e identidade</a></li>
+</ul>
+<h3>Paradoxos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Zeno&#x27;s_paradoxes">Paradoxos de Zenão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Liar_paradox">Paradoxo do mentiroso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sorites_paradox">Paradoxo sorites</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Russell&#x27;s_paradox">Paradoxo de Russell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fermi_paradox">Paradoxo de Fermi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paradox_of_tolerance">Paradoxo da tolerância</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moore&#x27;s_paradox">Paradoxo de Moore</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unexpected_hanging_paradox">Paradoxo do enforcamento inesperado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Problem_of_evil">Paradoxo de Epicuro</a></li>
+</ul>
+<h2>Obras fundamentais</h2>
+<h3>Antiguidade e Idade Média</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Republic_(Plato)">Platão - A República</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apology_(Plato)">Platão - Apologia de Sócrates</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nicomachean_Ethics">Aristóteles - Ética a Nicômaco</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)">Aristóteles - Metafísica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Organon">Aristóteles - Organon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Meditations">Marco Aurélio - Meditações</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus">Epicteto - Encheirídion</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Outlines_of_Pyrrhonism">Sexto Empírico - Esboços Pirrônicos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/De_rerum_natura">Lucrécio - Sobre a Natureza das Coisas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Confessions_(Augustine)">Agostinho - Confissões</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Consolation_of_Philosophy">Boécio - A Consolação da Filosofia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Summa_Theologica">Tomás de Aquino - Suma Teológica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Analects">Confúcio - Analectos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tao_Te_Ching">Laozi - Tao Te Ching</a></li>
+</ul>
+<h3>Modernidade</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Meditations_on_First_Philosophy">Descartes - Meditações Metafísicas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)">Hobbes - Leviatã</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ethics_(Spinoza_book)">Espinosa - Ética</a></li>
+<li><a href="https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding">Locke - Ensaio sobre o Entendimento Humano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_Treatise_of_Human_Nature">Hume - Tratado da Natureza Humana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Social_Contract">Rousseau - O Contrato Social</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Critique_of_Pure_Reason">Kant - Crítica da Razão Pura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Groundwork_of_the_Metaphysics_of_Morals">Kant - Fundamentação da Metafísica dos Costumes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman">Mary Wollstonecraft - Reivindicação dos Direitos da Mulher</a></li>
+<li><a href="https://en.wikipedia.org/wiki/An_Introduction_to_the_Principles_of_Morals_and_Legislation">Bentham - Uma Introdução aos Princípios da Moral e da Legislação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Phenomenology_of_Spirit">Hegel - Fenomenologia do Espírito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/On_Liberty">Mill - Sobre a Liberdade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Utilitarianism_(book)">Mill - Utilitarismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Communist_Manifesto">Marx &amp; Engels - Manifesto Comunista</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thus_Spoke_Zarathustra">Nietzsche - Assim Falou Zaratustra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fear_and_Trembling">Kierkegaard - Temor e Tremor</a></li>
+</ul>
+<h3>Contemporâneas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus">Wittgenstein - Tractatus Logico-Philosophicus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philosophical_Investigations">Wittgenstein - Investigações Filosóficas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Being_and_Time">Heidegger - Ser e Tempo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Being_and_Nothingness">Sartre - O Ser e o Nada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Second_Sex">Simone de Beauvoir - O Segundo Sexo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus">Camus - O Mito de Sísifo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery">Popper - A Lógica da Pesquisa Científica</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions">Kuhn - A Estrutura das Revoluções Científicas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Two_Dogmas_of_Empiricism">Quine - Dois Dogmas do Empirismo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_Theory_of_Justice">Rawls - Uma Teoria da Justiça</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia">Nozick - Anarquia, Estado e Utopia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Animal_Liberation_(book)">Singer - Libertação Animal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reasons_and_Persons">Parfit - Razões e Pessoas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Naming_and_Necessity">Kripke - O Nome e a Necessidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F">Nagel - Como é ser um morcego?</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Discipline_and_Punish">Foucault - Vigiar e Punir</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Human_Condition_(Arendt_book)">Arendt - A Condição Humana</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Conscious_Mind">Chalmers - The Conscious Mind</a></li>
+</ul>
+<h3>Introduções à filosofia</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/The_Problems_of_Philosophy">Bertrand Russell - Os Problemas da Filosofia</a></li>
+<li><a href="https://www.goodreads.com/book/show/100021">Thomas Nagel - Que Quer Dizer Tudo Isto?</a></li>
+<li><a href="https://www.goodreads.com/book/show/1038873">Simon Blackburn - Pense</a></li>
+<li><a href="https://www.goodreads.com/book/show/11527504">Nigel Warburton - Uma Pequena História da Filosofia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sophie&#x27;s_World">Jostein Gaarder - O Mundo de Sofia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_History_of_Western_Philosophy">Bertrand Russell - História da Filosofia Ocidental</a></li>
+<li><a href="https://www.goodreads.com/book/show/282758">Julian Baggini - O Porco Filósofo</a></li>
+<li><a href="https://www.goodreads.com/book/show/16282508">Desidério Murcho - Pensar Outra Vez</a></li>
+</ul>
+<h2>Filósofos</h2>
+<h3>Antiguidade</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Thales_of_Miletus">Tales de Mileto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Heraclitus">Heráclito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Parmenides">Parmênides</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pythagoras">Pitágoras</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Democritus">Demócrito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Socrates">Sócrates</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Plato">Platão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aristotle">Aristóteles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diogenes">Diógenes de Sinope</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epicurus">Epicuro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zeno_of_Citium">Zenão de Cítio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pyrrho">Pirro de Élis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Seneca_the_Younger">Sêneca</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epictetus">Epicteto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marcus_Aurelius">Marco Aurélio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Plotinus">Plotino</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hypatia">Hipátia</a></li>
+</ul>
+<h3>Filosofia oriental</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Confucius">Confúcio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Laozi">Laozi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zhuang_Zhou">Zhuangzi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mencius">Mêncio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mozi">Mozi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Buddha">Sidarta Gautama (Buda)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nagarjuna">Nagarjuna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adi_Shankara">Adi Shankara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wang_Yangming">Wang Yangming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/D%C5%8Dgen">Dogen</a></li>
+</ul>
+<h3>Idade Média</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Augustine_of_Hippo">Agostinho de Hipona</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boethius">Boécio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anselm_of_Canterbury">Anselmo de Cantuária</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Avicenna">Avicena</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Averroes">Averróis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maimonides">Maimônides</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Abelard">Pedro Abelardo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomas_Aquinas">Tomás de Aquino</a></li>
+<li><a href="https://en.wikipedia.org/wiki/William_of_Ockham">Guilherme de Ockham</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hildegard_of_Bingen">Hildegarda de Bingen</a></li>
+</ul>
+<h3>Renascimento e Modernidade</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli">Nicolau Maquiavel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michel_de_Montaigne">Michel de Montaigne</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Francis_Bacon">Francis Bacon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomas_Hobbes">Thomas Hobbes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes">René Descartes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baruch_Spinoza">Baruch Espinosa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Blaise_Pascal">Blaise Pascal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Locke">John Locke</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz">Gottfried Leibniz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Berkeley">George Berkeley</a></li>
+<li><a href="https://en.wikipedia.org/wiki/David_Hume">David Hume</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Voltaire">Voltaire</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau">Jean-Jacques Rousseau</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Immanuel_Kant">Immanuel Kant</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mary_Wollstonecraft">Mary Wollstonecraft</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jeremy_Bentham">Jeremy Bentham</a></li>
+</ul>
+<h3>Século XIX</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel">G. W. F. Hegel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arthur_Schopenhauer">Arthur Schopenhauer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard">Søren Kierkegaard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Stuart_Mill">John Stuart Mill</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Karl_Marx">Karl Marx</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Friedrich_Nietzsche">Friedrich Nietzsche</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Henry_Sidgwick">Henry Sidgwick</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charles_Sanders_Peirce">Charles Sanders Peirce</a></li>
+<li><a href="https://en.wikipedia.org/wiki/William_James">William James</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harriet_Taylor_Mill">Harriet Taylor Mill</a></li>
+</ul>
+<h3>Século XX</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Gottlob_Frege">Gottlob Frege</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bertrand_Russell">Bertrand Russell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edmund_Husserl">Edmund Husserl</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ludwig_Wittgenstein">Ludwig Wittgenstein</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Martin_Heidegger">Martin Heidegger</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jean-Paul_Sartre">Jean-Paul Sartre</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simone_de_Beauvoir">Simone de Beauvoir</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Albert_Camus">Albert Camus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hannah_Arendt">Hannah Arendt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Karl_Popper">Karl Popper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomas_Kuhn">Thomas Kuhn</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Willard_Van_Orman_Quine">W. V. O. Quine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Rawls">John Rawls</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_Nozick">Robert Nozick</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michel_Foucault">Michel Foucault</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jacques_Derrida">Jacques Derrida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Iris_Murdoch">Iris Murdoch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/G._E._M._Anscombe">Elizabeth Anscombe</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philippa_Foot">Philippa Foot</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bernard_Williams">Bernard Williams</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Derek_Parfit">Derek Parfit</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Daniel_Dennett">Daniel Dennett</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Saul_Kripke">Saul Kripke</a></li>
+<li><a href="https://en.wikipedia.org/wiki/J%C3%BCrgen_Habermas">Jürgen Habermas</a></li>
+</ul>
+<h3>Contemporâneos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Singer">Peter Singer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Martha_Nussbaum">Martha Nussbaum</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thomas_Nagel">Thomas Nagel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/David_Chalmers">David Chalmers</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Judith_Butler">Judith Butler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek">Slavoj Žižek</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Michael_Sandel">Michael Sandel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kwame_Anthony_Appiah">Kwame Anthony Appiah</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Christine_Korsgaard">Christine Korsgaard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nick_Bostrom">Nick Bostrom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/William_MacAskill">William MacAskill</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Patricia_Churchland">Patricia Churchland</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timothy_Williamson">Timothy Williamson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Byung-Chul_Han">Byung-Chul Han</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oscar_Horta">Oscar Horta</a></li>
+</ul>
+<h3>Brasil e América Latina</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Newton_da_Costa">Newton da Costa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Marilena_Chaui">Marilena Chaui</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paulo_Freire">Paulo Freire</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vil%C3%A9m_Flusser">Vilém Flusser</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Oswaldo_Porchat">Oswaldo Porchat</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bento_Prado_J%C3%BAnior">Bento Prado Júnior</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Djamila_Ribeiro">Djamila Ribeiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sueli_Carneiro">Sueli Carneiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Enrique_Dussel">Enrique Dussel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mario_Bunge">Mario Bunge</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Desid%C3%A9rio_Murcho">Desidério Murcho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Luciano_Carlos_Cunha">Luciano Carlos Cunha</a></li>
+</ul>
+<h2>Divulgadores</h2>
+<h3>Internacionais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Nigel_Warburton">Nigel Warburton</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Alain_de_Botton">Alain de Botton</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Julian_Baggini">Julian Baggini</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simon_Blackburn">Simon Blackburn</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Massimo_Pigliucci">Massimo Pigliucci</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stephen_Law">Stephen Law</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Adamson_(philosopher)">Peter Adamson</a></li>
+<li><a href="https://www.philosophizethis.org/">Stephen West</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Abigail_Thorn">Abigail Thorn</a></li>
+</ul>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Mario_Sergio_Cortella">Mario Sergio Cortella</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cl%C3%B3vis_de_Barros_Filho">Clóvis de Barros Filho</a></li>
+<li><a href="https://www.istonaoefilosofia.com.br/">Vitor Lima</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Viviane_Mos%C3%A9">Viviane Mosé</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +952,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

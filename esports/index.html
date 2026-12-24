@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="esports" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,493 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Jogos competitivos</h2>
+<h3>MOBA</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/League_of_Legends">League of Legends</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dota_2">Dota 2</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Smite">Smite 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deadlock_(video_game)">Deadlock</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Heroes_of_the_Storm">Heroes of the Storm</a></li>
+</ul>
+<h3>FPS e tiro tático</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Counter-Strike_2">Counter-Strike 2</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Valorant">Valorant</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Overwatch_2">Overwatch</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tom_Clancy&#x27;s_Rainbow_Six_Siege">Rainbow Six Siege</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Call_of_Duty">Call of Duty</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Halo_Infinite">Halo Infinite</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marvel_Rivals">Marvel Rivals</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Point_Blank_(jogo_eletr%C3%B4nico)">Point Blank</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/CrossFire_(jogo_eletr%C3%B4nico)">CrossFire</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quake_Champions">Quake Champions</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Team_Fortress_2">Team Fortress 2</a></li>
+</ul>
+<h3>Battle royale</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Fortnite">Fortnite</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/PlayerUnknown&#x27;s_Battlegrounds">PUBG: Battlegrounds</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Apex_Legends">Apex Legends</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Call_of_Duty:_Warzone_(2022_video_game)">Call of Duty: Warzone</a></li>
+</ul>
+<h3>Luta</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Street_Fighter_6">Street Fighter 6</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tekken_8">Tekken 8</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Super_Smash_Bros._Ultimate">Super Smash Bros. Ultimate</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Super_Smash_Bros._Melee">Super Smash Bros. Melee</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mortal_Kombat_1">Mortal Kombat 1</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guilty_Gear_3">Guilty Gear Strive</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fatal_Fury:_City_of_the_Wolves">Fatal Fury: City of the Wolves</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dragon_Ball_FighterZ">Dragon Ball FighterZ</a></li>
+</ul>
+<h3>Esportes e corrida</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/EA_Sports_FC">EA Sports FC</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/EFootball_2022">eFootball</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rocket_League">Rocket League</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/NBA_2K">NBA 2K</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gran_Turismo_7">Gran Turismo 7</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/IRacing">iRacing</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trackmania_(jogo_eletr%C3%B4nico_de_2020)">Trackmania</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/F1_25_(jogo_eletr%C3%B4nico)">F1 25</a></li>
+</ul>
+<h3>Estratégia e cartas</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/StarCraft_II">StarCraft II</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Age_of_Empires_II:_The_Age_of_Kings">Age of Empires II</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Warcraft_III">Warcraft III</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Teamfight_Tactics">Teamfight Tactics</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hearthstone">Hearthstone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Magic:_The_Gathering_Arena">Magic: The Gathering Arena</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chess.com">Chess.com e xadrez online</a></li>
+</ul>
+<h3>Mobile</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Free_Fire">Free Fire</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang">Mobile Legends: Bang Bang</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Honor_of_Kings">Honor of Kings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PUBG_Mobile">PUBG Mobile</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/League_of_Legends:_Wild_Rift">League of Legends: Wild Rift</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Clash_Royale">Clash Royale</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Brawl_Stars">Brawl Stars</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pok%C3%A9mon_Unite">Pokémon Unite</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Arena_of_Valor">Arena of Valor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Call_of_Duty:_Mobile">Call of Duty: Mobile</a></li>
+</ul>
+<h2>Campeonatos</h2>
+<h3>League of Legends</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_League_of_Legends">Mundial de League of Legends</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mid-Season_Invitational">Mid-Season Invitational</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/League_of_Legends_Champions_Korea">LCK (Coreia)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/League_of_Legends_Pro_League">LPL (China)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/League_of_Legends_EMEA_Championship">LEC (Europa)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/League_of_Legends_Championship_of_The_Americas">LTA (Américas)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_League_of_Legends">CBLOL</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/League_Championship_Series">LCS</a></li>
+</ul>
+<h3>Counter-Strike</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Campeonatos_Majors_de_Counter-Strike">Majors de Counter-Strike</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Intel_Extreme_Masters">IEM Katowice</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/ESL_Pro_League">ESL Pro League</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Blast_Premier">BLAST Premier</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PGL_Esports">PGL</a></li>
+</ul>
+<h3>Dota 2</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/The_International_(Dota_2)">The International</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Circuito_Profissional_de_Dota">Dota Pro Circuit</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/DreamHack">DreamLeague</a></li>
+</ul>
+<h3>Valorant</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Valorant_Champions_Tour">Valorant Champions Tour</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Valorant_Champions_Tour">Valorant Champions</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Valorant_Champions_Tour">VCT Masters</a></li>
+</ul>
+<h3>Luta e FGC</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Evolution_Championship_Series">EVO</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Capcom_Cup">Capcom Cup</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Capcom_Pro_Tour">Capcom Pro Tour</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tekken_World_Tour">Tekken World Tour</a></li>
+</ul>
+<h3>Battle royale e mobile</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Fortnite_World_Cup">Copa do Mundo de Fortnite</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fortnite_Championship_Series">Fortnite Champion Series</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Free_Fire_World_Series">Free Fire World Series</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mobile_Legends:_Bang_Bang_World_Championship">MLBB M-Series</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apex_Legends_Global_Series">Apex Legends Global Series</a></li>
+</ul>
+<h3>Outros jogos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Rocket_League_Championship_Series">Rocket League Championship Series</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Overwatch_League">Overwatch League</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Call_of_Duty_League">Call of Duty League</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Six_Invitational">Six Invitational (Rainbow Six)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/FIFAe_World_Cup">FIFAe World Cup</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Halo_(franquia)">Halo Championship Series</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hearthstone#Esports">Hearthstone World Championship</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/GOMTV_Global_StarCraft_II_League">Global StarCraft II League</a></li>
+</ul>
+<h3>Multijogos e eventos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Copa_do_Mundo_de_Esports">Esports World Cup</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Olympic_Esports_Games">Jogos Olímpicos de Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Esports_at_the_Asian_Games">Esports nos Jogos Asiáticos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/World_Cyber_Games">World Cyber Games</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Intel_Extreme_Masters">Intel Extreme Masters</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/DreamHack">DreamHack</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/BlizzCon">BlizzCon</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Brasil_Game_Show">Brasil Game Show</a></li>
+</ul>
+<h2>Equipes</h2>
+<h3>América do Sul</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Furia_Esports">FURIA</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Loud_(organiza%C3%A7%C3%A3o)">LOUD</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/PaiN_Gaming">paiN Gaming</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/MIBR">MIBR</a></li>
+<li><a href="https://liquipedia.net/leagueoflegends/Keyd_Stars">Vivo Keyd Stars</a></li>
+<li><a href="https://liquipedia.net/leagueoflegends/INTZ">INTZ</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fluxo_(esporte_eletr%C3%B4nico)">Fluxo W7M</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Red_Canids_Kalunga">RED Canids</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imperial_Esports">Imperial Esports</a></li>
+<li><a href="https://liquipedia.net/counterstrike/9z_Team">9z Team</a></li>
+<li><a href="https://liquipedia.net/valorant/Leviat%C3%A1n">Leviatán</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Isurus_Gaming">Isurus</a></li>
+<li><a href="https://g3x.gg/">G3X</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rensga_Esports">Rensga Esports</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Liberty_Esports">Liberty Esports</a></li>
+<li><a href="https://liquipedia.net/leagueoflegends/LOS">Los Grandes</a></li>
+<li><a href="https://liquipedia.net/freefire/B4_eSports">B4 Esports</a></li>
+</ul>
+<h3>América do Norte</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Team_Liquid">Team Liquid</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cloud9">Cloud9</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/100_Thieves">100 Thieves</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Evil_Geniuses">Evil Geniuses</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Complexity_Gaming">Complexity Gaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSM_(esports)">TSM</a></li>
+<li><a href="https://en.wikipedia.org/wiki/NRG_Esports">NRG</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sentinels">Sentinels</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/OpTic_Gaming">OpTic Gaming</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/FaZe_Clan">FaZe Clan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/FlyQuest">FlyQuest</a></li>
+</ul>
+<h3>Europa</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Fnatic">Fnatic</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/G2_Esports">G2 Esports</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Natus_Vincere">Natus Vincere (NAVI)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Team_Vitality">Team Vitality</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Team_Spirit">Team Spirit</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Astralis">Astralis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ninjas_in_Pyjamas">Ninjas in Pyjamas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mouz">MOUZ</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Heroic">Heroic</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Karmine_Corp">Karmine Corp</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/OG_(esporte_eletr%C3%B4nico)">OG</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Virtus.pro">Virtus.pro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Team_Secret">Team Secret</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ence_(esports)">ENCE</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Godsent">Godsent</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Guild_Esports">Guild Esports</a></li>
+</ul>
+<h3>Ásia e Oceania</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/T1_(esporte_eletr%C3%B4nico)">T1</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gen.G">Gen.G</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hanwha_Life_Esports">Hanwha Life Esports</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dplus_KIA">Dplus KIA</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bilibili_Gaming">Bilibili Gaming</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/JD_Gaming">JD Gaming</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Edward_Gaming">EDward Gaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Paper_Rex">Paper Rex</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Talon_Esports">Talon Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RRQ_(esports)">Rex Regum Qeon (RRQ)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Onic_Esports">ONIC Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_MongolZ">The MongolZ</a></li>
+<li><a href="https://liquipedia.net/valorant/Global_Esports">Global Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Top_Esports">Top Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Weibo_Gaming">Weibo Gaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Royal_Never_Give_Up">Royal Never Give Up (RNG)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Invictus_Gaming">Invictus Gaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/FunPlus_Phoenix">FunPlus Phoenix</a></li>
+<li><a href="https://en.wikipedia.org/wiki/LNG_Esports">LNG Esports</a></li>
+<li><a href="https://liquipedia.net/pubgmobile/S8UL_Esports">S8UL Esports (Índia)</a></li>
+<li><a href="https://liquipedia.net/pubgmobile/GodLike_Esports">GodLike Esports (Índia)</a></li>
+<li><a href="https://liquipedia.net/pubgmobile/Revenant_XSpark">Revenant XSpark (Índia)</a></li>
+</ul>
+<h3>Oriente Médio</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Team_Falcons">Team Falcons</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Twisted_Minds">Twisted Minds</a></li>
+</ul>
+<h2>Lendas dos eSports</h2>
+<h3>League of Legends</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Faker_(jogador)">Faker</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Uzi_(gamer)">Uzi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deft_(gamer)">Deft</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caps_(gamer)">Caps</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rekkles">Rekkles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Doublelift">Doublelift</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bjergsen">Bjergsen</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/BrTT">brTT</a></li>
+<li><a href="https://liquipedia.net/leagueoflegends/Bengi">Bengi</a></li>
+<li><a href="https://liquipedia.net/leagueoflegends/Mata">Mata</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Remilia">Remilia</a></li>
+</ul>
+<h3>Counter-Strike</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/S1mple">s1mple</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/ZywOo">ZywOo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/FalleN">FalleN</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Coldzera">coldzera</a></li>
+<li><a href="https://liquipedia.net/counterstrike/Fer">fer</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dev1ce">device</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Christopher_Alesund">GeT_RiGhT</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/F0rest">f0rest</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Olofmeister">olofmeister</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KennyS">kennyS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/NiKo">NiKo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Donk_(jogador)">donk</a></li>
+<li><a href="https://liquipedia.net/counterstrike/Vilga">vilga</a></li>
+<li><a href="https://liquipedia.net/counterstrike/ZAAz">zAAz</a></li>
+</ul>
+<h3>Dota 2</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/N0tail">N0tail</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Puppey">Puppey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dendi_(gamer)">Dendi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KuroKy">KuroKy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Miracle-">Miracle-</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Topson">Topson</a></li>
+<li><a href="https://liquipedia.net/dota2/Yatoro">Yatoro</a></li>
+<li><a href="https://liquipedia.net/dota2/Collapse">Collapse</a></li>
+</ul>
+<h3>StarCraft e estratégia</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Lim_Yo-Hwan">BoxeR</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lee_Young-Ho">Flash</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lee_Jae-Dong">Jaedong</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Joona_Sotala">Serral</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Moon_(gamer)">Moon</a></li>
+</ul>
+<h3>Luta</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Daigo_Umehara">Daigo Umehara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Justin_Wong">Justin Wong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tokido">Tokido</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arslan_Ash">Arslan Ash</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MkLeo">MkLeo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mango_(jogador)">Mang0</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knee_(gamer)">Knee</a></li>
+<li><a href="https://liquipedia.net/fighters/GO1">GO1 (Dragon Ball FighterZ)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SonicFox">SonicFox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Armada_(gamer)">Armada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hungrybox">Hungrybox</a></li>
+</ul>
+<h3>Valorant e outros FPS</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/TenZ">TenZ</a></li>
+<li><a href="https://liquipedia.net/valorant/Aspas">aspas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scump">Scump</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Crimsix">Crimsix</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bugha_(gamer)">Bugha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nobru">Nobru (Free Fire)</a></li>
+<li><a href="https://liquipedia.net/valorant/ZmjjKK">ZmjjKK</a></li>
+<li><a href="https://liquipedia.net/valorant/Demon1">Demon1</a></li>
+<li><a href="https://liquipedia.net/valorant/Chronicle">Chronicle</a></li>
+<li><a href="https://liquipedia.net/valorant/Florescent">florescent</a></li>
+<li><a href="https://liquipedia.net/valorant/Mimi">mimi</a></li>
+<li><a href="https://liquipedia.net/valorant/Alexis">alexis</a></li>
+<li><a href="https://liquipedia.net/valorant/Bstrdd">bstrdd</a></li>
+<li><a href="https://liquipedia.net/valorant/Daiki">daiki</a></li>
+<li><a href="https://liquipedia.net/rainbowsix/Pengu">Pengu (Rainbow Six)</a></li>
+<li><a href="https://liquipedia.net/rainbowsix/Paluh">Paluh (Rainbow Six)</a></li>
+<li><a href="https://liquipedia.net/rainbowsix/Shaiiko">Shaiiko (Rainbow Six)</a></li>
+<li><a href="https://liquipedia.net/rainbowsix/Soulz1">soulz1 (Rainbow Six)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Profit_(gamer)">Profit (Overwatch)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fleta_(gamer)">Fleta (Overwatch)</a></li>
+<li><a href="https://liquipedia.net/crossfire/N9">N9 (CrossFire)</a></li>
+<li><a href="https://liquipedia.net/crossfire/Xxiao">Xxiao (CrossFire)</a></li>
+<li><a href="https://liquipedia.net/fortnite/Aqua">aqua (Fortnite)</a></li>
+<li><a href="https://liquipedia.net/fortnite/Nyhrox">nyhrox (Fortnite)</a></li>
+<li><a href="https://liquipedia.net/fortnite/SwizzY">SwizzY (Fortnite)</a></li>
+<li><a href="https://liquipedia.net/apexlegends/Blinkzr">Blinkzr (Apex Legends)</a></li>
+</ul>
+<h3>Pioneiros e outros jogos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Johnathan_Wendel">Fatal1ty</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dennis_Fong">Thresh</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grubby">Grubby</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sky_(gamer)">Sky (Li Xiaofeng)</a></li>
+<li><a href="https://liquipedia.net/geoguessr/Blinky">Blinky (GeoGuessr)</a></li>
+</ul>
+<h3>Mobile</h3>
+<ul>
+<li><a href="https://liquipedia.net/freefire/Moshi">Moshi (Free Fire)</a></li>
+<li><a href="https://liquipedia.net/freefire/Joena">JOENA (Free Fire)</a></li>
+<li><a href="https://liquipedia.net/honorofkings/Fly">Fly (Honor of Kings)</a></li>
+<li><a href="https://liquipedia.net/honorofkings/YiNuo">YiNuo (Honor of Kings)</a></li>
+<li><a href="https://liquipedia.net/pubgmobile/Paraboy">Paraboy (PUBG Mobile)</a></li>
+<li><a href="https://liquipedia.net/pubgmobile/Order">Order (PUBG Mobile)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KarlTzy">KarlTzy (Mobile Legends)</a></li>
+<li><a href="https://liquipedia.net/mobilelegends/Lemon">Lemon (Mobile Legends)</a></li>
+<li><a href="https://liquipedia.net/brawlstars/Tensai">Tensai (Brawl Stars)</a></li>
+</ul>
+<h3>Esportes e corrida</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Kaydop">Kaydop (Rocket League)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turbopolsa">Turbopolsa (Rocket League)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jarno_Opmeer">Jarno Opmeer (sim racing)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brendon_Leigh">Brendon Leigh (sim racing)</a></li>
+<li><a href="https://liquipedia.net/easportsfc/Umut">Umut Gültekin (EA Sports FC)</a></li>
+<li><a href="https://liquipedia.net/easportsfc/Agge">Agge (EA Sports FC)</a></li>
+</ul>
+<h2>Enciclopédias e notícias</h2>
+<h3>Enciclopédias</h3>
+<ul>
+<li><a href="https://liquipedia.net/">Liquipedia</a></li>
+<li><a href="https://lol.fandom.com/">Leaguepedia (LoL Esports Wiki)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_esports_games">Lista de jogos de esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_esports_leagues_and_tournaments">Lista de ligas de esports</a></li>
+</ul>
+<h3>Notícias internacionais</h3>
+<ul>
+<li><a href="https://www.hltv.org/">HLTV</a></li>
+<li><a href="https://www.dexerto.com/">Dexerto</a></li>
+<li><a href="https://esportsinsider.com/">Esports Insider</a></li>
+<li><a href="https://esports.gg/">Esports.gg</a></li>
+<li><a href="https://www.sheepesports.com/">Sheep Esports</a></li>
+<li><a href="https://www.vlr.gg/">VLR.gg (notícias de Valorant)</a></li>
+<li><a href="https://www.ign.com/">IGN</a></li>
+<li><a href="https://www.pcgamer.com/">PC Gamer</a></li>
+<li><a href="https://www.gosugamers.net/">GosuGamers</a></li>
+<li><a href="https://www.invenglobal.com/">Inven Global</a></li>
+<li><a href="https://esports-news.co.uk/">Esports News UK</a></li>
+<li><a href="https://www.millenium.gg/">Millenium (França)</a></li>
+</ul>
+<h3>Notícias no Brasil</h3>
+<ul>
+<li><a href="https://ge.globo.com/esports/">ge eSports</a></li>
+<li><a href="https://maisesports.com.br/">Mais Esports</a></li>
+<li><a href="https://draft5.gg/">Draft5</a></li>
+<li><a href="https://www.theenemy.com.br/esports">The Enemy</a></li>
+<li><a href="https://web.archive.org/web/2023/https://theclutch.com.br/">The Clutch</a></li>
+<li><a href="https://www.dust2.com.br/">Dust2 Brasil (Counter-Strike)</a></li>
+<li><a href="https://vzone.gg/">VZone (Valorant Zone)</a></li>
+<li><a href="https://br.millenium.gg/">Millenium Brasil</a></li>
+<li><a href="https://www.espn.com.br/esports/">ESPN Esports Brasil</a></li>
+<li><a href="https://www.lance.com.br/esports">Lance! Esports</a></li>
+<li><a href="https://www.techtudo.com.br/e-sports/">TechTudo E-sports</a></li>
+<li><a href="https://www.uol.com.br/start/">UOL Start</a></li>
+<li><a href="https://br.ign.com/">IGN Brasil</a></li>
+<li><a href="https://www.estadao.com.br/tecmundo/voxel/">Voxel</a></li>
+</ul>
+<h2>Sites de dados e estatísticas</h2>
+<h3>Estatísticas por jogo</h3>
+<ul>
+<li><a href="https://www.hltv.org/stats">HLTV Stats (Counter-Strike)</a></li>
+<li><a href="https://oracleselixir.com/">Oracle&#x27;s Elixir (LoL)</a></li>
+<li><a href="https://gol.gg/">Games of Legends (LoL)</a></li>
+<li><a href="https://op.gg/">OP.GG</a></li>
+<li><a href="https://www.dotabuff.com/">Dotabuff (Dota 2)</a></li>
+<li><a href="https://www.opendota.com/">OpenDota</a></li>
+<li><a href="https://stratz.com/">STRATZ (Dota 2)</a></li>
+<li><a href="https://www.vlr.gg/stats">VLR.gg Stats (Valorant)</a></li>
+<li><a href="https://tracker.gg/">Tracker.gg</a></li>
+<li><a href="https://aligulac.com/">Aligulac (StarCraft II)</a></li>
+<li><a href="https://www.start.gg/">start.gg (torneios)</a></li>
+</ul>
+<h3>Audiência e premiações</h3>
+<ul>
+<li><a href="https://escharts.com/">Esports Charts</a></li>
+<li><a href="https://www.esportsearnings.com/">Esports Earnings</a></li>
+<li><a href="https://streamscharts.com/">Streams Charts</a></li>
+<li><a href="https://twitchtracker.com/">TwitchTracker</a></li>
+<li><a href="https://sullygnome.com/">SullyGnome</a></li>
+<li><a href="https://newzoo.com/">Newzoo</a></li>
+</ul>
+<h2>Redes sociais e transmissão</h2>
+<h3>Plataformas</h3>
+<ul>
+<li><a href="https://www.twitch.tv/">Twitch</a></li>
+<li><a href="https://www.youtube.com/gaming">YouTube Gaming</a></li>
+<li><a href="https://kick.com/">Kick</a></li>
+<li><a href="https://discord.com/">Discord</a></li>
+<li><a href="https://www.reddit.com/r/esports/">r/esports (Reddit)</a></li>
+</ul>
+<h3>Canais oficiais</h3>
+<ul>
+<li><a href="https://lolesports.com/">LoL Esports</a></li>
+<li><a href="https://valorantesports.com/">Valorant Esports</a></li>
+<li><a href="https://www.counter-strike.net/">Counter-Strike (Valve)</a></li>
+<li><a href="https://www.dota2.com/esports">Dota 2 Esports (Valve)</a></li>
+<li><a href="https://www.youtube.com/@CBLOL">CBLOL (YouTube)</a></li>
+<li><a href="https://www.youtube.com/@ESLCS">ESL (YouTube)</a></li>
+<li><a href="https://www.youtube.com/@BLASTPremier">BLAST (YouTube)</a></li>
+</ul>
+<h3>Streamers e comunicadores</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Gaules">Gaules</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Duncan_Shields">Thorin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Richard_Lewis_(journalist)">Richard Lewis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caedrel">Caedrel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tarik_(gamer)">Tarik</a></li>
+</ul>
+<h2>Ecossistema</h2>
+<h3>História e conceitos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Esporte_eletr%C3%B4nico">Esports</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Spacewar!">Spacewar! (primeiro torneio, 1972)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Red_Annihilation">Red Annihilation (Quake, 1997)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Meta-jogos">Metagame</a></li>
+<li><a href="https://en.wikipedia.org/wiki/League_of_Legends_in_esports">League of Legends nos esports</a></li>
+</ul>
+<h3>Desenvolvedoras e organizadoras</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Riot_Games">Riot Games</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Valve_Corporation">Valve</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/ESL_(empresa)">ESL</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Garena">Garena</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Moonton">Moonton</a></li>
+<li><a href="https://gamersclub.com.br/">Gamers Club</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/FACEIT">FACEIT</a></li>
+</ul>
+<h3>Federações e integridade</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Federa%C3%A7%C3%A3o_Internacional_de_Esportes_Eletr%C3%B4nicos">IESF (International Esports Federation)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Global_Esports_Federation">Global Esports Federation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Esports_Integrity_Commission">Esports Integrity Commission (ESIC)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Match_fixing#Esports">Escândalos de manipulação em esports</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +558,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="awards" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,497 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Cinema e TV</h2>
+<h3>Prêmios de cinema</h3>
+<ul>
+<li><a href="https://www.oscars.org/">Oscar</a></li>
+<li><a href="https://goldenglobes.com/">Globo de Ouro</a></li>
+<li><a href="https://www.bafta.org/">BAFTA</a></li>
+<li><a href="https://www.criticschoice.com/">Critics Choice Awards</a></li>
+<li><a href="https://www.actorawards.org/">Actor Awards (antigo SAG Awards)</a></li>
+<li><a href="https://www.filmindependent.org/spirit-awards/">Independent Spirit Awards</a></li>
+<li><a href="https://europeanfilmacademy.org/">Prêmios do Cinema Europeu</a></li>
+<li><a href="https://www.academie-cinema.org/">César</a></li>
+<li><a href="https://www.premiosgoya.com/">Goya</a></li>
+<li><a href="https://www.premiosplatino.com/">Prêmios Platino (Ibero-América)</a></li>
+<li><a href="https://annieawards.org/">Annie Awards (animação)</a></li>
+<li><a href="https://www.saturnawards.org/">Saturn Awards (ficção científica e fantasia)</a></li>
+<li><a href="https://awards.wga.org/">Writers Guild Awards</a></li>
+<li><a href="https://www.dga.org/Awards.aspx">Directors Guild Awards</a></li>
+</ul>
+<h3>Festivais de cinema</h3>
+<ul>
+<li><a href="https://www.festival-cannes.com/">Festival de Cannes (Palma de Ouro)</a></li>
+<li><a href="https://www.labiennale.org/en/cinema">Festival de Veneza (Leão de Ouro)</a></li>
+<li><a href="https://www.berlinale.de/">Berlinale (Urso de Ouro)</a></li>
+<li><a href="https://www.sundance.org/">Festival de Sundance</a></li>
+<li><a href="https://tiff.net/">Festival de Toronto (TIFF)</a></li>
+<li><a href="https://www.locarnofestival.ch/">Festival de Locarno</a></li>
+<li><a href="https://www.sansebastianfestival.com/">Festival de San Sebastián</a></li>
+<li><a href="https://www.annecyfestival.com/">Festival de Annecy (animação)</a></li>
+<li><a href="https://iffr.com/">Festival de Roterdã (IFFR)</a></li>
+<li><a href="https://tribecafilm.com/festival">Festival de Tribeca</a></li>
+</ul>
+<h3>Televisão e streaming</h3>
+<ul>
+<li><a href="https://www.televisionacademy.com/">Emmy</a></li>
+<li><a href="https://www.iemmys.tv/">Emmy Internacional</a></li>
+<li><a href="https://theemmys.tv/">Daytime Emmy</a></li>
+<li><a href="https://peabodyawards.com/">Peabody</a></li>
+<li><a href="https://www.rosedor.com/">Rose d&#x27;Or</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/British_Academy_Television_Awards">BAFTA TV</a></li>
+</ul>
+<h3>Cinema brasileiro</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Grande_Otelo_do_Cinema_Brasileiro">Grande Prêmio do Cinema Brasileiro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Festival_de_Gramado">Festival de Gramado (Kikito)</a></li>
+<li><a href="https://festcinebrasilia.com.br/">Festival de Brasília</a></li>
+<li><a href="https://mostra.org/">Mostra Internacional de Cinema de São Paulo</a></li>
+<li><a href="https://www.festivaldorio.com.br/">Festival do Rio</a></li>
+<li><a href="https://etudoverdade.com.br/">É Tudo Verdade (documentários)</a></li>
+</ul>
+<h2>Música</h2>
+<h3>Música internacional</h3>
+<ul>
+<li><a href="https://www.grammy.com/">Grammy</a></li>
+<li><a href="https://www.latingrammy.com/">Grammy Latino</a></li>
+<li><a href="https://www.polarmusicprize.org/">Polar Music Prize</a></li>
+<li><a href="https://www.brits.co.uk/">Brit Awards</a></li>
+<li><a href="https://www.cbs.com/shows/vmas/">MTV Video Music Awards</a></li>
+<li><a href="https://www.theamas.com/">American Music Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Billboard_Music_Awards">Billboard Music Awards</a></li>
+<li><a href="https://www.mercuryprize.com/">Mercury Prize</a></li>
+<li><a href="https://polarismusicprize.ca/">Polaris Music Prize</a></li>
+<li><a href="https://ivorsacademy.com/the-ivors/">Ivor Novello Awards</a></li>
+<li><a href="https://junoawards.ca/">Juno Awards</a></li>
+<li><a href="https://cmaawards.com/">CMA Awards (música country)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gramophone_Classical_Music_Awards">Gramophone Classical Music Awards</a></li>
+<li><a href="https://www.rockhall.com/">Rock and Roll Hall of Fame</a></li>
+<li><a href="https://eurovision.tv/">Eurovision</a></li>
+</ul>
+<h3>Música brasileira</h3>
+<ul>
+<li><a href="https://www.premiodamusica.com.br/">Prêmio da Música Brasileira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Multishow_de_M%C3%BAsica_Brasileira">Prêmio Multishow</a></li>
+</ul>
+<h2>Teatro e dança</h2>
+<h3>Teatro internacional</h3>
+<ul>
+<li><a href="https://www.tonyawards.com/">Tony Awards</a></li>
+<li><a href="https://officiallondontheatre.com/olivier-awards/">Laurence Olivier Awards</a></li>
+<li><a href="https://www.lesmolieres.com/">Molières</a></li>
+<li><a href="https://www.dramadesk.org/">Drama Desk Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kennedy">Kennedy Center Honors</a></li>
+</ul>
+<h3>Dança</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Prix_Benois_de_la_Danse">Benois de la Danse</a></li>
+<li><a href="https://www.prixdelausanne.org/">Prix de Lausanne</a></li>
+<li><a href="https://www.bessies.org/">Bessie Awards</a></li>
+</ul>
+<h3>Teatro e artes no Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Shell">Prêmio Shell de Teatro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Paulista_de_Cr%C3%ADticos_de_Arte">Prêmio APCA (várias artes)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Bibi_Ferreira">Prêmio Bibi Ferreira (teatro musical)</a></li>
+</ul>
+<h2>Literatura e quadrinhos</h2>
+<h3>Prêmios literários internacionais</h3>
+<ul>
+<li><a href="https://www.nobelprize.org/prizes/literature/">Nobel de Literatura</a></li>
+<li><a href="https://thebookerprizes.com/">Booker Prize</a></li>
+<li><a href="https://thebookerprizes.com/international-booker-prize">International Booker Prize</a></li>
+<li><a href="https://www.pulitzer.org/prize-winners-by-category/219">Pulitzer de Ficção</a></li>
+<li><a href="https://www.nationalbook.org/">National Book Award</a></li>
+<li><a href="https://www.academiegoncourt.com/">Prêmio Goncourt</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Miguel_de_Cervantes">Prêmio Cervantes</a></li>
+<li><a href="https://womensprize.com/">Women&#x27;s Prize for Fiction</a></li>
+<li><a href="https://dublinliteraryaward.ie/">Prêmio Literário Internacional de Dublin</a></li>
+<li><a href="https://www.penfaulkner.org/">PEN/Faulkner Award</a></li>
+<li><a href="https://www.bookcritics.org/">National Book Critics Circle Award</a></li>
+<li><a href="https://www.neustadtprize.org/">Prêmio Neustadt</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Franz_Kafka">Prêmio Franz Kafka</a></li>
+</ul>
+<h3>Ficção científica, fantasia e mistério</h3>
+<ul>
+<li><a href="https://www.thehugoawards.org/">Prêmio Hugo</a></li>
+<li><a href="https://sfwa.org/nebulas/">Prêmio Nebula</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/World_Fantasy_Award">World Fantasy Award</a></li>
+<li><a href="https://www.clarkeaward.com/">Arthur C. Clarke Award</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bram_Stoker_Awards">Bram Stoker Award (terror)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Edgar">Edgar Awards (mistério)</a></li>
+</ul>
+<h3>Literatura brasileira e lusófona</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Cam%C3%B5es">Prêmio Camões</a></li>
+<li><a href="https://www.premiojabuti.com.br/">Prêmio Jabuti</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Oceanos">Prêmio Oceanos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_S%C3%A3o_Paulo_de_Literatura">Prêmio São Paulo de Literatura</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Machado_de_Assis">Prêmio Machado de Assis (ABL)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Liter%C3%A1rio_Jos%C3%A9_Saramago">Prêmio José Saramago</a></li>
+</ul>
+<h3>Literatura infantojuvenil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Hans_Christian_Andersen">Prêmio Hans Christian Andersen</a></li>
+<li><a href="https://alma.se/en/">Prêmio Astrid Lindgren (ALMA)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_Newbery">Medalha Newbery</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_Caldecott">Medalha Caldecott</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Carnegie_Medal">Medalha Carnegie</a></li>
+</ul>
+<h3>Quadrinhos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Festival_Internacional_de_banda_desenhada_de_Angolema">Festival de Angoulême</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Eisner_Award">Eisner Awards</a></li>
+<li><a href="https://www.harveyawards.com/">Harvey Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Trof%C3%A9u_HQ_Mix">Troféu HQ Mix (Brasil)</a></li>
+</ul>
+<h2>Artes visuais</h2>
+<h3>Arte contemporânea</h3>
+<ul>
+<li><a href="https://www.tate.org.uk/art/turner-prize">Turner Prize</a></li>
+<li><a href="https://www.labiennale.org/en/art">Bienal de Veneza (Leão de Ouro)</a></li>
+<li><a href="https://www.praemiumimperiale.org/">Praemium Imperiale</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hugo_Boss_Prize">Hugo Boss Prize</a></li>
+<li><a href="https://www.artgallery.nsw.gov.au/prizes/archibald/">Archibald Prize (retrato, Austrália)</a></li>
+<li><a href="https://www.premiopipa.com/">Prêmio PIPA</a></li>
+</ul>
+<h2>Fotografia</h2>
+<h3>Concursos de fotografia</h3>
+<ul>
+<li><a href="https://www.worldpressphoto.org/">World Press Photo</a></li>
+<li><a href="https://www.worldphoto.org/">Sony World Photography Awards</a></li>
+<li><a href="https://www.nhm.ac.uk/wpy">Wildlife Photographer of the Year</a></li>
+<li><a href="https://www.photoawards.com/">International Photography Awards (IPA)</a></li>
+<li><a href="https://www.lensculture.com/">LensCulture Awards</a></li>
+<li><a href="https://www.ippawards.com/">iPhone Photography Awards</a></li>
+<li><a href="https://35awards.com/">35AWARDS</a></li>
+<li><a href="https://www.comedywildlifephoto.com/">Comedy Wildlife Photography Awards</a></li>
+</ul>
+<h3>Prêmios de carreira em fotografia</h3>
+<ul>
+<li><a href="https://www.hasselbladfoundation.org/">Prêmio Hasselblad</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse_Photography_Foundation_Prize">Deutsche Börse Photography Foundation Prize</a></li>
+</ul>
+<h2>Design</h2>
+<h3>Design internacional</h3>
+<ul>
+<li><a href="https://www.red-dot.org/">Red Dot Design Award</a></li>
+<li><a href="https://ifdesign.com/">iF Design Award</a></li>
+<li><a href="https://competition.adesignaward.com/">A&#x27; Design Award</a></li>
+<li><a href="https://www.idsa.org/awards-recognitions/idea/">IDEA (Industrial Designers Society of America)</a></li>
+<li><a href="https://www.g-mark.org/">Good Design Award (Japão)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Compasso_d&#x27;Oro">Compasso d&#x27;Oro</a></li>
+<li><a href="https://europeandesign.org/">European Design Awards</a></li>
+<li><a href="https://www.dezeen.com/awards/">Dezeen Awards</a></li>
+<li><a href="https://designawards.core77.com/">Core77 Design Awards</a></li>
+<li><a href="https://good-design.org/">Good Design Awards (Austrália)</a></li>
+</ul>
+<h3>Tipografia e design gráfico</h3>
+<ul>
+<li><a href="https://www.tdc.org/">Type Directors Club</a></li>
+<li><a href="https://tokyotypedirectorsclub.org/">Tokyo TDC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_AIGA_medalists">Medalha AIGA</a></li>
+<li><a href="https://www.commarts.com/competitions">Communication Arts Annual</a></li>
+</ul>
+<h3>Design no Brasil</h3>
+<ul>
+<li><a href="https://bdapremiobrasileirodesign.com.br/">BDA — Prêmio Brasileiro de Design</a></li>
+<li><a href="https://apacsp.org.br/especialmcb/">Prêmio Design Museu da Casa Brasileira</a></li>
+<li><a href="https://adg.org.br/">Bienal Brasileira de Design Gráfico (ADG)</a></li>
+</ul>
+<h2>Publicidade e marketing</h2>
+<h3>Publicidade internacional</h3>
+<ul>
+<li><a href="https://www.canneslions.com/">Cannes Lions</a></li>
+<li><a href="https://www.dandad.org/">D&amp;AD</a></li>
+<li><a href="https://clios.com/">Clio Awards</a></li>
+<li><a href="https://www.oneshow.org/">The One Show</a></li>
+<li><a href="https://www.oneclub.org/">ADC Annual Awards</a></li>
+<li><a href="https://www.effie.org/">Effie Awards</a></li>
+<li><a href="https://www.liaawards.com/">London International Awards (LIA)</a></li>
+<li><a href="https://www.andyawards.com/">Andy Awards</a></li>
+<li><a href="https://www.eurobest.com/">Eurobest</a></li>
+<li><a href="https://www.lions.asia/">LIONS Asia (antigo Spikes Asia)</a></li>
+<li><a href="https://elojodeiberoamerica.com/">El Ojo de Iberoamérica</a></li>
+</ul>
+<h3>Publicidade no Brasil</h3>
+<ul>
+<li><a href="https://www.clubedecriacao.com.br/">Clube de Criação (Anuário e Festival)</a></li>
+<li><a href="https://www.effie.com.br/">Effie Awards Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Colunistas">Prêmio Colunistas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Cabor%C3%A9">Prêmio Caboré</a></li>
+</ul>
+<h2>Web e tecnologia</h2>
+<h3>Web e design digital</h3>
+<ul>
+<li><a href="https://www.webbyawards.com/">Webby Awards</a></li>
+<li><a href="https://www.awwwards.com/">Awwwards</a></li>
+<li><a href="https://thefwa.com/">The FWA</a></li>
+<li><a href="https://www.cssdesignawards.com/">CSS Design Awards</a></li>
+<li><a href="https://www.lovieawards.eu/">Lovie Awards</a></li>
+<li><a href="https://shortyawards.com/">Shorty Awards (redes sociais)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_iBest">Prêmio iBest (Brasil)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crunchies">The Crunchies</a></li>
+</ul>
+<h3>Inovação e tecnologia</h3>
+<ul>
+<li><a href="https://millenniumprize.org/">Millennium Technology Prize</a></li>
+<li><a href="https://www.ces.tech/ces-innovation-awards/">CES Innovation Awards</a></li>
+<li><a href="https://www.fastcompany.com/innovation-by-design">Innovation by Design (Fast Company)</a></li>
+<li><a href="https://marconisociety.org/">Marconi Prize</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_de_Honra_IEEE">Medalha de Honra do IEEE</a></li>
+</ul>
+<h2>Games e eSports</h2>
+<h3>Prêmios de games</h3>
+<ul>
+<li><a href="https://thegameawards.com/">The Game Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/British_Academy_Games_Awards">BAFTA Games Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/D.I.C.E._Awards">D.I.C.E. Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Game_Developers_Choice_Awards">Game Developers Choice Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Golden_Joystick_Awards">Golden Joystick Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Japan_Game_Awards">Japan Game Awards</a></li>
+<li><a href="https://store.steampowered.com/steamawards/">The Steam Awards</a></li>
+<li><a href="https://esportsawards.com/">Esports Awards</a></li>
+</ul>
+<h3>Games independentes e regionais</h3>
+<ul>
+<li><a href="https://igf.com/">Independent Games Festival (IGF)</a></li>
+<li><a href="https://latam.gamescom.global/pt/">BIG Festival Awards (gamescom latam)</a></li>
+</ul>
+<h2>Jornalismo</h2>
+<h3>Jornalismo internacional</h3>
+<ul>
+<li><a href="https://www.pulitzer.org/">Pulitzer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Polk_Awards">George Polk Awards</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edward_R._Murrow_Award_(Radio_Television_Digital_News_Association)">Edward R. Murrow Awards</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gerald_Loeb_Award">Gerald Loeb Award (jornalismo econômico)</a></li>
+<li><a href="https://opcofamerica.org/">Overseas Press Club Awards</a></li>
+<li><a href="https://www.europeanpressprize.com/">European Press Prize</a></li>
+<li><a href="https://awards.journalists.org/">Online Journalism Awards (ONA)</a></li>
+<li><a href="https://www.sigmaawards.org/">Sigma Awards (jornalismo de dados)</a></li>
+</ul>
+<h3>Liberdade de imprensa</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/World_Press_Freedom_Prize">Prêmio UNESCO/Guillermo Cano</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Association_of_Newspapers&#x27;_Golden_Pen_of_Freedom_Award">Golden Pen of Freedom</a></li>
+<li><a href="https://rsf.org/en/rsf-press-freedom-awards">RSF Press Freedom Awards</a></li>
+</ul>
+<h3>Jornalismo no Brasil e na América Latina</h3>
+<ul>
+<li><a href="https://premiovladimirherzog.org/">Prêmio Vladimir Herzog</a></li>
+<li><a href="https://fundaciongabo.org/">Prêmio Gabo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo">Prêmio Esso de Jornalismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Comunique-se">Prêmio Comunique-se</a></li>
+</ul>
+<h2>Ciência e matemática</h2>
+<h3>Prêmios científicos</h3>
+<ul>
+<li><a href="https://www.nobelprize.org/">Prêmio Nobel</a></li>
+<li><a href="https://breakthroughprize.org/">Breakthrough Prize</a></li>
+<li><a href="https://wolffund.org.il/">Prêmio Wolf</a></li>
+<li><a href="https://www.kyotoprize.org/en/">Prêmio Kyoto</a></li>
+<li><a href="https://www.crafoordprize.se/">Prêmio Crafoord</a></li>
+<li><a href="https://www.shawprize.org/">Prêmio Shaw</a></li>
+<li><a href="https://www.kavliprize.org/">Prêmio Kavli</a></li>
+<li><a href="https://www.japanprize.jp/en/">Prêmio Japão</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_Copley">Medalha Copley</a></li>
+<li><a href="https://www.forwomeninscience.com/">L&#x27;Oréal-UNESCO Para Mulheres na Ciência</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kalinga">Prêmio Kalinga (divulgação científica)</a></li>
+</ul>
+<h3>Matemática e computação</h3>
+<ul>
+<li><a href="https://www.mathunion.org/imu-awards/fields-medal">Medalha Fields</a></li>
+<li><a href="https://abelprize.no/">Prêmio Abel</a></li>
+<li><a href="https://amturing.acm.org/">Prêmio Turing</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_G%C3%B6del">Prêmio Gödel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmios_Rolf_Schock">Prêmios Rolf Schock</a></li>
+</ul>
+<h3>Medicina</h3>
+<ul>
+<li><a href="https://laskerfoundation.org/">Prêmio Lasker</a></li>
+<li><a href="https://gairdner.org/">Prêmio Gairdner</a></li>
+</ul>
+<h3>Ciência no Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Jovem_Cientista">Prêmio Jovem Cientista</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ordem_Nacional_do_M%C3%A9rito_Cient%C3%ADfico">Ordem Nacional do Mérito Científico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Capes_de_Tese">Prêmio Capes de Tese</a></li>
+</ul>
+<h2>Arquitetura e urbanismo</h2>
+<h3>Prêmios de arquitetura</h3>
+<ul>
+<li><a href="https://www.pritzkerprize.com/">Prêmio Pritzker</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_de_Ouro_do_RIBA">Medalha de Ouro do RIBA</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Stirling">Prêmio RIBA Stirling</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aga_Khan_Award_for_Architecture">Prêmio Aga Khan de Arquitetura</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_de_Arquitetura_Contempor%C3%A2nea_Mies_van_der_Rohe">Prêmio Mies van der Rohe</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_de_Ouro_do_AIA">Medalha de Ouro do AIA</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_Alvar_Aalto">Medalha Alvar Aalto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mio_Driehaus">Prêmio Driehaus</a></li>
+</ul>
+<h3>Edifícios e urbanismo</h3>
+<ul>
+<li><a href="https://www.worldarchitecturefestival.com/">World Architecture Festival</a></li>
+<li><a href="https://boty.archdaily.com/">Building of the Year (ArchDaily)</a></li>
+<li><a href="https://verticalurbanism.org/get-involved/awards-program/">Prêmios do Council on Vertical Urbanism (antigo CTBUH)</a></li>
+</ul>
+<h2>Moda e beleza</h2>
+<h3>Moda</h3>
+<ul>
+<li><a href="https://cfda.com/">CFDA Fashion Awards</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Fashion_Awards">The Fashion Awards (British Fashion Council)</a></li>
+<li><a href="https://www.lvmhprize.com/">LVMH Prize</a></li>
+<li><a href="https://www.woolmarkprize.com/">International Woolmark Prize</a></li>
+<li><a href="https://www.andam.fr/">ANDAM</a></li>
+<li><a href="https://villanoailles.com/">Festival de Hyères</a></li>
+</ul>
+<h3>Beleza e concursos</h3>
+<ul>
+<li><a href="https://www.missuniverse.com/">Miss Universo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Miss_Mundo">Miss Mundo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Miss_Brasil">Miss Brasil</a></li>
+</ul>
+<h2>Gastronomia</h2>
+<h3>Restaurantes e chefs</h3>
+<ul>
+<li><a href="https://guide.michelin.com/">Guia Michelin (estrelas)</a></li>
+<li><a href="https://www.the50.com/">The World&#x27;s 50 Best Restaurants</a></li>
+<li><a href="https://www.the50.com/latinamerica/">Latin America&#x27;s 50 Best Restaurants</a></li>
+<li><a href="https://www.bocusedor.com/">Bocuse d&#x27;Or</a></li>
+<li><a href="https://www.jamesbeard.org/awards">James Beard Awards</a></li>
+<li><a href="https://www.laliste.com/">La Liste</a></li>
+</ul>
+<h3>Bares e bebidas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/The_World&#x27;s_50_Best_Bars">The World&#x27;s 50 Best Bars</a></li>
+<li><a href="https://awards.decanter.com/">Decanter World Wine Awards</a></li>
+<li><a href="https://www.internationalwinechallenge.com/">International Wine Challenge</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Barista_Championship">Campeonato Mundial de Baristas</a></li>
+</ul>
+<h2>Esportes</h2>
+<h3>Futebol</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Ballon_d&#x27;Or">Bola de Ouro (Ballon d&#x27;Or)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Best_FIFA_Football_Awards">The Best FIFA Football Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mio_FIFA_Ferenc_Pusk%C3%A1s">Prêmio Puskás</a></li>
+<li><a href="https://www.iffhs.com/">Prêmios IFFHS</a></li>
+</ul>
+<h3>Esportes em geral</h3>
+<ul>
+<li><a href="https://www.laureus.com/">Prêmio Laureus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/ESPY_Awards">ESPY Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atleta_do_Ano_World_Athletics">World Athletics Awards</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/BBC_Sports_Personality_of_the_Year">BBC Sports Personality of the Year</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sports_Illustrated_Sportsperson_of_the_Year">Sportsperson of the Year (Sports Illustrated)</a></li>
+</ul>
+<h3>Esportes no Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Brasil_Ol%C3%ADmpico">Prêmio Brasil Olímpico (COB)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bola_de_Prata">Bola de Prata</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Craque_do_Brasileir%C3%A3o">Prêmio Craque do Brasileirão</a></li>
+</ul>
+<h2>Paz, direitos humanos e meio ambiente</h2>
+<h3>Paz e direitos humanos</h3>
+<ul>
+<li><a href="https://www.nobelprize.org/prizes/peace/">Nobel da Paz</a></li>
+<li><a href="https://www.europarl.europa.eu/sakharovprize/">Prêmio Sakharov</a></li>
+<li><a href="https://rightlivelihood.org/">Right Livelihood Award</a></li>
+<li><a href="https://www.martinennalsaward.org/">Prêmio Martin Ennals</a></li>
+<li><a href="https://en.wikipedia.org/wiki/V%C3%A1clav_Havel_Human_Rights_Prize">Prêmio Václav Havel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/United_Nations_Prize_in_the_Field_of_Human_Rights">Prêmio de Direitos Humanos da ONU</a></li>
+</ul>
+<h3>Meio ambiente e animais</h3>
+<ul>
+<li><a href="https://www.goldmanprize.org/">Prêmio Goldman</a></li>
+<li><a href="https://earthshotprize.org/">Earthshot Prize</a></li>
+<li><a href="https://www.unep.org/championsofearth/">Campeões da Terra (ONU)</a></li>
+<li><a href="https://tylerprize.org/">Prêmio Tyler</a></li>
+<li><a href="https://lushprize.org/">Lush Prize (alternativas a testes em animais)</a></li>
+</ul>
+<h3>Empreendedorismo social</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Skoll_Foundation">Skoll Award</a></li>
+<li><a href="https://www.schwabfound.org/">Empreendedor Social do Ano (Schwab Foundation)</a></li>
+<li><a href="https://www1.folha.uol.com.br/empreendedorsocial/">Prêmio Empreendedor Social (Folha)</a></li>
+<li><a href="https://goalkeepers.gatesfoundation.org/">Goalkeepers Global Goals Awards (Fundação Gates)</a></li>
+</ul>
+<h2>Filosofia e humanidades</h2>
+<h3>Prêmios de humanidades</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9mios_Princesa_das_Ast%C3%BArias">Prêmios Princesa das Astúrias</a></li>
+<li><a href="https://holbergprize.org/">Prêmio Holberg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Berggruen">Prêmio Berggruen</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Kluge">Prêmio Kluge</a></li>
+<li><a href="https://www.templetonprize.org/">Prêmio Templeton</a></li>
+<li><a href="https://www.balzan.org/">Prêmio Balzan</a></li>
+<li><a href="https://erasmusprijs.org/">Prêmio Erasmus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Jean_Nicod">Prêmio Jean Nicod</a></li>
+</ul>
+<h2>Economia, negócios e direito</h2>
+<h3>Economia</h3>
+<ul>
+<li><a href="https://www.nobelprize.org/prizes/economic-sciences/">Nobel de Economia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Medalha_John_Bates_Clark">Medalha John Bates Clark</a></li>
+</ul>
+<h3>Negócios</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Financial_Times_Business_Book_of_the_Year_Award">Livro de Negócios do Ano (FT)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EY_Entrepreneur_of_the_Year_Award">EY World Entrepreneur Of The Year</a></li>
+<li><a href="https://thinkers50.com/">Thinkers50</a></li>
+<li><a href="https://stevieawards.com/">Stevie Awards</a></li>
+<li><a href="https://gptw.com.br/">Great Place to Work Brasil</a></li>
+</ul>
+<h3>Direito</h3>
+<ul>
+<li><a href="https://www.premioinnovare.com.br/">Prêmio Innovare (Brasil)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gruber_Prize_for_Justice">Prêmio Gruber de Justiça</a></li>
+<li><a href="https://chambers.com/">Chambers Awards</a></li>
+<li><a href="https://www.legal500.com/">The Legal 500</a></li>
+</ul>
+<h2>Prêmios irônicos e alternativos</h2>
+<h3>Paródias e antiprêmios</h3>
+<ul>
+<li><a href="https://improbable.com/ig/">Ig Nobel</a></li>
+<li><a href="https://www.razzies.com/">Framboesa de Ouro</a></li>
+<li><a href="https://darwinawards.com/">Darwin Awards</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Literary_Review">Bad Sex in Fiction Award</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pigasus_Award">Pigasus Award</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Big_Brother_Awards">Big Brother Awards</a></li>
+</ul>
+<h2>Referências</h2>
+<h3>Conceitos e curiosidades</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Lista_de_pessoas_que_venceram_o_Emmy,_Grammy,_Oscar_e_Tony">EGOT</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_halls_and_walks_of_fame">Hall da fama</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grand_Slam_de_t%C3%AAnis">Grand Slam (tênis)</a></li>
+</ul>
+<h3>Bases de dados e listas</h3>
+<ul>
+<li><a href="https://www.nobelprize.org/prizes/lists/all-nobel-prizes/">Lista de todos os Nobel</a></li>
+<li><a href="https://awardsdatabase.oscars.org/">Base de dados do Oscar</a></li>
+<li><a href="https://www.imdb.com/awards-central/">IMDb Awards Central</a></li>
+<li><a href="https://www.goldderby.com/">Gold Derby (previsões de premiações)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lists_of_awards">Listas de prêmios (Wikipédia)</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +562,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

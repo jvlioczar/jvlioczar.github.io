@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="games" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,19 +51,831 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Arcades e computadores clássicos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Amiga">Amiga</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Amstrad_CPC">Amstrad CPC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apple_II">Apple II</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atari_8-bit_computers">Atari 8-bit</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atari_ST">Atari ST</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Commodore_64">Commodore 64</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CP_System">CPS (Capcom)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arcade_video_game">Fliperama (arcade)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/MSX">MSX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neo_Geo_(system)">Neo Geo MVS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PC-98">PC-98</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ZX_Spectrum">ZX Spectrum</a></li>
+</ul>
+<h2>Assinaturas e jogos na nuvem</h2>
+<ul>
+<li><a href="https://www.amazon.com/luna">Amazon Luna</a></li>
+<li><a href="https://www.apple.com/apple-arcade/">Apple Arcade</a></li>
+<li><a href="https://boosteroid.com/">Boosteroid</a></li>
+<li><a href="https://www.ea.com/ea-play">EA Play</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gaikai">Gaikai</a></li>
+<li><a href="https://www.nvidia.com/geforce-now">GeForce Now</a></li>
+<li><a href="https://play.google.com/about/play-pass">Google Play Pass</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Google_Stadia">Google Stadia</a></li>
+<li><a href="https://www.humblebundle.com">Humble Choice</a></li>
+<li><a href="https://www.netflix.com/">Netflix Games</a></li>
+<li><a href="https://www.nintendo.com/switch/online/">Nintendo Switch Online</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OnLive">OnLive</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_Now">PlayStation Now</a></li>
+<li><a href="https://www.playstation.com/ps-plus/">PlayStation Plus</a></li>
+<li><a href="https://store.ubisoft.com/ubisoftplus">Ubisoft+</a></li>
+<li><a href="https://www.xbox.com/play">Xbox Cloud Gaming</a></li>
+<li><a href="https://www.xbox.com/games/xbox-game-pass">Xbox Game Pass</a></li>
+</ul>
+<h2>Avaliação e bancos de dados</h2>
+<ul>
+<li><a href="https://www.backloggd.com/">Backloggd</a></li>
+<li><a href="https://gamefaqs.gamespot.com">GameFAQs</a></li>
+<li><a href="https://gg.deals/">GG.deals</a></li>
+<li><a href="https://www.grouvee.com/">Grouvee</a></li>
+<li><a href="https://www.hltv.org/">HLTV</a></li>
+<li><a href="https://howlongtobeat.com/">HowLongToBeat</a></li>
+<li><a href="https://www.igdb.com/">IGDB</a></li>
+<li><a href="https://isthereanydeal.com/">IsThereAnyDeal</a></li>
+<li><a href="https://liquipedia.net">Liquipedia</a></li>
+<li><a href="https://www.metacritic.com/game/">Metacritic</a></li>
+<li><a href="https://www.mobygames.com">MobyGames</a></li>
+<li><a href="https://opencritic.com">OpenCritic</a></li>
+<li><a href="https://www.pcgamingwiki.com/">PCGamingWiki</a></li>
+<li><a href="https://www.protondb.com/">ProtonDB</a></li>
+<li><a href="https://www.speedrun.com/">Speedrun.com</a></li>
+<li><a href="https://steamcharts.com/">Steam Charts</a></li>
+<li><a href="https://steamdb.info/">SteamDB</a></li>
+<li><a href="https://www.vgchartz.com">VGChartz</a></li>
+<li><a href="https://www.vlr.gg/">VLR.gg</a></li>
+<li><a href="https://www.thespike.gg/">THESPIKE.GG</a></li>
+<li><a href="https://www.dotabuff.com/">Dotabuff</a></li>
+<li><a href="https://www.op.gg/">OP.GG</a></li>
+<li><a href="https://oracleselixir.com/">Oracle&#x27;s Elixir</a></li>
+<li><a href="https://tracker.gg/">Tracker Network</a></li>
+<li><a href="https://www.esportsearnings.com/">Esports Earnings</a></li>
+<li><a href="https://escharts.com/">Esports Charts</a></li>
+<li><a href="https://rawg.io/">RAWG</a></li>
+<li><a href="https://steam250.com/">Steam250</a></li>
+<li><a href="https://tcrf.net/">The Cutting Room Floor</a></li>
+</ul>
+<h2>Conceitos fundamentais</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Early_access">Acesso antecipado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_balance">Balanceamento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boss_(video_games)">Boss</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Saved_game#Checkpoints">Checkpoint</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Achievement_(video_games)">Conquistas e troféus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cooperative_video_game">Coop local (sofá)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Video_game_crash_of_1983">Crash de 1983</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cross-platform_play">Crossplay</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cutscene">Cutscene</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Downloadable_content">DLC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Easter_egg_(media)">Easter egg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Video_game_console_emulator">Emulação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Free-to-play">Free-to-play</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_design">Game design</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_jam">Game jam</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_over">Game over</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gamer">Gamer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gamification">Gamificação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Procedural_generation">Geração procedural</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Glitch#Video_games">Glitch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grinding_(video_games)">Grinding</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Console_war">Guerra dos consoles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hitbox">Hitbox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HUD_(video_games)">HUD</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gameplay">Jogabilidade (gameplay)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/AAA_(video_game_industry)">Jogo AAA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Indie_game">Jogo indie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lag_(video_games)">Latência (lag)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Level_design">Level design</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loot_box">Loot box</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Matchmaking_(video_games)">Matchmaking</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_mechanics">Mecânicas de jogo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Microtransaction">Microtransação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Video_game_modding">Mods</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Permadeath">Morte permanente</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Multiplayer_video_game">Multijogador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nerf_(video_games)">Nerf e buff</a></li>
+<li><a href="https://en.wikipedia.org/wiki/New_Game_Plus">New Game Plus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Non-player_character">NPC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fog_of_war">Névoa de guerra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Battle_pass">Passe de batalha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Experience_point">Pontos de experiência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Health_(game_terminology)">Pontos de vida (HP)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quick_time_event">Quick time event</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ray_tracing_(graphics)">Ray tracing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Video_game_remake">Remaster e remake</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Retrogaming">Retrogaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Saved_game">Save game</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Speedrun">Speedrun</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frame_rate">Taxa de quadros (FPS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cheating_in_video_games">Trapaça (cheats)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tutorial#In_video_games">Tutorial</a></li>
+</ul>
+<h2>Consoles de mesa</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer">3DO Interactive Multiplayer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atari_2600">Atari 2600</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ColecoVision">ColecoVision</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dreamcast">Dreamcast</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GameCube">GameCube</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intellivision">Intellivision</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Magnavox_Odyssey">Magnavox Odyssey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Master_System">Master System</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sega_Genesis">Mega Drive</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neo_Geo_(system)">Neo Geo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nintendo_64">Nintendo 64</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nintendo_Entertainment_System">Nintendo Entertainment System</a></li>
+<li><a href="https://www.nintendo.com/us/gaming-systems/switch/">Nintendo Switch</a></li>
+<li><a href="https://www.nintendo.com/us/gaming-systems/switch-2/">Nintendo Switch 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ouya">Ouya</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_(console)">PlayStation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_2">PlayStation 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_3">PlayStation 3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_4">PlayStation 4</a></li>
+<li><a href="https://www.playstation.com/ps5/">PlayStation 5</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sega_Saturn">Sega Saturn</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System">Super Nintendo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wii">Wii</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wii_U">Wii U</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Xbox_(console)">Xbox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Xbox_360">Xbox 360</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Xbox_One">Xbox One</a></li>
+<li><a href="https://www.xbox.com/consoles">Xbox Series X/S</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Zeebo">Zeebo</a></li>
+</ul>
+<h2>Desenvolvimento de jogos</h2>
+<ul>
+<li><a href="https://aseprite.org">Aseprite</a></li>
+<li><a href="https://www.blender.org">Blender</a></li>
+<li><a href="https://www.youtube.com/@Brackeys">Brackeys</a></li>
+<li><a href="https://dev.epicgames.com/community/">Epic Developer Community</a></li>
+<li><a href="https://www.youtube.com/@extracredits">Extra Credits</a></li>
+<li><a href="https://www.fmod.com/">FMOD</a></li>
+<li><a href="https://www.youtube.com/@GMTK">Game Maker&#x27;s Toolkit</a></li>
+<li><a href="https://gdcvault.com/">GDC Vault</a></li>
+<li><a href="https://www.gdquest.com/">GDQuest</a></li>
+<li><a href="https://www.globalgamejam.org">Global Game Jam</a></li>
+<li><a href="https://itch.io/jams">itch.io Jams</a></li>
+<li><a href="https://kenney.nl/">Kenney (assets gratuitos)</a></li>
+<li><a href="https://ldjam.com">Ludum Dare</a></li>
+<li><a href="https://www.mixamo.com/">Mixamo</a></li>
+<li><a href="https://opengameart.org/">OpenGameArt</a></li>
+<li><a href="https://sol.sbc.org.br/index.php/sbgames">SBGames</a></li>
+<li><a href="https://www.mapeditor.org/">Tiled</a></li>
+<li><a href="https://learn.unity.com/">Unity Learn</a></li>
+<li><a href="https://www.audiokinetic.com/wwise/overview">Wwise</a></li>
+</ul>
+<h2>Empresas brasileiras de games</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Aquiris_Game_Studio">Aquiris</a></li>
+<li><a href="https://www.beholdstudios.com.br/">Behold Studios</a></li>
+<li><a href="https://www.gazeus.com/">Gazeus Games</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hoplon_Infotainment">Hoplon Infotainment</a></li>
+<li><a href="https://www.joymasher.com/">JoyMasher</a></li>
+<li><a href="https://www.longhathouse.com/">Long Hat House</a></li>
+<li><a href="https://www.qubyteinteractive.com/">QUByte Interactive</a></li>
+<li><a href="https://tappsgames.com/">Tapps Games</a></li>
+<li><a href="https://www.tectoy.com.br/">Tectoy</a></li>
+<li><a href="https://wildlifestudios.com/">Wildlife Studios</a></li>
+</ul>
+<h2>Empresas e publishers</h2>
+<ul>
+<li><a href="https://www.activision.com">Activision</a></li>
+<li><a href="https://annapurnainteractive.com/">Annapurna Interactive</a></li>
+<li><a href="https://www.atari.com/">Atari</a></li>
+<li><a href="https://www.atlus.co.jp/">Atlus</a></li>
+<li><a href="https://www.bandainamcoent.com">Bandai Namco</a></li>
+<li><a href="https://bethesda.net/">Bethesda Softworks</a></li>
+<li><a href="https://www.blizzard.com/">Blizzard Entertainment</a></li>
+<li><a href="https://www.bungie.net/">Bungie</a></li>
+<li><a href="https://www.capcom.com/">Capcom</a></li>
+<li><a href="https://www.cdprojekt.com/">CD Projekt</a></li>
+<li><a href="https://www.devolverdigital.com">Devolver Digital</a></li>
+<li><a href="https://www.ea.com">Electronic Arts</a></li>
+<li><a href="https://www.epicgames.com/">Epic Games</a></li>
+<li><a href="https://www.fromsoftware.jp/ww/">FromSoftware</a></li>
+<li><a href="https://www.gamefreak.co.jp">Game Freak</a></li>
+<li><a href="https://www.hoyoverse.com/">HoYoverse</a></li>
+<li><a href="https://www.idsoftware.com/">id Software</a></li>
+<li><a href="https://insomniac.games">Insomniac Games</a></li>
+<li><a href="https://www.koeitecmo.co.jp/">Koei Tecmo</a></li>
+<li><a href="https://www.kojimaproductions.jp/">Kojima Productions</a></li>
+<li><a href="https://www.konami.com/">Konami</a></li>
+<li><a href="https://www.krafton.com/">Krafton</a></li>
+<li><a href="https://larian.com/">Larian Studios</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Looking_Glass_Studios">Looking Glass Studios</a></li>
+<li><a href="https://en.wikipedia.org/wiki/LucasArts">LucasArts</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Midway_Games">Midway Games</a></li>
+<li><a href="https://www.mojang.com/">Mojang Studios</a></li>
+<li><a href="https://www.naughtydog.com">Naughty Dog</a></li>
+<li><a href="https://www.neteasegames.com/">NetEase Games</a></li>
+<li><a href="https://www.nintendo.com/">Nintendo</a></li>
+<li><a href="https://www.paradoxplaza.com/">Paradox Interactive</a></li>
+<li><a href="https://www.rare.co.uk/">Rare</a></li>
+<li><a href="https://www.remedygames.com/">Remedy Entertainment</a></li>
+<li><a href="https://www.riotgames.com">Riot Games</a></li>
+<li><a href="https://about.roblox.com/">Roblox Corporation</a></li>
+<li><a href="https://www.rockstargames.com/">Rockstar Games</a></li>
+<li><a href="https://www.sega.com">Sega</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sierra_Entertainment">Sierra On-Line</a></li>
+<li><a href="https://sonyinteractive.com/">Sony Interactive Entertainment</a></li>
+<li><a href="https://www.square-enix.com/">Square Enix</a></li>
+<li><a href="https://supercell.com/en/">Supercell</a></li>
+<li><a href="https://www.take2games.com">Take-Two Interactive</a></li>
+<li><a href="https://www.teamcherry.com.au/">Team Cherry</a></li>
+<li><a href="https://www.tencentgames.com/">Tencent Games</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_3DO_Company">The 3DO Company</a></li>
+<li><a href="https://en.wikipedia.org/wiki/THQ">THQ</a></li>
+<li><a href="https://www.ubisoft.com/">Ubisoft</a></li>
+<li><a href="https://www.valvesoftware.com">Valve</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Westwood_Studios">Westwood Studios</a></li>
+<li><a href="https://www.xbox.com/">Xbox (Microsoft Gaming)</a></li>
+</ul>
+<h2>Esports: torneios e ligas</h2>
+<ul>
+<li><a href="https://blastpremier.com">BLAST</a></li>
+<li><a href="https://br.lolesports.com/">CBLOL</a></li>
+<li><a href="https://www.counter-strike.net/majors">Counter-Strike Major</a></li>
+<li><a href="https://dreamhack.com/">Dreamhack</a></li>
+<li><a href="https://www.esl.eu/">ESL</a></li>
+<li><a href="https://esportsworldcup.com/">Esports World Cup</a></li>
+<li><a href="https://www.evo.gg/">Evolution Championship Series (EVO)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Free_Fire_World_Series">Free Fire World Series</a></li>
+<li><a href="https://intelextrememasters.com/">Intel Extreme Masters</a></li>
+<li><a href="https://lolesports.com/">League of Legends World Championship</a></li>
+<li><a href="https://esports.overwatch.com/en-us">Overwatch Champions Series</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Overwatch_League">Overwatch League</a></li>
+<li><a href="https://www.pglesports.com/">PGL</a></li>
+<li><a href="https://esports.rocketleague.com/">Rocket League Championship Series</a></li>
+<li><a href="https://www.dota2.com/international/">The International (Dota 2)</a></li>
+<li><a href="https://valorantesports.com/">Valorant Champions</a></li>
+<li><a href="https://valorantesports.com/">Valorant Champions Tour</a></li>
+</ul>
+<h2>Eventos e feiras</h2>
+<ul>
+<li><a href="https://web.archive.org/web/2023/https://bigfestival.com.br/">BIG Festival</a></li>
+<li><a href="https://blizzcon.com">BlizzCon</a></li>
+<li><a href="https://www.brasilgameshow.com.br/">Brasil Game Show</a></li>
+<li><a href="https://en.chinajoy.net/">ChinaJoy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/E3">E3</a></li>
+<li><a href="https://www.gdconf.com">Game Developers Conference</a></li>
+<li><a href="https://gamesdonequick.com/">Games Done Quick</a></li>
+<li><a href="https://www.gamescom.global/en">Gamescom</a></li>
+<li><a href="https://latam.gamescom.global/">Gamescom Latam</a></li>
+<li><a href="https://www.indiecade.com/">IndieCade</a></li>
+<li><a href="https://www.nintendo.com/nintendo-direct/">Nintendo Direct</a></li>
+<li><a href="https://www.paxsite.com/">PAX</a></li>
+<li><a href="https://quakecon.bethesda.net/">QuakeCon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Spike_Video_Game_Awards">Spike Video Game Awards</a></li>
+<li><a href="https://www.playstation.com/en-us/state-of-play/">State of Play</a></li>
+<li><a href="https://www.summergamefest.com">Summer Game Fest</a></li>
+<li><a href="https://thegameawards.com">The Game Awards</a></li>
+<li><a href="https://tgs.cesa.or.jp/">Tokyo Game Show</a></li>
+<li><a href="https://news.xbox.com/en-us/">Xbox Games Showcase</a></li>
+</ul>
+<h2>Figuras-chave</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Alexey_Pajitnov">Alexey Pajitnov</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Amy_Hennig">Amy Hennig</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brenda_Romero">Brenda Romero</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Eric_Barone">Eric Barone</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gabe_Newell">Gabe Newell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gunpei_Yokoi">Gunpei Yokoi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hideki_Kamiya">Hideki Kamiya</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hideo_Kojima">Hideo Kojima</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hidetaka_Miyazaki">Hidetaka Miyazaki</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hironobu_Sakaguchi">Hironobu Sakaguchi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hiroshi_Yamauchi">Hiroshi Yamauchi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jerry_Lawson_(engineer)">Jerry Lawson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Carmack">John Carmack</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Romero">John Romero</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ken_Kutaragi">Ken Kutaragi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ken_Levine_(game_developer)">Ken Levine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Koji_Kondo">Koji Kondo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mark_Cerny">Mark Cerny</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Markus_Persson">Markus Persson</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Masahiro_Sakurai">Masahiro Sakurai</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neil_Druckmann">Neil Druckmann</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nobuo_Uematsu">Nobuo Uematsu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nolan_Bushnell">Nolan Bushnell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phil_Spencer_(business_executive)">Phil Spencer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ralph_H._Baer">Ralph Baer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reggie_Fils-Aim%C3%A9">Reggie Fils-Aimé</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Richard_Garriott">Richard Garriott</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roberta_Williams">Roberta Williams</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ron_Gilbert">Ron Gilbert</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sam_Houser">Sam Houser</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Satoru_Iwata">Satoru Iwata</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shigeru_Miyamoto">Shigeru Miyamoto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sid_Meier">Sid Meier</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tim_Schafer">Tim Schafer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tim_Sweeney_(game_developer)">Tim Sweeney</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Toby_Fox">Toby Fox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Todd_Howard">Todd Howard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tomohiro_Nishikado">Tomohiro Nishikado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Toru_Iwatani">Toru Iwatani</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Will_Wright_(game_designer)">Will Wright</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yu_Suzuki">Yu Suzuki</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yuji_Naka">Yuji Naka</a></li>
+</ul>
+<h2>Gêneros de jogos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/4X">4X</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adventure_game#Point-and-click_adventure_games">Aponte e clique</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Auto_battler">Auto battler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adventure_game">Aventura</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Action_game">Ação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Battle_royale_game">Battle royale</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Beat_&#x27;em_up">Beat &#x27;em up</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shoot_&#x27;em_up#Bullet_hell">Bullet hell</a></li>
+<li><a href="https://en.wikipedia.org/wiki/City-building_game">Construção de cidades</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Racing_video_game">Corrida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cozy_game">Cozy game</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sports_video_game">Esportes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Real-time_strategy">Estratégia em tempo real (RTS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turn-based_strategy">Estratégia por turnos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Extraction_shooter">Extraction shooter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gacha_game">Gacha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hero_shooter">Hero shooter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Incremental_game">Idle (incremental)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Immersive_sim">Immersive sim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Casual_game">Jogo casual</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_collectible_card_game">Jogo de cartas digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Educational_video_game">Jogo educativo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Japanese_role-playing_game">JRPG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fighting_game">Luta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Metroidvania">Metroidvania</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game">MMORPG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Multiplayer_online_battle_arena">MOBA</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Open_world">Mundo aberto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Party_game">Party game</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Platformer">Plataforma</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Puzzle_video_game">Quebra-cabeça</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rhythm_game">Ritmo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Roguelike">Roguelike</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Role-playing_video_game">RPG</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Action_role-playing_game">RPG de ação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sandbox_game">Sandbox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shoot_&#x27;em_up">Shoot &#x27;em up</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Life_simulation_game">Simulador de vida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simulation_video_game">Simulação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Survival_game">Sobrevivência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Soulslike">Soulslike</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stealth_game">Stealth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Survival_horror">Survival horror</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Horror_game">Terror</a></li>
+<li><a href="https://en.wikipedia.org/wiki/First-person_shooter">Tiro em primeira pessoa (FPS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Third-person_shooter">Tiro em terceira pessoa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tactical_shooter">Tiro tático</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tower_defense">Tower defense</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Visual_novel">Visual novel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Walking_simulator">Walking simulator</a></li>
+</ul>
+<h2>Influenciadores e criadores</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Alanzoka">Alanzoka</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd">Angry Video Game Nerd</a></li>
+<li><a href="https://www.youtube.com/@BRKsEDU">BRKsEDU</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Casimiro_(streamer)">Casimiro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cellbit">Cellbit</a></li>
+<li><a href="https://www.youtube.com/@LOUDCoringa">Coringa (LOUD)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dream_(YouTuber)">Dream</a></li>
+<li><a href="https://www.youtube.com/@FelpsLIVE">Felps</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_Grumps">Game Grumps</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gaules">Gaules</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ibai_Llanos">Ibai Llanos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jacksepticeye">Jacksepticeye</a></li>
+<li><a href="https://jovemnerd.com.br/">Jovem Nerd</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Markiplier">Markiplier</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ninja_(gamer)">Ninja</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nobru">Nobru</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PewDiePie">PewDiePie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pokimane">Pokimane</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shroud_(gamer)">Shroud</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TheGrefg">TheGrefg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/XQc">xQc</a></li>
+<li><a href="https://www.youtube.com/@ZangadoReview">Zangado</a></li>
+</ul>
+<h2>Jogos brasileiros</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Blazing_Chrome">Blazing Chrome</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chroma_Squad">Chroma Squad</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dandara_(video_game)">Dandara</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dolmen_(video_game)">Dolmen</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Enigma_do_Medo">Enigma do Medo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Horizon_Chase">Horizon Chase Turbo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knights_of_Pen_and_Paper">Knights of Pen and Paper</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mullet_MadJack">Mullet MadJack</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wonder_Boy_in_Monster_Land">Mônica no Castelo do Dragão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oniken">Oniken</a></li>
+<li><a href="https://store.steampowered.com/app/382490/Relic_Hunters_Zero_Remix/">Relic Hunters Zero</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Taikodom">Taikodom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Toren_(video_game)">Toren</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unsighted">Unsighted</a></li>
+</ul>
+<h2>Jogos icônicos</h2>
+<ul>
+<li><a href="https://www.ageofempires.com/games/aoeiide/">Age of Empires II</a></li>
+<li><a href="https://www.innersloth.com/games/among-us/">Among Us</a></li>
+<li><a href="https://www.angrybirds.com/">Angry Birds</a></li>
+<li><a href="https://animal-crossing.com/new-horizons/">Animal Crossing: New Horizons</a></li>
+<li><a href="https://baldursgate3.game/">Baldur&#x27;s Gate 3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BioShock_(video_game)">BioShock</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild">Breath of the Wild</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Call_of_Duty_4:_Modern_Warfare">Call of Duty 4: Modern Warfare</a></li>
+<li><a href="https://www.king.com/game/candycrush">Candy Crush Saga</a></li>
+<li><a href="https://www.celestegame.com/">Celeste</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chrono_Trigger">Chrono Trigger</a></li>
+<li><a href="https://civilization.2k.com/">Civilization</a></li>
+<li><a href="https://supercell.com/en/games/clashofclans/">Clash of Clans</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Club_Penguin">Club Penguin</a></li>
+<li><a href="https://www.counter-strike.net/">Counter-Strike</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dark_Souls_(video_game)">Dark Souls</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diablo_II">Diablo II</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)">Donkey Kong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Doom_(1993_video_game)">Doom</a></li>
+<li><a href="https://www.dota2.com/">Dota 2</a></li>
+<li><a href="https://en.bandainamcoent.eu/elden-ring">Elden Ring</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Final_Fantasy_VII">Final Fantasy VII</a></li>
+<li><a href="https://www.fortnite.com/">Fortnite</a></li>
+<li><a href="https://ff.garena.com/">Free Fire</a></li>
+<li><a href="https://genshin.hoyoverse.com/">Genshin Impact</a></li>
+<li><a href="https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)">God of War</a></li>
+<li><a href="https://www.rockstargames.com/gta-v">Grand Theft Auto V</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas">Grand Theft Auto: San Andreas</a></li>
+<li><a href="https://www.habbo.com/">Habbo Hotel</a></li>
+<li><a href="https://www.supergiantgames.com/games/hades/">Hades</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Half-Life_(video_game)">Half-Life</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Half-Life_2">Half-Life 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Halo:_Combat_Evolved">Halo: Combat Evolved</a></li>
+<li><a href="https://www.hollowknight.com/">Hollow Knight</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Journey_(2012_video_game)">Journey</a></li>
+<li><a href="https://www.leagueoflegends.com/">League of Legends</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mario_Kart_8">Mario Kart 8</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mass_Effect_2">Mass Effect 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)">Metal Gear Solid</a></li>
+<li><a href="https://www.minecraft.net/">Minecraft</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)">Mortal Kombat</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time">Ocarina of Time</a></li>
+<li><a href="https://www.mobiusdigitalgames.com/outer-wilds.html">Outer Wilds</a></li>
+<li><a href="https://overwatch.blizzard.com/">Overwatch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pac-Man">Pac-Man</a></li>
+<li><a href="https://pokemongo.com/">Pokémon Go</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow">Pokémon Red e Blue</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pong">Pong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Portal_(video_game)">Portal</a></li>
+<li><a href="https://pubg.com/">PUBG: Battlegrounds</a></li>
+<li><a href="https://www.rockstargames.com/reddeadredemption2">Red Dead Redemption 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)">Resident Evil</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Resident_Evil_4">Resident Evil 4</a></li>
+<li><a href="https://www.roblox.com/">Roblox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shadow_of_the_Colossus">Shadow of the Colossus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Silent_Hill_2">Silent Hill 2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SimCity_(1989_video_game)">SimCity</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim">Skyrim</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)">Sonic the Hedgehog</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Space_Invaders">Space Invaders</a></li>
+<li><a href="https://en.wikipedia.org/wiki/StarCraft_(video_game)">StarCraft</a></li>
+<li><a href="https://www.stardewvalley.net/">Stardew Valley</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Street_Fighter_II">Street Fighter II</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Super_Mario_64">Super Mario 64</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Super_Mario_Bros.">Super Mario Bros.</a></li>
+<li><a href="https://www.smashbros.com/">Super Smash Bros. Ultimate</a></li>
+<li><a href="https://terraria.org/">Terraria</a></li>
+<li><a href="https://tetris.com/">Tetris</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Last_of_Us">The Last of Us</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)">The Legend of Zelda</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Sims_(video_game)">The Sims</a></li>
+<li><a href="https://www.thewitcher.com/en/witcher3">The Witcher 3</a></li>
+<li><a href="https://undertale.com/">Undertale</a></li>
+<li><a href="https://playvalorant.com/">Valorant</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wii_Sports">Wii Sports</a></li>
+<li><a href="https://worldofwarcraft.blizzard.com/">World of Warcraft</a></li>
+<li><a href="https://www.rockstargames.com/VI">Grand Theft Auto VI (lançamento previsto para 2026)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Super_Mario_World">Super Mario World</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fallout:_New_Vegas">Fallout: New Vegas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Uncharted_2:_Among_Thieves">Uncharted 2: Among Thieves</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Assassin%27s_Creed_II">Assassin&#x27;s Creed II</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bloodborne">Bloodborne</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Persona_5">Persona 5</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rocket_League">Rocket League</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cyberpunk_2077">Cyberpunk 2077</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom">Tears of the Kingdom</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Black_Myth:_Wukong">Black Myth: Wukong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Balatro">Balatro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33">Clair Obscur: Expedition 33</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong">Hollow Knight: Silksong</a></li>
+</ul>
+<h2>Lojas e plataformas digitais</h2>
+<ul>
+<li><a href="https://battle.net">Battle.net</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Desura">Desura</a></li>
+<li><a href="https://www.ea.com/ea-app">EA app</a></li>
+<li><a href="https://store.epicgames.com/">Epic Games Store</a></li>
+<li><a href="https://www.fanatical.com/">Fanatical</a></li>
+<li><a href="https://gamejolt.com">Game Jolt</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Games_for_Windows_%E2%80%93_Live">Games for Windows – Live</a></li>
+<li><a href="https://www.gog.com/">GOG.com</a></li>
+<li><a href="https://play.google.com/googleplaygames">Google Play Games</a></li>
+<li><a href="https://www.greenmangaming.com">Green Man Gaming</a></li>
+<li><a href="https://www.humblebundle.com">Humble Bundle</a></li>
+<li><a href="https://itch.io/">itch.io</a></li>
+<li><a href="https://apps.microsoft.com/">Microsoft Store</a></li>
+<li><a href="https://www.nintendo.com/store/">Nintendo eShop</a></li>
+<li><a href="https://www.nuuvem.com/">Nuuvem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EA_App">Origin</a></li>
+<li><a href="https://store.playstation.com">PlayStation Store</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Prime_Gaming">Prime Gaming</a></li>
+<li><a href="https://www.rockstargames.com/downloads">Rockstar Games Launcher</a></li>
+<li><a href="https://store.steampowered.com/">Steam</a></li>
+<li><a href="https://connect.ubisoft.com/">Ubisoft Connect</a></li>
+</ul>
+<h2>Mods e emulação</h2>
+<ul>
+<li><a href="https://cemu.info/">Cemu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Citra_(emulator)">Citra</a></li>
+<li><a href="https://www.curseforge.com/">CurseForge</a></li>
+<li><a href="https://dolphin-emu.org/">Dolphin</a></li>
+<li><a href="https://www.dosbox.com/">DOSBox</a></li>
+<li><a href="https://www.duckstation.org/">DuckStation</a></li>
+<li><a href="https://archive.org/details/software">Internet Archive (software)</a></li>
+<li><a href="https://www.mamedev.org">MAME</a></li>
+<li><a href="https://www.moddb.com/">Mod DB</a></li>
+<li><a href="https://www.nexusmods.com/">Nexus Mods</a></li>
+<li><a href="https://pcsx2.net/">PCSX2</a></li>
+<li><a href="https://www.ppsspp.org">PPSSPP</a></li>
+<li><a href="https://www.retroarch.com/">RetroArch</a></li>
+<li><a href="https://www.rpcs3.net/">RPCS3</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ryujinx">Ryujinx</a></li>
+<li><a href="https://www.scummvm.org/">ScummVM</a></li>
+<li><a href="https://steamcommunity.com/workshop/">Steam Workshop</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yuzu_(emulator)">Yuzu</a></li>
+</ul>
+<h2>Motores de jogo</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a></li>
+<li><a href="https://bevy.org/">Bevy</a></li>
+<li><a href="https://www.cocos.com/en">Cocos</a></li>
+<li><a href="https://www.construct.net/">Construct</a></li>
+<li><a href="https://www.cryengine.com/">CryEngine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Decima_(game_engine)">Decima</a></li>
+<li><a href="https://defold.com/">Defold</a></li>
+<li><a href="https://www.ea.com/frostbite">Frostbite</a></li>
+<li><a href="https://gamemaker.io/">GameMaker</a></li>
+<li><a href="https://godotengine.org/">Godot</a></li>
+<li><a href="https://www.havok.com/">Havok</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Id_Tech">id Tech</a></li>
+<li><a href="https://love2d.org/">LÖVE</a></li>
+<li><a href="https://phaser.io/">Phaser</a></li>
+<li><a href="https://en.wikipedia.org/wiki/RE_Engine">RE Engine</a></li>
+<li><a href="https://www.renpy.org/">Ren&#x27;Py</a></li>
+<li><a href="https://create.roblox.com/">Roblox Studio</a></li>
+<li><a href="https://www.rpgmakerweb.com/">RPG Maker</a></li>
+<li><a href="https://developer.valvesoftware.com/wiki/Source">Source</a></li>
+<li><a href="https://developer.valvesoftware.com/wiki/Source_2">Source 2</a></li>
+<li><a href="https://twinery.org">Twine</a></li>
+<li><a href="https://unity.com">Unity</a></li>
+<li><a href="https://www.unrealengine.com">Unreal Engine</a></li>
+</ul>
+<h2>Museus e preservação</h2>
+<ul>
+<li><a href="https://www.computerspielemuseum.de/">Computerspielemuseum</a></li>
+<li><a href="https://archive.org/">Internet Archive</a></li>
+<li><a href="https://www.museudovideogame.org/">Museu do Videogame Itinerante</a></li>
+<li><a href="https://themade.org/">Museum of Art and Digital Entertainment</a></li>
+<li><a href="https://nvmusa.org">National Videogame Museum</a></li>
+<li><a href="https://museum.nintendo.com/">Nintendo Museum</a></li>
+<li><a href="https://www.museumofplay.org/">The Strong National Museum of Play</a></li>
+<li><a href="https://gamehistory.org/">Video Game History Foundation</a></li>
+</ul>
+<h2>Mídia e sites</h2>
+<ul>
+<li><a href="https://www.adrenaline.com.br/">Adrenaline</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A%C3%A7%C3%A3o_Games">Ação Games</a></li>
+<li><a href="https://criticalhits.com.br/">Critical Hits</a></li>
+<li><a href="https://www.destructoid.com">Destructoid</a></li>
+<li><a href="https://www.digitalfoundry.net/">Digital Foundry</a></li>
+<li><a href="https://www.gamesradar.com/uk/edge">Edge</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly">Electronic Gaming Monthly</a></li>
+<li><a href="https://www.eurogamer.net">Eurogamer</a></li>
+<li><a href="https://www.famitsu.com/">Famitsu</a></li>
+<li><a href="https://www.gamedeveloper.com">Game Developer</a></li>
+<li><a href="https://www.gameinformer.com">Game Informer</a></li>
+<li><a href="https://www.gamespot.com">GameSpot</a></li>
+<li><a href="https://www.giantbomb.com/">Giant Bomb</a></li>
+<li><a href="https://www.ign.com">IGN</a></li>
+<li><a href="https://br.ign.com/">IGN Brasil</a></li>
+<li><a href="https://jovemnerd.com.br/">Jovem Nerd</a></li>
+<li><a href="https://kotaku.com/">Kotaku</a></li>
+<li><a href="https://www.nintendoblast.com.br/">Nintendo Blast</a></li>
+<li><a href="https://www.nintendolife.com/">Nintendo Life</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nintendo_Power">Nintendo Power</a></li>
+<li><a href="https://www.pcgamer.com">PC Gamer</a></li>
+<li><a href="https://www.polygon.com">Polygon</a></li>
+<li><a href="https://www.pushsquare.com/">Push Square</a></li>
+<li><a href="https://www.rockpapershotgun.com">Rock Paper Shotgun</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Super_GamePower">SuperGamePower</a></li>
+<li><a href="https://www.theenemy.com.br/">The Enemy</a></li>
+<li><a href="https://www.videogameschronicle.com">Video Games Chronicle</a></li>
+<li><a href="https://www.estadao.com.br/tecmundo/voxel/">Voxel (TecMundo)</a></li>
+</ul>
+<h2>Periféricos e realidade virtual</h2>
+<ul>
+<li><a href="https://www.8bitdo.com/">8BitDo</a></li>
+<li><a href="https://www.apple.com/apple-vision-pro/">Apple Vision Pro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arcade_controller">Arcade stick</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gamepad">Controle (gamepad)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Guitar_controller">Controle de guitarra</a></li>
+<li><a href="https://www.xbox.com/accessories/controllers/xbox-wireless-controller">Controle Xbox</a></li>
+<li><a href="https://www.corsair.com/">Corsair</a></li>
+<li><a href="https://www.playstation.com/accessories/dualsense-wireless-controller/">DualSense</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EyeToy">EyeToy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Headset_(audio)">Headset</a></li>
+<li><a href="https://hyperx.com/">HyperX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Joy-Con">Joy-Con</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kinect">Kinect</a></li>
+<li><a href="https://www.logitechg.com/">Logitech G</a></li>
+<li><a href="https://www.meta.com/quest/">Meta Quest</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gaming_mouse">Mouse gamer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Oculus_Rift">Oculus Rift</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Light_gun">Pistola de luz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Graphics_card">Placa de vídeo (GPU)</a></li>
+<li><a href="https://www.playstation.com/ps-vr2">PlayStation VR2</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Power_Glove">Power Glove</a></li>
+<li><a href="https://www.razer.com/">Razer</a></li>
+<li><a href="https://steelseries.com/">SteelSeries</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Keyboard_technology#Mechanical-switch_keyboards">Teclado mecânico</a></li>
+<li><a href="https://store.steampowered.com/hardware/valveindex">Valve Index</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Racing_wheel">Volante</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wii_Remote">Wii Remote</a></li>
+<li><a href="https://en.wikipedia.org/wiki/NES_Zapper">Zapper</a></li>
+</ul>
+<h2>Personagens icônicos</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/2B">2B</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aloy">Aloy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Arthur_Morgan_(Red_Dead)">Arthur Morgan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bowser_(character)">Bowser</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chun-Li">Chun-Li</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cloud_Strife">Cloud Strife</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Crash_Bandicoot_(character)">Crash Bandicoot</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Donkey_Kong_(character)">Donkey Kong</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Doomguy">Doomguy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ellie_(The_Last_of_Us)">Ellie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ezio_Auditore_da_Firenze">Ezio Auditore</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Geralt_of_Rivia">Geralt de Rívia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gordon_Freeman">Gordon Freeman</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jill_Valentine">Jill Valentine</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kirby_(character)">Kirby</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Kratos_(God_of_War)">Kratos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lara_Croft">Lara Croft</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Leon_S._Kennedy">Leon S. Kennedy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)">Link</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Luigi_(character)">Luigi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mario">Mario</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Master_Chief_(Halo)">Master Chief</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mega_Man_(character)">Mega Man</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nathan_Drake">Nathan Drake</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pac-Man_(character)">Pac-Man</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pikachu">Pikachu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Princess_Peach">Princesa Peach</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ryu_(Street_Fighter)">Ryu</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Samus_Aran">Samus Aran</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scorpion_(Mortal_Kombat)">Scorpion</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Solid_Snake">Solid Snake</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)">Sonic</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Spyro_(character)">Spyro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Steve_(Minecraft)">Steve (Minecraft)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sub-Zero_(Mortal_Kombat)">Sub-Zero</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Yoshi">Yoshi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Princess_Zelda">Zelda</a></li>
+</ul>
+<h2>Portáteis</h2>
+<ul>
+<li><a href="https://www.analogue.co/pocket">Analogue Pocket</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atari_Lynx">Atari Lynx</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_%26_Watch">Game &amp; Watch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_Boy">Game Boy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_Boy_Advance">Game Boy Advance</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_Boy_Color">Game Boy Color</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Game_Gear">Game Gear</a></li>
+<li><a href="https://www.lenovo.com/us/en/legion-go/">Legion Go</a></li>
+<li><a href="https://en.wikipedia.org/wiki/N-Gage_(device)">N-Gage</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neo_Geo_Pocket">Neo Geo Pocket</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nintendo_3DS">Nintendo 3DS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nintendo_DS">Nintendo DS</a></li>
+<li><a href="https://www.nintendo.com/us/gaming-systems/switch/lite/">Nintendo Switch Lite</a></li>
+<li><a href="https://play.date/">Playdate</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_Portable">PlayStation Portable</a></li>
+<li><a href="https://www.playstation.com/accessories/playstation-portal-remote-player/">PlayStation Portal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PlayStation_Vita">PlayStation Vita</a></li>
+<li><a href="https://en.wikipedia.org/wiki/ROG_Ally">ROG Ally</a></li>
+<li><a href="https://store.steampowered.com/steamdeck">Steam Deck</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtual_Boy">Virtual Boy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/WonderSwan">WonderSwan</a></li>
+<li><a href="https://www.xbox.com/handhelds/rog-xbox-ally">ROG Xbox Ally</a></li>
+</ul>
+<h2>Premiações</h2>
+<ul>
+<li><a href="https://www.bafta.org/games">BAFTA Games Awards</a></li>
+<li><a href="https://www.interactive.org">D.I.C.E. Awards</a></li>
+<li><a href="https://www.gamechoiceawards.com/">Game Developers Choice Awards</a></li>
+<li><a href="https://www.gamesradar.com/goldenjoystickawards">Golden Joystick Awards</a></li>
+<li><a href="https://www.igf.com/">Independent Games Festival</a></li>
+<li><a href="https://awards.cesa.or.jp">Japan Game Awards</a></li>
+<li><a href="https://store.steampowered.com/steamawards">Steam Awards</a></li>
+<li><a href="https://thegameawards.com">The Game Awards</a></li>
+<li><a href="https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame">World Video Game Hall of Fame</a></li>
+</ul>
+<h2>Streaming e comunidades</h2>
+<ul>
+<li><a href="https://discord.com/">Discord</a></li>
+<li><a href="https://kick.com">Kick</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mixer_(service)">Mixer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raptr">Raptr</a></li>
+<li><a href="https://www.reddit.com/r/gaming/">Reddit (r/gaming)</a></li>
+<li><a href="https://www.resetera.com/">ResetEra</a></li>
+<li><a href="https://steamcommunity.com/">Steam Community</a></li>
+<li><a href="https://www.twitch.tv/">Twitch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Xfire">Xfire</a></li>
+<li><a href="https://www.youtube.com/gaming">YouTube Gaming</a></li>
+</ul>
+<h2>Times de esports</h2>
+<ul>
+<li><a href="https://100thieves.com/">100 Thieves</a></li>
+<li><a href="https://www.astralis.gg/">Astralis</a></li>
+<li><a href="https://www.instagram.com/b4ofc/">B4 Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bilibili_Gaming">Bilibili Gaming</a></li>
+<li><a href="https://cloud9.gg/">Cloud9</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Complexity_Gaming">Complexity Gaming</a></li>
+<li><a href="https://www.instagram.com/corinthiansesports/">Corinthians Esports</a></li>
+<li><a href="https://dpluskia.gg/">Dplus KIA</a></li>
+<li><a href="https://www.drx.gg/">DRX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Edward_Gaming">EDward Gaming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Evil_Geniuses">Evil Geniuses</a></li>
+<li><a href="https://fazeclan.com/">FaZe Clan</a></li>
+<li><a href="https://www.instagram.com/flaesports/">Flamengo Esports</a></li>
+<li><a href="https://lolesports.com/en-US/teams/fluxo">Fluxo W7M</a></li>
+<li><a href="https://fnatic.com">Fnatic</a></li>
+<li><a href="https://www.furia.gg/">FURIA</a></li>
+<li><a href="https://g2esports.com">G2 Esports</a></li>
+<li><a href="https://www.instagram.com/g3xfc/">G3X</a></li>
+<li><a href="https://geng.gg/">Gen.G</a></li>
+<li><a href="https://hle.kr">Hanwha Life Esports</a></li>
+<li><a href="https://herobase.com.br/">Hero Base</a></li>
+<li><a href="https://heroic.gg/">Heroic</a></li>
+<li><a href="https://liquipedia.net/leagueoflegends/INTZ">INTZ</a></li>
+<li><a href="https://en.wikipedia.org/wiki/JD_Gaming">JD Gaming</a></li>
+<li><a href="https://www.karminecorp.fr/">Karmine Corp</a></li>
+<li><a href="https://en.wikipedia.org/wiki/KT_Rolster">KT Rolster</a></li>
+<li><a href="https://loud.gg/">LOUD</a></li>
+<li><a href="https://www.mibr.gg">MIBR</a></li>
+<li><a href="https://www.mouz.gg/">MOUZ</a></li>
+<li><a href="https://movistarkoi.gg/">Movistar KOI</a></li>
+<li><a href="https://navi.gg/">Natus Vincere</a></li>
+<li><a href="https://nrg.gg">NRG</a></li>
+<li><a href="https://ogs.gg">OG</a></li>
+<li><a href="https://opticgaming.com/">OpTic Gaming</a></li>
+<li><a href="https://www.pain.gg/">paiN Gaming</a></li>
+<li><a href="https://www.pprx.team/">Paper Rex</a></li>
+<li><a href="https://x.com/REDCanids">RED Canids Kalunga</a></li>
+<li><a href="https://teamrrq.com/">RRQ</a></li>
+<li><a href="https://www.sentinels.gg/">Sentinels</a></li>
+<li><a href="https://www.sk-gaming.com">SK Gaming</a></li>
+<li><a href="https://t1.gg/">T1</a></li>
+<li><a href="https://talon.gg/">Talon Esports</a></li>
+<li><a href="https://www.falcons.sa">Team Falcons</a></li>
+<li><a href="https://teamheretics.com/">Team Heretics</a></li>
+<li><a href="https://www.teamliquid.com/">Team Liquid</a></li>
+<li><a href="https://teamsecret.gg/">Team Secret</a></li>
+<li><a href="https://teamspirit.gg/">Team Spirit</a></li>
+<li><a href="https://vitality.gg/">Team Vitality</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Top_Esports">Top Esports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSM_(esports)">TSM</a></li>
+<li><a href="https://virtus.pro/">Virtus.pro</a></li>
+<li><a href="https://keydstars.com.br/">Vivo Keyd Stars</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Weibo_Gaming">Weibo Gaming</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -81,6 +896,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

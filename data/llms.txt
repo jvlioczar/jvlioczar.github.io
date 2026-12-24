@@ -475,7 +475,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Argentina — INDEC](https://www.indec.gob.ar)
 - [Bahamas — BNSI](https://stats.gov.bs)
 - [Barbados — Barbados Statistical Service](https://stats.gov.bb)
-- [Belize — SIB](https://sib.org.bz)
+- [Belize — SIB (cópia arquivada)](https://web.archive.org/web/20231231092414/https://sib.org.bz/): EN: Belize — SIB (archived copy)
 - [Bolívia — INE](https://www.ine.gob.bo): EN: Bolivia — INE
 - [Brasil — IBGE](https://www.ibge.gov.br) ★: EN: Brazil — IBGE
 - [Canadá — Statistics Canada](https://www.statcan.gc.ca) ★: EN: Canada — Statistics Canada

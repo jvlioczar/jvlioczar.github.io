@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="job" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,492 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Conceitos fundamentais</h2>
+<h3>Carreira e trabalho</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Employment">Emprego</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Career">Carreira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Career_development">Desenvolvimento de carreira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Labour_economics">Mercado de trabalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unemployment">Desemprego</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Freelancer">Freelancer</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gig_worker">Gig economy</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Remote_work">Trabalho remoto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_nomad">Nômade digital</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Internship">Estágio</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Apprenticeship">Programa de aprendizagem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Business_networking">Networking</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Personal_branding">Marca pessoal</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mentorship">Mentoria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Coaching">Coaching</a></li>
+</ul>
+<h3>Processo seletivo</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9">Currículo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cover_letter">Carta de apresentação</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Career_portfolio">Portfólio profissional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Recruitment">Recrutamento</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Executive_search">Headhunter (executive search)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Applicant_tracking_system">Sistema de rastreamento de candidatos (ATS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Job_interview">Entrevista de emprego</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Situation,_task,_action,_result">Método STAR</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elevator_pitch">Elevator pitch</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Background_check">Verificação de antecedentes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Probation_(workplace)">Período de experiência</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Onboarding">Onboarding</a></li>
+</ul>
+<h3>Remuneração e benefícios</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Salary">Salário</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Minimum_wage">Salário mínimo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Employee_benefits">Benefícios</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Profit_sharing">Participação nos lucros</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Employee_stock_option">Stock options</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pay_transparency">Transparência salarial</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Annual_leave">Férias</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Employment_contract">Contrato de trabalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trade_union">Sindicato</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Layoff">Demissão em massa (layoff)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Unemployment_benefits">Seguro-desemprego</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Retirement">Aposentadoria</a></li>
+</ul>
+<h3>Habilidades</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Soft_skills">Soft skills</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Leadership">Liderança</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Emotional_intelligence">Inteligência emocional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Time_management">Gestão do tempo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Critical_thinking">Pensamento crítico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Teamwork">Trabalho em equipe</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Problem_solving">Resolução de problemas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lifelong_learning">Educação ao longo da vida</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Retraining">Requalificação profissional</a></li>
+</ul>
+<h3>Cultura e bem-estar no trabalho</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Organizational_culture">Cultura organizacional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Human_resources">Recursos humanos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Performance_appraisal">Avaliação de desempenho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OKR">OKR</a></li>
+<li><a href="https://en.wikipedia.org/wiki/360-degree_feedback">Feedback 360°</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Employer_branding">Employer branding</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Diversity,_equity,_and_inclusion">Diversidade, equidade e inclusão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Work%E2%80%93life_balance">Equilíbrio entre vida e trabalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Occupational_burnout">Burnout</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Impostor_syndrome">Síndrome do impostor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Workplace_bullying">Assédio moral no trabalho</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Occupational_safety_and_health">Saúde e segurança ocupacional</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Great_Resignation">Grande Renúncia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quiet_quitting">Quiet quitting</a></li>
+</ul>
+<h2>Vagas de emprego</h2>
+<h3>Plataformas globais</h3>
+<ul>
+<li><a href="https://www.linkedin.com/jobs/">LinkedIn Vagas</a></li>
+<li><a href="https://www.indeed.com/">Indeed</a></li>
+<li><a href="https://www.glassdoor.com/">Glassdoor</a></li>
+<li><a href="https://www.ziprecruiter.com/">ZipRecruiter</a></li>
+<li><a href="https://www.monster.com/">Monster</a></li>
+<li><a href="https://www.careerbuilder.com/">CareerBuilder</a></li>
+<li><a href="https://www.simplyhired.com/">SimplyHired</a></li>
+<li><a href="https://jooble.org/">Jooble</a></li>
+<li><a href="https://www.adzuna.com/">Adzuna</a></li>
+<li><a href="https://www.talent.com/">Talent.com</a></li>
+</ul>
+<h3>Europa, Ásia e Oceania</h3>
+<ul>
+<li><a href="https://www.stepstone.de/">StepStone</a></li>
+<li><a href="https://www.xing.com/">Xing</a></li>
+<li><a href="https://www.reed.co.uk/">Reed</a></li>
+<li><a href="https://www.welcometothejungle.com/">Welcome to the Jungle</a></li>
+<li><a href="https://eures.europa.eu/">EURES</a></li>
+<li><a href="https://au.seek.com/">Seek</a></li>
+<li><a href="https://www.naukri.com/">Naukri</a></li>
+</ul>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://www.catho.com.br/">Catho</a></li>
+<li><a href="https://www.vagas.com.br/">Vagas.com</a></li>
+<li><a href="https://portal.gupy.io/">Gupy (portal de vagas)</a></li>
+<li><a href="https://www.infojobs.com.br/">InfoJobs</a></li>
+<li><a href="https://br.indeed.com/">Indeed Brasil</a></li>
+<li><a href="https://www.bne.com.br/">BNE</a></li>
+<li><a href="https://www.empregos.com.br/">Empregos.com.br</a></li>
+<li><a href="https://trampos.co/">Trampos</a></li>
+<li><a href="https://www.revelo.com/">Revelo</a></li>
+<li><a href="https://empregabrasil.mte.gov.br/">Emprega Brasil (Sine)</a></li>
+</ul>
+<h3>Portugal e América Latina</h3>
+<ul>
+<li><a href="https://www.net-empregos.com/">Net-Empregos</a></li>
+<li><a href="https://www.computrabajo.com/">Computrabajo</a></li>
+<li><a href="https://www.bumeran.com.ar/">Bumeran</a></li>
+<li><a href="https://www.occ.com.mx/">OCC Mundial</a></li>
+</ul>
+<h3>Estágios e primeiro emprego</h3>
+<ul>
+<li><a href="https://joinhandshake.com/">Handshake</a></li>
+<li><a href="https://portal.ciee.org.br/">CIEE</a></li>
+<li><a href="https://www.nube.com.br/">Nube</a></li>
+<li><a href="https://www.ciadetalentos.com.br/">Cia de Talentos</a></li>
+<li><a href="https://aiesec.org/">AIESEC</a></li>
+</ul>
+<h3>Startups</h3>
+<ul>
+<li><a href="https://wellfound.com/">Wellfound</a></li>
+<li><a href="https://www.workatastartup.com/">Work at a Startup (Y Combinator)</a></li>
+<li><a href="https://startup.jobs/">Startup.jobs</a></li>
+<li><a href="https://builtin.com/jobs">Built In</a></li>
+</ul>
+<h3>Setor público e organismos internacionais</h3>
+<ul>
+<li><a href="https://careers.un.org/">Carreiras na ONU</a></li>
+<li><a href="https://eu-careers.europa.eu/">EU Careers (EPSO)</a></li>
+<li><a href="https://www.usajobs.gov/">USAJOBS</a></li>
+<li><a href="https://www.devex.com/jobs">Devex</a></li>
+<li><a href="https://www.impactpool.org/">Impactpool</a></li>
+<li><a href="https://reliefweb.int/jobs">ReliefWeb Jobs</a></li>
+<li><a href="https://www.pciconcursos.com.br/">PCI Concursos</a></li>
+<li><a href="https://jcconcursos.com.br/">JC Concursos</a></li>
+</ul>
+<h3>Impacto social e ONGs</h3>
+<ul>
+<li><a href="https://www.idealist.org/">Idealist</a></li>
+<li><a href="https://jobs.80000hours.org/">80,000 Hours (vagas)</a></li>
+</ul>
+<h2>Vagas por área</h2>
+<h3>Tecnologia</h3>
+<ul>
+<li><a href="https://www.dice.com/">Dice</a></li>
+<li><a href="https://hnhiring.com/">Hacker News: Who is hiring?</a></li>
+<li><a href="https://www.geekhunter.com/">GeekHunter</a></li>
+<li><a href="https://programathor.com.br/">Programathor</a></li>
+</ul>
+<h3>Design e criatividade</h3>
+<ul>
+<li><a href="https://dribbble.com/jobs">Dribbble Jobs</a></li>
+<li><a href="https://authenticjobs.com/">Authentic Jobs</a></li>
+<li><a href="https://www.krop.com/">Krop</a></li>
+<li><a href="https://workingnotworking.com/">Working Not Working</a></li>
+<li><a href="https://www.coroflot.com/">Coroflot</a></li>
+</ul>
+<h3>Comunicação, mídia e audiovisual</h3>
+<ul>
+<li><a href="https://www.mediabistro.com/">Mediabistro</a></li>
+<li><a href="https://www.journalismjobs.com/">JournalismJobs.com</a></li>
+<li><a href="https://www.mandy.com/">Mandy</a></li>
+<li><a href="https://www.backstage.com/">Backstage</a></li>
+</ul>
+<h3>Saúde e educação</h3>
+<ul>
+<li><a href="https://www.healthecareers.com/">Health eCareers</a></li>
+<li><a href="https://www.higheredjobs.com/">HigherEdJobs</a></li>
+<li><a href="https://www.teachaway.com/">Teach Away</a></li>
+</ul>
+<h2>Trabalho remoto</h2>
+<h3>Vagas remotas</h3>
+<ul>
+<li><a href="https://weworkremotely.com/">We Work Remotely</a></li>
+<li><a href="https://remoteok.com/">Remote OK</a></li>
+<li><a href="https://remotive.com/">Remotive</a></li>
+<li><a href="https://www.flexjobs.com/">FlexJobs</a></li>
+<li><a href="https://remote.co/">Remote.co</a></li>
+<li><a href="https://www.workingnomads.com/">Working Nomads</a></li>
+<li><a href="https://himalayas.app/">Himalayas</a></li>
+<li><a href="https://justremote.co/">JustRemote</a></li>
+<li><a href="https://dailyremote.com/">DailyRemote</a></li>
+<li><a href="https://jobspresso.co/">Jobspresso</a></li>
+<li><a href="https://arc.dev/">Arc</a></li>
+<li><a href="https://www.turing.com/">Turing</a></li>
+</ul>
+<h3>Receber do exterior</h3>
+<ul>
+<li><a href="https://wise.com/">Wise</a></li>
+<li><a href="https://www.payoneer.com/">Payoneer</a></li>
+<li><a href="https://husky.io/">Husky</a></li>
+<li><a href="https://www.remessaonline.com.br/">Remessa Online</a></li>
+</ul>
+<h3>Nomadismo e coworking</h3>
+<ul>
+<li><a href="https://nomads.com/">Nomads.com (Nomad List)</a></li>
+<li><a href="https://www.coworker.com/">Coworker</a></li>
+<li><a href="https://www.wework.com/">WeWork</a></li>
+<li><a href="https://www.numbeo.com/cost-of-living/">Numbeo (custo de vida)</a></li>
+</ul>
+<h2>Freelance</h2>
+<h3>Plataformas gerais</h3>
+<ul>
+<li><a href="https://www.upwork.com/">Upwork</a></li>
+<li><a href="https://www.fiverr.com/">Fiverr</a></li>
+<li><a href="https://www.workana.com/">Workana</a></li>
+<li><a href="https://www.freelancer.com/">Freelancer.com</a></li>
+<li><a href="https://www.guru.com/">Guru</a></li>
+<li><a href="https://www.peopleperhour.com/">PeoplePerHour</a></li>
+<li><a href="https://www.malt.com/">Malt</a></li>
+<li><a href="https://contra.com/">Contra</a></li>
+<li><a href="https://www.99freelas.com.br/">99Freelas</a></li>
+<li><a href="https://www.getninjas.com.br/">GetNinjas</a></li>
+</ul>
+<h3>Talentos de elite e tecnologia</h3>
+<ul>
+<li><a href="https://www.toptal.com/">Toptal</a></li>
+<li><a href="https://www.usebraintrust.com/">Braintrust</a></li>
+<li><a href="https://www.a.team/">A.Team</a></li>
+<li><a href="https://lemon.io/">Lemon.io</a></li>
+<li><a href="https://gun.io/">Gun.io</a></li>
+<li><a href="https://www.codeable.io/">Codeable</a></li>
+</ul>
+<h3>Criativos</h3>
+<ul>
+<li><a href="https://99designs.com/">99designs</a></li>
+<li><a href="https://www.behance.net/joblist">Behance (vagas e freelas)</a></li>
+</ul>
+<h3>Escrita, tradução e conteúdo</h3>
+<ul>
+<li><a href="https://www.proz.com/">ProZ.com</a></li>
+<li><a href="https://problogger.com/jobs/">ProBlogger Jobs</a></li>
+<li><a href="https://contently.com/">Contently</a></li>
+<li><a href="https://www.textbroker.com/">Textbroker</a></li>
+</ul>
+<h3>Microtarefas e serviços locais</h3>
+<ul>
+<li><a href="https://www.taskrabbit.com/">TaskRabbit</a></li>
+<li><a href="https://www.thumbtack.com/">Thumbtack</a></li>
+<li><a href="https://www.bark.com/">Bark</a></li>
+<li><a href="https://www.mturk.com/">Amazon Mechanical Turk</a></li>
+<li><a href="https://www.prolific.com/">Prolific</a></li>
+</ul>
+<h3>Ferramentas do freelancer</h3>
+<ul>
+<li><a href="https://www.hellobonsai.com/">Bonsai</a></li>
+<li><a href="https://toggl.com/track/">Toggl Track</a></li>
+<li><a href="https://clockify.me/">Clockify</a></li>
+<li><a href="https://calendly.com/">Calendly</a></li>
+<li><a href="https://www.waveapps.com/">Wave</a></li>
+<li><a href="https://stripe.com/">Stripe</a></li>
+</ul>
+<h2>Currículo, portfólio e networking</h2>
+<h3>Criadores de currículo</h3>
+<ul>
+<li><a href="https://www.canva.com/resumes/">Canva (currículos)</a></li>
+<li><a href="https://europass.europa.eu/">Europass</a></li>
+<li><a href="https://resume.io/">Resume.io</a></li>
+<li><a href="https://zety.com/">Zety</a></li>
+<li><a href="https://novoresume.com/">Novorésumé</a></li>
+<li><a href="https://www.kickresume.com/">Kickresume</a></li>
+<li><a href="https://enhancv.com/">Enhancv</a></li>
+<li><a href="https://rxresu.me/">Reactive Resume</a></li>
+<li><a href="https://www.overleaf.com/gallery/tagged/cv">Overleaf (modelos de CV)</a></li>
+</ul>
+<h3>Otimização e busca de vagas</h3>
+<ul>
+<li><a href="https://www.jobscan.co/">Jobscan</a></li>
+<li><a href="https://www.tealhq.com/">Teal</a></li>
+<li><a href="https://www.rezi.ai/">Rezi</a></li>
+<li><a href="https://huntr.co/">Huntr</a></li>
+<li><a href="https://simplify.jobs/">Simplify</a></li>
+</ul>
+<h3>Portfólio</h3>
+<ul>
+<li><a href="https://www.behance.net/">Behance</a></li>
+<li><a href="https://dribbble.com/">Dribbble</a></li>
+<li><a href="https://github.com/">GitHub</a></li>
+<li><a href="https://portfolio.adobe.com/">Adobe Portfolio</a></li>
+<li><a href="https://carrd.com/">Carrd</a></li>
+</ul>
+<h3>Redes profissionais</h3>
+<ul>
+<li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+<li><a href="https://www.teamblind.com/">Blind</a></li>
+<li><a href="https://www.meetup.com/">Meetup</a></li>
+</ul>
+<h2>Entrevistas e testes</h2>
+<h3>Preparação para entrevistas</h3>
+<ul>
+<li><a href="https://www.glassdoor.com/Interview/">Glassdoor (entrevistas)</a></li>
+<li><a href="https://www.biginterview.com/">Big Interview</a></li>
+<li><a href="https://yoodli.ai/">Yoodli</a></li>
+<li><a href="https://interviewing.io/">interviewing.io</a></li>
+<li><a href="https://www.techinterviewhandbook.org/">Tech Interview Handbook</a></li>
+<li><a href="https://leetcode.com/">LeetCode</a></li>
+<li><a href="https://www.hackerrank.com/">HackerRank</a></li>
+</ul>
+<h3>Testes de perfil e vocação</h3>
+<ul>
+<li><a href="https://www.16personalities.com/">16Personalities</a></li>
+<li><a href="https://www.truity.com/test/big-five-personality-test">Big Five (Truity)</a></li>
+<li><a href="https://www.gallup.com/cliftonstrengths/">CliftonStrengths</a></li>
+<li><a href="https://www.viacharacter.org/">VIA Character Strengths</a></li>
+<li><a href="https://onetinterestprofiler.org/">O*NET Interest Profiler</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DISC_assessment">DISC</a></li>
+</ul>
+<h2>Salários e empresas</h2>
+<h3>Pesquisa salarial</h3>
+<ul>
+<li><a href="https://www.levels.fyi/">Levels.fyi</a></li>
+<li><a href="https://www.glassdoor.com/Salaries/index.htm">Glassdoor (salários)</a></li>
+<li><a href="https://www.payscale.com/">Payscale</a></li>
+<li><a href="https://www.salary.com/">Salary.com</a></li>
+<li><a href="https://www.indeed.com/career/salaries">Indeed (salários)</a></li>
+<li><a href="https://www.roberthalf.com/us/en/insights/salary-guide">Guia Salarial Robert Half</a></li>
+<li><a href="https://www.salario.com.br/">Salario.com.br</a></li>
+</ul>
+<h3>Avaliação de empresas</h3>
+<ul>
+<li><a href="https://www.glassdoor.com/Reviews/index.htm">Glassdoor (avaliações)</a></li>
+<li><a href="https://www.indeed.com/companies">Indeed (empresas)</a></li>
+<li><a href="https://www.comparably.com/">Comparably</a></li>
+<li><a href="https://www.kununu.com/">Kununu</a></li>
+<li><a href="https://www.greatplacetowork.com/">Great Place to Work</a></li>
+</ul>
+<h2>Recrutamento e RH</h2>
+<h3>Sistemas de recrutamento (ATS)</h3>
+<ul>
+<li><a href="https://www.greenhouse.com/">Greenhouse</a></li>
+<li><a href="https://www.lever.co/">Lever</a></li>
+<li><a href="https://www.ashbyhq.com/">Ashby</a></li>
+<li><a href="https://www.workday.com/">Workday</a></li>
+<li><a href="https://www.smartrecruiters.com/">SmartRecruiters</a></li>
+<li><a href="https://www.workable.com/">Workable</a></li>
+<li><a href="https://www.teamtailor.com/">Teamtailor</a></li>
+<li><a href="https://www.bamboohr.com/">BambooHR</a></li>
+<li><a href="https://www.gupy.io/">Gupy</a></li>
+</ul>
+<h3>Agências e headhunters</h3>
+<ul>
+<li><a href="https://www.roberthalf.com/">Robert Half</a></li>
+<li><a href="https://www.michaelpage.com/">Michael Page</a></li>
+<li><a href="https://www.hays.com/">Hays</a></li>
+<li><a href="https://www.randstad.com/">Randstad</a></li>
+<li><a href="https://www.adecco.com/">Adecco</a></li>
+<li><a href="https://www.manpowergroup.com/">ManpowerGroup</a></li>
+<li><a href="https://www.kornferry.com/">Korn Ferry</a></li>
+<li><a href="https://www.spencerstuart.com/">Spencer Stuart</a></li>
+<li><a href="https://www.heidrick.com/">Heidrick &amp; Struggles</a></li>
+<li><a href="https://www.egonzehnder.com/">Egon Zehnder</a></li>
+</ul>
+<h3>Contratação internacional e folha</h3>
+<ul>
+<li><a href="https://www.deel.com/">Deel</a></li>
+<li><a href="https://remote.com/">Remote.com</a></li>
+<li><a href="https://www.oysterhr.com/">Oyster</a></li>
+<li><a href="https://www.rippling.com/">Rippling</a></li>
+<li><a href="https://gusto.com/">Gusto</a></li>
+</ul>
+<h2>Qualificação e orientação</h2>
+<h3>Cursos e certificados</h3>
+<ul>
+<li><a href="https://www.coursera.org/">Coursera</a></li>
+<li><a href="https://www.linkedin.com/learning/">LinkedIn Learning</a></li>
+<li><a href="https://grow.google/certificates/">Google Career Certificates</a></li>
+<li><a href="https://www.edx.org/">edX</a></li>
+<li><a href="https://www.udemy.com/">Udemy</a></li>
+<li><a href="https://learn.microsoft.com/">Microsoft Learn</a></li>
+<li><a href="https://skillbuilder.aws/">AWS Skill Builder</a></li>
+<li><a href="https://academy.hubspot.com/">HubSpot Academy</a></li>
+<li><a href="https://www.freecodecamp.org/">freeCodeCamp</a></li>
+<li><a href="https://www.khanacademy.org/">Khan Academy</a></li>
+<li><a href="https://www.duolingo.com/">Duolingo</a></li>
+<li><a href="https://www.alura.com.br/">Alura</a></li>
+<li><a href="https://www.ev.org.br/">Fundação Bradesco — Escola Virtual</a></li>
+<li><a href="https://www.escolavirtual.gov.br/">Escola Virtual de Governo (EV.G)</a></li>
+</ul>
+<h3>Orientação de carreira</h3>
+<ul>
+<li><a href="https://www.onetonline.org/">O*NET OnLine</a></li>
+<li><a href="https://www.bls.gov/ooh/">Occupational Outlook Handbook</a></li>
+<li><a href="https://80000hours.org/">80,000 Hours</a></li>
+<li><a href="https://www.careerexplorer.com/">CareerExplorer</a></li>
+<li><a href="https://guiadoestudante.abril.com.br/profissoes/">Guia do Estudante — Profissões</a></li>
+</ul>
+<h2>Empreendedorismo e autônomos</h2>
+<h3>Abrir e formalizar um negócio</h3>
+<ul>
+<li><a href="https://sebrae.com.br/">Sebrae</a></li>
+<li><a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor">Portal do Empreendedor (MEI)</a></li>
+<li><a href="https://www.gov.br/nfse/">NFS-e Nacional</a></li>
+<li><a href="https://www.contabilizei.com.br/">Contabilizei</a></li>
+<li><a href="https://www.sba.gov/">U.S. Small Business Administration</a></li>
+<li><a href="https://stripe.com/atlas">Stripe Atlas</a></li>
+</ul>
+<h2>Direitos e legislação</h2>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Consolida%C3%A7%C3%A3o_das_Leis_do_Trabalho">Consolidação das Leis do Trabalho (CLT)</a></li>
+<li><a href="https://www.gov.br/trabalho-e-emprego/">Ministério do Trabalho e Emprego</a></li>
+<li><a href="https://www.fgts.gov.br/">FGTS</a></li>
+<li><a href="https://meu.inss.gov.br/">Meu INSS</a></li>
+<li><a href="https://www.tst.jus.br/">Tribunal Superior do Trabalho (TST)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/D%C3%A9cimo_terceiro_sal%C3%A1rio">Décimo terceiro salário</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Microempreendedor_individual">Microempreendedor individual (MEI)</a></li>
+</ul>
+<h3>Internacional</h3>
+<ul>
+<li><a href="https://www.ilo.org/">Organização Internacional do Trabalho (OIT)</a></li>
+<li><a href="https://ilostat.ilo.org/">ILOSTAT</a></li>
+<li><a href="https://www.dol.gov/">U.S. Department of Labor</a></li>
+<li><a href="https://www.bls.gov/">U.S. Bureau of Labor Statistics</a></li>
+<li><a href="https://osha.europa.eu/">EU-OSHA</a></li>
+<li><a href="https://www.eurofound.europa.eu/">Eurofound</a></li>
+</ul>
+<h2>Conteúdo e inspiração</h2>
+<h3>Blogs e mídia</h3>
+<ul>
+<li><a href="https://www.askamanager.org/">Ask a Manager</a></li>
+<li><a href="https://www.themuse.com/">The Muse</a></li>
+<li><a href="https://hbr.org/">Harvard Business Review</a></li>
+<li><a href="https://www.fastcompany.com/work-life">Fast Company — Work Life</a></li>
+<li><a href="https://www.ted.com/podcasts/worklife">WorkLife com Molly Graham (podcast)</a></li>
+<li><a href="https://vocesa.abril.com.br/">Você S/A</a></li>
+<li><a href="https://exame.com/carreira/">Exame — Carreira</a></li>
+<li><a href="https://www.infomoney.com.br/carreira/">InfoMoney — Carreira</a></li>
+</ul>
+<h3>Livros</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/6932">Richard N. Bolles - What Color Is Your Parachute?</a></li>
+<li><a href="https://www.goodreads.com/book/show/26046333">Bill Burnett e Dave Evans - O Design da Sua Vida</a></li>
+<li><a href="https://www.goodreads.com/book/show/13525945">Cal Newport - So Good They Can&#x27;t Ignore You</a></li>
+<li><a href="https://www.goodreads.com/book/show/19812285">Reid Hoffman - Comece por Você</a></li>
+<li><a href="https://www.goodreads.com/book/show/26089">Herminia Ibarra - Working Identity</a></li>
+<li><a href="https://www.goodreads.com/book/show/36072">Stephen Covey - Os 7 Hábitos das Pessoas Altamente Eficazes</a></li>
+<li><a href="https://www.goodreads.com/book/show/4865">Dale Carnegie - Como Fazer Amigos e Influenciar Pessoas</a></li>
+<li><a href="https://www.goodreads.com/book/show/6452796">Daniel Pink - Motivação 3.0</a></li>
+<li><a href="https://www.goodreads.com/book/show/123857637">Chris Voss - Negocie Como Se Sua Vida Dependesse Disso</a></li>
+<li><a href="https://www.goodreads.com/book/show/84699">Keith Ferrazzi - Never Eat Alone</a></li>
+</ul>
+<h3>Pessoas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Drucker">Peter Drucker</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Adam_Grant">Adam Grant</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simon_Sinek">Simon Sinek</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bren%C3%A9_Brown">Brené Brown</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Daniel_H._Pink">Daniel H. Pink</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cal_Newport">Cal Newport</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Herminia_Ibarra">Herminia Ibarra</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Richard_Nelson_Bolles">Richard N. Bolles</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stephen_Covey">Stephen Covey</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dale_Carnegie">Dale Carnegie</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Max_Gehringer">Max Gehringer</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +557,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

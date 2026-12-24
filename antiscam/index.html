@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="antiscam" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,473 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Conceitos fundamentais</h2>
+<h3>Tipos de golpe</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Confidence_trick">Golpe (conto do vigário)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Phishing">Phishing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SMS_phishing">Smishing (golpe por SMS)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Voice_phishing">Vishing (golpe por ligação)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Spear_phishing">Spear phishing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Romance_scam">Golpe do amor (romance scam)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pig_butchering_scam">Pig butchering</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Catfishing">Catfishing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sextortion">Sextorsão</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Technical_support_scam">Golpe do falso suporte técnico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Advance-fee_scam">Golpe do adiantamento (419)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Employment_scam">Golpe do falso emprego</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Virtual_kidnapping">Golpe do falso sequestro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lottery_scam">Golpe da loteria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charity_fraud">Falsa caridade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Credit_card_fraud">Fraude de cartão de crédito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SIM_swap_scam">Troca de SIM (SIM swap)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Identity_theft">Roubo de identidade</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deepfake">Deepfake</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Audio_deepfake">Clonagem de voz (deepfake de áudio)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ransomware">Ransomware</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scareware">Scareware</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brushing_(e-commerce)">Golpe de entrega fantasma (brushing)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Overpayment_scam">Golpe do pagamento em excesso</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Insurance_fraud">Fraude de seguro</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Rogue_security_software">Falso antivírus (rogue security software)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_scams">Lista de golpes (Wikipédia)</a></li>
+</ul>
+<h3>Golpes financeiros e de investimento</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Pyramid_scheme">Pirâmide financeira</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ponzi_scheme">Esquema Ponzi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Multi-level_marketing">Marketing multinível</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pump_and_dump">Pump and dump</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Exit_scam">Rug pull (golpe de saída)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cryptocurrency_and_crime">Golpes com criptomoedas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Securities_fraud">Fraude de investimento</a></li>
+</ul>
+<h3>Técnicas dos golpistas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Social_engineering_(security)">Engenharia social</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pretexting">Pretexting</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Caller_ID_spoofing">Falsificação de identificador de chamada</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Email_spoofing">Falsificação de e-mail (spoofing)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Typosquatting">Typosquatting</a></li>
+<li><a href="https://en.wikipedia.org/wiki/IDN_homograph_attack">Ataque homográfico</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pharming">Pharming</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Money_mule">Conta laranja (money mule)</a></li>
+</ul>
+<h3>Proteção e prevenção</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Multi-factor_authentication">Autenticação multifator</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Password_manager">Gerenciador de senhas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Password_strength">Força de senha</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Antivirus_software">Antivírus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chargeback">Chargeback (contestação)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Credit_freeze">Congelamento de crédito</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Know_your_customer">Conheça seu cliente (KYC)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Escrow">Pagamento com garantia (escrow)</a></li>
+</ul>
+<h3>Golpes famosos</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Madoff_investment_scandal">Esquema de Bernie Madoff</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Charles_Ponzi">Charles Ponzi</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bankruptcy_of_FTX">Colapso da FTX</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OneCoin">OneCoin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Theranos">Theranos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Enron_scandal">Escândalo da Enron</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wirecard_scandal">Escândalo da Wirecard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fyre_Festival">Fyre Festival</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Victor_Lustig">Victor Lustig (vendeu a Torre Eiffel)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Frank_Abagnale">Frank Abagnale</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Anna_Sorokin">Anna Sorokin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Simon_Leviev">Simon Leviev (O Golpista do Tinder)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/TelexFree">TelexFree</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Avestruz_Master">Avestruz Master</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stratton_Oakmont">Jordan Belfort e a Stratton Oakmont (O Lobo de Wall Street)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sam_Bankman-Fried">Sam Bankman-Fried</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elizabeth_Holmes">Elizabeth Holmes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ruja_Ignatova">Ruja Ignatova (a Rainha das Criptomoedas)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Terra_(blockchain)">Terra e Luna (Do Kwon)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Celsius_Network">Celsius Network</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mt._Gox">Mt. Gox</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bitconnect">Bitconnect</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Stanford_Financial_Group">Stanford Financial Group (Allen Stanford)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lou_Pearlman">Lou Pearlman</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bre-X">Bre-X</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nick_Leeson">Nick Leeson e a quebra do Barings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Kerviel">Jérôme Kerviel</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal">Escândalo das emissões da Volkswagen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wells_Fargo_cross-selling_scandal">Contas falsas do Wells Fargo</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gregor_MacGregor">Gregor MacGregor e o país inventado de Poyais</a></li>
+<li><a href="https://en.wikipedia.org/wiki/South_Sea_Company">Bolha dos Mares do Sul</a></li>
+<li><a href="https://www1.folha.uol.com.br/mercado/2022/11/sheik-dos-bitcoins-e-preso-pela-pf-por-suspeita-de-continuar-operando.shtml">Sheik dos Bitcoins (Francisley Valdevino da Silva)</a></li>
+<li><a href="https://www.gazetaesportiva.com/times/palmeiras/justica-condena-willian-bigode-e-empresas-a-devolverem-r-63-milhoes-a-gustavo-scarpa/">Caso XLand (investimento em criptomoedas)</a></li>
+</ul>
+<h3>Golpes comuns no Brasil</h3>
+<ul>
+<li><a href="https://blog.pagbank.com.br/golpe-da-falsa-central">Golpe da falsa central (falso gerente de banco)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-do-falso-advogado-como-se-proteger-dessa-fraude/">Golpe do falso advogado</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-limpa-nome/">Golpe da falsa dívida (falsa renegociação / Limpa Nome)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-da-maquininha-saiba-como-funciona-e-proteja-se/">Golpe da maquininha (visor quebrado ou adulterada)</a></li>
+<li><a href="https://blog.pagbank.com.br/golpe-do-presente">Golpe do presente de aniversário (falsa entrega com taxa)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-do-bolo-aniversario/">Golpe do bolo de aniversário</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-do-whatsapp-o-que-fazer/">Golpe do WhatsApp (novo número, falso parente e clonagem)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-do-pix-conheca-os-tipos/">Golpes do Pix (tipos mais comuns)</a></li>
+<li><a href="https://meutudo.com.br/blog/golpe-do-pix-errado/">Golpe do Pix errado (falsa devolução)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-pix-multiplicador/">Golpe do Pix multiplicador</a></li>
+<li><a href="https://olhardigital.com.br/2026/02/26/seguranca/golpe-do-falso-comprador-o-que-e-o-esquema-que-fez-viih-tube-perder-quase-r-7-mil/">Golpe do falso comprador (comprovante de Pix falso)</a></li>
+<li><a href="https://blog.nubank.com.br/golpe-mao-fantasma-acesso-remoto/">Golpe da mão fantasma (acesso remoto ao celular)</a></li>
+<li><a href="https://blog.nubank.com.br/golpe-motoboy/">Golpe do falso motoboy (recolhimento do cartão)</a></li>
+<li><a href="https://www.promobit.com.br/blog/golpe-da-troca-de-cartao-saiba-como-acontece-e-como-se-proteger/">Golpe da troca de cartão</a></li>
+<li><a href="https://blog.nubank.com.br/como-saber-se-um-boleto-e-falso/">Golpe do boleto falso</a></li>
+<li><a href="https://www.serasa.com.br/credito/blog/golpe-do-emprestimo-tipos-mais-comuns-e-como-se-prevenir/">Golpe do falso empréstimo (depósito antecipado)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/saiba-como-identificar-o-golpe-do-bilhete-premiado/">Golpe do bilhete premiado</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-leilao-falso-como-identificar-para-nao-cair/">Golpe do falso leilão</a></li>
+<li><a href="https://www.sindiconet.com.br/informese/como-funciona-o-golpe-do-aluguel-noticias-mercado">Golpe do falso aluguel</a></li>
+<li><a href="https://www.serasa.com.br/imprensa/golpistas-nao-poupam-nem-instagram-para-praticar-fraudes/">Golpe da loja falsa (site ou perfil falso)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/black-fraude-conheca-os-golpes-mais-comuns/">Black Fraude (falsas promoções)</a></li>
+<li><a href="https://www.serasa.com.br/premium/blog/golpe-da-entrega-falsa/">Golpe dos Correios (falsa taxa de entrega ou alfândega)</a></li>
+<li><a href="https://www.serasa.com.br/blog/golpe-suspensao-cnh/">Golpe da CNH suspensa / falsa multa (Detran)</a></li>
+<li><a href="https://diariodonordeste.verdesmares.com.br/negocios/veja-golpes-mais-comuns-contra-aposentados-e-pensionistas-do-inss-1.3147104">Golpe do INSS (falsa revisão de benefício e prova de vida)</a></li>
+<li><a href="https://www.serasa.com.br/imprensa/serasa-faz-alerta-contra-o-golpe-do-fgts/">Golpe do FGTS (falso saque)</a></li>
+<li><a href="https://www.bcb.gov.br/meubc/valores-a-receber">Golpe dos valores a receber (Banco Central)</a></li>
+<li><a href="https://www.serasa.com.br/blog/golpe-da-atena-falsa-como-se-proteger/">Golpe da antena falsa (SMS em massa)</a></li>
+<li><a href="https://www.gov.br/mj/pt-br/assuntos/alianca-nacional-de-combate-a-fraudes-bancarias-digitais/glossario_final_iniciativa_1-8_v10.pdf">Glossário de fraudes bancárias digitais (Ministério da Justiça)</a></li>
+</ul>
+<h2>Apostas e jogos de azar</h2>
+<h3>Conceitos de apostas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Gambling">Jogo de azar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Online_gambling">Cassino online</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sports_betting">Apostas esportivas (bets)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bookmaker">Casa de apostas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lottery">Loteria</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Binary_option">Opções binárias</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fortune_Tiger">Fortune Tiger (jogo do tigrinho)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Loot_box">Loot box (caixa de recompensa)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Match_fixing">Manipulação de resultados</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Casino_game">Vantagem da casa</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gambler%27s_fallacy">Falácia do apostador</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Expected_value">Valor esperado</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Problem_gambling">Jogo patológico (vício em apostas)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polymarket">Polymarket (mercado de previsões)</a></li>
+</ul>
+<h3>Regulação</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Lei_das_Bets">Lei das Bets</a></li>
+<li><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas">Secretaria de Prêmios e Apostas (Ministério da Fazenda)</a></li>
+<li><a href="https://loterias.caixa.gov.br/">Loterias Caixa</a></li>
+<li><a href="https://www.gamblingcommission.gov.uk/">UK Gambling Commission</a></li>
+<li><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/medida-provisoria-ndeg-1-394-2026-entenda-as-novas-regras-para-as-apostas-de-quota-fixa">MP 1.394/2026: a proibição das bets no Brasil</a></li>
+</ul>
+<h3>Ajuda e bloqueio de apostas</h3>
+<ul>
+<li><a href="https://www.gamblersanonymous.org/">Gamblers Anonymous</a></li>
+<li><a href="https://jogadoresanonimos.com.br/">Jogadores Anônimos</a></li>
+<li><a href="https://www.gambleaware.org/">GambleAware</a></li>
+<li><a href="https://www.gamcare.org.uk/">GamCare</a></li>
+<li><a href="https://www.gamblingtherapy.org/">Gambling Therapy</a></li>
+<li><a href="https://gamban.com/">Gamban</a></li>
+<li><a href="https://betblocker.org/">BetBlocker</a></li>
+</ul>
+<h2>Verificar antes de confiar</h2>
+<h3>Sites, links e lojas</h3>
+<ul>
+<li><a href="https://transparencyreport.google.com/safe-browsing/search">Google Safe Browsing</a></li>
+<li><a href="https://www.virustotal.com/">VirusTotal</a></li>
+<li><a href="https://www.scamadviser.com/">Scamadviser</a></li>
+<li><a href="https://urlscan.io/">urlscan.io</a></li>
+<li><a href="https://www.urlvoid.com/">URLVoid</a></li>
+<li><a href="https://safeweb.norton.com/">Norton Safe Web</a></li>
+<li><a href="https://lookup.icann.org/">ICANN Lookup (dono do domínio)</a></li>
+<li><a href="https://registro.br/tecnologia/ferramentas/whois/">Registro.br (WHOIS)</a></li>
+<li><a href="https://web.archive.org/">Wayback Machine</a></li>
+<li><a href="https://www.getsafeonline.org/checkawebsite/">Get Safe Online — Check a Website</a></li>
+<li><a href="https://www.scam-detector.com/">Scam Detector</a></li>
+<li><a href="https://www.bitdefender.com/en-us/consumer/scamio">Bitdefender Scamio</a></li>
+</ul>
+<h3>Reputação de empresas</h3>
+<ul>
+<li><a href="https://www.reclameaqui.com.br/">Reclame Aqui</a></li>
+<li><a href="https://www.consumidor.gov.br/">Consumidor.gov.br</a></li>
+<li><a href="https://www.trustpilot.com/">Trustpilot</a></li>
+<li><a href="https://www.bbb.org/">Better Business Bureau</a></li>
+<li><a href="https://opencorporates.com/">OpenCorporates</a></li>
+<li><a href="https://find-and-update.company-information.service.gov.uk/">Companies House (Reino Unido)</a></li>
+<li><a href="https://www.sec.gov/edgar/search/">SEC EDGAR (EUA)</a></li>
+<li><a href="https://ec.europa.eu/taxation_customs/vies/">VIES — validar empresa na União Europeia</a></li>
+</ul>
+<h3>E-mails, telefones e vazamentos</h3>
+<ul>
+<li><a href="https://haveibeenpwned.com/">Have I Been Pwned</a></li>
+<li><a href="https://monitor.mozilla.org/">Mozilla Monitor</a></li>
+<li><a href="https://www.truecaller.com/">Truecaller</a></li>
+<li><a href="https://www.hiya.com/">Hiya</a></li>
+<li><a href="https://mxtoolbox.com/EmailHeaders.aspx">MxToolbox (analisar cabeçalho de e-mail)</a></li>
+</ul>
+<h3>Imagens, perfis e deepfakes</h3>
+<ul>
+<li><a href="https://tineye.com/">TinEye</a></li>
+<li><a href="https://search.google/ways-to-search/lens/">Google Lens</a></li>
+<li><a href="https://yandex.com/images/">Yandex Imagens</a></li>
+<li><a href="https://socialcatfish.com/">Social Catfish</a></li>
+<li><a href="https://29a.ch/photo-forensics/">Forensically</a></li>
+<li><a href="https://www.invid-project.eu/">InVID-WeVerify</a></li>
+</ul>
+<h3>Investimentos e instituições financeiras</h3>
+<ul>
+<li><a href="https://www.gov.br/cvm/pt-br">CVM</a></li>
+<li><a href="https://www.bcb.gov.br/estabilidadefinanceira/encontreinstituicao">Banco Central — Encontre uma instituição</a></li>
+<li><a href="https://www.investor.gov/">Investor.gov (SEC)</a></li>
+<li><a href="https://brokercheck.finra.org/">FINRA BrokerCheck</a></li>
+<li><a href="https://www.fca.org.uk/consumers/protect-yourself-scams">FCA — Proteja-se de golpes (Reino Unido)</a></li>
+<li><a href="https://register.fca.org.uk/">FCA Financial Services Register</a></li>
+<li><a href="https://www.iosco.org/i-scan/">IOSCO I-SCAN</a></li>
+</ul>
+<h3>Cripto</h3>
+<ul>
+<li><a href="https://www.chainabuse.com/">Chainabuse</a></li>
+<li><a href="https://revoke.cash/">Revoke.cash</a></li>
+<li><a href="https://www.scamsniffer.io/">Scam Sniffer</a></li>
+<li><a href="https://www.web3isgoinggreat.com/">Web3 Is Going Just Great</a></li>
+</ul>
+<h3>Checagem de fatos e boatos</h3>
+<ul>
+<li><a href="https://www.snopes.com/">Snopes</a></li>
+<li><a href="https://www.factcheck.org/">FactCheck.org</a></li>
+<li><a href="https://www.politifact.com/">PolitiFact</a></li>
+<li><a href="https://fullfact.org/">Full Fact</a></li>
+<li><a href="https://toolbox.google.com/factcheck/explorer">Google Fact Check Explorer</a></li>
+<li><a href="https://www.aosfatos.org/">Aos Fatos</a></li>
+<li><a href="https://www.agencialupa.org/">Lupa</a></li>
+<li><a href="https://www.boatos.org/">Boatos.org</a></li>
+<li><a href="https://www.e-farsas.com/">E-farsas</a></li>
+<li><a href="https://projetocomprova.com.br/">Projeto Comprova</a></li>
+<li><a href="https://factcheck.afp.com/">AFP Fact Check</a></li>
+<li><a href="https://www.reuters.com/fact-check/">Reuters Fact Check</a></li>
+<li><a href="https://maldita.es/">Maldita.es (Espanha)</a></li>
+<li><a href="https://chequeado.com/">Chequeado (Argentina)</a></li>
+<li><a href="https://correctiv.org/faktencheck/">Correctiv (Alemanha)</a></li>
+<li><a href="https://africacheck.org/">Africa Check</a></li>
+<li><a href="https://www.boomlive.in/">BOOM (Índia)</a></li>
+<li><a href="https://roundcheck.com.ng/">Roundcheck (Nigéria)</a></li>
+<li><a href="https://factcheckhub.com/">FactCheckHub (Nigéria)</a></li>
+<li><a href="https://www.abc.net.au/news/factcheck">ABC News Fact Check (Austrália)</a></li>
+<li><a href="https://www.aap.com.au/factcheck/">AAP FactCheck (Austrália)</a></li>
+<li><a href="https://annielab.org/">Annie Lab (Hong Kong)</a></li>
+<li><a href="https://chinafactcheck.com/">China Fact Check / 有据 (China)</a></li>
+<li><a href="https://www.factchecklab.org/">Factcheck Lab (Hong Kong)</a></li>
+</ul>
+<h2>Denunciar golpes</h2>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://new.safernet.org.br/denuncie">SaferNet: denuncie crimes contra direitos humanos na internet</a></li>
+<li><a href="https://www.bcb.gov.br/cidadaniafinanceira/registrato">Registrato (Banco Central)</a></li>
+<li><a href="https://www.bcb.gov.br/meubc/registrar_reclamacao">Reclamação ao Banco Central</a></li>
+<li><a href="https://cert.br/reportar/">CERT.br (incidentes de segurança)</a></li>
+<li><a href="https://www.consumidor.gov.br/">Consumidor.gov.br</a></li>
+<li><a href="https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora">Sofri um golpe, e agora? (Ministério da Justiça)</a></li>
+<li><a href="https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online">Registrar ocorrência policial online (Delegacia Virtual)</a></li>
+<li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/nova-regra-do-pix-amplia-prazo-para-contestar-golpe">Como pedir a devolução de um Pix por golpe (MED)</a></li>
+<li><a href="https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes">Comunica PF (só crimes federais)</a></li>
+<li><a href="https://www.gov.br/cvm/pt-br/canais_atendimento/delacao-anonima">CVM — Denúncia (investimentos)</a></li>
+<li><a href="https://celularseguro.mj.gov.br/">Celular Seguro (bloqueio após roubo ou perda)</a></li>
+</ul>
+<h3>Internacional</h3>
+<ul>
+<li><a href="https://www.ic3.gov/">FBI IC3</a></li>
+<li><a href="https://reportfraud.ftc.gov/">FTC ReportFraud</a></li>
+<li><a href="https://www.reportfraud.police.uk/">Report Fraud (Reino Unido)</a></li>
+<li><a href="https://www.scamwatch.gov.au/">Scamwatch (Austrália)</a></li>
+<li><a href="https://antifraudcentre-centreantifraude.ca/">Canadian Anti-Fraud Centre</a></li>
+<li><a href="https://www.econsumer.gov/">econsumer.gov</a></li>
+<li><a href="https://www.europol.europa.eu/report-a-crime">Europol — Denuncie um crime</a></li>
+<li><a href="https://www.interpol.int/">Interpol</a></li>
+<li><a href="https://www.ncsc.gov.uk/collection/phishing-scams">NCSC — Denunciar phishing (Reino Unido)</a></li>
+<li><a href="https://www.cybermalveillance.gouv.fr/">Cybermalveillance.gouv.fr (França)</a></li>
+<li><a href="https://www.internet-signalement.gouv.fr/">Pharos (França)</a></li>
+<li><a href="https://www.incibe.es/linea-de-ayuda-en-ciberseguridad">INCIBE — Linha 017 (Espanha)</a></li>
+<li><a href="https://cybercrime.gov.in/">National Cyber Crime Reporting Portal (Índia)</a></li>
+<li><a href="https://www.scamshield.gov.sg/">ScamShield (Singapura)</a></li>
+<li><a href="https://netsafe.org.nz/">Netsafe (Nova Zelândia)</a></li>
+</ul>
+<h3>Denunciar phishing</h3>
+<ul>
+<li><a href="https://safebrowsing.google.com/safebrowsing/report_phish/">Google — Denunciar phishing</a></li>
+<li><a href="https://reportfraud.microsoft.com/">Microsoft — Denunciar golpe</a></li>
+<li><a href="https://apwg.org/reportphishing/">APWG — Report Phishing</a></li>
+</ul>
+<h2>Aprender a se proteger</h2>
+<h3>Guias oficiais</h3>
+<ul>
+<li><a href="https://cartilha.cert.br/">Cartilha de Segurança para Internet (CERT.br)</a></li>
+<li><a href="https://internetsegura.br/">Internet Segura</a></li>
+<li><a href="https://new.safernet.org.br/">SaferNet Brasil</a></li>
+<li><a href="https://consumer.ftc.gov/">FTC — Consumer Advice</a></li>
+<li><a href="https://www.scamwatch.gov.au/types-of-scams">Scamwatch — Tipos de golpe</a></li>
+<li><a href="https://www.getsafeonline.org/">Get Safe Online</a></li>
+<li><a href="https://www.which.co.uk/consumer-rights/scams">Which? (golpes)</a></li>
+<li><a href="https://www.aarp.org/money/scams-fraud/">AARP Fraud Watch Network</a></li>
+<li><a href="https://safety.google/">Google Safety Center</a></li>
+<li><a href="https://www.stopthinkconnect.org/">Stop. Think. Connect.</a></li>
+<li><a href="https://www.gasa.org/">Global Anti-Scam Alliance (GASA)</a></li>
+<li><a href="https://www.ncsc.gov.uk/">NCSC (Reino Unido)</a></li>
+<li><a href="https://www.cisa.gov/">CISA (EUA)</a></li>
+<li><a href="https://www.enisa.europa.eu/">ENISA (União Europeia)</a></li>
+<li><a href="https://www.cyber.gov.au/">Australian Cyber Security Centre</a></li>
+<li><a href="https://www.consumerfinance.gov/">Consumer Financial Protection Bureau (EUA)</a></li>
+<li><a href="https://www.takefive-stopfraud.org.uk/">Take Five to Stop Fraud (Reino Unido)</a></li>
+<li><a href="https://stopscamsuk.org.uk/">Stop Scams UK</a></li>
+</ul>
+<h3>Organizações antifraude</h3>
+<ul>
+<li><a href="https://www.acfe.com/">ACFE (Association of Certified Fraud Examiners)</a></li>
+<li><a href="https://www.cifas.org.uk/">Cifas (Reino Unido)</a></li>
+<li><a href="https://www.icpen.org/">ICPEN (rede internacional de proteção ao consumidor)</a></li>
+<li><a href="https://apwg.org/">Anti-Phishing Working Group (APWG)</a></li>
+</ul>
+<h3>Testes e treinos</h3>
+<ul>
+<li><a href="https://phishingquiz.withgoogle.com/">Google Phishing Quiz</a></li>
+</ul>
+<h3>Comunidades</h3>
+<ul>
+<li><a href="https://www.reddit.com/r/Scams/">r/Scams</a></li>
+<li><a href="https://www.reddit.com/r/phishing/">r/phishing</a></li>
+</ul>
+<h3>Blogs e notícias de segurança</h3>
+<ul>
+<li><a href="https://krebsonsecurity.com/">KrebsOnSecurity</a></li>
+<li><a href="https://www.schneier.com/">Schneier on Security</a></li>
+<li><a href="https://www.bleepingcomputer.com/">BleepingComputer</a></li>
+<li><a href="https://www.troyhunt.com/">Troy Hunt</a></li>
+</ul>
+<h2>Proteção digital</h2>
+<h3>Senhas e autenticação</h3>
+<ul>
+<li><a href="https://bitwarden.com/">Bitwarden</a></li>
+<li><a href="https://1password.com/">1Password</a></li>
+<li><a href="https://proton.me/pass">Proton Pass</a></li>
+<li><a href="https://ente.com/auth/">Ente Auth</a></li>
+<li><a href="https://getaegis.app/">Aegis Authenticator</a></li>
+<li><a href="https://www.yubico.com/">YubiKey</a></li>
+<li><a href="https://2fa.directory/">2FA Directory</a></li>
+</ul>
+<h3>Navegação e bloqueio</h3>
+<ul>
+<li><a href="https://www.malwarebytes.com/">Malwarebytes</a></li>
+<li><a href="https://github.com/gorhill/uBlock">uBlock Origin</a></li>
+<li><a href="https://www.bitdefender.com/">Bitdefender</a></li>
+<li><a href="https://nextdns.io/">NextDNS</a></li>
+<li><a href="https://www.quad9.net/">Quad9</a></li>
+<li><a href="https://one.one.one.one/family/">Cloudflare 1.1.1.1 for Families</a></li>
+</ul>
+<h3>Bloqueio de ligações e spam</h3>
+<ul>
+<li><a href="https://www.naomeperturbe.com.br/">Não Me Perturbe</a></li>
+<li><a href="https://www.donotcall.gov/">National Do Not Call Registry (EUA)</a></li>
+<li><a href="https://www.tpsonline.org.uk/">Telephone Preference Service (Reino Unido)</a></li>
+<li><a href="https://www.nomorobo.com/">Nomorobo</a></li>
+<li><a href="https://www.robokiller.com/">RoboKiller</a></li>
+</ul>
+<h3>Dados pessoais e crédito</h3>
+<ul>
+<li><a href="https://www.serasa.com.br/">Serasa</a></li>
+<li><a href="https://www.gov.br/anpd/">ANPD (proteção de dados)</a></li>
+<li><a href="https://www.identitytheft.gov/">IdentityTheft.gov (EUA)</a></li>
+<li><a href="https://www.experian.com/">Experian</a></li>
+<li><a href="https://www.equifax.com/">Equifax</a></li>
+<li><a href="https://www.transunion.com/">TransUnion</a></li>
+</ul>
+<h2>Livros e filmes</h2>
+<h3>Livros</h3>
+<ul>
+<li><a href="https://www.goodreads.com/book/show/28815">Robert Cialdini - As Armas da Persuasão</a></li>
+<li><a href="https://www.goodreads.com/book/show/18160">Kevin Mitnick - A Arte de Enganar</a></li>
+<li><a href="https://www.goodreads.com/book/show/25387895">Maria Konnikova - The Confidence Game</a></li>
+<li><a href="https://www.goodreads.com/book/show/138269">Frank Abagnale - Prenda-me Se For Capaz</a></li>
+<li><a href="https://www.goodreads.com/book/show/37976541">John Carreyrou - Bad Blood</a></li>
+<li><a href="https://www.goodreads.com/book/show/113576">Bethany McLean - The Smartest Guys in the Room</a></li>
+<li><a href="https://www.goodreads.com/book/show/123276708">Zeke Faux - Number Go Up</a></li>
+<li><a href="https://www.goodreads.com/book/show/38605195">Dan Davies - Lying for Money</a></li>
+<li><a href="https://www.goodreads.com/book/show/18509663">Brian Krebs - Spam Nation</a></li>
+<li><a href="https://www.goodreads.com/book/show/522776">Jordan Belfort - O Lobo de Wall Street</a></li>
+<li><a href="https://www.goodreads.com/book/show/10517743">Diana B. Henriques - The Wizard of Lies</a></li>
+<li><a href="https://www.goodreads.com/book/show/7740121">Harry Markopolos - No One Would Listen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Going_Infinite">Michael Lewis - Going Infinite</a></li>
+<li><a href="https://www.goodreads.com/book/show/403452">David W. Maurer - The Big Con</a></li>
+</ul>
+<h3>Filmes e documentários</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/The_Tinder_Swindler">O Golpista do Tinder</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Fyre_(film)">Fyre: The Greatest Party That Never Happened</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Inventing_Anna">Inventing Anna</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Inventor:_Out_for_Blood_in_Silicon_Valley">The Inventor: Out for Blood in Silicon Valley</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bad_Vegan">Bad Vegan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Catch_Me_If_You_Can">Prenda-me Se For Capaz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Wizard_of_Lies">O Mago das Mentiras</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Wolf_of_Wall_Street_(2013_film)">O Lobo de Wall Street</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Sting">Golpe de Mestre (The Sting)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nine_Queens">Nove Rainhas</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Matchstick_Men">Os Vigaristas (Matchstick Men)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Boiler_Room_(film)">O Primeiro Milhão (Boiler Room)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Big_Short_(film)">A Grande Aposta</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Enron:_The_Smartest_Guys_in_the_Room">Enron: Os Mais Espertos da Sala</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Madoff:_The_Monster_of_Wall_Street">Madoff: O Monstro de Wall Street</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Dropout">The Dropout</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Trust_No_One:_The_Hunt_for_the_Crypto_King">Trust No One: The Hunt for the Crypto King</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dirty_Money_(2018_TV_series)">Dinheiro Sujo (Dirty Money)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/American_Greed">American Greed</a></li>
+</ul>
+<h2>Pessoas</h2>
+<h3>Caçadores de golpes</h3>
+<ul>
+<li><a href="https://www.instagram.com/wesleystx">Wesley Teixeira</a></li>
+<li><a href="https://www.instagram.com/thecabelo">Cabelo</a></li>
+<li><a href="https://www.youtube.com/@Coffeezilla">Coffeezilla</a></li>
+<li><a href="https://www.youtube.com/@JimBrowning">Jim Browning</a></li>
+<li><a href="https://www.youtube.com/@KitbogaShow">Kitboga</a></li>
+<li><a href="https://www.youtube.com/@ScammerPayback">Scammer Payback</a></li>
+<li><a href="https://www.youtube.com/@MarkRober">Mark Rober</a></li>
+<li><a href="https://www.youtube.com/@FoldingIdeas">Folding Ideas (Dan Olson)</a></li>
+<li><a href="https://www.mollywhite.net/">Molly White</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_Veitch_(comedian)">James Veitch</a></li>
+<li><a href="https://www.instagram.com/gugafigu">Guga Fígueiredo</a></li>
+<li><a href="https://www.instagram.com/rogeriobetin/">Rogério Betin</a></li>
+</ul>
+<h3>Jornalistas e denunciantes</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Harry_Markopolos">Harry Markopolos</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_Carreyrou">John Carreyrou</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tyler_Shultz">Tyler Shultz</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Carson_Block">Carson Block</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hindenburg_Research">Hindenburg Research</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brian_Krebs">Brian Krebs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Troy_Hunt">Troy Hunt</a></li>
+</ul>
+<h3>Especialistas</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Kevin_Mitnick">Kevin Mitnick</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bruce_Schneier">Bruce Schneier</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Robert_Cialdini">Robert Cialdini</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Maria_Konnikova">Maria Konnikova</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +538,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>

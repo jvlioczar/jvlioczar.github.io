@@ -25,7 +25,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400;700&amp;display=swap" rel="stylesheet"/></noscript>
-<link as="style" href="/assets/library.css" onload="this.rel='stylesheet'" rel="preload"/><noscript><link href="/assets/library.css" rel="stylesheet"/></noscript>
+<link href="/assets/library.css" rel="stylesheet"/>
+<noscript><style>.skeleton,.subcat-nav-hint{display:none}#root{min-height:0;content-visibility:visible}</style></noscript>
+<script>(function(){var t=null;try{t=localStorage.getItem('libia-theme');if(!t&&localStorage.getItem('bv-theme')==='light')t='light';}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
 <script src="/superbar_libraries.js" defer></script>
 <script src="/assets/libbar.js" defer></script>
 <!-- seo:start -->
@@ -34,8 +36,9 @@
 <!-- seo:end -->
 </head>
 <body>
+<a class="skip-link i18n-skip" href="#conteudo">Pular para o conteúdo</a>
 <nav id="bvbar" class="bvbar" data-current="history" aria-label="BiblioVerse" style="position:fixed;top:0;left:0;right:0;height:36px;z-index:9000;background:linear-gradient(90deg,#3b66e6,#6a4be8)"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
-<aside aria-label="Categorias" class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
+<aside class="sidepush" id="sidepush"><div class="sidepush-top"><button aria-label="Expandir menu" class="side-toggle" id="menuToggle" title="Expandir menu" type="button">▶</button></div><nav aria-label="Categorias" class="sidepush-scroll" id="sideScroll"><ul class="sidepush-menu" id="sideMenu"></ul></nav></aside><div class="push-wrap" id="pushWrap"><header class="site-header">
 <div class="header-inner container">
 <div class="brand-wrap">
 <h1 class="brand">
@@ -48,20 +51,986 @@
 </h1>
 </div>
 <div class="controls">
-<input class="mono" id="search" placeholder="Buscar por nome" type="search"/>
-<select class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
+<input aria-label="Buscar por nome" class="mono" id="search" placeholder="Buscar por nome" type="search"/>
+<select aria-label="Filtrar por categoria" class="mono" id="categoryFilter" title="Filtrar por categoria"></select>
 <div class="control-group">
 <button aria-label="Alternar tema" class="toggle" id="themeToggle" type="button">☀️</button>
-<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">🇦🇺</button>
-<button aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
+<button aria-label="Alternar idioma" class="toggle" id="langToggle" type="button">EN</button>
+<button aria-describedby="infoTip" aria-label="Informações" class="toggle info" id="infoBtn" type="button">ℹ️</button>
 <div aria-hidden="true" class="infotooltip" id="infoTip" role="tooltip"></div>
 </div>
 </div>
 </div>
 </header><div class="container">
-<div class="subcat-nav-hint" id="subcatNavHint" aria-live="polite"></div>
-<noscript><p class="no-results">Ative o JavaScript para buscar e filtrar. A lista completa em texto está em <a href="llms.txt">llms.txt</a>.</p></noscript>
-<div aria-live="polite" id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+<main id="conteudo" tabindex="-1">
+<div class="subcat-nav-hint" id="subcatNavHint"></div>
+<p class="sr-only" id="resultStatus" role="status"></p>
+<noscript><div class="plain-list">
+<p class="no-results">Ative o JavaScript para buscar e filtrar. A lista em texto também está em <a href="llms.txt">llms.txt</a>.</p>
+<h2>Enciclopédias e referências</h2>
+<h3>Enciclopédias</h3>
+<ul>
+<li><a href="https://www.worldhistory.org/">World History Encyclopedia</a></li>
+<li><a href="https://www.britannica.com/topic/history">Britannica (História)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Portal:Hist%C3%B3ria">Wikipédia: Portal História</a></li>
+<li><a href="https://www.encyclopedia.com/history">Encyclopedia.com (História)</a></li>
+<li><a href="http://www.historyworld.net/">HistoryWorld</a></li>
+<li><a href="https://atlas.fgv.br/">Atlas Histórico do Brasil (FGV)</a></li>
+<li><a href="https://cpdoc.fgv.br/acervo/dhbb">Dicionário Histórico-Biográfico Brasileiro (CPDOC)</a></li>
+</ul>
+<h3>Acervos e arquivos digitais</h3>
+<ul>
+<li><a href="https://sourcebooks.fordham.edu/">Internet History Sourcebooks Project</a></li>
+<li><a href="https://avalon.law.yale.edu/">The Avalon Project (Yale)</a></li>
+<li><a href="https://www.loc.gov/collections/world-digital-library/">Biblioteca Digital Mundial (Library of Congress)</a></li>
+<li><a href="https://www.loc.gov/collections/">Library of Congress: Digital Collections</a></li>
+<li><a href="https://www.europeana.eu/">Europeana</a></li>
+<li><a href="https://archive.org/">Internet Archive</a></li>
+<li><a href="https://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a></li>
+<li><a href="https://www.gutenberg.org/ebooks/bookshelf/429">Project Gutenberg (História)</a></li>
+<li><a href="https://gallica.bnf.fr/">Gallica (BnF)</a></li>
+<li><a href="https://www.nationalarchives.gov.uk/">The National Archives (Reino Unido)</a></li>
+<li><a href="https://www.archives.gov/">National Archives (EUA)</a></li>
+<li><a href="https://www.gov.br/arquivonacional/">Arquivo Nacional</a></li>
+<li><a href="https://bndigital.bn.gov.br/hemeroteca-digital/">Hemeroteca Digital Brasileira</a></li>
+<li><a href="https://bndigital.bn.gov.br/">BNDigital (Biblioteca Nacional)</a></li>
+<li><a href="https://www.bbm.usp.br/">Brasiliana Guita e José Mindlin (USP)</a></li>
+<li><a href="https://cpdoc.fgv.br/">Acervo do CPDOC (FGV)</a></li>
+<li><a href="https://www.memoriasreveladas.gov.br/">Memórias Reveladas</a></li>
+<li><a href="https://www.arquivoestado.sp.gov.br/">Arquivo do Estado de São Paulo</a></li>
+<li><a href="https://sfi.usc.edu/">USC Shoah Foundation (Arquivo de Histórias Visuais)</a></li>
+</ul>
+<h3>Linhas do tempo e mapas</h3>
+<ul>
+<li><a href="https://aihistory.biblioverse.org/">Timeline da IA</a></li>
+<li><a href="https://ourworldindata.org/">Our World in Data</a></li>
+<li><a href="https://www.metmuseum.org/toah/">Heilbrunn Timeline of Art History (The Met)</a></li>
+<li><a href="https://histography.io/">Histography</a></li>
+<li><a href="https://www.oldmapsonline.org/">OldMapsOnline</a></li>
+<li><a href="https://www.davidrumsey.com/">David Rumsey Map Collection</a></li>
+<li><a href="http://geacron.com/">GeaCron</a></li>
+<li><a href="https://www.runningreality.org/">Running Reality</a></li>
+<li><a href="https://chronas.org/">Chronas</a></li>
+<li><a href="https://timemaps.com/">TimeMaps</a></li>
+<li><a href="https://darmc.harvard.edu/">Digital Atlas of Roman and Medieval Civilizations (Harvard)</a></li>
+<li><a href="https://pleiades.stoa.org/">Pleiades</a></li>
+<li><a href="https://seshat-db.com/">Seshat: Global History Databank</a></li>
+</ul>
+<h2>Museus</h2>
+<h3>Museus internacionais</h3>
+<ul>
+<li><a href="https://www.britishmuseum.org/">Museu Britânico</a></li>
+<li><a href="https://www.louvre.fr/">Museu do Louvre</a></li>
+<li><a href="https://www.metmuseum.org/">Metropolitan Museum of Art</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Museu_Eg%C3%ADpcio_(Cairo)">Museu Egípcio do Cairo</a></li>
+<li><a href="https://visit-gem.com/">Grande Museu Egípcio</a></li>
+<li><a href="https://www.museivaticani.va/">Museus Vaticanos</a></li>
+<li><a href="https://www.hermitagemuseum.org/">Museu Hermitage</a></li>
+<li><a href="https://www.mna.inah.gob.mx/">Museu Nacional de Antropologia (México)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Palace_Museum">Museu do Palácio (Cidade Proibida)</a></li>
+<li><a href="https://www.namuseum.gr/en/">Museu Nacional de Arqueologia de Atenas</a></li>
+<li><a href="https://www.theacropolismuseum.gr/en">Museu da Acrópole</a></li>
+<li><a href="https://americanhistory.si.edu/">Smithsonian: Museu Nacional de História Americana</a></li>
+<li><a href="https://www.iwm.org.uk/">Imperial War Museums</a></li>
+<li><a href="https://www.yadvashem.org/">Yad Vashem</a></li>
+<li><a href="https://www.ushmm.org/">Museu Memorial do Holocausto dos EUA</a></li>
+<li><a href="https://www.auschwitz.org/">Memorial e Museu de Auschwitz-Birkenau</a></li>
+<li><a href="https://www.annefrank.org/">Casa de Anne Frank</a></li>
+<li><a href="https://www.nationalww2museum.org/">Museu Nacional da Segunda Guerra Mundial (EUA)</a></li>
+<li><a href="https://hpmmuseum.jp/?lang=eng">Museu Memorial da Paz de Hiroshima</a></li>
+<li><a href="https://www.apartheidmuseum.org/">Museu do Apartheid</a></li>
+<li><a href="https://nmaahc.si.edu/">Museu Nacional de História Afro-Americana</a></li>
+<li><a href="https://www.dhm.de/">Deutsches Historisches Museum</a></li>
+</ul>
+<h3>Museus brasileiros</h3>
+<ul>
+<li><a href="https://www.museunacional.ufrj.br/">Museu Nacional (UFRJ)</a></li>
+<li><a href="https://mhn.museus.gov.br/">Museu Histórico Nacional</a></li>
+<li><a href="https://museudoipiranga.org.br/">Museu Paulista (Museu do Ipiranga)</a></li>
+<li><a href="https://museuimperial.museus.gov.br/">Museu Imperial</a></li>
+<li><a href="https://museudarepublica.museus.gov.br/">Museu da República</a></li>
+<li><a href="https://www.museuafrobrasil.org.br/">Museu Afro Brasil</a></li>
+<li><a href="https://www.museudalinguaportuguesa.org.br/">Museu da Língua Portuguesa</a></li>
+<li><a href="https://museudaimigracao.org.br/">Museu da Imigração</a></li>
+<li><a href="https://memorialdaresistenciasp.org.br/">Memorial da Resistência de São Paulo</a></li>
+<li><a href="https://museudasmissoes.museus.gov.br/">Museu das Missões</a></li>
+<li><a href="https://museudoamanha.org.br/">Museu do Amanhã</a></li>
+<li><a href="https://www.gov.br/museugoeldi/">Museu Goeldi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Museu_Nacional_de_Belas_Artes_(Brasil)">Museu Nacional de Belas Artes</a></li>
+<li><a href="https://www.institutoricardobrennand.org.br/">Instituto Ricardo Brennand</a></li>
+<li><a href="https://www.gov.br/museudoindio/">Museu do Índio</a></li>
+<li><a href="https://www.gov.br/museus/pt-br/museus-ibram/museu-da-inconfidencia">Museu da Inconfidência</a></li>
+</ul>
+<h2>Periódicos e revistas</h2>
+<h3>Periódicos acadêmicos</h3>
+<ul>
+<li><a href="https://academic.oup.com/ahr">The American Historical Review</a></li>
+<li><a href="https://academic.oup.com/past">Past &amp; Present</a></li>
+<li><a href="https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales">Annales. Histoire, Sciences Sociales</a></li>
+<li><a href="https://muse.jhu.edu/journal/106">Journal of World History</a></li>
+<li><a href="https://onlinelibrary.wiley.com/journal/14682303">History and Theory</a></li>
+<li><a href="https://academic.oup.com/ehr">The English Historical Review</a></li>
+<li><a href="https://www.cambridge.org/core/journals/journal-of-global-history">Journal of Global History</a></li>
+<li><a href="https://www.scielo.br/j/rbh/">Revista Brasileira de História (ANPUH)</a></li>
+<li><a href="https://www.revistas.usp.br/revhistoria">Revista de História (USP)</a></li>
+<li><a href="https://www.scielo.br/j/tem/">Tempo (UFF)</a></li>
+<li><a href="https://www.scielo.br/j/vh/">Varia Historia (UFMG)</a></li>
+<li><a href="https://www.scielo.br/j/topoi/">Topoi (UFRJ)</a></li>
+<li><a href="https://www.scielo.br/j/eh/">Estudos Históricos (FGV)</a></li>
+<li><a href="https://www.scielo.br/j/his/">História (Unesp)</a></li>
+</ul>
+<h3>Revistas e sites de divulgação</h3>
+<ul>
+<li><a href="https://www.historytoday.com/">History Today</a></li>
+<li><a href="https://www.smithsonianmag.com/history/">Smithsonian Magazine (História)</a></li>
+<li><a href="https://www.historyextra.com/">BBC History Magazine</a></li>
+<li><a href="https://www.nationalgeographic.com/history">National Geographic História</a></li>
+<li><a href="https://www.history.com/">History.com</a></li>
+<li><a href="https://daily.jstor.org/">JSTOR Daily</a></li>
+<li><a href="https://publicdomainreview.org/">The Public Domain Review</a></li>
+<li><a href="https://aventurasnahistoria.com.br/">Aventuras na História</a></li>
+<li><a href="https://www.cafehistoria.com.br/">Café História</a></li>
+<li><a href="https://www.nexojornal.com.br/">Nexo Jornal (História)</a></li>
+</ul>
+<h2>Podcasts e vídeos</h2>
+<h3>Podcasts</h3>
+<ul>
+<li><a href="https://www.dancarlin.com/hardcore-history-series/">Hardcore History (Dan Carlin)</a></li>
+<li><a href="https://therestishistory.com/">The Rest Is History</a></li>
+<li><a href="https://www.bbc.co.uk/programmes/b006qykl">In Our Time (BBC)</a></li>
+<li><a href="https://revolutionspodcast.com/">Revolutions (Mike Duncan)</a></li>
+<li><a href="https://thehistoryofrome.typepad.com/">The History of Rome</a></li>
+<li><a href="https://fallofcivilizationspodcast.com/">Fall of Civilizations</a></li>
+<li><a href="https://thehistoryofbyzantium.com/">The History of Byzantium</a></li>
+<li><a href="https://wondery.com/shows/tides-of-history/">Tides of History</a></li>
+<li><a href="https://ourfakehistory.com/">Our Fake History</a></li>
+<li><a href="https://www.bbc.co.uk/programmes/p07mdbhg">You&#x27;re Dead to Me (BBC)</a></li>
+<li><a href="https://revolushow.com/">Revolushow</a></li>
+<li><a href="https://www.escribacafe.com/">Escriba Café</a></li>
+<li><a href="https://www.deviante.com.br/podcasts/fronteiras-no-tempo/">Fronteiras no Tempo</a></li>
+<li><a href="https://www.cafehistoria.com.br/">Podcast Café História</a></li>
+</ul>
+<h3>Canais de vídeo</h3>
+<ul>
+<li><a href="https://www.youtube.com/@KingsandGenerals">Kings and Generals</a></li>
+<li><a href="https://www.youtube.com/@HistoriaCivilis">Historia Civilis</a></li>
+<li><a href="https://www.youtube.com/@OverSimplified">Oversimplified</a></li>
+<li><a href="https://www.youtube.com/@extrahistory">Extra History</a></li>
+<li><a href="https://www.youtube.com/@EpicHistoryTV">Epic History TV</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLBDA2E52FB1EF80C9">Crash Course World History</a></li>
+<li><a href="https://www.youtube.com/@TheGreatWar">The Great War</a></li>
+<li><a href="https://www.youtube.com/@WorldWarTwo">World War Two (TimeGhost)</a></li>
+<li><a href="https://www.youtube.com/@FallofCivilizations">Fall of Civilizations (vídeos)</a></li>
+<li><a href="https://www.youtube.com/@InvictaHistory">Invicta</a></li>
+<li><a href="https://www.youtube.com/@toldinstone">Toldinstone</a></li>
+<li><a href="https://www.youtube.com/@BuenasIdeias">Buenas Ideias (Eduardo Bueno)</a></li>
+<li><a href="https://www.youtube.com/@deboraaladim">Débora Aladim</a></li>
+<li><a href="https://www.youtube.com/@nerdologia">Nerdologia</a></li>
+<li><a href="https://www.youtube.com/@icles.rodrigues">Leitura ObrigaHISTÓRIA</a></li>
+<li><a href="https://www.youtube.com/@seliganessahistoriaa">Se Liga Nessa História</a></li>
+</ul>
+<h2>Cursos e aulas</h2>
+<h3>Cursos online</h3>
+<ul>
+<li><a href="https://oyc.yale.edu/history">Open Yale Courses (História)</a></li>
+<li><a href="https://ocw.mit.edu/search/?d=History">MIT OpenCourseWare (História)</a></li>
+<li><a href="https://www.coursera.org/browse/arts-and-humanities/history">Coursera (História)</a></li>
+<li><a href="https://www.edx.org/learn/history">edX (História)</a></li>
+<li><a href="https://www.khanacademy.org/humanities/world-history">Khan Academy: História do Mundo</a></li>
+<li><a href="https://www.oerproject.com/big-history">Big History Project</a></li>
+<li><a href="https://www.oerproject.com/world-history">World History Project (OER)</a></li>
+<li><a href="https://plus.thegreatcourses.com/">The Great Courses Plus (ex-Wondrium)</a></li>
+<li><a href="https://www.youtube.com/@univesptv">Univesp TV (História)</a></li>
+</ul>
+<h3>Recursos para ensino</h3>
+<ul>
+<li><a href="https://inquirygroup.org/">Digital Inquiry Group (antigo Stanford History Education Group)</a></li>
+<li><a href="https://www.facinghistory.org/">Facing History &amp; Ourselves</a></li>
+<li><a href="https://www.gilderlehrman.org/">Gilder Lehrman Institute</a></li>
+<li><a href="https://brasilescola.uol.com.br/historiag">Brasil Escola (História)</a></li>
+<li><a href="https://www.todamateria.com.br/historia/">Toda Matéria (História)</a></li>
+<li><a href="https://mundoeducacao.uol.com.br/historiageral">Mundo Educação (História)</a></li>
+</ul>
+<h2>Organizações e sociedades</h2>
+<h3>Internacionais</h3>
+<ul>
+<li><a href="https://whc.unesco.org/">UNESCO: Patrimônio Mundial</a></li>
+<li><a href="https://www.historians.org/">American Historical Association</a></li>
+<li><a href="https://royalhistsoc.org/">Royal Historical Society</a></li>
+<li><a href="https://www.cish.org/">International Committee of Historical Sciences (CISH)</a></li>
+<li><a href="https://www.thewha.org/">World History Association</a></li>
+<li><a href="https://www.oah.org/">Organization of American Historians</a></li>
+<li><a href="https://www.history.org.uk/">Historical Association (Reino Unido)</a></li>
+</ul>
+<h3>Brasileiras</h3>
+<ul>
+<li><a href="https://anpuh.org/">ANPUH (Associação Nacional de História)</a></li>
+<li><a href="https://ihgb.org.br/">IHGB (Instituto Histórico e Geográfico Brasileiro)</a></li>
+<li><a href="https://www.gov.br/iphan/">IPHAN</a></li>
+<li><a href="https://www.gov.br/museus/">Ibram (Instituto Brasileiro de Museus)</a></li>
+<li><a href="https://www.classica.org.br/">Sociedade Brasileira de Estudos Clássicos</a></li>
+</ul>
+<h2>Pré-história</h2>
+<h3>Períodos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Pr%C3%A9-hist%C3%B3ria">Pré-história</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_da_Pedra">Idade da Pedra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Paleol%C3%ADtico">Paleolítico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mesol%C3%ADtico">Mesolítico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Neol%C3%ADtico">Neolítico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_neol%C3%ADtica">Revolução Neolítica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_do_Cobre">Idade do Cobre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_do_Bronze">Idade do Bronze</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Colapso_da_Idade_do_Bronze">Colapso da Idade do Bronze</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_do_Ferro">Idade do Ferro</a></li>
+</ul>
+<h3>Evolução humana</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o_humana">Evolução humana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Australopithecus">Australopithecus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Homo_erectus">Homo erectus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Homem_de_Neandertal">Neandertal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Humano">Homo sapiens</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Primeiras_migra%C3%A7%C3%B5es_humanas">Migrações humanas pré-históricas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Luzia_(f%C3%B3ssil)">Luzia</a></li>
+</ul>
+<h3>Sítios e descobertas</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Lascaux">Caverna de Lascaux</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caverna_de_Chauvet">Caverna de Chauvet</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caverna_de_Altamira">Altamira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/G%C3%B6bekli_Tepe">Göbekli Tepe</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/%C3%87atalh%C3%BCy%C3%BCk">Çatalhöyük</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Stonehenge">Stonehenge</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jeric%C3%B3">Jericó</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/%C3%96tzi">Ötzi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Skara_Brae">Skara Brae</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Parque_Nacional_Serra_da_Capivara">Serra da Capivara</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lapa_do_Santo">Lapa do Santo</a></li>
+</ul>
+<h2>Antiguidade</h2>
+<h3>Civilizações e impérios</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Mesopot%C3%A2mia">Mesopotâmia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sum%C3%A9ria">Suméria</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Ac%C3%A1dio">Império Acádio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_babil%C3%B4nica">Babilônia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Neoass%C3%ADrio">Império Assírio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Antigo_Egito">Antigo Egito</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_do_Vale_do_Indo">Civilização do Vale do Indo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hititas">Hititas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fen%C3%ADcia">Fenícia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Israel_e_Jud%C3%A1_antigos">Antigo Israel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Aquem%C3%AAnida">Império Aquemênida</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gr%C3%A9cia_Antiga">Grécia Antiga</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_Minoica">Civilização minoica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_mic%C3%AAnica">Civilização micênica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atenas_Antiga">Atenas Antiga</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esparta">Esparta</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Maced%C3%B3nia_Antiga">Império de Alexandre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Per%C3%ADodo_helen%C3%ADstico">Período helenístico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_cartaginesa">Cartago</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Roma_Antiga">Roma Antiga</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Romana">República Romana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Romano">Império Romano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Celtas">Celtas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_China">China Antiga</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dinastia_Chin">Dinastia Qin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dinastia_Han">Dinastia Han</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_M%C3%A1uria">Império Máuria</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Gupta">Império Gupta</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Reino_de_Cuxe">Reino de Cuxe</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_de_Axum">Reino de Axum</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Parta">Império Parta</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Sass%C3%A2nida">Império Sassânida</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Olmecas">Olmecas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_maia">Civilização maia</a></li>
+</ul>
+<h3>Eventos e marcos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_escrita">Invenção da escrita</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Hamurabi">Código de Hamurabi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Necr%C3%B3pole_de_Giz%C3%A9">Pirâmides de Gizé</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_de_Troia">Guerra de Troia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jogos_Ol%C3%ADmpicos_da_Antiguidade">Jogos Olímpicos da Antiguidade</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Democracia_ateniense">Democracia ateniense</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerras_M%C3%A9dicas">Guerras Médicas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_das_Term%C3%B3pilas">Batalha das Termópilas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_do_Peloponeso">Guerra do Peloponeso</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerras_P%C3%BAnicas">Guerras Púnicas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Muralha_da_China">Grande Muralha da China</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Assassinato_de_J%C3%BAlio_C%C3%A9sar">Assassinato de Júlio César</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pax_Romana">Pax Romana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Erup%C3%A7%C3%A3o_do_Ves%C3%BAvio_em_79">Erupção do Vesúvio (79 d.C.)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Rota_da_Seda">Rota da Seda</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Biblioteca_de_Alexandria">Biblioteca de Alexandria</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/%C3%89dito_de_Mil%C3%A3o">Édito de Milão</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Queda_do_Imp%C3%A9rio_Romano_do_Ocidente">Queda do Império Romano do Ocidente</a></li>
+</ul>
+<h2>Idade Média</h2>
+<h3>Reinos, impérios e povos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_M%C3%A9dia">Idade Média</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Bizantino">Império Bizantino</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Reino_Franco">Reino Franco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Carol%C3%ADngio">Império Carolíngio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sacro_Imp%C3%A9rio_Romano-Germ%C3%A2nico">Sacro Império Romano-Germânico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vikings">Vikings</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Califado_Ortodoxo">Califado Rashidun</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Califado_Om%C3%ADada">Califado Omíada</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Califado_Ab%C3%A1ssida">Califado Abássida</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Alandalus">Al-Andalus</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Mongol">Império Mongol</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dinastia_Tang">Dinastia Tang</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dinastia_Sung">Dinastia Song</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Jap%C3%A3o">Japão feudal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Quemer">Império Khmer</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_do_Mali">Império do Mali</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Zimb%C3%A1bue">Grande Zimbábue</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ascens%C3%A3o_do_Imp%C3%A9rio_Otomano">Império Otomano (origens)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/R%C3%BAssia_de_Kiev">Rus de Kiev</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_asteca">Astecas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Inca">Império Inca</a></li>
+</ul>
+<h3>Eventos e processos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Feudalismo">Feudalismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Expans%C3%A3o_isl%C3%A2mica">Ascensão do Islã</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_de_ouro_isl%C3%A2mica">Era de Ouro Islâmica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Cisma">Cisma do Oriente</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cruzadas">Cruzadas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Reconquista">Reconquista</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Magna_Carta">Magna Carta</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Peste_Negra">Peste Negra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_dos_Cem_Anos">Guerra dos Cem Anos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marco_Polo">Viagens de Marco Polo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Queda_de_Constantinopla">Queda de Constantinopla</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inquisi%C3%A7%C3%A3o">Inquisição</a></li>
+</ul>
+<h2>Idade Moderna</h2>
+<h3>Eventos e processos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Idade_Moderna">Idade Moderna</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Renascimento">Renascimento</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Prensa_m%C3%B3vel">Imprensa de Gutenberg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Era_dos_Descobrimentos">Era dos Descobrimentos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Viagens_de_Crist%C3%B3v%C3%A3o_Colombo">Viagens de Colombo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tratado_de_Tordesilhas">Tratado de Tordesilhas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Reforma_Protestante">Reforma Protestante</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Contrarreforma">Contrarreforma</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Conquista_do_Imp%C3%A9rio_Asteca">Conquista do Império Asteca</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Queda_do_Imp%C3%A9rio_Inca">Conquista do Império Inca</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Interc%C3%A2mbio_colombiano">Intercâmbio colombiano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Com%C3%A9rcio_de_escravos_no_Atl%C3%A2ntico">Comércio atlântico de escravos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Cient%C3%ADfica">Revolução Científica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_dos_Trinta_Anos">Guerra dos Trinta Anos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Paz_de_Vestf%C3%A1lia">Paz de Vestfália</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Monarquia_absoluta">Absolutismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mercantilismo">Mercantilismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Gloriosa">Revolução Gloriosa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Iluminismo">Iluminismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Xogunato_Tokugawa">Xogunato Tokugawa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dinastia_Ming">Dinastia Ming</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dinastia_Qing">Dinastia Qing</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Mogol">Império Mogol</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Otomano">Império Otomano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Saf%C3%A1vida">Império Safávida</a></li>
+</ul>
+<h2>Idade Contemporânea</h2>
+<h3>Revoluções e independências</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Industrial">Revolução Industrial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana">Revolução Americana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa">Revolução Francesa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Haitiana">Revolução Haitiana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Primeiro_Imp%C3%A9rio_Franc%C3%AAs">Era Napoleônica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerras_de_independ%C3%AAncia_na_Am%C3%A9rica_espanhola">Independências na América Latina</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%B5es_de_1848">Revoluções de 1848</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Risorgimento">Unificação italiana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Unifica%C3%A7%C3%A3o_da_Alemanha">Unificação alemã</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Restaura%C3%A7%C3%A3o_Meiji">Restauração Meiji</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Mexicana">Revolução Mexicana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Russa_de_1917">Revolução Russa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Comunista_Chinesa">Revolução Chinesa (1949)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Cubana">Revolução Cubana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Iraniana">Revolução Iraniana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Descoloniza%C3%A7%C3%A3o_de_%C3%81frica">Descolonização da África</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Movimento_de_independ%C3%AAncia_da_%C3%8Dndia">Independência da Índia</a></li>
+</ul>
+<h3>Século XIX</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Imperialismo">Imperialismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Partilha_de_%C3%81frica">Partilha da África</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Confer%C3%AAncia_de_Berlim">Conferência de Berlim</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Abolicionismo">Abolicionismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_Civil_Americana">Guerra Civil Americana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerras_do_%C3%B3pio">Guerras do Ópio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Era_vitoriana">Era Vitoriana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Febre_do_ouro">Corrida do ouro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Belle_%C3%89poque">Belle Époque</a></li>
+</ul>
+<h3>Guerras mundiais e entreguerras</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Primeira_Guerra_Mundial">Primeira Guerra Mundial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atentado_de_Sarajevo">Assassinato de Francisco Ferdinando</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tratado_de_Versalhes_(1919)">Tratado de Versalhes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gripe_espanhola">Gripe espanhola</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Depress%C3%A3o">Crise de 1929</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fascismo">Fascismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nazismo">Nazismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_Civil_Espanhola">Guerra Civil Espanhola</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Segunda_Guerra_Mundial">Segunda Guerra Mundial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Holocausto">Holocausto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Desembarques_na_Normandia">Dia D</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bombardeamentos_at%C3%B4micos_de_Hiroshima_e_Nagasaki">Bombardeios de Hiroshima e Nagasaki</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Julgamentos_de_Nuremberga">Julgamentos de Nuremberg</a></li>
+</ul>
+<h3>Guerra Fria</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_Fria">Guerra Fria</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas">Criação da ONU</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Plano_Marshall">Plano Marshall</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Parti%C3%A7%C3%A3o_da_%C3%8Dndia">Partição da Índia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_de_Independ%C3%AAncia_do_Estado_de_Israel">Criação do Estado de Israel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_da_Coreia">Guerra da Coreia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Corrida_espacial">Corrida espacial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crise_dos_m%C3%ADsseis_de_Cuba">Crise dos Mísseis de Cuba</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Movimento_dos_direitos_civis_dos_negros_nos_Estados_Unidos">Movimento pelos direitos civis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_do_Vietn%C3%A3">Guerra do Vietnã</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Maio_de_1968">Maio de 1968</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Apartheid">Apartheid</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Cultural_Chinesa">Revolução Cultural</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Queda_do_Muro_de_Berlim">Queda do Muro de Berlim</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dissolu%C3%A7%C3%A3o_da_Uni%C3%A3o_Sovi%C3%A9tica">Dissolução da União Soviética</a></li>
+</ul>
+<h3>Mundo pós-1991</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Globaliza%C3%A7%C3%A3o">Globalização</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Uni%C3%A3o_Europeia">União Europeia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Genoc%C3%ADdio_em_Ruanda">Genocídio de Ruanda</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_Civil_Iugoslava">Guerras Iugoslavas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ataques_de_11_de_setembro_de_2001">Ataques de 11 de setembro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_do_Iraque">Guerra do Iraque</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crise_financeira_de_2007%E2%80%932008">Crise financeira de 2008</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Primavera_%C3%81rabe">Primavera Árabe</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pandemia_de_COVID-19">Pandemia de COVID-19</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Invas%C3%A3o_da_Ucr%C3%A2nia_pela_R%C3%BAssia_(2022%E2%80%93presente)">Invasão russa da Ucrânia</a></li>
+</ul>
+<h2>História do Brasil</h2>
+<h3>Povos originários e Colônia</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Povos_ind%C3%ADgenas_do_Brasil">Povos indígenas do Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tupis">Tupis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marajoaras">Marajoara</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Descoberta_do_Brasil">Chegada dos portugueses (1500)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Brasil_Col%C3%B4nia">Brasil Colônia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Capitanias_do_Brasil">Capitanias hereditárias</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ciclo_do_pau-brasil">Ciclo do pau-brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ciclo_do_a%C3%A7%C3%BAcar">Ciclo do açúcar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Escravid%C3%A3o_no_Brasil">Escravidão no Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Quilombo_dos_Palmares">Quilombo dos Palmares</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bandeirantes">Bandeirantes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Miss%C3%B5es_jesu%C3%ADticas_na_Am%C3%A9rica">Missões jesuíticas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Invas%C3%B5es_holandesas_no_Brasil">Invasões holandesas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ciclo_do_ouro">Ciclo do ouro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Inconfid%C3%AAncia_Mineira">Inconfidência Mineira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Conjura%C3%A7%C3%A3o_Baiana">Conjuração Baiana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Transfer%C3%AAncia_da_corte_portuguesa_para_o_Brasil">Chegada da família real (1808)</a></li>
+</ul>
+<h3>Império</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Independ%C3%AAncia_do_Brasil">Independência do Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imp%C3%A9rio_do_Brasil">Império do Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Primeiro_reinado">Primeiro Reinado</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Per%C3%ADodo_regencial_(Brasil)">Período regencial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Confedera%C3%A7%C3%A3o_do_Equador">Confederação do Equador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cabanagem">Cabanagem</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolta_dos_Mal%C3%AAs">Revolta dos Malês</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sabinada">Sabinada</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Balaiada">Balaiada</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_dos_Farrapos">Revolução Farroupilha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Segundo_reinado">Segundo Reinado</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_do_Paraguai">Guerra do Paraguai</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lei_do_Ventre_Livre">Lei do Ventre Livre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lei_%C3%81urea">Lei Áurea</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Imigra%C3%A7%C3%A3o_no_Brasil">Imigração no Brasil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Proclama%C3%A7%C3%A3o_da_Rep%C3%BAblica_do_Brasil">Proclamação da República</a></li>
+</ul>
+<h3>República</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Primeira_Rep%C3%BAblica_Brasileira">República Velha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_de_Canudos">Guerra de Canudos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolta_da_Vacina">Revolta da Vacina</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolta_da_Chibata">Revolta da Chibata</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_do_Contestado">Guerra do Contestado</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Semana_de_Arte_Moderna">Semana de Arte Moderna</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tenentismo">Tenentismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Coluna_Prestes">Coluna Prestes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_de_1930">Revolução de 1930</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Era_Vargas">Era Vargas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Constitucionalista_de_1932">Revolução Constitucionalista de 1932</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Estado_Novo_(Brasil)">Estado Novo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira">Força Expedicionária Brasileira</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Per%C3%ADodo_Populista">República Populista</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Bras%C3%ADlia">Construção de Brasília</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964">Golpe de 1964</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira">Ditadura militar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_5">AI-5</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerrilha_do_Araguaia">Guerrilha do Araguaia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lei_da_Anistia">Lei da Anistia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Diretas_J%C3%A1">Diretas Já</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nova_Rep%C3%BAblica">Nova República</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988">Constituição de 1988</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Impeachment_de_Fernando_Collor">Impeachment de Collor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Plano_Real">Plano Real</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Comiss%C3%A3o_Nacional_da_Verdade">Comissão Nacional da Verdade</a></li>
+</ul>
+<h2>Guerras e batalhas</h2>
+<h3>Batalhas decisivas</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Maratona">Batalha de Maratona</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Salamina">Batalha de Salamina</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Gaugamela">Batalha de Gaugamela</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Canas">Batalha de Canas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_%C3%81ccio">Batalha de Ácio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_da_Floresta_de_Teutoburgo">Batalha da Floresta de Teutoburgo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Adrian%C3%B3polis_(378)">Batalha de Adrianópolis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Poitiers_(732)">Batalha de Tours</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Hastings">Batalha de Hastings</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Hatim">Batalha de Hattin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Azincourt">Batalha de Agincourt</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Lepanto">Batalha de Lepanto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Invenc%C3%ADvel_Armada">Invencível Armada</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Viena">Cerco de Viena (1683)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Trafalgar">Batalha de Trafalgar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Waterloo">Batalha de Waterloo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Gettysburg">Batalha de Gettysburg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_do_Somme">Batalha do Somme</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Verdun">Batalha de Verdun</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_da_Gr%C3%A3-Bretanha">Batalha da Inglaterra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Stalingrado">Batalha de Stalingrado</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Midway">Batalha de Midway</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Monte_Castello">Batalha de Monte Castello</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_Naval_do_Riachuelo">Batalha do Riachuelo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Batalha_de_Dien_Bien_Phu">Batalha de Dien Bien Phu</a></li>
+</ul>
+<h3>Conceitos militares</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_militar">História militar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Arte_da_Guerra">A Arte da Guerra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Falange_(infantaria)">Falange</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Legi%C3%A3o_romana">Legião romana</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cavalaria_medieval">Cavalaria medieval</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/P%C3%B3lvora">Pólvora</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_de_trincheiras">Guerra de trincheiras</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Blitzkrieg">Blitzkrieg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerrilha">Guerra de guerrilha</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bomba_nuclear">Armas nucleares</a></li>
+</ul>
+<h2>Áreas e conceitos da história</h2>
+<h3>Áreas da história</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Historiografia">Historiografia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Arqueologia">Arqueologia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_social">História social</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_economia">História econômica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_cultural">História cultural</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_pol%C3%ADtica">História política</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_das_mentalidades">História das mentalidades</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Micro-hist%C3%B3ria">Micro-história</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_humanidade">História global</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Grande_Hist%C3%B3ria">Big History</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_oral">História oral</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_p%C3%BAblica">História pública</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_das_mulheres">História das mulheres</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_ambiental">História ambiental</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_ci%C3%AAncia">História da ciência</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_arte_(disciplina)">História da arte</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_das_religi%C3%B5es">História das religiões</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_tempo_presente">História do tempo presente</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_contrafactual">História contrafactual</a></li>
+</ul>
+<h3>Métodos e conceitos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Fonte_prim%C3%A1ria">Fonte primária</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fonte_secund%C3%A1ria">Fonte secundária</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/M%C3%A9todo_hist%C3%B3rico">Crítica histórica</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Periodiza%C3%A7%C3%A3o_da_hist%C3%B3ria">Periodização</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anacronismo">Anacronismo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Longa_dura%C3%A7%C3%A3o">Longa duração</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Escola_dos_Annales">Escola dos Annales</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Materialismo_hist%C3%B3rico">Materialismo histórico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Revisionismo_hist%C3%B3rico">Revisionismo histórico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Negacionismo_hist%C3%B3rico">Negacionismo histórico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Paleografia">Paleografia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Epigrafia">Epigrafia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Numism%C3%A1tica">Numismática</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Data%C3%A7%C3%A3o_por_radiocarbono">Datação por radiocarbono</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dendrocronologia">Dendrocronologia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Calend%C3%A1rio">Calendário</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anno_Domini">Antes de Cristo e Depois de Cristo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Patrim%C3%B3nio_cultural">Patrimônio cultural</a></li>
+</ul>
+<h2>Patrimônio da Humanidade</h2>
+<h3>Sítios no mundo</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Acr%C3%B3pole_de_Atenas">Acrópole de Atenas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Coliseu">Coliseu</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pompeia">Pompeia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Machu_Picchu">Machu Picchu</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Petra">Petra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Angkor">Angkor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chich%C3%A9n_Itz%C3%A1">Chichén Itzá</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Teotihuacan">Teotihuacan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Taj_Mahal">Taj Mahal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pers%C3%A9polis">Persépolis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ex%C3%A9rcito_de_terracota">Exército de Terracota</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cidade_Proibida">Cidade Proibida</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vale_dos_Reis">Vale dos Reis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Abul-Simbel">Abu Simbel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Santa_Sofia">Hagia Sophia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ilha_de_P%C3%A1scoa">Ilha de Páscoa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cartago">Cartago (sítio arqueológico)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Troia">Troia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Babil%C3%B3nia">Babilônia (sítio)</a></li>
+</ul>
+<h3>Sítios no Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Ouro_Preto">Centro Histórico de Ouro Preto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Centro_Hist%C3%B3rico_de_Salvador">Centro Histórico de Salvador</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Olinda">Centro Histórico de Olinda</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/S%C3%A3o_Miguel_das_Miss%C3%B5es">Missões Jesuíticas dos Guaranis (São Miguel das Missões)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Santu%C3%A1rio_do_Bom_Jesus_de_Matosinhos">Santuário do Bom Jesus de Congonhas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/S%C3%A3o_Lu%C3%ADs_(Maranh%C3%A3o)">Centro Histórico de São Luís</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Diamantina">Diamantina</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cais_do_Valongo">Cais do Valongo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bras%C3%ADlia">Plano Piloto de Brasília</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Parque_Nacional_Serra_da_Capivara">Parque Nacional da Serra da Capivara</a></li>
+</ul>
+<h2>Obras fundamentais</h2>
+<h3>Clássicos antigos e medievais</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3rias_(Her%C3%B3doto)">Histórias (Heródoto)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Guerra_do_Peloponeso">História da Guerra do Peloponeso (Tucídides)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/An%C3%A1base">Anábase (Xenofonte)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3rias_(Pol%C3%ADbio)">Histórias (Políbio)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ab_Urbe_condita_libri">Ab Urbe Condita (Tito Lívio)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/De_Bello_Gallico">Comentários sobre a Guerra Gálica (César)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anais_(T%C3%A1cito)">Anais (Tácito)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vidas_Paralelas">Vidas Paralelas (Plutarco)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vidas_dos_Doze_C%C3%A9sares">A Vida dos Doze Césares (Suetônio)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Registros_do_Historiador">Registros do Historiador (Sima Qian)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_Eclesi%C3%A1stica_do_Povo_Ingl%C3%AAs">História Eclesiástica do Povo Inglês (Beda)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Muqaddimah">Muqaddimah (Ibn Khaldun)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cr%C3%B4nicas_de_Froissart">Crônicas (Froissart)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fern%C3%A3o_Lopes">Crônica de D. João I (Fernão Lopes)</a></li>
+</ul>
+<h3>Historiografia moderna</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/A_Hist%C3%B3ria_do_Decl%C3%ADnio_e_Queda_do_Imp%C3%A9rio_Romano">Declínio e Queda do Império Romano (Gibbon)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Civilization_of_the_Renaissance_in_Italy">A Cultura do Renascimento na Itália (Burckhardt)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/L&#x27;Ancien_R%C3%A9gime_et_la_R%C3%A9volution">O Antigo Regime e a Revolução (Tocqueville)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_18_de_Brum%C3%A1rio_de_Lu%C3%ADs_Bonaparte">O 18 de Brumário de Luís Bonaparte (Marx)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fernand_Braudel">O Mediterrâneo (Braudel)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Apologia_da_hist%C3%B3ria">Apologia da História (Marc Bloch)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Outono_da_Idade_M%C3%A9dia">O Outono da Idade Média (Huizinga)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Forma%C3%A7%C3%A3o_da_Classe_Oper%C3%A1ria_Inglesa">A Formação da Classe Operária Inglesa (E. P. Thompson)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Era_das_Revolu%C3%A7%C3%B5es">A Era das Revoluções (Hobsbawm)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Era_dos_Extremos">Era dos Extremos (Hobsbawm)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Queijo_e_os_Vermes">O Queijo e os Vermes (Ginzburg)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/What_is_History%3F">O que é História? (E. H. Carr)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Orientalism_(book)">Orientalismo (Edward Said)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Imagined_Communities">Comunidades Imaginadas (Benedict Anderson)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ascens%C3%A3o_e_Queda_do_Terceiro_Reich">Ascensão e Queda do Terceiro Reich (Shirer)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Guns_of_August">Os Canhões de Agosto (Barbara Tuchman)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Great_Powers">Ascensão e Queda das Grandes Potências (Paul Kennedy)</a></li>
+</ul>
+<h3>Divulgação e história global</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Armas,_Germes_e_A%C3%A7o_-_Os_Destinos_das_Sociedades_Humanas">Armas, Germes e Aço (Jared Diamond)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Collapse:_How_Societies_Choose_to_Fail_or_Succeed">Colapso (Jared Diamond)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sapiens:_Uma_Breve_Hist%C3%B3ria_da_Humanidade">Sapiens (Yuval Noah Harari)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Dawn_of_Everything">O Despertar de Tudo (Graeber e Wengrow)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_People&#x27;s_History_of_the_United_States">Uma História do Povo dos Estados Unidos (Howard Zinn)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome">SPQR (Mary Beard)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Silk_Roads">As Rotas da Seda (Peter Frankopan)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Por_que_as_na%C3%A7%C3%B5es_fracassam">Por que as Nações Fracassam (Acemoglu e Robinson)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/A_Little_History_of_the_World">Uma Breve História do Mundo (Gombrich)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Better_Angels_of_Our_Nature">Os Anjos Bons da Nossa Natureza (Steven Pinker)</a></li>
+</ul>
+<h3>Clássicos sobre o Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Casa-Grande_%26_Senzala">Casa-Grande &amp; Senzala (Gilberto Freyre)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ra%C3%ADzes_do_Brasil">Raízes do Brasil (Sérgio Buarque de Holanda)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Forma%C3%A7%C3%A3o_do_Brasil_Contempor%C3%A2neo">Formação do Brasil Contemporâneo (Caio Prado Jr.)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Os_Donos_do_Poder">Os Donos do Poder (Raymundo Faoro)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Os_Sert%C3%B5es">Os Sertões (Euclides da Cunha)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Povo_Brasileiro">O Povo Brasileiro (Darcy Ribeiro)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Capistrano_de_Abreu">Capítulos de História Colonial (Capistrano de Abreu)</a></li>
+<li><a href="https://www.companhiadasletras.com.br/livro/9788535925661/brasil-uma-biografia">Brasil: Uma Biografia (Schwarcz e Starling)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/1808_(livro)">1808 (Laurentino Gomes)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A_Ditadura_Envergonhada">A Ditadura Envergonhada (Elio Gaspari)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Brasil:_Nunca_Mais">Brasil: Nunca Mais</a></li>
+</ul>
+<h2>Historiadores</h2>
+<h3>Antiguidade e Idade Média</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Her%C3%B3doto">Heródoto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tuc%C3%ADdides">Tucídides</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Xenofonte">Xenofonte</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pol%C3%ADbio">Políbio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tito_L%C3%ADvio">Tito Lívio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/T%C3%A1cito">Tácito</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Plutarco">Plutarco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Suet%C3%B3nio">Suetônio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Josefo">Flávio Josefo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sima_Qian">Sima Qian</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Proc%C3%B3pio_de_Cesareia">Procópio de Cesareia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Beda">Beda</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ibne_Caldune">Ibn Khaldun</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ana_Comnena">Ana Comnena</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fern%C3%A3o_Lopes">Fernão Lopes</a></li>
+</ul>
+<h3>Modernos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Edward_Gibbon">Edward Gibbon</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Leopold_von_Ranke">Leopold von Ranke</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jules_Michelet">Jules Michelet</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Theodor_Mommsen">Theodor Mommsen</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jacob_Burckhardt">Jacob Burckhardt</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Thomas_Carlyle">Thomas Carlyle</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Alexis_de_Tocqueville">Alexis de Tocqueville</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Johan_Huizinga">Johan Huizinga</a></li>
+</ul>
+<h3>Século XX</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Marc_Bloch">Marc Bloch</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lucien_Febvre">Lucien Febvre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fernand_Braudel">Fernand Braudel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jacques_Le_Goff">Jacques Le Goff</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Georges_Duby">Georges Duby</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Arnold_J._Toynbee">Arnold J. Toynbee</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/E._H._Carr">E. H. Carr</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Eric_Hobsbawm">Eric Hobsbawm</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/E._P._Thompson">E. P. Thompson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Barbara_W._Tuchman">Barbara Tuchman</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Howard_Zinn">Howard Zinn</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Michel_Foucault">Michel Foucault</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Philippe_Ari%C3%A8s">Philippe Ariès</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Peter_Brown">Peter Brown</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Natalie_Zemon_Davis">Natalie Zemon Davis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Carlo_Ginzburg">Carlo Ginzburg</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Robert_Darnton">Robert Darnton</a></li>
+</ul>
+<h3>Contemporâneos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Mary_Beard_(antiquista)">Mary Beard</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Peter_Frankopan">Peter Frankopan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Timothy_Snyder">Timothy Snyder</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Niall_Ferguson">Niall Ferguson</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Simon_Schama">Simon Schama</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Antony_Beevor">Antony Beevor</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Margaret_Olwen_MacMillan">Margaret MacMillan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tom_Holland_(author)">Tom Holland</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Yuval_Harari">Yuval Noah Harari</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jared_Diamond">Jared Diamond</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/David_Graeber">David Graeber</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ian_Kershaw">Ian Kershaw</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Christopher_Clark">Christopher Clark</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anne_Applebaum">Anne Applebaum</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Orlando_Figes">Orlando Figes</a></li>
+</ul>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Capistrano_de_Abreu">Capistrano de Abreu</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Francisco_Adolfo_de_Varnhagen">Francisco Adolfo de Varnhagen</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gilberto_Freire">Gilberto Freyre</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/S%C3%A9rgio_Buarque_de_Holanda">Sérgio Buarque de Holanda</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Caio_Prado_J%C3%BAnior">Caio Prado Júnior</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Raymundo_Faoro">Raymundo Faoro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Boris_Fausto">Boris Fausto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jos%C3%A9_Murilo_de_Carvalho">José Murilo de Carvalho</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Em%C3%ADlia_Viotti_da_Costa">Emília Viotti da Costa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fernando_Novais">Fernando Novais</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Laura_de_Mello_e_Souza">Laura de Mello e Souza</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lilia_Schwarcz">Lilia Moritz Schwarcz</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Helo%C3%ADsa_Starling">Heloisa Starling</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mary_Del_Priore">Mary del Priore</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jo%C3%A3o_Jos%C3%A9_Reis">João José Reis</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Luiz_Felipe_de_Alencastro">Luiz Felipe de Alencastro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ronaldo_Vainfas">Ronaldo Vainfas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Daniel_Aar%C3%A3o_Reis">Daniel Aarão Reis</a></li>
+</ul>
+<h2>Personalidades históricas</h2>
+<h3>Antiguidade</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Hamurabi">Hamurabi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ramess%C3%A9s_II">Ramsés II</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cle%C3%B3patra">Cleópatra</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ciro_II">Ciro, o Grande</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Alexandre,_o_Grande">Alexandre, o Grande</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/P%C3%A9ricles">Péricles</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/An%C3%ADbal">Aníbal</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar">Júlio César</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Augusto">Augusto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Constantino">Constantino</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Qin_Shihuang">Qin Shi Huang</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/A%C3%A7oca">Asoka</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Esp%C3%A1rtaco">Spartacus</a></li>
+</ul>
+<h3>Idade Média</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Justiniano_I">Justiniano</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Maom%C3%A9">Maomé</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Carlos_Magno">Carlos Magno</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gengis_Khan">Gengis Khan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Saladino">Saladino</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Joana_d&#x27;Arc">Joana d&#x27;Arc</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mansa_Mu%C3%A7a">Mansa Musa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marco_Polo">Marco Polo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Leonor_da_Aquit%C3%A2nia">Leonor da Aquitânia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ricardo_I_de_Inglaterra">Ricardo Coração de Leão</a></li>
+</ul>
+<h3>Idade Moderna</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Leonardo_da_Vinci">Leonardo da Vinci</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Crist%C3%B3v%C3%A3o_Colombo">Cristóvão Colombo</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vasco_da_Gama">Vasco da Gama</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral">Pedro Álvares Cabral</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Fern%C3%A3o_de_Magalh%C3%A3es">Fernão de Magalhães</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Martinho_Lutero">Martinho Lutero</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s">Hernán Cortés</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Moctezuma_II">Moctezuma II</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Atahualpa">Atahualpa</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Isabel_I_de_Inglaterra">Elizabeth I</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Solim%C3%A3o,_o_Magn%C3%ADfico">Solimão, o Magnífico</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lu%C3%ADs_XIV_de_Fran%C3%A7a">Luís XIV</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Galileu_Galilei">Galileu Galilei</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedro_I_da_R%C3%BAssia">Pedro, o Grande</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mwene_Nzinga_Mbandi">Rainha Nzinga</a></li>
+</ul>
+<h3>Idade Contemporânea</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/George_Washington">George Washington</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Napole%C3%A3o_Bonaparte">Napoleão Bonaparte</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar">Simón Bolívar</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Toussaint_Louverture">Toussaint Louverture</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Abraham_Lincoln">Abraham Lincoln</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vit%C3%B3ria_do_Reino_Unido">Rainha Vitória</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Otto_von_Bismarck">Otto von Bismarck</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lenin">Lênin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Winston_Churchill">Winston Churchill</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Franklin_D._Roosevelt">Franklin D. Roosevelt</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Adolf_Hitler">Adolf Hitler</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Josef_Stalin">Josef Stalin</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mao_Ts%C3%A9-Tung">Mao Tsé-Tung</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mahatma_Gandhi">Mahatma Gandhi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Martin_Luther_King_Jr.">Martin Luther King Jr.</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nelson_Mandela">Nelson Mandela</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Mikhail_Gorbatchov">Mikhail Gorbachev</a></li>
+</ul>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Zumbi_dos_Palmares">Zumbi dos Palmares</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Dandara_dos_Palmares">Dandara</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Tiradentes">Tiradentes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jo%C3%A3o_VI_de_Portugal">Dom João VI</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedro_I_do_Brasil">Dom Pedro I</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Maria_Leopoldina_da_%C3%81ustria">Maria Leopoldina</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jos%C3%A9_Bonif%C3%A1cio_de_Andrada_e_Silva">José Bonifácio</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Pedro_II_do_Brasil">Dom Pedro II</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Isabel,_Princesa_Imperial_do_Brasil">Princesa Isabel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lu%C3%ADs_Alves_de_Lima_e_Silva">Duque de Caxias</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anita_Garibaldi">Anita Garibaldi</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Luiz_Gama">Luís Gama</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Andr%C3%A9_Rebou%C3%A7as">André Rebouças</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Joaquim_Nabuco">Joaquim Nabuco</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Deodoro_da_Fonseca">Marechal Deodoro da Fonseca</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ant%C3%B4nio_Conselheiro">Antônio Conselheiro</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/C%C3%A2ndido_Rondon">Marechal Rondon</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Get%C3%BAlio_Vargas">Getúlio Vargas</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Prestes">Luís Carlos Prestes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Juscelino_Kubitschek">Juscelino Kubitschek</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ulysses_Guimar%C3%A3es">Ulysses Guimarães</a></li>
+</ul>
+<h2>Filmes, séries e documentários</h2>
+<h3>Documentários e séries documentais</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/The_World_at_War">The World at War (1973)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)">The Civil War (Ken Burns)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/The_Vietnam_War_(TV_series)">The Vietnam War (Ken Burns)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Shoah_(film)">Shoah (Claude Lanzmann)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Nuit_et_brouillard">Noite e Neblina</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Apocalypse,_la_2e_Guerre_mondiale">Apocalypse: A Segunda Guerra Mundial</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/They_Shall_Not_Grow_Old">They Shall Not Grow Old</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Civilisation_(s%C3%A9rie_de_document%C3%A1rio)">Civilisation (Kenneth Clark)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cosmos">Cosmos (Carl Sagan)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Cabra_Marcado_para_Morrer">Cabra Marcado para Morrer</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jango_(filme)">Jango (Silvio Tendler)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Dia_Que_Durou_21_Anos">O Dia que Durou 21 Anos</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Democracia_em_Vertigem">Democracia em Vertigem</a></li>
+</ul>
+<h3>Filmes históricos</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/A_Lista_de_Schindler">A Lista de Schindler</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Resgate_do_Soldado_Ryan">O Resgate do Soldado Ryan</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Pianista">O Pianista</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Lawrence_da_Ar%C3%A1bia_(filme)">Lawrence da Arábia</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Spartacus_(filme)">Spartacus (1960)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Gandhi_(filme)">Gandhi (1982)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/12_Years_a_Slave">12 Anos de Escravidão</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Im_Westen_nichts_Neues_(filme)">Nada de Novo no Front</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/1917_(filme)">1917</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Oppenheimer_(filme)">Oppenheimer</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Der_Untergang">A Queda: As Últimas Horas de Hitler</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Apocalypto">Apocalypto</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Carlota_Joaquina,_Princesa_do_Brazil">Carlota Joaquina, Princesa do Brazil</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Guerra_de_Canudos_(filme)">Guerra de Canudos (1997)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/O_Que_%C3%89_Isso,_Companheiro%3F_(filme)">O Que É Isso, Companheiro?</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Zuzu_Angel_(filme)">Zuzu Angel</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Ainda_Estou_Aqui_(filme_de_2024)">Ainda Estou Aqui</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Marighella_(2019)">Marighella</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Independ%C3%AAncia_ou_Morte_(Pedro_Am%C3%A9rico)">Independência ou Morte</a></li>
+</ul>
+<h3>Séries de ficção histórica</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Roma_(s%C3%A9rie)">Roma (HBO)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Crown">The Crown</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Chernobyl_(miniss%C3%A9rie)">Chernobyl</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Band_of_Brothers">Band of Brothers</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Sh%C5%8Dgun_(s%C3%A9rie_de_televis%C3%A3o)">Xógum</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Vikings_(s%C3%A9rie_de_televis%C3%A3o)">Vikings (série)</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/The_Borgias">Os Bórgias</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Hilda_Furac%C3%A3o_(miniss%C3%A9rie)">Hilda Furacão</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Anos_Rebeldes">Anos Rebeldes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Os_Maias_(miniss%C3%A9rie)">Os Maias</a></li>
+</ul>
+<h2>Divulgadores</h2>
+<h3>Internacionais</h3>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Dan_Carlin">Dan Carlin</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Mike_Duncan_(podcaster)">Mike Duncan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dominic_Sandbrook">Dominic Sandbrook</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Bettany_Hughes">Bettany Hughes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lucy_Worsley">Lucy Worsley</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dan_Snow">Dan Snow</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ken_Burns">Ken Burns</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/David_Attenborough">David Attenborough (história natural)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Greg_Jenner">Greg Jenner</a></li>
+</ul>
+<h3>Brasil</h3>
+<ul>
+<li><a href="https://pt.wikipedia.org/wiki/Eduardo_Bueno">Eduardo Bueno</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Laurentino_Gomes">Laurentino Gomes</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Leandro_Karnal">Leandro Karnal</a></li>
+<li><a href="https://www.youtube.com/@icles.rodrigues">Icles Rodrigues (Leitura ObrigaHISTÓRIA)</a></li>
+<li><a href="https://www.youtube.com/@deboraaladim">Débora Aladim</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Elio_Gaspari">Elio Gaspari</a></li>
+<li><a href="https://pt.wikipedia.org/wiki/Jorge_Caldeira">Jorge Caldeira</a></li>
+</ul>
+</div></noscript>
+<div id="root"><div class="skeleton" id="skeleton"><div class="skeleton-title"></div><div class="skeleton-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div></div></div>
+</main>
 <footer class="footer">
 <div class="footer-inner">
 <div class="footer-count">
@@ -82,6 +1051,7 @@
 <a class="btn bverse mono" href="https://biblioverse.org" rel="noopener noreferrer" target="_blank">BiblioVerse</a>
 </div>
 <p class="footer-thanks i18n-thanks">Obrigado pela visita!</p>
+<p class="footer-privacy"><a class="i18n-privacy" href="/privacidade/">Privacidade</a></p>
 </div>
 </footer>
 </div>
@@ -1183,7 +2153,7 @@
     "category": "Museus",
     "subcategory": "Museus brasileiros",
     "name": "Museu da Inconfidência",
-    "url": "https://museudainconfidencia.museus.gov.br/",
+    "url": "https://www.gov.br/museus/pt-br/museus-ibram/museu-da-inconfidencia",
     "description": "",
     "tags": [],
     "featured": false,
