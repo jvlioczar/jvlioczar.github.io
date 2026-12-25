@@ -6,11 +6,11 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.751 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.773 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (713 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (736 itens)
 - [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.012 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (580 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
@@ -20,7 +20,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Biblioteca de Arte](https://biblioverse.org/art/llms.txt): Conceitos, técnicas, movimentos, artistas e museus. (395 itens)
 - [Biblioteca de Design](https://biblioverse.org/design/llms.txt): Sites e ferramentas úteis para designers. (1.270 itens)
 - [Biblioteca de Fotografia](https://biblioverse.org/photography/llms.txt): Recursos, apps e referências para fotografar melhor. (1.060 itens)
-- [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (914 itens)
+- [Biblioteca de Mídia Impressa](https://biblioverse.org/print/llms.txt): Revistas, jornais, gráficas e o universo do impresso. (913 itens)
 
 ## Bibliotecas: Cultura e lazer
 
@@ -107,7 +107,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 713 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 736 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -115,13 +115,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [AgentGPT](https://agentgpt.reworkd.ai)
 - [Amelia](https://soundhound.com/voice-ai-products/amelia/)
 - [AutoGPT](https://agpt.co/)
-- [Claude](https://anthropic.com/solutions/agents) ★
+- [Claude](https://claude.com/solutions/agents) ★
 - [CrewAI](https://crewai.com/) ★
 - [Browserbase Agents](https://www.browserbase.com/agents)
 - [Fin](https://fin.ai/)
 - [Forethought](https://forethought.ai/)
 - [Interakt](https://haptik.ai/interakt)
-- [Kruti](https://kruti.ai/)
+- [Kruti (saiu das lojas)](https://kruti.ai/): EN: Kruti (removed from app stores)
 - [Manus](https://manus.im/) ★
 - [Mindflow](https://mindflow.io/)
 - [MyShell](https://myshell.ai/)
@@ -129,13 +129,14 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [H Company (ex-Runner H)](https://hcompany.ai/)
 - [Sierra](https://sierra.ai/)
 - [Lindy](https://www.lindy.ai/) ★
-- [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) ★
+- [ChatGPT Agent](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) ★ 🪦
 - [Microsoft Copilot Studio](https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio)
 - [WebMCP](https://webmcp.com/)
 - [Composio](https://composio.dev/)
 - [OpenHome](https://openhome.com/)
 - [Arthur](https://www.arthur.ai/)
 - [skills.sh](https://www.skills.sh/) ★
+- [Dify](https://dify.ai/)
 
 ## Agentes pessoais
 
@@ -143,7 +144,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Gemini Spark (Google)](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/) ★
 - [dots (OpenAI)](https://openai.com/index/introducing-dots/) ★
 - [OpenClaw](https://openclaw.ai/) ★
-- [Hermes Agent (Nous Research)](https://hermes-agent.nousresearch.com/) ★
+- [Hermes Agent (Nous Research)](https://hermesagent.com/) ★
 - [Alexa+ (Amazon)](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
 - [Personal Computer (Perplexity)](https://www.perplexity.ai/personal-computer)
 - [Poke](https://poke.com/)
@@ -186,7 +187,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Magenta](https://magenta.withgoogle.com)
 - [Moises](https://moises.ai/) ★
 - [Musicfy](https://musicfy.lol/)
-- [MusicGen](https://labs.envato.com/music-gen)
+- [AI Music Generator (Envato)](https://elements.envato.com/ai/ai-music-generator/)
 - [Google Flow Music](https://www.flowmusic.app/)
 - [Treblo (ex-Sonauto)](https://treblo.com/)
 - [Stable Audio](https://stability.ai/stable-audio)
@@ -198,7 +199,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [AI-Flow](https://ai-flow.net/)
 - [Automation Anywhere](https://automationanywhere.com)
-- [Flora](https://florafauna.ai/)
 - [IFTTT](https://ifttt.com/)
 - [Make](https://make.com/) ★
 - [Microsoft Power Automate](https://powerautomate.microsoft.com)
@@ -229,44 +229,19 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Benchmarks de IA
 
 - [Android Bench](https://developer.android.com/bench)
-- [Arena](https://arena.ai/leaderboard)
+- [Arena](https://arena.ai/leaderboard) ★
 - [Artificial Analysis](https://artificialanalysis.ai/) ★
 - [Hugging Face Models](https://huggingface.co/models?sort=likes)
 - [Kaggle Game Arena](https://kaggle.com/game-arena)
-- [LMArena](https://lmarena.ai/leaderboard) ★
 - [Papers with Code](https://web.archive.org/web/2025/https://paperswithcode.com/) 🪦
 - [Stanford HELM](https://crfm.stanford.edu/helm)
 - [SWE-bench](https://www.swebench.com/) ★
-
-## Chat com IA
-
 - [OpenRouter](https://openrouter.ai/rankings)
-- [Character](https://character.ai/)
-- [ChatGPT](https://chatgpt.com/) ★
-- [Clarice](https://clarice.ai/)
-- [Claude](https://claude.ai/) ★
-- [Cohere](https://dashboard.cohere.com/playground)
-- [Copilot](https://copilot.microsoft.com/) ★
-- [DeepSeek](https://deepseek.com/) ★
-- [Gemini](https://gemini.google.com/) ★
-- [Granite](https://ibm.com/granite/playground/)
-- [Grok](https://grok.com/) ★
-- [Jamba](https://studio.ai21.com/)
-- [Kimi](https://kimi.com/)
-- [Vibe (ex-Le Chat)](https://chat.mistral.ai/chat)
-- [Maritaca](https://chat.maritaca.ai/)
-- [Meta AI](https://meta.ai/) ★
-- [Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/)
-- [Nova](https://nova.amazon.com/)
-- [Perplexity](https://perplexity.ai/) ★
-- [Pi](https://pi.ai/)
-- [Poe](https://poe.com/)
-- [Qwen](https://chat.qwen.ai/)
-- [Reka](https://app.reka.ai/)
-- [Solar Pro](https://console.upstage.ai/playground/chat)
-- [StepFun](https://stepfun.ai/)
-- [Yi-Large](https://app.fireworks.ai/playground)
-- [Z.ai](https://chat.z.ai/)
+- [LiveBench](https://livebench.ai/)
+- [ARC Prize](https://arcprize.org/)
+- [Epoch AI](https://epoch.ai/benchmarks)
+- [Terminal-Bench](https://www.tbench.ai/)
+- [Humanity's Last Exam](https://lastexam.ai/)
 
 ## Bibliotecas de IAs
 
@@ -289,6 +264,37 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Skill Leaderboard](https://www.skillleaderboard.com/)
 - [MCP Servers](https://mcpservers.org/)
 
+## Chat com IA
+
+- [Character](https://character.ai/)
+- [ChatGPT](https://chatgpt.com/) ★
+- [Clarice](https://clarice.ai/)
+- [Claude](https://claude.ai/) ★
+- [Cohere](https://dashboard.cohere.com/playground)
+- [Copilot](https://copilot.com/) ★
+- [DeepSeek](https://deepseek.com/) ★
+- [Gemini](https://gemini.google.com/) ★
+- [Granite](https://ibm.com/granite/playground/)
+- [Grok](https://grok.com/) ★
+- [Jamba](https://studio.ai21.com/) 🪦
+- [Kimi](https://kimi.com/)
+- [Vibe (ex-Le Chat)](https://chat.mistral.ai/chat)
+- [Maritaca](https://chat.maritaca.ai/)
+- [Meta AI](https://meta.ai/) ★
+- [Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/)
+- [Nova](https://nova.amazon.com/)
+- [Perplexity](https://perplexity.ai/) ★
+- [Pi](https://pi.ai/)
+- [Poe](https://poe.com/)
+- [Qwen](https://chat.qwen.ai/)
+- [Reka](https://reka.ai/)
+- [Solar Pro](https://console.upstage.ai/playground/chat)
+- [StepFun](https://stepfun.ai/)
+- [Yi-Large](https://app.fireworks.ai/playground)
+- [Z.ai](https://chat.z.ai/)
+- [Duck.ai](https://duck.ai/)
+- [Lumo (Proton)](https://lumo.proton.me/)
+
 ## Cursos de IA
 
 - [Adapta](https://adapta.org/)
@@ -303,6 +309,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Hugging Face Learn](https://huggingface.co/learn)
 - [fast.ai](https://course.fast.ai/)
 - [Anthropic Academy](https://academy.claude.com/)
+- [MIT 6.S191](https://introtodeeplearning.com/)
 
 ## Currículo com IA
 
@@ -321,7 +328,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Exists](https://exists.ai/)
 - [Figma](https://figma.com) ★
 - [Flair.ai](https://flair.ai/)
-- [Flora](https://florafauna.ai/)
+- [Flora](https://flora.ai/)
 - [Magnific (ex-Freepik)](https://www.magnific.com/)
 - [Ideogram](https://ideogram.ai/)
 - [Ilus AI](https://ilus.ai/)
@@ -343,16 +350,19 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [UX Pilot](https://uxpilot.ai/)
 - [TapNow](https://tapnow.ai/)
 - [Mobbin](https://mobbin.com/)
+- [Claude Design](https://claude.com/product/design)
 
 ## Detetive com IA
 
 - [Maltego](https://maltego.com) ★
 - [White Bridge](https://whitebridge.ai/)
+- [Pangram](https://pangram.com/)
+- [Content Credentials Verify](https://verify.contentauthenticity.org/)
 
 ## Divulgadores de IAs
 
 - [Alexandre Chiavegatto Filho](https://x.com/SaudenoBR)
-- [Andrew Ng](https://deeplearning.ai) ★
+- [Andrew Ng](https://www.andrewng.org/) ★
 - [Danilo Gato](https://x.com/oDaniloGato/)
 - [Diogo Cortiz](https://x.com/diogocortiz)
 - [Lex Fridman](https://x.com/lexfridman) ★: Pesquisador do MIT e podcaster, uma das vozes mais populares no debate público sobre IA.
@@ -444,11 +454,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Figuras-chave da IA
 
-- [Alexandr Wang](https://x.com/alexandr_wang): Fundador e CEO da Scale AI, uma plataforma que usa dados para treinamento para modelos de aprendizado de máquina.
-- [Andrej Karpathy](https://x.com/karpathy) ★: Ex-diretor de IA da Tesla e OpenAI, divulgador técnico muito popular.
+- [Alexandr Wang](https://x.com/alexandr_wang): Fundador e ex-CEO da Scale AI. É diretor de IA (Chief AI Officer) da Meta desde junho de 2025.
+- [Andrej Karpathy](https://x.com/karpathy) ★: Cofundador da OpenAI e ex-diretor de IA da Tesla. Entrou na equipe de pré-treinamento da Anthropic em maio de 2026. Divulgador técnico muito popular.
 - [Dario Amodei](https://x.com/DarioAmodei) ★: CEO e cofundador da Anthropic (criadora do Claude).
-- [David Holz](https://x.com/davidsholz): Fundador e CEO da MidJourney, referência em geração de imagens por IA.
-- [Demis Hassabis](https://x.com/demishassabis) ★: CEO e cofundador da DeepMind (Google DeepMind), referência em IA científica.
+- [David Holz](https://x.com/davidsholz): Fundador e CEO da Midjourney, referência em geração de imagens por IA.
+- [Demis Hassabis](https://x.com/demishassabis) ★: Cofundador da DeepMind. Em agosto de 2026, trocou o cargo de CEO pelos de chairman do Google DeepMind e cientista-chefe da Alphabet.
 - [Emad Mostaque](https://x.com/EMostaque): Fundador da Stability AI (Stable Diffusion).
 - [Fei-Fei Li](https://x.com/drfeifei) ★: Professora em Stanford, pioneira no ImageNet e referência global em visão computacional e ética em IA.
 - [Gary Marcus](https://x.com/garymarcus)
@@ -474,8 +484,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Arthur Mensch](https://x.com/arthurmensch): Cofundador e CEO da Mistral AI.
 - [Liang Wenfeng](https://en.wikipedia.org/wiki/Liang_Wenfeng): Fundador e CEO da DeepSeek.
 - [Aravind Srinivas](https://x.com/AravSrinivas): Cofundador e CEO da Perplexity.
-- [Jeff Dean](https://x.com/JeffDean): Cientista-chefe do Google DeepMind e do Google Research.
-- [Noam Shazeer](https://en.wikipedia.org/wiki/Noam_Shazeer): Coautor do Transformer, cofundador da Character.AI e co-líder do Gemini.
+- [Jeff Dean](https://x.com/JeffDean): Ex-cientista-chefe do Google, onde trabalhou por 27 anos. Cofundou a Discovery Loop em 2026.
+- [Noam Shazeer](https://en.wikipedia.org/wiki/Noam_Shazeer): Coautor do Transformer e cofundador da Character.AI. Coliderou o Gemini no Google e anunciou a ida para a OpenAI em junho de 2026.
 - [Chris Olah](https://x.com/ch402): Cofundador da Anthropic e referência em interpretabilidade de redes neurais.
 - [Jürgen Schmidhuber](https://x.com/SchmidhuberAI): Pioneiro das redes neurais recorrentes (LSTM).
 - [Stuart Russell](https://en.wikipedia.org/wiki/Stuart_J._Russell): Professor em Berkeley e coautor do livro-texto mais usado de IA.
@@ -485,11 +495,11 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [AlphaSense](https://alpha-sense.com/) ★
 - [Brightwave](https://brightwave.io/)
-- [Cleo](https://cleo.com/) ★
+- [Cleo](https://web.meetcleo.com/) ★
 - [Numerai](https://numer.ai/)
 - [Perplexity Finance](https://perplexity.ai/finance) ★
-- [Power Bi](https://microsoft.com/power-platform/products/power-bi/)
-- [S&P Kensho](https://spglobal.com/spdji/en/indices/thematics/sp-kensho-global-artificial-intelligence-enablers-index/)
+- [Power BI](https://microsoft.com/power-platform/products/power-bi/)
+- [Kensho (S&P Global)](https://kensho.com/)
 - [Wealthfront](https://wealthfront.com/)
 - [Yahoo Finance AI](https://finance.yahoo.com/technology/ai/)
 
@@ -506,9 +516,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Mapify](https://mapify.so/)
 - [monday.com](https://monday.com)
 - [Motion](https://usemotion.com/) ★
-- [Notion](https://notion.so/) ★
+- [Notion](https://www.notion.com/) ★
 - [Reclaim](https://reclaim.ai/)
-- [Scribe](https://scribehow.com/)
+- [Scribe](https://scribe.com/)
 - [Rootly](https://rootly.com/)
 - [Salve](https://umsalve.com/)
 
@@ -535,23 +545,18 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nvidia](https://nvidia.com/) ★
 - [OpenAI](https://openai.com/) ★
 - [Oracle](https://oracle.com/)
-- [Pangram](https://pangram.com/)
 - [Palantir](https://palantir.com/)
 - [Perplexity](https://perplexity.ai/)
 - [Scale AI](https://scale.com/)
 - [Stability AI](https://stability.ai)
 - [SpaceXSI (ex-xAI)](https://spacexsi.com/)
 - [Mistral AI](https://mistral.ai/)
+- [Moonshot AI](https://www.moonshot.ai/)
+- [MiniMax](https://www.minimax.io/)
 
 ## IA de uso geral
 
-- [ChatGPT](https://chatgpt.com/) ★
-- [Claude](https://claude.ai/) ★
-- [Fal](https://fal.ai/)
-- [Gemini](https://gemini.google.com/) ★
 - [Genspark](https://genspark.ai/)
-- [Grok](https://grok.com/)
-- [Meta AI](https://meta.ai/)
 
 ## Idiomas com IA
 
@@ -614,16 +619,22 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Vectorizer](https://vectorizer.ai/)
 - [Vivago](https://vivago.ai/)
 - [Wan AI](https://wan.video/)
-- [ChatGPT Imagens](https://openai.com/index/introducing-4o-image-generation/) ★
+- [ChatGPT Imagens](https://openai.com/index/introducing-chatgpt-images-2-5/) ★
 
 ## Laboratórios de IA
 
 - [Allen Institute for AI](https://allenai.org)
-- [Copilot Labs](https://copilot.microsoft.com/labs/)
+- [Copilot Labs](https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-retired-copilot-features) 🪦
 - [Google Labs](https://labs.google/) ★
 - [Hugging Face](https://huggingface.co/) ★
 - [Jetson AI Lab](https://jetson-ai-lab.com/)
 - [Replicate](https://replicate.com/)
+- [Thinking Machines Lab](https://thinkingmachines.ai/)
+- [Safe Superintelligence](https://ssi.inc/)
+- [World Labs](https://worldlabs.ai/)
+- [AMI Labs](https://amilabs.xyz/)
+- [Mila](https://mila.quebec/en)
+- [EleutherAI](https://eleuther.ai/)
 
 ## Marketing com IA
 
@@ -637,8 +648,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Cuttable](https://cuttable.com/)
 - [Gan AI](https://gan.ai/)
 - [Jasper](https://jasper.ai/) ★
-- [Krisp](https://krisp.ai/)
-- [MarketMuse](https://marketmuse.com)
+- [MarketMuse](https://www.siteimprove.com/marketmuse/)
 - [Pietra](https://pietrastudio.com/)
 - [Sprout Social](https://sproutsocial.com/)
 - [Waymark](https://waymark.com/)
@@ -667,7 +677,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Opera One](https://opera.com/one)
 - [Polar](https://polarbrowser.com/)
 - [Sigma](https://sigmabrowser.com/)
-- [ChatGPT Atlas](https://chatgpt.com/atlas) ★
+- [ChatGPT Atlas](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement) ★ 🪦
+- [Obscura](https://www.obscura.sh/)
+- [Kitesurf](https://developers.cloudflare.com/browser-run/kitesurf/)
 
 ## Pacotes de IAs
 
@@ -689,7 +701,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 - [Connected Papers](https://connectedpapers.com/)
 - [Consensus](https://consensus.app/) ★
-- [Elicit](https://elicit.org/) ★
+- [Elicit](https://elicit.com/) ★
 - [Research Rabbit](https://researchrabbitapp.com/)
 - [Scispace](https://scispace.com/)
 - [scite](https://scite.ai)
@@ -697,15 +709,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Askable](https://www.askable.com/)
 - [Otio](https://otio.ai/)
 - [DeepJudge](https://www.deepjudge.ai/)
+- [AlphaFold Server](https://alphafoldserver.com/welcome)
 
 ## Plataforma de serviços com IA
 
 - [Alibaba Cloud AI](https://alibabacloud.com/solutions/ai)
 - [Amazon Web Services](https://aws.amazon.com/machine-learning/) ★
-- [Anthropic Claude](https://anthropic.com/claude) ★
+- [Anthropic Claude](https://claude.com/product/overview) ★
 - [Baidu AI Cloud](https://cloud.baidu.com/)
 - [DataRobot](https://datarobot.com)
-- [Google Cloud Vertex AI](https://cloud.google.com/vertex-ai) ★
+- [Gemini platform (Google Cloud)](https://cloud.google.com/gemini/platform) ★
 - [H2O.ai](https://h2o.ai)
 - [IBM Watsonx](https://ibm.com/watsonx)
 - [LangChain](https://langchain.com/)
@@ -713,12 +726,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Nvidia AI Solutions](https://nvidia.com/en-au/solutions/ai/)
 - [OpenAI Platform](https://platform.openai.com/) ★
 - [Oracle Cloud AI](https://oracle.com/artificial-intelligence/)
-- [Salesforce Einstein](https://salesforce.com/products/einstein/overview/)
+- [Salesforce AIforce](https://www.salesforce.com/artificial-intelligence/)
 - [SAP AI Core & AI Foundation](https://sap.com/products/artificial-intelligence.html)
 - [Tencent Cloud AI](https://tencentcloud.com/solutions/ai)
 - [Together AI](https://www.together.ai/)
 - [Lambda](https://lambda.com/)
 - [Kiln](https://kiln.app/)
+- [Fal](https://fal.ai/)
 
 ## Programação com IA
 
@@ -746,19 +760,19 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Replit](https://replit.com/)
 - [Rork](https://rork.com/)
 - [Screenshot to Code](https://screenshottocode.com/)
-- [Stitch](https://stitch.withgoogle.com/)
+- [Stitch](https://stitch.google.com/)
 - [Tabnine](https://www.tricentis.com/news/tricentis-acquires-tabnine) 🪦
 - [Tiptap](https://tiptap.dev/)
 - [UIBrainX](https://softlite.io/uibrainx/)
 - [Unicorn Platform](https://unicornplatform.com/)
 - [Wegic](https://wegic.ai/)
-- [Windsurf (Codeium)](https://windsurf.com/) ★
+- [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) ★
 - [Claude Code](https://claude.com/product/claude-code) ★
 - [v0](https://v0.app/)
 - [Gemini Code Assist (só para empresas)](https://codeassist.google/): EN: Gemini Code Assist (business only)
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli)
+- [Gemini CLI (só para empresas e API)](https://github.com/google-gemini/gemini-cli): EN: Gemini CLI (business and API only)
 - [Google Antigravity](https://antigravity.google/)
-- [JetBrains AI](https://www.jetbrains.com/ai/)
+- [JetBrains Air](https://www.jetbrains.com/air/)
 - [Aider](https://aider.chat/)
 - [Amp](https://ampcode.com/)
 - [OpenHands](https://www.openhands.dev/)
@@ -773,11 +787,16 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [uberdesigner](https://uberdesigner.ai/)
 - [Lapa MCP](https://www.lapa.ninja/mcp/)
 - [One Page Love MCP](https://onepagelove.com/mcp)
+- [OpenCode](https://opencode.ai/)
+- [Kilo](https://kilo.ai/)
+- [Factory](https://factory.com/)
+- [Ollama](https://ollama.com/)
+- [LM Studio](https://lmstudio.ai/)
 
 ## Prompting para IA
 
 - [AIPRM](https://aiprm.com/) ★
-- [Optimize for GPT](https://platform.openai.com/chat/edit?models=gpt-5&optimize=true)
+- [Optimize for GPT](https://developers.openai.com/api/docs/deprecations) 🪦
 - [PromptBase](https://promptbase.com/) ★
 - [PromptHub](https://prompthub.us/)
 - [PromptLayer](https://promptlayer.com/) 🪦
@@ -790,7 +809,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Retratos com IA
 
 - [Gemini](https://gemini.google.com/)
-- [Lensa](https://lensa-ai.com) ★
+- [Lensa](https://lensa.app/) ★
 - [Photo AI](https://photoai.com/) ★
 - [Remini](https://remini.ai/) ★
 - [Sora](https://sora.com/) 🪦
@@ -856,6 +875,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
 - [Token](https://en.wikipedia.org/wiki/Large_language_model#Tokenization): The minimal unit of text used by a language model (can be a word, part of a word, or even a character)
 - [Training](https://en.wikipedia.org/wiki/Training,_validation,_and_test_sets): The process of feeding the AI with data so it can learn patterns
+- [Retrieval-augmented generation](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
+- [Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
 
 ## Tradução com IA
 
@@ -883,11 +904,13 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Summarize](https://summarize.tech/)
 - [Transkriptor](https://transkriptor.com/)
 - [Voxtral](https://mistral.ai/news/voxtral)
-- [Zoom AI](https://zoom.us/)
+- [Zoom AI](https://www.zoom.com/)
 - [Granola](https://www.granola.ai/) ★
 - [Whisper](https://openai.com/index/whisper/)
 - [tl;dv](https://tldv.io/)
 - [Deepgram](https://deepgram.com/)
+- [AssemblyAI](https://www.assemblyai.com/)
+- [Wispr Flow](https://wisprflow.ai/)
 
 ## Vídeo com IA
 
@@ -900,7 +923,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Descript](https://descript.com/)
 - [Dream Machine](https://dream-machine.lumalabs.ai/)
 - [FlexClip](https://flexclip.com/)
-- [Genmo](https://genmo.ai/)
 - [Google Lumiere](https://lumiere-video.github.io/)
 - [Hailuo](https://hailuoai.video/)
 - [Haiper AI](https://haiper.ai/)
@@ -912,7 +934,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Kling AI](https://kling.ai/) ★
 - [Leonardo AI](https://leonardo.ai/)
 - [Live Portrait](https://liveportrait.github.io/)
-- [LTX](https://ltx.studio/)
+- [LTX](https://ltx.io/studio)
 - [Luma Labs](https://lumalabs.ai/)
 - [Midjourney](https://midjourney.com/)
 - [Mojo](https://mojo-app.com/)
@@ -923,17 +945,17 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [pxz](https://pxz.ai/)
 - [Rask](https://rask.ai/)
 - [Runware](https://runware.ai/)
-- [Runway](https://runwayml.com/)
+- [Runway](https://runway.com/)
 - [Seedance](https://seed.bytedance.com/en/seedance) ★
 - [Seedream](https://seed.bytedance.com/en/)
 - [Sora](https://sora.com/) 🪦
 - [Topaz Labs](https://topazlabs.com/)
 - [Unboring Reface](https://reface.ai/unboring/animate)
 - [Veed](https://veed.io/)
-- [Veo](https://gemini.google/overview/video-generation/) ★
+- [Gemini Omni (ex-Veo)](https://gemini.google/overview/video-generation/) ★
 - [Vidful](https://vidful.ai/)
 - [Vidnoz](https://vidnoz.com/)
-- [Vidu](https://vidu.studio/)
+- [Vidu](https://www.vidu.com/)
 - [Viggle](https://viggle.ai/)
 - [Vivago](https://vivago.ai/)
 - [Vizard](https://vizard.ai/)
@@ -945,6 +967,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Magi](https://sand.ai/) ★
 - [HappyWan](https://www.alibabacloud.com/en/campaign/happywan-ai-video-generation) ★
 - [Muse Video (Meta)](https://muse.ai/) ★
+- [Google Vids](https://workspace.google.com/products/vids/)
 
 
 # A Biblioteca de Programação
@@ -6688,7 +6711,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 914 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 913 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
@@ -7624,7 +7647,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Gail Anderson](https://en.wikipedia.org/wiki/Gail_Anderson_(graphic_designer))
 - [Kenya Hara](https://en.wikipedia.org/wiki/Kenya_Hara)
 - [Experimental Jetset](https://en.wikipedia.org/wiki/Experimental_Jetset)
-- [Julio Cesar Prava](https://www.behance.net/juliocesarprava)
 - [Bea Feitler](https://en.wikipedia.org/wiki/Bea_Feitler) ★ 🪦
 - [Aloísio Magalhães](https://en.wikipedia.org/wiki/Alo%C3%ADsio_Magalh%C3%A3es) 🪦
 - [Rogério Duarte](https://pt.wikipedia.org/wiki/Rog%C3%A9rio_Duarte) 🪦
