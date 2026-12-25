@@ -107,7 +107,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 736 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 736 itens · atualizada em 2026-12-25.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -6711,7 +6711,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 > Catálogo pesquisável de mídia impressa: conceitos de editoração, tipos de impressos, formatos de arquivo, softwares, produção gráfica, editoras, revistas, jornais, designers, pessoas e história.
 
-Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 913 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Print Media Library), com curadoria humana. Página: https://biblioverse.org/print/ · 913 itens · atualizada em 2026-12-25.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Conceitos fundamentais
