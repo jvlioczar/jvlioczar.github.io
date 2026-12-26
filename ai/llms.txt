@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 738 itens · atualizada em 2026-12-26.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 739 itens · atualizada em 2026-12-27.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -689,6 +689,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Factory](https://factory.com/)
 - [Ollama](https://ollama.com/)
 - [LM Studio](https://lmstudio.ai/)
+- [21st](https://21st.dev/)
 
 ## Prompting para IA
 
