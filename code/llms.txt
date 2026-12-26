@@ -1127,9 +1127,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Firebase Studio](https://firebase.studio/) 🪦
 - [Framer](https://framer.com/)
 - [Google AI Code Generation](https://cloud.google.com/use-cases/ai-code-generation)
-- [HeroUI](https://heroui.chat/)
+- [HeroUI Chat](https://heroui.chat/) 🪦
 - [Graphite](https://graphite.com/)
-- [Jules](https://jules.google.com/)
+- [Jules](https://jules.google/docs/changelog/) 🪦
 - [Kiro](https://kiro.dev/)
 - [Lovable](https://lovable.dev/) ★
 - [Magic Patterns](https://magicpatterns.com/)
@@ -1151,7 +1151,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Aider](https://aider.chat/)
 - [Amp](https://ampcode.com/)
 - [OpenHands](https://www.openhands.dev/)
-- [Continue](https://www.continue.dev/)
+- [Continue](https://www.continue.dev/) 🪦
 - [Qodo](https://www.qodo.ai/)
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Cursor](https://cursor.com/) ★

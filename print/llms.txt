@@ -684,7 +684,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Granta](https://granta.com/)
 - [Artforum](https://www.artforum.com/)
 - [Frieze](https://www.frieze.com/)
-- [Juxtapoz](https://www.juxtapoz.com/)
+- [Juxtapoz](https://www.juxtapoz.com/) 🪦
 
 ### Games e tecnologia
 

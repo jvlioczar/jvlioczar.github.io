@@ -137,6 +137,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Arthur](https://www.arthur.ai/)
 - [skills.sh](https://www.skills.sh/) ★
 - [Dify](https://dify.ai/)
+- [Brightwave](https://brightwave.io/)
 
 ## Agentes pessoais
 
@@ -292,7 +293,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Reka](https://reka.ai/)
 - [Solar Pro](https://console.upstage.ai/playground/chat)
 - [StepFun](https://stepfun.ai/)
-- [Yi-Large](https://app.fireworks.ai/playground)
+- [Yi-Large](https://fireworks.ai/models/yi-01-ai/yi-large)
 - [Z.ai](https://chat.z.ai/)
 - [Duck.ai](https://duck.ai/)
 - [Lumo (Proton)](https://lumo.proton.me/)
@@ -360,6 +361,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [White Bridge](https://whitebridge.ai/)
 - [Pangram](https://pangram.com/)
 - [Content Credentials Verify](https://verify.contentauthenticity.org/)
+- [Resemble AI](https://resemble.ai)
 
 ## Divulgadores de IAs
 
@@ -371,7 +373,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Miguel Lannes Fernandes](https://x.com/inventormiguel_)
 - [Paula Bernardes](https://x.com/PaulaBernar_des)
 - [Pedro Burgos](https://x.com/Burgos)
-- [Rachel Woods](https://x.com/rachel_l_woods): Ex-Facebook data scientist, CEO na DiviUp Agency e Founder da The AI Exchange.
+- [Rachel Woods](https://x.com/rachel_l_woods): Cofundadora da The AI Exchange, que ajuda pequenas empresas a usar IA. Trabalhou no Facebook.
 - [Two Minute Papers](https://youtube.com/@TwoMinutePapers) ★
 - [Victor Dias](https://youtube.com/@UniversoProgramado)
 - [Yannic Kilcher](https://youtube.com/@YannicKilcher)
@@ -445,7 +447,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [PlayHT](https://web.archive.org/web/2025/https://play.ht/) 🪦
 - [Polly](https://aws.amazon.com/polly/)
 - [Replica Studios](https://web.archive.org/web/2024/https://replicastudios.com/) 🪦
-- [Resemble AI](https://resemble.ai)
 - [Speechify](https://speechify.com/) ★
 - [Speechma](https://speechma.com/)
 - [TopMediai](https://topmediai.com/)
@@ -462,24 +463,24 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [David Holz](https://x.com/davidsholz): Fundador e CEO da Midjourney, referência em geração de imagens por IA.
 - [Demis Hassabis](https://x.com/demishassabis) ★: Cofundador da DeepMind. Em agosto de 2026, trocou o cargo de CEO pelos de chairman do Google DeepMind e cientista-chefe da Alphabet.
 - [Emad Mostaque](https://x.com/EMostaque): Fundador da Stability AI (Stable Diffusion).
-- [Fei-Fei Li](https://x.com/drfeifei) ★: Professora em Stanford, pioneira no ImageNet e referência global em visão computacional e ética em IA.
+- [Fei-Fei Li](https://x.com/drfeifei) ★: Professora em Stanford e criadora do ImageNet. Cofundou a World Labs, comprada pela AMD em novembro de 2026, e é cientista-chefe da AMD.
 - [Gary Marcus](https://x.com/garymarcus)
-- [Geoffrey Hinton](https://x.com/geoffreyhinton) ★: Ex-Google, conhecido como 'padrinho da IA'; crítico dos riscos da IA avançada.
-- [Ilya Sutskever](https://x.com/ilyasut) ★: Cofundador e ex-chief scientist da OpenAI, agora lidera a Safe Superintelligence Inc. (SSI).
+- [Geoffrey Hinton](https://x.com/geoffreyhinton) ★: Ex-Google, conhecido como 'padrinho da IA'. Alerta para os riscos da IA avançada.
+- [Ilya Sutskever](https://x.com/ilyasut) ★: Cofundador e ex-cientista-chefe da OpenAI. Lidera a Safe Superintelligence (SSI).
 - [Joy Buolamwini](https://x.com/jovialjoy): Fundadora da Algorithmic Justice League, pesquisadora e ativista pela justiça algorítmica.
 - [Logan Kilpatrick](https://x.com/OfficialLoganK): Líder de produto do Google AI Studio e da API Gemini, conhecido por divulgar novidades da IA.
 - [Mustafa Suleyman](https://x.com/mustafasuleymn): Cofundador da DeepMind, ex-CEO da Inflection AI e atual CEO da Microsoft AI.
 - [Reid Hoffman](https://x.com/reidhoffman): Cofundador do LinkedIn e grande investidor em IA (OpenAI, Anthropic, Inflection).
 - [Sam Altman](https://x.com/sama) ★: CEO da OpenAI, voz central no avanço dos modelos de linguagem.
 - [Timnit Gebru](https://x.com/timnitGebru): Ex-Google, fundadora do DAIR (Distributed AI Research Institute), destaque nos debates sobre ética e vieses em IA.
-- [Tristan Harris](https://x.com/tristanharris): Ex-Google, cofundador do Center for Humane Technology, crítico dos riscos sociais da IA.
-- [Yann LeCun](https://x.com/ylecun) ★: Um dos 'pais do deep learning', vencedor do Prêmio Turing e ex-cientista-chefe de IA da Meta.
+- [Tristan Harris](https://x.com/tristanharris): Ex-Google e cofundador do Center for Humane Technology. Alerta para os riscos sociais da IA.
+- [Yann LeCun](https://x.com/ylecun) ★: Um dos 'pais do deep learning', vencedor do Prêmio Turing e ex-cientista-chefe de IA da Meta. É presidente executivo do conselho da AMI Labs.
 - [Yoshua Bengio](https://x.com/yoshua_bengio) ★: Pesquisador da Universidade de Montreal, pioneiro em redes neurais profundas.
 - [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) ★: Cofundador e CEO da Nvidia, empresa dos chips que movem a IA moderna.
 - [Sundar Pichai](https://x.com/sundarpichai): CEO do Google e da Alphabet.
-- [Satya Nadella](https://x.com/satyanadella): CEO da Microsoft, principal parceira da OpenAI.
+- [Satya Nadella](https://x.com/satyanadella): CEO da Microsoft, uma das principais acionistas da OpenAI.
 - [Mark Zuckerberg](https://en.wikipedia.org/wiki/Mark_Zuckerberg): Fundador e CEO da Meta, criadora dos modelos Llama.
-- [Elon Musk](https://x.com/elonmusk): Cofundador da OpenAI e fundador da xAI (Grok).
+- [Elon Musk](https://x.com/elonmusk): Cofundador da OpenAI e fundador da xAI (Grok), comprada pela SpaceX em fevereiro de 2026.
 - [Greg Brockman](https://x.com/gdb): Cofundador e presidente da OpenAI.
 - [Mira Murati](https://x.com/miramurati): Ex-CTO da OpenAI e fundadora da Thinking Machines Lab.
 - [Daniela Amodei](https://en.wikipedia.org/wiki/Daniela_Amodei): Cofundadora e presidente da Anthropic.
@@ -496,7 +497,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Finanças com IA
 
 - [AlphaSense](https://alpha-sense.com/) ★
-- [Brightwave](https://brightwave.io/)
 - [Cleo](https://web.meetcleo.com/) ★
 - [Numerai](https://numer.ai/)
 - [Perplexity Finance](https://perplexity.ai/finance) ★
@@ -608,7 +608,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Photoroom](https://photoroom.com/)
 - [Playground](https://playground.com/)
 - [Recraft](https://recraft.ai/)
-- [Reve Image](https://preview.reve.art/)
+- [Reve Image](https://reve.com/)
 - [Runware](https://runware.ai/)
 - [RunDiffusion](https://rundiffusion.com/)
 - [Scenario](https://scenario.com/)
@@ -686,7 +686,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Pacotes de IAs
 
 - [Adobe Firefly](https://firefly.adobe.com/) ★
-- [Canva Magic Studio](https://canva.com/ai/) ★
+- [Canva Cora (ex-Canva AI)](https://www.canva.com/canva-cora/) ★
 - [ClipDrop](https://clipdrop.co/)
 - [Fotor](https://fotor.com/)
 - [Magnific AI (ex-Freepik AI)](https://www.magnific.com/ai/) ★
@@ -730,7 +730,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Oracle Cloud AI](https://oracle.com/artificial-intelligence/)
 - [Salesforce AIforce](https://www.salesforce.com/artificial-intelligence/)
 - [SAP AI Core & AI Foundation](https://sap.com/products/artificial-intelligence.html)
-- [Tencent Cloud AI](https://tencentcloud.com/solutions/ai)
+- [TokenHub (Tencent Cloud)](https://www.tencentcloud.com/products/tokenhub)
 - [Together AI](https://www.together.ai/)
 - [Lambda](https://lambda.com/)
 - [Kiln](https://kiln.app/)
@@ -750,9 +750,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Framer](https://framer.com/)
 - [GitHub Copilot](https://github.com/features/copilot) ★
 - [Google AI Code Generation](https://cloud.google.com/use-cases/ai-code-generation)
-- [HeroUI](https://heroui.chat/)
+- [HeroUI Chat](https://heroui.chat/) 🪦
 - [Graphite](https://graphite.com/)
-- [Jules](https://jules.google.com/)
+- [Jules](https://jules.google/docs/changelog/) 🪦
 - [Kiro](https://kiro.dev/)
 - [Lovable](https://lovable.dev/) ★
 - [Magic Patterns](https://magicpatterns.com/)
@@ -855,28 +855,28 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 ## Termos de IA
 
 - [AI alignment](https://en.wikipedia.org/wiki/AI_alignment)
-- [Algorithm](https://en.wikipedia.org/wiki/Algorithm): The set of rules or instructions that guide the functioning of AI
-- [Algorithmic bias](https://en.wikipedia.org/wiki/Algorithmic_bias): An unwanted tendency or distortion in AI results, inherited from data or design
-- [Artificial General Intelligence](https://en.wikipedia.org/wiki/Artificial_general_intelligence): The idea of an AI with broad cognitive capacity, like a human
-- [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) ★: Systems that simulate forms of human intelligence in machines
-- [Data](https://en.wikipedia.org/wiki/Data_(computing)): The 'fuel' of AI; without it, nothing works
-- [Deep learning](https://en.wikipedia.org/wiki/Deep_learning): Deep neural networks responsible for breakthroughs such as speech recognition, translation, and computer vision
-- [Explainability](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence): The effort to understand and make transparent the decisions taken by an AI model
-- [Fine-tuning](https://en.wikipedia.org/wiki/Fine-tuning_(machine_learning)): The process of taking a pre-trained model and adjusting it with specific data to make it more suitable for a task or style
-- [Generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) ★: Systems capable of creating new content (text, image, audio, video) based on learned patterns
+- [Algorithm](https://en.wikipedia.org/wiki/Algorithm): Conjunto de regras ou instruções que orienta o funcionamento da IA.
+- [Algorithmic bias](https://en.wikipedia.org/wiki/Algorithmic_bias): Tendência ou distorção indesejada nos resultados da IA, herdada dos dados ou do projeto.
+- [Artificial General Intelligence](https://en.wikipedia.org/wiki/Artificial_general_intelligence): Ideia de uma IA com capacidade cognitiva ampla, como a humana.
+- [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) ★: Sistemas que simulam formas de inteligência humana em máquinas.
+- [Data](https://en.wikipedia.org/wiki/Data_(computing)): O 'combustível' da IA: é a partir deles que os modelos aprendem.
+- [Deep learning](https://en.wikipedia.org/wiki/Deep_learning): Redes neurais profundas, responsáveis por avanços em reconhecimento de fala, tradução e visão computacional.
+- [Explainability](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence): Esforço para entender e tornar transparentes as decisões de um modelo de IA.
+- [Fine-tuning](https://en.wikipedia.org/wiki/Fine-tuning_(machine_learning)): Ajuste de um modelo já treinado com dados específicos, para adequá-lo a uma tarefa ou a um estilo.
+- [Generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) ★: Sistemas capazes de criar conteúdo novo (texto, imagem, áudio, vídeo) a partir de padrões aprendidos.
 - [Hallucination](https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence))
-- [Hyperparameter tuning](https://en.wikipedia.org/wiki/Hyperparameter_optimization): The fine adjustment of the 'knobs and levers' of the model (number of layers, learning rate, regularization, etc.), usually done during training to improve performance
-- [Inference](https://en.wikipedia.org/wiki/Inference): The act of AI applying what it has learned to respond or make decisions in real time
-- [Large Language Models](https://en.wikipedia.org/wiki/Large_language_model) ★: AIs trained on massive amounts of text to generate and understand natural language
-- [Machine learning](https://en.wikipedia.org/wiki/Machine_learning) ★: A subfield of AI that teaches systems to learn patterns from data
-- [Multimodal AI](https://en.wikipedia.org/wiki/Multimodal_learning): Models that process different types of input and output simultaneously (text, image, audio, etc.)
-- [Narrow AI](https://en.wikipedia.org/wiki/Artificial_intelligence#Narrow_vs._general_AI): AIs specialized in a specific task (e.g., movie recommendation, facial recognition)
-- [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network): Structures inspired by the human brain used to learn complex relationships between data
-- [Overfitting](https://en.wikipedia.org/wiki/Overfitting): When an AI learns the details of a dataset so well that it fails to generalize properly
-- [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering): The input (question or command) given to a language model
+- [Hyperparameter tuning](https://en.wikipedia.org/wiki/Hyperparameter_optimization): Ajuste das configurações do treinamento e do modelo, como número de camadas, taxa de aprendizado e regularização, para melhorar o desempenho.
+- [Inference](https://en.wikipedia.org/wiki/Inference): Uso do que a IA aprendeu para responder ou tomar decisões em tempo real.
+- [Large Language Models](https://en.wikipedia.org/wiki/Large_language_model) ★: IAs treinadas com enormes quantidades de texto para gerar e compreender linguagem natural.
+- [Machine learning](https://en.wikipedia.org/wiki/Machine_learning) ★: Área da IA que ensina sistemas a aprender padrões a partir de dados.
+- [Multimodal AI](https://en.wikipedia.org/wiki/Multimodal_learning): Modelos que processam diferentes tipos de entrada e saída ao mesmo tempo (texto, imagem, áudio etc.).
+- [Narrow AI](https://en.wikipedia.org/wiki/Artificial_intelligence#Narrow_vs._general_AI): IAs especializadas em uma tarefa específica, como recomendar filmes ou reconhecer rostos.
+- [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network): Estruturas inspiradas no cérebro humano, usadas para aprender relações complexas entre dados.
+- [Overfitting](https://en.wikipedia.org/wiki/Overfitting): Quando a IA aprende tão bem os detalhes de um conjunto de dados que não consegue generalizar.
+- [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering): Prática de elaborar instruções ou perguntas para obter melhores respostas de um modelo de linguagem.
 - [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
-- [Token](https://en.wikipedia.org/wiki/Large_language_model#Tokenization): The minimal unit of text used by a language model (can be a word, part of a word, or even a character)
-- [Training](https://en.wikipedia.org/wiki/Training,_validation,_and_test_sets): The process of feeding the AI with data so it can learn patterns
+- [Token](https://en.wikipedia.org/wiki/Large_language_model#Tokenization): Menor unidade de texto usada por um modelo de linguagem: uma palavra, parte dela ou até um caractere.
+- [Training](https://en.wikipedia.org/wiki/Training,_validation,_and_test_sets): Processo de alimentar a IA com dados para que ela aprenda padrões.
 - [Retrieval-augmented generation](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
 - [Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
 
@@ -2101,9 +2101,9 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Firebase Studio](https://firebase.studio/) 🪦
 - [Framer](https://framer.com/)
 - [Google AI Code Generation](https://cloud.google.com/use-cases/ai-code-generation)
-- [HeroUI](https://heroui.chat/)
+- [HeroUI Chat](https://heroui.chat/) 🪦
 - [Graphite](https://graphite.com/)
-- [Jules](https://jules.google.com/)
+- [Jules](https://jules.google/docs/changelog/) 🪦
 - [Kiro](https://kiro.dev/)
 - [Lovable](https://lovable.dev/) ★
 - [Magic Patterns](https://magicpatterns.com/)
@@ -2125,7 +2125,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Aider](https://aider.chat/)
 - [Amp](https://ampcode.com/)
 - [OpenHands](https://www.openhands.dev/)
-- [Continue](https://www.continue.dev/)
+- [Continue](https://www.continue.dev/) 🪦
 - [Qodo](https://www.qodo.ai/)
 - [CodeRabbit](https://www.coderabbit.ai/)
 - [Cursor](https://cursor.com/) ★
@@ -7395,7 +7395,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Granta](https://granta.com/)
 - [Artforum](https://www.artforum.com/)
 - [Frieze](https://www.frieze.com/)
-- [Juxtapoz](https://www.juxtapoz.com/)
+- [Juxtapoz](https://www.juxtapoz.com/) 🪦
 
 ### Games e tecnologia
 
@@ -8415,7 +8415,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The Art Newspaper](https://www.theartnewspaper.com/) ★
 - [Hyperallergic](https://hyperallergic.com/)
 - [Artforum](https://www.artforum.com/)
-- [Juxtapoz](https://www.juxtapoz.com/)
+- [Juxtapoz](https://www.juxtapoz.com/) 🪦
 - [Colossal](https://www.thisiscolossal.com/)
 
 ## Livros
@@ -17741,7 +17741,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 > Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia.
 
 Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 705 itens · atualizada em 2026-12-24.
-Legenda: ★ destaque da curadoria.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Crimes famosos
 
@@ -18556,7 +18556,7 @@ Legenda: ★ destaque da curadoria.
 - [CWA Dagger](https://en.wikipedia.org/wiki/Crime_Writers'_Association)
 - [Prêmio Agatha](https://pt.wikipedia.org/wiki/Agatha_Awards): EN: Agatha Award
 - [Prêmio Vladimir Herzog](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Vladimir_Herzog): EN: Vladimir Herzog Award
-- [Prêmio Esso de Jornalismo](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo): EN: Esso Journalism Award
+- [Prêmio Esso de Jornalismo](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo) 🪦: EN: Esso Journalism Award
 
 ## Prevenção e denúncia
 

@@ -3,7 +3,7 @@
 > Catálogo pesquisável de true crime: crimes famosos no Brasil e no mundo, atentados, acidentes e desastres, crimes contra a humanidade, seitas, conceitos, livros, filmes, podcasts, premiações e canais de prevenção e denúncia.
 
 Biblioteca temática da BiblioVerse (The True Crime Library), com curadoria humana. Página: https://biblioverse.org/truecrime/ · 705 itens · atualizada em 2026-12-24.
-Legenda: ★ destaque da curadoria.
+Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Crimes famosos
 
@@ -818,7 +818,7 @@ Legenda: ★ destaque da curadoria.
 - [CWA Dagger](https://en.wikipedia.org/wiki/Crime_Writers'_Association)
 - [Prêmio Agatha](https://pt.wikipedia.org/wiki/Agatha_Awards): EN: Agatha Award
 - [Prêmio Vladimir Herzog](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Vladimir_Herzog): EN: Vladimir Herzog Award
-- [Prêmio Esso de Jornalismo](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo): EN: Esso Journalism Award
+- [Prêmio Esso de Jornalismo](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_ExxonMobil_de_Jornalismo) 🪦: EN: Esso Journalism Award
 
 ## Prevenção e denúncia
 

@@ -558,7 +558,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [The Art Newspaper](https://www.theartnewspaper.com/) ★
 - [Hyperallergic](https://hyperallergic.com/)
 - [Artforum](https://www.artforum.com/)
-- [Juxtapoz](https://www.juxtapoz.com/)
+- [Juxtapoz](https://www.juxtapoz.com/) 🪦
 - [Colossal](https://www.thisiscolossal.com/)
 
 ## Livros
