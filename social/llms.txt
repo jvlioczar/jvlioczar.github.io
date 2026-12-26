@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores sites sociais por categoria: redes sociais, mensagens, fóruns, vídeo, avaliações, buscadores e ferramentas de análise. O projeto é minimalista e conta com uma biblioteca essencial sobre redes sociais, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 580 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Social Media Library), com curadoria humana. Página: https://biblioverse.org/social/ · 582 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Altruísmo e petições
@@ -725,3 +725,5 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [YTS (YIFY)](https://en.wikipedia.org/wiki/YIFY): Grupo de distribuição de filmes por torrent. Link para o artigo da Wikipédia.
 - [FitGirl Repacks](https://en.wikipedia.org/wiki/FitGirl_Repacks): Distribuidor de jogos piratas. Link para o artigo da Wikipédia.
 - [Antipaywall (Bye Bye Paywall)](https://byebyepaywall.com/): Ferramenta para ler matérias e artigos atrás de paywall.
+- [IMSLP](https://imslp.org/): Biblioteca de partituras de domínio público (Petrucci Music Library).
+- [Mutopia Project](https://www.mutopiaproject.org/): Partituras de música clássica com licença livre, para baixar e imprimir.
