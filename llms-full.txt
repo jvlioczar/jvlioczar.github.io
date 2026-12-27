@@ -6,11 +6,11 @@ A BiblioVerse tem bibliotecas temáticas com curadoria humana: os melhores sites
 
 Além disso, há projetos especiais que exploram um só tema em profundidade, de cultura, música e esportes a ética, ciência e política, em guias autorais com ferramentas interativas e sempre com fontes.
 
-O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.778 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
+O site é em português do Brasil, com versão em inglês em todas as páginas. São 24 bibliotecas com 14.777 links no total. Cada link de biblioteca abaixo aponta para um llms.txt com o catálogo completo daquela biblioteca, organizado por categoria. O arquivo https://biblioverse.org/llms-full.txt junta todos os catálogos em um só.
 
 ## Bibliotecas: Tecnologia
 
-- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (739 itens)
+- [Biblioteca de IAs](https://biblioverse.org/ai/llms.txt): As principais ferramentas de inteligência artificial, organizadas por uso. (738 itens)
 - [Biblioteca de Programação](https://biblioverse.org/code/llms.txt): Linguagens, cursos e ferramentas para aprender a programar. (1.012 itens)
 - [Biblioteca de Redes Sociais](https://biblioverse.org/social/llms.txt): Plataformas, ferramentas e recursos para criadores de conteúdo. (582 itens)
 - [Biblioteca de Web3](https://biblioverse.org/web3/llms.txt): Blockchain, carteiras e o ecossistema descentralizado. (480 itens)
@@ -107,7 +107,7 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 > Catálogo pesquisável das melhores ferramentas de IA por categoria. O projeto é minimalista e conta com uma biblioteca essencial sobre IAs, ideal para colocar nos favoritos do seu navegador.
 
-Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 739 itens · atualizada em 2026-12-27.
+Biblioteca temática da BiblioVerse (The AI Library), com curadoria humana. Página: https://biblioverse.org/ai/ · 738 itens · atualizada em 2026-12-27.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Agentes de IA
@@ -235,7 +235,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Artificial Analysis](https://artificialanalysis.ai/) ★
 - [Hugging Face Models](https://huggingface.co/models?sort=likes)
 - [Kaggle Game Arena](https://kaggle.com/game-arena)
-- [Papers with Code](https://web.archive.org/web/2025/https://paperswithcode.com/) 🪦
+- [Papers with Code](https://web.archive.org/web/20250701001916/https://paperswithcode.com/) 🪦
 - [Stanford HELM](https://crfm.stanford.edu/helm)
 - [SWE-bench](https://www.swebench.com/) ★
 - [OpenRouter](https://openrouter.ai/rankings)
@@ -256,7 +256,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Future Tools](https://futuretools.io/)
 - [Futurepedia](https://www.futurepedia.io/) ★
 - [Nextool AI](https://nextool.ai/)
-- [Offeo (site original fora do ar)](https://web.archive.org/web/2023/https://offeo.com/): EN: Offeo (original site offline)
+- [Offeo](https://web.archive.org/web/2023/https://offeo.com/) 🪦
 - [OpenTools.ai](https://opentools.ai)
 - [Product Hunt AI Agents](https://www.producthunt.com/categories/ai-agents)
 - [There's An AI For That](https://theresanaiforthat.com/) ★
@@ -373,7 +373,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Miguel Lannes Fernandes](https://x.com/inventormiguel_)
 - [Paula Bernardes](https://x.com/PaulaBernar_des)
 - [Pedro Burgos](https://x.com/Burgos)
-- [Rachel Woods](https://x.com/rachel_l_woods): Cofundadora da The AI Exchange, que ajuda pequenas empresas a usar IA. Trabalhou no Facebook.
+- [Rachel Woods](https://x.com/rachel_l_woods): Cofundadora da The AI Exchange e CEO da AMP, que treina pessoas e equipes para usar IA no trabalho. Trabalhou no Facebook.
 - [Two Minute Papers](https://youtube.com/@TwoMinutePapers) ★
 - [Victor Dias](https://youtube.com/@UniversoProgramado)
 - [Yannic Kilcher](https://youtube.com/@YannicKilcher)
@@ -418,7 +418,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Pinpoint](https://journaliststudio.google.com/pinpoint/)
 - [ProWritingAid](https://prowritingaid.com/)
 - [Quillbot](https://quillbot.com/) ★
-- [Reword (site original fora do ar)](https://web.archive.org/web/2024/https://reword.com/): EN: Reword (original site offline)
+- [Reword](https://web.archive.org/web/2024/https://reword.com/) 🪦
 - [Sudowrite](https://sudowrite.com)
 - [Type](https://type.ai/)
 - [Wordtune](https://wordtune.com/)
@@ -468,8 +468,8 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Geoffrey Hinton](https://x.com/geoffreyhinton) ★: Ex-Google, conhecido como 'padrinho da IA'. Alerta para os riscos da IA avançada.
 - [Ilya Sutskever](https://x.com/ilyasut) ★: Cofundador e ex-cientista-chefe da OpenAI. Lidera a Safe Superintelligence (SSI).
 - [Joy Buolamwini](https://x.com/jovialjoy): Fundadora da Algorithmic Justice League, pesquisadora e ativista pela justiça algorítmica.
-- [Logan Kilpatrick](https://x.com/OfficialLoganK): Líder de produto do Google AI Studio e da API Gemini, conhecido por divulgar novidades da IA.
-- [Mustafa Suleyman](https://x.com/mustafasuleymn): Cofundador da DeepMind, ex-CEO da Inflection AI e atual CEO da Microsoft AI.
+- [Logan Kilpatrick](https://x.com/OfficialLoganK): Trabalha no Google com o Gemini, o AI Studio e a API Gemini. É conhecido por divulgar novidades da IA.
+- [Mustafa Suleyman](https://x.com/mustafasuleyman): Cofundador da DeepMind, ex-CEO da Inflection AI e atual CEO da Microsoft AI.
 - [Reid Hoffman](https://x.com/reidhoffman): Cofundador do LinkedIn e grande investidor em IA (OpenAI, Anthropic, Inflection).
 - [Sam Altman](https://x.com/sama) ★: CEO da OpenAI, voz central no avanço dos modelos de linguagem.
 - [Timnit Gebru](https://x.com/timnitGebru): Ex-Google, fundadora do DAIR (Distributed AI Research Institute), destaque nos debates sobre ética e vieses em IA.
@@ -893,7 +893,6 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 
 ## Transcrição com IA
 
-- [Aimbly](https://aimbly.co/)
 - [Amazon Transcribe](https://aws.amazon.com/pm/transcribe)
 - [Azure Speech Service](https://speech.microsoft.com/portal)
 - [Fireflies](https://fireflies.ai/) ★
@@ -904,7 +903,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [Laxis](https://laxis.com/)
 - [Otter.ai](https://otter.ai) ★
 - [Rev](https://rev.ai/)
-- [Summarize](https://summarize.tech/)
+- [Summarize](https://web.archive.org/web/20260507164753/https://www.summarize.tech/) 🪦
 - [Transkriptor](https://transkriptor.com/)
 - [Voxtral](https://mistral.ai/news/voxtral)
 - [Zoom AI](https://www.zoom.com/)
@@ -928,7 +927,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [FlexClip](https://flexclip.com/)
 - [Google Lumiere](https://lumiere-video.github.io/)
 - [Hailuo](https://hailuoai.video/)
-- [Haiper AI](https://haiper.ai/)
+- [Haiper AI](https://web.archive.org/web/20250226120736/https://haiper.ai/home) 🪦
 - [Hera](https://hera.video/)
 - [Higgsfield](https://higgsfield.ai/) ★
 - [Hunyuan Video](https://github.com/Tencent-Hunyuan/HunyuanVideo)
