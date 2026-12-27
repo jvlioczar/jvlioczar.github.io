@@ -2,7 +2,7 @@
 
 > Catálogo pesquisável dos melhores recursos para aprender idiomas por categoria. Uma biblioteca essencial para estudantes de línguas, professores e curiosos.
 
-Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 262 itens · atualizada em 2026-12-24.
+Biblioteca temática da BiblioVerse (The Language Learning Library), com curadoria humana. Página: https://biblioverse.org/language/ · 263 itens · atualizada em 2026-12-24.
 Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou serviço encerrado.
 
 ## Aplicativos de Idiomas
@@ -341,3 +341,7 @@ Legenda: ★ destaque da curadoria · 🪦 pessoa falecida, banda desfeita ou se
 - [RescueTime](https://www.rescuetime.com/)
 - [Todoist](https://todoist.com/)
 - [Zotero](https://www.zotero.org/)
+
+## Poliglotas e criadores de conteúdo
+
+- [Yuji Beleza](https://www.instagram.com/yuji_beleza/)
