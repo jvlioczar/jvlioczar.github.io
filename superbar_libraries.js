@@ -47,7 +47,7 @@
     kind: 'libraries',
     ctaUrl: 'https://biblioverse.org/#projetos',
     currentGroupFirst: false,
-    colors: { bg: 'linear-gradient(90deg,#3b66e6,#6a4be8)', fg: '#fff', accent: '#6a4be8', hover: '#4f7cff', link: 'var(--p-link)',
+    colors: { bg: 'linear-gradient(90deg,#3b66e6,#6a4be8)', fg: '#fff', accent: '#6a4be8', current: '#6a4be8', hover: '#4f7cff', link: 'var(--p-link)',
               thumb: 'linear-gradient(180deg,#4f7cff,#7a5cff,#b445ff)', countBg: 'rgba(255,255,255,.92)', ctaText: '#fff' },
     text: {
       pt: { tagline: 'Um projeto {b}', others: 'Outras bibliotecas', list: 'Bibliotecas', panel: 'Bibliotecas BiblioVerse', ctaTitle: 'Conheça os projetos especiais', ctaText: 'Guias e sites sobre ética, IA, música, cultura e esportes.', close: 'Fechar', home: 'Página inicial da BiblioVerse', here: 'você está aqui', all: 'Conhecer a BiblioVerse', open: 'Abrir a lista de bibliotecas', by: 'Criado por' },
@@ -168,7 +168,7 @@
     // o item atual leva a etiqueta "você está aqui" para a segunda linha
     '.bvbar-item:has(.tag){flex-wrap:wrap;row-gap:0;}',
     '.bvbar-item:has(.tag) .tag{flex-basis:100%;padding-left:34px;line-height:1.3;}',
-    '.bvbar-item.is-current{border-color:' + C.accent + ';background:rgba(106,75,232,.16);background:color-mix(in srgb,' + C.accent + ' 16%,transparent);}',
+    '.bvbar-item.is-current{border-color:' + C.current + ';background:rgba(106,75,232,.16);background:color-mix(in srgb,' + C.current + ' 16%,transparent);}',
     // botão que sugere a outra metade da BiblioVerse
     '.bvbar-cta{display:flex;align-items:center;gap:12px;margin-top:16px;padding:12px 14px;border-radius:12px;text-decoration:none;background:' + C.bg + ';color:' + C.fg + ';border:1px solid transparent;}',
     '.bvbar-cta:hover,.bvbar-cta:focus-visible{border-color:' + C.fg + ';outline:none;}',

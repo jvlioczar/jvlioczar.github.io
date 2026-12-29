@@ -43,7 +43,7 @@
     kind: 'libraries',
     ctaUrl: 'https://biblioverse.org/#projetos',
     currentGroupFirst: false,
-    colors: { bg: 'linear-gradient(90deg,#3b66e6,#6a4be8)', fg: '#fff', accent: '#6a4be8', hover: '#4f7cff', link: 'var(--p-link)',
+    colors: { bg: 'linear-gradient(90deg,#3b66e6,#6a4be8)', fg: '#fff', accent: '#6a4be8', current: '#6a4be8', hover: '#4f7cff', link: 'var(--p-link)',
               thumb: 'linear-gradient(180deg,#4f7cff,#7a5cff,#b445ff)', countBg: 'rgba(255,255,255,.92)', ctaText: '#fff' },
     text: {
       pt: { tagline: 'Um projeto {b}', others: 'Outras bibliotecas', list: 'Bibliotecas', panel: 'Bibliotecas BiblioVerse', ctaTitle: 'Conheça os projetos especiais', ctaText: 'Guias e sites sobre ética, IA, música, cultura e esportes.', close: 'Fechar', home: 'Página inicial da BiblioVerse', here: 'você está aqui', all: 'Conhecer a BiblioVerse', open: 'Abrir a lista de bibliotecas', by: 'Criado por' },

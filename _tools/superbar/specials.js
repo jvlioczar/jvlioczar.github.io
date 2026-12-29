@@ -17,7 +17,8 @@
  *        <nav id="bvbar" ... data-bg="#0b3d2e" data-fg="#ffffff" data-accent="#1f9d6b">
  *   --bvbar-bg     fundo da barra e do botão das bibliotecas (cor ou gradiente)
  *   --bvbar-fg     texto e ícones sobre esse fundo
- *   --bvbar-accent destaques: número da pílula, item atual, bordas ao passar o mouse, rolagem.
+ *   --bvbar-accent destaques: número da pílula, bordas ao passar o mouse, rolagem.
+ *                  O item atual ("você está aqui") usa sempre o roxo da BiblioVerse, igual em todos os sites.
  *                  Se não contrastar com --bvbar-fg (4,5:1), o número da pílula usa a cor de --bvbar-bg.
  *   Use no placeholder da barra o mesmo fundo de --bvbar-bg, para a cor não piscar ao carregar.
  *
@@ -55,7 +56,7 @@
     ctaUrl: 'https://biblioverse.org/#bibliotecas',
     currentGroupFirst: true,
     colors: { bg: 'var(--bvbar-bg,linear-gradient(90deg,#3b66e6,#6a4be8))', fg: 'var(--bvbar-fg,#fff)', accent: 'var(--bvbar-accent,#6a4be8)',
-              hover: 'var(--bvbar-accent,#6a4be8)', link: 'var(--p-text)', thumb: 'var(--bvbar-accent,#6a4be8)',
+              hover: 'var(--bvbar-accent,#6a4be8)', link: 'var(--p-text)', thumb: 'var(--bvbar-accent,#6a4be8)', current: '#6a4be8',
               countBg: 'var(--bvbar-fg,#fff)', ctaText: 'var(--bvbar-fg,#fff)' },
     text: {
       pt: { tagline: 'Um projeto {b}', others: 'Outros projetos', list: 'Projetos especiais', panel: 'Projetos especiais', moreOthers: 'Outros projetos especiais', moreIn: 'Mais em {g}', ctaTitle: 'Conheça as bibliotecas', ctaText: 'Bibliotecas temáticas com os melhores sites, apps e ferramentas.', close: 'Fechar', home: 'Página inicial da BiblioVerse', here: 'você está aqui', all: 'Conhecer a BiblioVerse', open: 'Abrir a lista de projetos especiais', by: 'Criado por' },

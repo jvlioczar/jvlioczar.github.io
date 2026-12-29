@@ -943,7 +943,10 @@
         "en": "Every objection to human emancipation deserves to be taken seriously: 225 arguments against equal consideration between people, in their strongest form, with what they get right and where they fail."
       },
       "logo": "images/projects/peloshumanos.svg",
-      "llms": true
+      "llms": true,
+      "aliases": [
+        "forthehumans"
+      ]
     },
     {
       "key": "questaodeetica",

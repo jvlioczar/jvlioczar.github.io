@@ -17,7 +17,8 @@
  *        <nav id="bvbar" ... data-bg="#0b3d2e" data-fg="#ffffff" data-accent="#1f9d6b">
  *   --bvbar-bg     fundo da barra e do botão das bibliotecas (cor ou gradiente)
  *   --bvbar-fg     texto e ícones sobre esse fundo
- *   --bvbar-accent destaques: número da pílula, item atual, bordas ao passar o mouse, rolagem.
+ *   --bvbar-accent destaques: número da pílula, bordas ao passar o mouse, rolagem.
+ *                  O item atual ("você está aqui") usa sempre o roxo da BiblioVerse, igual em todos os sites.
  *                  Se não contrastar com --bvbar-fg (4,5:1), o número da pílula usa a cor de --bvbar-bg.
  *   Use no placeholder da barra o mesmo fundo de --bvbar-bg, para a cor não piscar ao carregar.
  *
@@ -59,7 +60,7 @@
     ctaUrl: 'https://biblioverse.org/#bibliotecas',
     currentGroupFirst: true,
     colors: { bg: 'var(--bvbar-bg,linear-gradient(90deg,#3b66e6,#6a4be8))', fg: 'var(--bvbar-fg,#fff)', accent: 'var(--bvbar-accent,#6a4be8)',
-              hover: 'var(--bvbar-accent,#6a4be8)', link: 'var(--p-text)', thumb: 'var(--bvbar-accent,#6a4be8)',
+              hover: 'var(--bvbar-accent,#6a4be8)', link: 'var(--p-text)', thumb: 'var(--bvbar-accent,#6a4be8)', current: '#6a4be8',
               countBg: 'var(--bvbar-fg,#fff)', ctaText: 'var(--bvbar-fg,#fff)' },
     text: {
       pt: { tagline: 'Um projeto {b}', others: 'Outros projetos', list: 'Projetos especiais', panel: 'Projetos especiais', moreOthers: 'Outros projetos especiais', moreIn: 'Mais em {g}', ctaTitle: 'Conheça as bibliotecas', ctaText: 'Bibliotecas temáticas com os melhores sites, apps e ferramentas.', close: 'Fechar', home: 'Página inicial da BiblioVerse', here: 'você está aqui', all: 'Conhecer a BiblioVerse', open: 'Abrir a lista de projetos especiais', by: 'Criado por' },
@@ -87,7 +88,7 @@
     {"key": "politicaparainiciantes", "group": "beginners", "icon": "🏛️", "url": "https://politicaparainiciantes.biblioverse.org", "name": {"pt": "Política Para Iniciantes", "en": "Politics for Beginners", "es": "Política para principiantes", "fr": "La politique pour débutants", "de": "Politik für Einsteiger", "it": "Politica per principianti"}},
     {"key": "eticaparainiciantes", "group": "beginners", "icon": "⚖️", "url": "https://eticaparainiciantes.biblioverse.org", "name": {"pt": "Ética Para Iniciantes", "en": "Ethics for Beginners", "es": "Ética para principiantes", "fr": "L’éthique pour débutants", "de": "Ethik für Einsteiger", "it": "Etica per principianti"}},
     {"key": "cienciaparainiciantes", "group": "beginners", "icon": "🔬", "url": "https://cienciaparainiciantes.biblioverse.org", "name": {"pt": "Ciência Para Iniciantes", "en": "Science for Beginners", "es": "Ciencia para principiantes", "fr": "La science pour débutants", "de": "Wissenschaft für Einsteiger", "it": "Scienza per principianti"}},
-    {"key": "peloshumanos", "group": "humans", "icon": "🤝", "url": {"pt": "https://peloshumanos.biblioverse.org", "en": "https://forthehumans.biblioverse.org"}, "name": {"pt": "Guia de Argumentação Pelos Humanos", "en": "For the Humans", "es": "Guia de Argumentação Pelos Humanos", "fr": "Guia de Argumentação Pelos Humanos", "de": "Guia de Argumentação Pelos Humanos", "it": "Guia de Argumentação Pelos Humanos"}},
+    {"key": "peloshumanos", "aliases": ["forthehumans"], "group": "humans", "icon": "🤝", "url": {"pt": "https://peloshumanos.biblioverse.org", "en": "https://forthehumans.biblioverse.org"}, "name": {"pt": "Guia de Argumentação Pelos Humanos", "en": "For the Humans", "es": "Guia de Argumentação Pelos Humanos", "fr": "Guia de Argumentação Pelos Humanos", "de": "Guia de Argumentação Pelos Humanos", "it": "Guia de Argumentação Pelos Humanos"}},
     {"key": "questaodeetica", "group": "animals", "icon": "👁️", "url": {"pt": "https://sentienceandethics.org/pt", "en": "https://sentienceandethics.org", "es": "https://sentienceandethics.org/es"}, "name": {"pt": "Senciência e Ética", "en": "Sentience and Ethics", "es": "Sintiencia y Ética", "fr": "Sentience and Ethics", "de": "Sentience and Ethics", "it": "Sentience and Ethics"}},
     {"key": "pelosanimais", "aliases": ["fortheanimals"], "group": "animals", "icon": "🐾", "url": {"pt": "https://pelosanimais.biblioverse.org", "en": "https://fortheanimals.biblioverse.org"}, "name": {"pt": "Guia de Argumentação Pelos Animais", "en": "For the Animals: An Argument Guide", "es": "Guía de argumentación por los animales", "fr": "Guide d’argumentation pour les animaux", "de": "Argumentationsleitfaden für die Tiere", "it": "Guida all’argomentazione per gli animali"}},
     {"key": "ethicalfood", "group": "animals", "icon": "🥗", "url": {"pt": "https://ethicalfood.biblioverse.org/pt/", "en": "https://ethicalfood.biblioverse.org"}, "name": {"pt": "Guia de Alimentos Éticos", "en": "Ethical Food Guide", "es": "Guía de Alimentos Éticos", "fr": "Guide des aliments éthiques", "de": "Leitfaden für ethische Lebensmittel", "it": "Guida agli alimenti etici"}},
@@ -185,7 +186,7 @@
     // o item atual leva a etiqueta "você está aqui" para a segunda linha
     '.bvbar-item:has(.tag){flex-wrap:wrap;row-gap:0;}',
     '.bvbar-item:has(.tag) .tag{flex-basis:100%;padding-left:34px;line-height:1.3;}',
-    '.bvbar-item.is-current{border-color:' + C.accent + ';background:rgba(106,75,232,.16);background:color-mix(in srgb,' + C.accent + ' 16%,transparent);}',
+    '.bvbar-item.is-current{border-color:' + C.current + ';background:rgba(106,75,232,.16);background:color-mix(in srgb,' + C.current + ' 16%,transparent);}',
     // botão que sugere a outra metade da BiblioVerse
     '.bvbar-cta{display:flex;align-items:center;gap:12px;margin-top:16px;padding:12px 14px;border-radius:12px;text-decoration:none;background:' + C.bg + ';color:' + C.fg + ';border:1px solid transparent;}',
     '.bvbar-cta:hover,.bvbar-cta:focus-visible{border-color:' + C.fg + ';outline:none;}',
