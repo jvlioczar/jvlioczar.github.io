@@ -167,6 +167,17 @@
           "de": "Beziehungen",
           "it": "Relazioni"
         }
+      },
+      {
+        "key": "people",
+        "name": {
+          "pt": "Pessoas famosas",
+          "en": "Famous People",
+          "es": "Personas famosas",
+          "fr": "Personnes célèbres",
+          "de": "Berühmte Menschen",
+          "it": "Persone famose"
+        }
       }
     ]
   },
@@ -915,10 +926,13 @@
       "key": "peloshumanos",
       "group": "humans",
       "icon": "🤝",
-      "url": "https://peloshumanos.biblioverse.org",
+      "url": {
+        "pt": "https://peloshumanos.biblioverse.org",
+        "en": "https://forthehumans.biblioverse.org"
+      },
       "name": {
         "pt": "Guia de Argumentação Pelos Humanos",
-        "en": "Guia de Argumentação Pelos Humanos",
+        "en": "For the Humans",
         "es": "Guia de Argumentação Pelos Humanos",
         "fr": "Guia de Argumentação Pelos Humanos",
         "de": "Guia de Argumentação Pelos Humanos",
@@ -926,7 +940,7 @@
       },
       "summary": {
         "pt": "Toda objeção à emancipação humana merece ser levada a sério: 225 argumentos contra a igual consideração entre as pessoas, na versão mais forte, com o que acertam e onde falham.",
-        "en": "Every objection to human emancipation deserves to be taken seriously: 225 arguments against equal consideration between people, in their strongest form, with what they get right and where they fail (in Portuguese)."
+        "en": "Every objection to human emancipation deserves to be taken seriously: 225 arguments against equal consideration between people, in their strongest form, with what they get right and where they fail."
       },
       "logo": "images/projects/peloshumanos.svg",
       "llms": true
@@ -1005,6 +1019,21 @@
       },
       "logo": "images/projects/ethicalfood.svg",
       "llms": true
+    },
+    {
+      "key": "debatecomvegano",
+      "group": "animals",
+      "icon": "🗣️",
+      "url": "https://debatecomvegano.biblioverse.org",
+      "name": {
+        "pt": "Debata com um vegano!",
+        "en": "Debata com um vegano!"
+      },
+      "summary": {
+        "pt": "Um desafio de 1 minuto e 45: teste seus argumentos sobre ética animal contra um debatedor vegano e receba um veredito lógico claro.",
+        "en": "A 1 minute 45 challenge: test your arguments on animal ethics against a vegan debater and get a clear logical verdict (in Portuguese)."
+      },
+      "logo": "images/projects/debatecomvegano.svg"
     },
     {
       "key": "aihistory",
@@ -1381,6 +1410,42 @@
         "thelovetheory"
       ],
       "llms": true
+    },
+    {
+      "key": "famousphilosophers",
+      "group": "people",
+      "icon": "🏛️",
+      "url": {
+        "pt": "https://famousphilosophers.biblioverse.org/br/",
+        "en": "https://famousphilosophers.biblioverse.org"
+      },
+      "name": {
+        "pt": "Filósofos Famosos",
+        "en": "Famous Philosophers"
+      },
+      "summary": {
+        "pt": "Os filósofos mais famosos e importantes, em 261 rankings por área, país e tema.",
+        "en": "The most famous and important philosophers, in 261 rankings by area, country and topic."
+      },
+      "logo": "images/projects/famousphilosophers.svg"
+    },
+    {
+      "key": "famousphotographers",
+      "group": "people",
+      "icon": "📷",
+      "url": {
+        "pt": "https://famousphotographers.biblioverse.org/br/",
+        "en": "https://famousphotographers.biblioverse.org"
+      },
+      "name": {
+        "pt": "Fotógrafos Famosos",
+        "en": "Famous Photographers"
+      },
+      "summary": {
+        "pt": "Os fotógrafos mais famosos do mundo, em listas por país, gênero, rede social e prêmio.",
+        "en": "The most famous photographers in the world, in lists by country, genre, social network and award."
+      },
+      "logo": "images/projects/famousphotographers.svg"
     }
   ],
   "hub": {

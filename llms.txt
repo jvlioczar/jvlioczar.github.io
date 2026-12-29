@@ -67,17 +67,18 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Lendas do Futebol Brasileiro (LFB)](https://lendasdofutebolbrasileiro.biblioverse.org/llms.txt): As seleções de todos os tempos da Seleção Brasileira e de 74 clubes do Brasil.
 - [Os Maiores Clubes do Futebol Mundial](https://biggestclubs.biblioverse.org/llms.txt): Ranking de 451 clubes de 19 países pelos títulos mundiais, continentais e nacionais.
 
+## Projetos especiais: Ética animal
+
+- [Debata com um vegano!](https://debatecomvegano.biblioverse.org): Um desafio de 1 minuto e 45: teste seus argumentos sobre ética animal contra um debatedor vegano e receba um veredito lógico claro.
+- [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org/llms.txt): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
+- [Guia de Argumentação Pelos Animais](https://pelosanimais.biblioverse.org/llms.txt): Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.
+- [Senciência e Ética](https://sentienceandethics.org/pt/llms.txt): Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.
+
 ## Projetos especiais: Para iniciantes
 
 - [Ciência Para Iniciantes](https://cienciaparainiciantes.biblioverse.org/llms.txt): Guia de ciência em três níveis: método científico, evidência e como separar ciência de pseudociência.
 - [Ética Para Iniciantes](https://eticaparainiciantes.biblioverse.org/llms.txt): Guia de ética em três níveis: teorias, círculo moral, grandes dilemas e filósofos, sempre com fontes.
 - [Política Para Iniciantes](https://politicaparainiciantes.biblioverse.org/llms.txt): Guia de política em três níveis, com ferramentas interativas e dossiês dos partidos brasileiros.
-
-## Projetos especiais: Ética animal
-
-- [Guia de Alimentos Éticos](https://ethicalfood.biblioverse.org/llms.txt): Diretório e mapa de quase 2.300 empresas de proteína alternativa em 71 países.
-- [Guia de Argumentação Pelos Animais](https://pelosanimais.biblioverse.org/llms.txt): Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.
-- [Senciência e Ética](https://sentienceandethics.org/pt/llms.txt): Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.
 
 ## Projetos especiais: Inteligência Artificial
 
@@ -88,6 +89,11 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 - [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.880 artistas, instrumentistas, músicas, discos, prêmios e realities.
 - [Tipos de Rock](https://typesofrock.biblioverse.org/llms.txt): 103 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
+
+## Projetos especiais: Pessoas famosas
+
+- [Filósofos Famosos](https://famousphilosophers.biblioverse.org/br/): Os filósofos mais famosos e importantes, em 261 rankings por área, país e tema.
+- [Fotógrafos Famosos](https://famousphotographers.biblioverse.org/br/): Os fotógrafos mais famosos do mundo, em listas por país, gênero, rede social e prêmio.
 
 ## Projetos especiais: Direitos humanos
 
