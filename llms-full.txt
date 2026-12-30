@@ -80,6 +80,12 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Ética Para Iniciantes](https://eticaparainiciantes.biblioverse.org/llms.txt): Guia de ética em três níveis: teorias, círculo moral, grandes dilemas e filósofos, sempre com fontes.
 - [Política Para Iniciantes](https://politicaparainiciantes.biblioverse.org/llms.txt): Guia de política em três níveis, com ferramentas interativas e dossiês dos partidos brasileiros.
 
+## Projetos especiais: Pessoas famosas
+
+- [Designers Famosos](https://famousdesigners.biblioverse.org/br/): Os designers mais famosos do mundo, em listas por categoria e país.
+- [Filósofos Famosos](https://famousphilosophers.biblioverse.org/br/): Os filósofos mais famosos e importantes, em 261 rankings por área, país e tema.
+- [Fotógrafos Famosos](https://famousphotographers.biblioverse.org/br/): Os fotógrafos mais famosos do mundo, em listas por país, gênero, rede social e prêmio.
+
 ## Projetos especiais: Inteligência Artificial
 
 - [Curated AI](https://curatedai.biblioverse.org/llms.txt): Catálogo dos melhores projetos feitos com inteligência artificial e curados por humanos.
@@ -89,11 +95,6 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 
 - [Música Brasileira](https://brazilianmusic.biblioverse.org/llms.txt): O catálogo bilíngue da música do Brasil: 21 famílias de gêneros, +1.880 artistas, instrumentistas, músicas, discos, prêmios e realities.
 - [Tipos de Rock](https://typesofrock.biblioverse.org/llms.txt): 103 gêneros de rock em uma árvore interativa, com história, som, genealogia e artistas.
-
-## Projetos especiais: Pessoas famosas
-
-- [Filósofos Famosos](https://famousphilosophers.biblioverse.org/br/): Os filósofos mais famosos e importantes, em 261 rankings por área, país e tema.
-- [Fotógrafos Famosos](https://famousphotographers.biblioverse.org/br/): Os fotógrafos mais famosos do mundo, em listas por país, gênero, rede social e prêmio.
 
 ## Projetos especiais: Direitos humanos
 

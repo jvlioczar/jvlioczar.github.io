@@ -110,7 +110,8 @@
     {"key": "fpshalloffame", "group": "sports", "icon": "🎯", "url": {"pt": "https://fpshalloffame.biblioverse.org/pt/", "en": "https://fpshalloffame.biblioverse.org"}, "name": {"pt": "FPS Hall of Fame", "en": "FPS Hall of Fame"}},
     {"key": "lovetheory", "aliases": ["thelovetheory"], "group": "relationships", "icon": "💗", "url": {"pt": "https://lovetheory.biblioverse.org/pt/", "en": "https://lovetheory.biblioverse.org"}, "name": {"pt": "The Love Theory", "en": "The Love Theory"}},
     {"key": "famousphilosophers", "group": "people", "icon": "🏛️", "url": {"pt": "https://famousphilosophers.biblioverse.org/br/", "en": "https://famousphilosophers.biblioverse.org"}, "name": {"pt": "Filósofos Famosos", "en": "Famous Philosophers"}},
-    {"key": "famousphotographers", "group": "people", "icon": "📷", "url": {"pt": "https://famousphotographers.biblioverse.org/br/", "en": "https://famousphotographers.biblioverse.org"}, "name": {"pt": "Fotógrafos Famosos", "en": "Famous Photographers"}}
+    {"key": "famousphotographers", "group": "people", "icon": "📷", "url": {"pt": "https://famousphotographers.biblioverse.org/br/", "en": "https://famousphotographers.biblioverse.org"}, "name": {"pt": "Fotógrafos Famosos", "en": "Famous Photographers"}},
+    {"key": "famousdesigners", "group": "people", "icon": "✒️", "url": {"pt": "https://famousdesigners.biblioverse.org/br/", "en": "https://famousdesigners.biblioverse.org"}, "name": {"pt": "Designers Famosos", "en": "Famous Designers"}}
   ];
 
   // ── Shared by both bars. Expects BAR (from libraries.js / specials.js) and ITEMS, GROUPS (from catalog.json). ──

@@ -1449,6 +1449,24 @@
         "en": "The most famous photographers in the world, in lists by country, genre, social network and award."
       },
       "logo": "images/projects/famousphotographers.svg"
+    },
+    {
+      "key": "famousdesigners",
+      "group": "people",
+      "icon": "✒️",
+      "url": {
+        "pt": "https://famousdesigners.biblioverse.org/br/",
+        "en": "https://famousdesigners.biblioverse.org"
+      },
+      "name": {
+        "pt": "Designers Famosos",
+        "en": "Famous Designers"
+      },
+      "summary": {
+        "pt": "Os designers mais famosos do mundo, em listas por categoria e país.",
+        "en": "The most famous designers in the world, in lists by category and country."
+      },
+      "logo": "images/projects/famousdesigners.svg"
     }
   ],
   "hub": {
