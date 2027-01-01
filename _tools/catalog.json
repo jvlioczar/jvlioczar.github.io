@@ -1467,6 +1467,24 @@
         "en": "The most famous designers in the world, in lists by category and country."
       },
       "logo": "images/projects/famousdesigners.svg"
+    },
+    {
+      "key": "famousvegans",
+      "group": "people",
+      "icon": "🌱",
+      "url": {
+        "pt": "https://famousvegans.biblioverse.org/br/",
+        "en": "https://famousvegans.biblioverse.org"
+      },
+      "name": {
+        "pt": "Veganos Famosos",
+        "en": "Famous Vegans"
+      },
+      "summary": {
+        "pt": "Os veganos mais famosos do mundo, em listas por categoria e país.",
+        "en": "The most famous vegans in the world, in lists by category and country."
+      },
+      "logo": "images/projects/famousvegans.svg"
     }
   ],
   "hub": {

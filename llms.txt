@@ -74,17 +74,18 @@ O site é em português do Brasil, com versão em inglês em todas as páginas. 
 - [Guia de Argumentação Pelos Animais](https://pelosanimais.biblioverse.org/llms.txt): Toda objeção merece uma boa resposta: mais de 300 argumentos contra o veganismo, na versão mais forte, com o que acertam, onde falham e como responder.
 - [Senciência e Ética](https://sentienceandethics.org/pt/llms.txt): Site-livro dos 12 volumes de Uma Jornada pela Ética Animal, de Luciano Carlos Cunha, com lições e testes.
 
-## Projetos especiais: Para iniciantes
-
-- [Ciência Para Iniciantes](https://cienciaparainiciantes.biblioverse.org/llms.txt): Guia de ciência em três níveis: método científico, evidência e como separar ciência de pseudociência.
-- [Ética Para Iniciantes](https://eticaparainiciantes.biblioverse.org/llms.txt): Guia de ética em três níveis: teorias, círculo moral, grandes dilemas e filósofos, sempre com fontes.
-- [Política Para Iniciantes](https://politicaparainiciantes.biblioverse.org/llms.txt): Guia de política em três níveis, com ferramentas interativas e dossiês dos partidos brasileiros.
-
 ## Projetos especiais: Pessoas famosas
 
 - [Designers Famosos](https://famousdesigners.biblioverse.org/br/): Os designers mais famosos do mundo, em listas por categoria e país.
 - [Filósofos Famosos](https://famousphilosophers.biblioverse.org/br/): Os filósofos mais famosos e importantes, em 261 rankings por área, país e tema.
 - [Fotógrafos Famosos](https://famousphotographers.biblioverse.org/br/): Os fotógrafos mais famosos do mundo, em listas por país, gênero, rede social e prêmio.
+- [Veganos Famosos](https://famousvegans.biblioverse.org/br/): Os veganos mais famosos do mundo, em listas por categoria e país.
+
+## Projetos especiais: Para iniciantes
+
+- [Ciência Para Iniciantes](https://cienciaparainiciantes.biblioverse.org/llms.txt): Guia de ciência em três níveis: método científico, evidência e como separar ciência de pseudociência.
+- [Ética Para Iniciantes](https://eticaparainiciantes.biblioverse.org/llms.txt): Guia de ética em três níveis: teorias, círculo moral, grandes dilemas e filósofos, sempre com fontes.
+- [Política Para Iniciantes](https://politicaparainiciantes.biblioverse.org/llms.txt): Guia de política em três níveis, com ferramentas interativas e dossiês dos partidos brasileiros.
 
 ## Projetos especiais: Inteligência Artificial
 
